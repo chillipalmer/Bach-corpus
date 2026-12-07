@@ -1,6 +1,6 @@
 # 05 — Roadmap with measurable milestones
 
-Status: draft · **Gate:** nothing from M2 onward starts until Noah has reviewed docs 01–05.
+Status: M0 approved 2026-12-07. Pilot (M3–M6) done, see [06-pilot-report](06-pilot-report.md). M1 is only partly done: the catalogue covers the 65 pilot movements, and full BWV seeding is still open. M2: Noah is contacting Craig Sapp. **Gate:** scale-up review before M7.
 
 | # | Milestone | Depends on | Done when (measurable) |
 |---|---|---|---|

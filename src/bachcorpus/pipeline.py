@@ -1,0 +1,195 @@
+"""Pilot pipeline: acquire -> convert -> validate -> cross-verify -> grade -> report.
+
+Driven by a YAML config (see pilot/pilot.yaml). Outputs:
+- data/raw/... and data/restricted/raw/...                 immutable archive (via acquire.py)
+- data/canonical/events/<T>.tsv                              open-tier event tables
+- data/derived/voices_musicxml/<T>.musicxml                  open-tier voice-separated MusicXML
+- data/restricted/canonical/events/<T>.tsv                   restricted-tier (git-ignored)
+- reports/pilot/*.json|md                                    validation, comparison, grades
+Restricted note content never leaves data/restricted; reports contain only statistics and locations.
+"""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
+
+from .acquire import GitSource, acquire, load_manifest
+from .compare import compare
+from .events import write_events
+from .validate import validate
+
+
+@dataclass
+class Ctx:
+    root: Path
+    cache: Path
+    config: dict
+
+
+def load_config(path: Path) -> dict:
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def sources_with_items(cfg: dict) -> list[GitSource]:
+    items: dict[str, list[str]] = {}
+    for mv in cfg["movements"]:
+        for t in mv["transcriptions"]:
+            items.setdefault(t["source"], [])
+            if t["item"] not in items[t["source"]]:
+                items[t["source"]].append(t["item"])
+    out = []
+    for sid, s in cfg["sources"].items():
+        if sid in items:
+            out.append(GitSource(sid, s["url"], s["commit"], s["licence"], s["tier"], items[sid]))
+    return out
+
+
+def run_acquire(ctx: Ctx) -> list[dict]:
+    return [acquire(s, ctx.root, ctx.cache) for s in sources_with_items(ctx.config)]
+
+
+def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
+    opts = opts or {}
+    if fmt == "kern":
+        from .kern import parse_kern
+        return parse_kern(path, tid)
+    if fmt == "mscx":
+        from .mscx import parse_mscx
+        return parse_mscx(path, tid)
+    if fmt == "ms3-notes-tsv":
+        from .mscx import parse_notes_tsv
+        return parse_notes_tsv(path, tid)
+    if fmt == "lilypond":
+        from .lily import parse_ly
+        ev, meta = parse_ly(path, tid, exclude_staves=tuple(opts.get("exclude_staves", ())))
+        if len(meta.get("scores", [])) > 1:
+            meta["warnings"].append(f"file contains {len(meta['scores'])} \\score blocks; all were read")
+        return ev, meta
+    if fmt in ("musicxml", "mxl"):
+        from .m21 import parse_music21
+        return parse_music21(path, tid)
+    raise ValueError(f"unknown format {fmt}")
+
+
+def archived_path(ctx: Ctx, manifest: dict, t: dict) -> tuple[Path, str, str]:
+    file_rel = t["item"] if "file" not in t else f"{t['item']}/{t['file']}"
+    row = manifest.get((t["source"], file_rel))
+    if row is None:
+        raise FileNotFoundError(f"{t['source']}:{file_rel} not in manifest (acquire first)")
+    return ctx.root / row["archive_path"], row["tier"], row["licence"]
+
+
+def run_pilot(ctx: Ctx) -> dict:
+    manifest = load_manifest(ctx.root)
+    results: dict = {"movements": []}
+    for mv in ctx.config["movements"]:
+        mres = {"movement_id": mv["id"], "bwv": mv.get("bwv"), "title": mv["title"],
+                "nominal_voices": mv.get("nominal_voices"), "transcriptions": [], "comparisons": []}
+        loaded = {}
+        for t in mv["transcriptions"]:
+            tres = {"id": t["id"], "source": t["source"], "format": t["format"]}
+            try:
+                path, tier, licence = archived_path(ctx, manifest, t)
+                events, meta = convert(t["format"], path, t["id"], t)
+                tres.update(tier=tier, licence=licence)
+                tres["validation"] = validate(events, mv.get("nominal_voices"))
+                if meta.get("errors"):
+                    tres["validation"]["errors"] = [f"conversion: {x}" for x in meta["errors"][:20]] + \
+                        tres["validation"]["errors"]
+                    tres["validation"]["ok"] = False
+                tres["conversion_warnings"] = meta.get("warnings", [])[:20]
+                base = ctx.root / ("data" if tier == "open_core" else "data/restricted")
+                write_events(events, base / "canonical" / "events" / f"{t['id']}.tsv")
+                if tier == "open_core":
+                    from .musicxml import write_musicxml
+                    try:
+                        tres["musicxml_warnings"] = write_musicxml(
+                            events, ctx.root / "data/derived/voices_musicxml" / f"{t['id']}.mxl",
+                            title=f"{mv['title']} [{t['id']}]")
+                    except Exception as exc:  # noqa: BLE001
+                        tres["musicxml_warnings"] = [f"failed: {exc}"]
+                loaded[t["id"]] = events
+            except Exception as exc:  # noqa: BLE001  (one failure must not stop the pilot)
+                tres["error"] = f"{type(exc).__name__}: {exc}"
+            mres["transcriptions"].append(tres)
+        ids = [t["id"] for t in mv["transcriptions"] if t["id"] in loaded]
+        for i, a in enumerate(ids):
+            for b in ids[i + 1:]:
+                c = compare(loaded[a], loaded[b])
+                c.update(a=a, b=b)
+                mres["comparisons"].append(c)
+        for tres in mres["transcriptions"]:
+            if "validation" in tres:
+                tres["grades"] = grade(tres, mres)
+        results["movements"].append(mres)
+    return results
+
+
+def grade(tres: dict, mres: dict) -> dict:
+    """Pilot grading rubric (documented in docs/phase1/06-pilot-report.md).
+
+    Voice grade: A = main voice count equals the catalogue and >=99% of notes have explicit voice
+    identity and cross-source voice consistency (where measured) >= 0.98; B = voices explicit but count
+    or consistency off; C = voices ambiguous / must be inferred.
+    Quality grade: A = no validation errors and >=99.5% pitch/onset agreement with an independent
+    transcription; B = no errors and >=97%; C = errors or <97%; Unverified = no independent comparison.
+    """
+    v = tres["validation"]
+    nominal = mres.get("nominal_voices")
+    n = max(v["n_notes"], 1)
+    explicit = v["voice_source"].get("explicit", 0) / n
+    comps = [c for c in mres["comparisons"] if tres["id"] in (c["a"], c["b"])]
+    best = max(comps, key=lambda c: c["pitch_onset_agreement"], default=None)
+    count_ok = nominal is None or len(v["main_voices"]) == nominal
+    # Voice consistency only counts against this transcription when the partner is itself a
+    # trustworthy voice reference (explicit voices, voice count equal to the catalogue).
+    others = {t["id"]: t for t in mres["transcriptions"] if "validation" in t}
+    ref_vcs = []
+    for c in comps:
+        pid = c["b"] if c["a"] == tres["id"] else c["a"]
+        pv = others[pid]["validation"]
+        p_explicit = pv["voice_source"].get("explicit", 0) / max(pv["n_notes"], 1)
+        if p_explicit >= 0.99 and (nominal is None or len(pv["main_voices"]) == nominal) and \
+                c["voice_consistency"] is not None:
+            ref_vcs.append(c["voice_consistency"])
+    vc = max(ref_vcs) if ref_vcs else None
+    if explicit >= 0.99 and count_ok and (vc is None or vc >= 0.98):
+        vg = "A"
+    elif explicit >= 0.9 and (vc is None or vc >= 0.9):
+        vg = "B"
+    else:
+        vg = "C"
+    if best is None:
+        qg = "Unverified" if v["ok"] else "C"
+    elif v["ok"] and best["pitch_onset_agreement"] >= 0.995:
+        qg = "A"
+    elif v["ok"] and best["pitch_onset_agreement"] >= 0.97:
+        qg = "B"
+    elif best["pitch_onset_agreement"] >= 0.9:
+        qg = "C"
+    else:
+        qg = "D"
+    return {"voice": vg, "quality": qg, "explicit_voice_share": round(explicit, 4),
+            "best_agreement": best["pitch_onset_agreement"] if best else None,
+            "voice_consistency": vc, "main_voice_count": len(v["main_voices"])}
+
+
+def save_results(ctx: Ctx, results: dict) -> Path:
+    """Full results (with note-level examples) go to the git-ignored restricted folder; the public
+    file keeps statistics and locations only."""
+    import copy
+
+    out = ctx.root / "reports" / "pilot"
+    (out / "restricted").mkdir(parents=True, exist_ok=True)
+    (out / "restricted" / "pilot_results_full.json").write_text(
+        json.dumps(results, indent=1, default=str, ensure_ascii=False))
+    public = copy.deepcopy(results)
+    for m in public["movements"]:
+        for c in m["comparisons"]:
+            c.pop("examples", None)
+    (out / "pilot_results.json").write_text(json.dumps(public, indent=1, default=str, ensure_ascii=False))
+    return out

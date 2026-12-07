@@ -1,6 +1,6 @@
 # 01 — Source and tool audit
 
-Status: draft for architecture review · Access date for everything below: **2026-12-07** · Machine-readable version: [`sources/source_registry.json`](../../sources/source_registry.json)
+Status: reviewed (architecture approved 2026-12-07); voice grades updated with pilot evidence, see [06-pilot-report](06-pilot-report.md) · Access date for everything below: **2026-12-07** · Machine-readable version: [`sources/source_registry.json`](../../sources/source_registry.json)
 
 ## How this was verified
 
@@ -36,10 +36,10 @@ Voice grade = how well contrapuntal voice identity is preserved. **A** means one
 | [KernScores Inventions/Sinfonias](https://github.com/humdrum-tools/inventions) | `93183f6fdb9a` (2024-04-01) | kern | 15 + 15 | BGA | © D. Huron 1994 | restricted | A |
 | [Sapp Art of Fugue](https://github.com/craigsapp/art-of-the-fugue) | `c970eb9e723a` (2025-02-04) | kern | 20 | BGA 25.1 (Rust), BGA 47 | **None stated**, so all rights reserved | restricted (ask) | A |
 | [Sapp Musical Offering](https://github.com/craigsapp/bach-musical-offering) | `2487a50d62be` (2024-04-02) | kern | 6 | BGA 31.2 | **None stated** | restricted (ask) | A |
-| [Chorale Corpus Bach_JS](https://github.com/Chorale-Corpus/Bach_JS) | `909dc011c716` v1.1 (2026-08-04) | MSCX (authoritative), MEI, MusicXML, TSV | 389 chorales, 303 audio-aligned | Breitkopf ed. 3765 (Alberda) | CC BY-NC-SA 4.0; explicitly bars ML training for commercial products | restricted | A |
-| [DCML bach_chorales](https://github.com/DCMLab/bach_chorales) | `b8169ca06d9e` (2023-09-20) | MSCX, TSV | 361 | Kaiser 2002 (Capella) | **CC0** | open | C, and the README warns of "many incorrect accidentals" |
+| [Chorale Corpus Bach_JS](https://github.com/Chorale-Corpus/Bach_JS) | `909dc011c716` v1.1 (2026-08-04) | MSCX (authoritative), MEI, MusicXML, TSV | 389 chorales, 303 audio-aligned | Breitkopf ed. 3765 (Alberda) | CC BY-NC-SA 4.0; explicitly bars ML training for commercial products | restricted | A (explicit MuseScore voice per SATB part, 2 staves; corrected after pilot) |
+| [DCML bach_chorales](https://github.com/DCMLab/bach_chorales) | `b8169ca06d9e` (2023-09-20) | MSCX, TSV | 361 | Kaiser 2002 (Capella) | **CC0** | open | A (explicit MuseScore voice per SATB part; corrected after pilot). The README warns of "many incorrect accidentals"; the pilot found them rare (99.9% spelling agreement on 20 chorales) |
 | [music21 corpus `bach/`](https://github.com/cuthbertLab/music21) | `40e95ae567fe` (2026-11-18) | mxl 408, xml 2, krn 3, rntxt 20 | ~410 chorale movements, keyed `cantata.movement` | Not documented per file (MuseScore 2.1 / Finale exports) | Corpus `license.txt`: some items not for commercial use; no per-file rights | restricted | B |
-| [Mutopia BachJS](https://github.com/MutopiaProject/MutopiaProject) | `2144afd6f52d` (2024-11-07) | LilyPond 2.6–2.24 | 265 BWV dirs, 415 pieces, 788 .ly | Varies (mostly BGA) | Per piece: PD 197, CC BY-SA 3.0 174, BY-SA 4.0 14, BY-SA 2.5 14, CC BY 3.0 5, **unmarked 11** | **open** | B (explicit voices in 269 files) |
+| [Mutopia BachJS](https://github.com/MutopiaProject/MutopiaProject) | `2144afd6f52d` (2024-11-07) | LilyPond 2.6–2.24 | 265 BWV dirs, 415 pieces, 788 .ly | Varies (mostly BGA) | Per piece: PD 197, CC BY-SA 3.0 174, BY-SA 4.0 14, BY-SA 2.5 14, CC BY 3.0 5, **unmarked 11** | **open** | B overall. Pilot: A for Inventions and Art of Fugue; staff-bound voices in Sinfonias; fugal voices lost in most WTC fugues |
 | [DCML bach_solo](https://github.com/DCMLab/bach_solo) | `b8cc9b8922e9` (2026-11-26) | MSCX, TSV | BWV 1001–1013, 136 files (incomplete movement set) | — | CC BY-NC-SA 4.0 | restricted | B |
 | [DCML en/fr suites](https://github.com/DCMLab/bach_en_fr_suites) | `9cd6d362ed82` (2025-04-27) | MSCX, TSV | 178 files | — | CC BY-NC-SA 4.0 | restricted | B |
 | [ASAP (Bach subset)](https://github.com/fosfrancesco/asap-dataset) | `afc815c75c42` (2023-06-15) | MusicXML, MIDI | 29 WTC prelude/fugue pairs + Italian Concerto | MuseScore community | CC BY-NC-SA 4.0 | restricted | B |
@@ -73,7 +73,7 @@ Voice grade = how well contrapuntal voice identity is preserved. **A** means one
 1. **Identifier chaos is real and measurable.** The three main chorale sets use different keys: Breitkopf/Riemenschneider number, a bare BWV such as `BWV 269`, and cantata-movement such as `bwv66.6`. A naive union of their BWV strings gives **503 distinct keys for roughly 370 settings**. A crosswalk table is a prerequisite, not a nice-to-have.
 2. **The best voice-preserving data is restricted.** Every A-grade kern source is NC or all-rights-reserved. Two Sapp collections (Art of Fugue, Musical Offering) have *no* licence. That is the cheapest win: ask Craig Sapp.
 3. **Mutopia is the backbone of the open core** for organ (complete Orgelbüchlein BWV 599–644, Leipzig chorales 651–668), Inventions/Sinfonias (772–801), Partitas (825–830), Goldberg, cello suites, and solo violin. Its weak point is conversion: there is no robust LilyPond-to-MusicXML path.
-4. **The open chorale set (DCML, CC0) has known pitch errors.** Fixing it by comparing against restricted sources is fine for *detecting* errors. Copying corrected notes from an NC source into an open file raises a licensing question. The proposed rule: a correction may be applied to the open file only if it is confirmed against a PD scan (BGA/Breitkopf on IMSLP), with the scan cited as the authority.
+4. **The open chorale set (DCML, CC0) has known pitch-spelling errors** (rare in the pilot sample). Fixing it by comparing against restricted sources is fine for *detecting* errors. Copying corrected notes from an NC source into an open file raises a licensing question. The proposed rule: a correction may be applied to the open file only if it is confirmed against a PD scan (BGA/Breitkopf on IMSLP), with the scan cited as the authority.
 5. **Cantatas, passions and masses** have no verified open symbolic source. They are CCARH/MuseData (restricted) or need OMR.
 6. **DeepBach and BachBot** contribute no independent data. Both reuse the music21 chorales.
 

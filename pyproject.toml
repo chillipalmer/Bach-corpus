@@ -1,0 +1,39 @@
+[project]
+name = "bachcorpus"
+version = "0.1.0"
+description = "Tools for building a provenance-tracked, voice-preserving corpus of J. S. Bach's works"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  "music21>=9.1",
+  "pydantic>=2.6",
+  "polars>=1.0",
+  "pyarrow>=15",
+  "pyyaml>=6",
+  "jsonschema>=4.21",
+]
+
+[project.optional-dependencies]
+convert = ["ms3>=2.4"]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[project.scripts]
+bachcorpus = "bachcorpus.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP"]
+ignore = ["E731"]

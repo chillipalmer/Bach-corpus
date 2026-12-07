@@ -10,7 +10,7 @@ Legend: ● complete or near-complete · ◐ partial · ○ none verified · (O)
 
 | Collection | Approx. size | Open core | Restricted (local cross-check) | Independent transcriptions | Gap / risk |
 |---|---|---|---|---|---|
-| Four-part chorales (BWV 250–438 + cantata/passion chorales) | ~370–400 settings | ◐ DCML 361 (CC0, accidental errors); ◐ Mutopia handful | ● Sapp 370, ● Chorale Corpus 389, ● music21 ~410, ◐ MuseData 185 | 3–4 | Open set needs error correction against PD scans. ID crosswalk essential |
+| Four-part chorales (BWV 250–438 + cantata/passion chorales) | ~370–400 settings | ◐ DCML 361 (CC0; pilot: voices A, rare spelling errors); ◐ Mutopia handful | ● Sapp 370, ● Chorale Corpus 389, ● music21 ~410, ◐ MuseData 185 | 3–4 | Open set needs error correction against PD scans. ID crosswalk essential |
 | Inventions & Sinfonias BWV 772–801 | 30 | ● Mutopia (O) | ● KernScores (R) | 2 | LilyPond conversion fidelity |
 | WTC I & II BWV 846–893 | 96 | ◐ Mutopia ~20 dirs; ◐ Open WTC I (CC0, files TBC) | ● KernScores 96 (R); ◐ ASAP 58 (R) | 2–3 | **WTC II has no verified open source** |
 | Art of Fugue BWV 1080 | ~20 | ◐ Mutopia BWV1080 dir | ● Sapp 20 (no licence) | 2 | Licence request to Sapp |
@@ -50,11 +50,11 @@ Legend: ● complete or near-complete · ◐ partial · ○ none verified · (O)
 4. **OMR of PD scans** (BGA on IMSLP) for cantatas, organ free works, WTC II and the missing suites. Audiveris, homr and oemer get benchmarked on pilot pages, and every OMR output is graded *Unverified* until reviewed.
 5. **Manual transcription**: last resort. Track it in `reports/missing_works/`.
 
-## Voice-identity readiness (early grading)
+## Voice-identity readiness (updated with pilot evidence)
 
 | Grade | Sources | Implication |
 |---|---|---|
-| A (spine/part per voice) | All kern sources, Chorale Corpus SATB | Ideal for counterpoint, but restricted. Use as reference to *grade* open files |
-| B (voices per staff, typesetter-dependent) | Mutopia, music21, DCML suites/solo, ASAP, MuseScore projects | Usable. Voice IDs come from LilyPond/MuseScore voice contexts, with ambiguity flagged |
-| C (closed score, voices implied) | DCML chorales | Voice separation required. Flag as `inferred` |
-| N/A | Solo strings implied polyphony | Store notated voices only. Implied voices go in a separate analytical layer later (Phase 2) |
+| A (one stream per voice, explicit) | All kern sources; Chorale Corpus and **DCML chorales** (explicit MuseScore voice per SATB part); Mutopia Inventions and Art of Fugue open score | Chorales, Inventions and AoF are counterpoint-ready in the open core |
+| B (voices tied to staves) | Mutopia Sinfonias (middle voice split when it changes hands), music21 | Notes reliable; voice labels need re-assignment |
+| C (voices ambiguous) | Mutopia WTC fugues using temporary `<< \\ >>` voices (6 of 8 in the pilot) | Voice separation needed before counterpoint use |
+| N/A | Solo strings implied polyphony | Store notated voices only; implied voices in a separate analytical layer later (Phase 2) |

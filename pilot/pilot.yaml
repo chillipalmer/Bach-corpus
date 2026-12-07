@@ -1,0 +1,1094 @@
+version: 1
+description: Phase 1 pilot corpus (brief step 6)
+sources:
+  sapp370:
+    url: https://github.com/craigsapp/bach-370-chorales
+    commit: 5010adee06e7ca977f25d1ab48d61e76e5065d29
+    licence: CC BY-NC-SA 4.0
+    tier: restricted_local
+  cc389:
+    url: https://github.com/johentsch/389_chorale_settings
+    commit: 6e2e8a244f9e65b5282d9442b771d04c8cdb97ac
+    licence: CC BY-NC-SA 4.0
+    tier: restricted_local
+  dcml_chorales:
+    url: https://github.com/DCMLab/bach_chorales
+    commit: b8169ca06d9e183c59f317cce3b3b1e369f70d78
+    licence: CC0-1.0
+    tier: open_core
+  music21:
+    url: https://github.com/cuthbertLab/music21
+    commit: 40e95ae567fe8b8e35317447dc74d5cdbb2fb83d
+    licence: music21 corpus terms (corpus/license.txt; some items non-commercial)
+    tier: restricted_local
+  kern_inventions:
+    url: https://github.com/humdrum-tools/inventions
+    commit: 93183f6fdb9ab7aa1fa601e3aa200b40763469cf
+    licence: Copyright 1994 David Huron; derivative rights reserved
+    tier: restricted_local
+  kern_wtc:
+    url: https://github.com/humdrum-tools/bach-wtc
+    commit: 0b4f4d84b90b254615e7ac09730ec473c9611cb6
+    licence: Copyright CCARH / David Huron; derivative rights reserved
+    tier: restricted_local
+  sapp_aof:
+    url: https://github.com/craigsapp/art-of-the-fugue
+    commit: c970eb9e723a81832dc049986a05a1c7421dba1e
+    licence: No licence stated
+    tier: restricted_local
+  mutopia:
+    url: https://github.com/MutopiaProject/MutopiaProject
+    commit: 2144afd6f52d56c5b6995b8b589ef1268b3139f0
+    licence: per-item:mutopia-header
+    tier: open_core
+  dcml_solo:
+    url: https://github.com/DCMLab/bach_solo
+    commit: b8cc9b8922e93f6b81cdf816c5945fcfbaa36f16
+    licence: CC BY-NC-SA 4.0
+    tier: restricted_local
+movements:
+- id: W00001.V1.M05
+  bwv: '153.5'
+  title: 'Chorale: Herzlich tut mich verlangen'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000001
+    source: sapp370
+    item: kern/chor021.krn
+    format: kern
+  - id: T000002
+    source: cc389
+    item: vocal_parts_only/MS3/B160.mscx
+    format: mscx
+  - id: T000003
+    source: dcml_chorales
+    item: MS3/021 Herzlich tut mich verlangen.mscx
+    format: mscx
+  - id: T000004
+    source: music21
+    item: music21/corpus/bach/bwv153.5.mxl
+    format: mxl
+- id: W00002.V1.M07
+  bwv: '180.7'
+  title: 'Chorale: Schmücke dich, o liebe Seele'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000005
+    source: sapp370
+    item: kern/chor022.krn
+    format: kern
+  - id: T000006
+    source: cc389
+    item: vocal_parts_only/MS3/B304.mscx
+    format: mscx
+  - id: T000007
+    source: dcml_chorales
+    item: MS3/022 Schmücke dich, o liebe Seele.mscx
+    format: mscx
+  - id: T000008
+    source: music21
+    item: music21/corpus/bach/bwv180.7.mxl
+    format: mxl
+- id: W00003.V1.M01
+  bwv: '386'
+  title: Nun danket alle Gott
+  nominal_voices: 4
+  transcriptions:
+  - id: T000009
+    source: sapp370
+    item: kern/chor032.krn
+    format: kern
+  - id: T000010
+    source: cc389
+    item: vocal_parts_only/MS3/B257.mscx
+    format: mscx
+  - id: T000011
+    source: dcml_chorales
+    item: MS3/032 Nun danket alle Gott.mscx
+    format: mscx
+  - id: T000012
+    source: music21
+    item: music21/corpus/bach/bwv386.mxl
+    format: mxl
+- id: W00004.V1.M06
+  bwv: '115.6'
+  title: 'Chorale: Straf mich nicht in deinem Zorn'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000013
+    source: sapp370
+    item: kern/chor038.krn
+    format: kern
+  - id: T000014
+    source: cc389
+    item: vocal_parts_only/MS3/B312.mscx
+    format: mscx
+  - id: T000015
+    source: dcml_chorales
+    item: MS3/038 Straf mich nicht in deinem Zorn.mscx
+    format: mscx
+  - id: T000016
+    source: music21
+    item: music21/corpus/bach/bwv115.6.mxl
+    format: mxl
+- id: W00005.V1.M01
+  bwv: '255'
+  title: Ach Gott und Herr
+  nominal_voices: 4
+  transcriptions:
+  - id: T000017
+    source: sapp370
+    item: kern/chor040.krn
+    format: kern
+  - id: T000018
+    source: cc389
+    item: vocal_parts_only/MS3/B003.mscx
+    format: mscx
+  - id: T000019
+    source: dcml_chorales
+    item: MS3/040 Ach Gott und Herr.mscx
+    format: mscx
+  - id: T000020
+    source: music21
+    item: music21/corpus/bach/bwv255.mxl
+    format: mxl
+- id: W00006.V1.M01
+  bwv: '431'
+  title: Wenn wir in höchsten Nöten sein
+  nominal_voices: 4
+  transcriptions:
+  - id: T000021
+    source: sapp370
+    item: kern/chor068.krn
+    format: kern
+  - id: T000022
+    source: cc389
+    item: vocal_parts_only/MS3/B358.mscx
+    format: mscx
+  - id: T000023
+    source: dcml_chorales
+    item: MS3/068 Wenn wir in höchsten Nöten sein.mscx
+    format: mscx
+  - id: T000024
+    source: music21
+    item: music21/corpus/bach/bwv431.mxl
+    format: mxl
+- id: W00007.V1.M06
+  bwv: '164.6'
+  title: 'Chorale: Herr Christ, der einge Gottes Sohn'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000025
+    source: sapp370
+    item: kern/chor101.krn
+    format: kern
+  - id: T000026
+    source: cc389
+    item: vocal_parts_only/MS3/B127.mscx
+    format: mscx
+  - id: T000027
+    source: dcml_chorales
+    item: MS3/101 Herr Christ, der ein'ge Gottes Sohn.mscx
+    format: mscx
+  - id: T000028
+    source: music21
+    item: music21/corpus/bach/bwv164.6.mxl
+    format: mxl
+- id: W00008.V1.M06
+  bwv: '176.6'
+  title: 'Chorale: Christ, unser Herr, zum Jordan kam'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000029
+    source: sapp370
+    item: kern/chor119.krn
+    format: kern
+  - id: T000030
+    source: cc389
+    item: vocal_parts_only/MS3/B045.mscx
+    format: mscx
+  - id: T000031
+    source: dcml_chorales
+    item: MS3/119 Christ unser Herr zum Jordan kam.mscx
+    format: mscx
+  - id: T000032
+    source: music21
+    item: music21/corpus/bach/bwv176.6.mxl
+    format: mxl
+- id: W00009.V1.M01
+  bwv: '268'
+  title: Auf, auf, mein Herz
+  nominal_voices: 4
+  transcriptions:
+  - id: T000033
+    source: sapp370
+    item: kern/chor124.krn
+    format: kern
+  - id: T000034
+    source: cc389
+    item: vocal_parts_only/MS3/B024.mscx
+    format: mscx
+  - id: T000035
+    source: dcml_chorales
+    item: MS3/124 Auf, auf mein Herz, und du mein ganzer Sinn.mscx
+    format: mscx
+  - id: T000036
+    source: music21
+    item: music21/corpus/bach/bwv268.mxl
+    format: mxl
+- id: W00010.V1.M01
+  bwv: '321'
+  title: Gottlob, es geht nunmehr zu Ende
+  nominal_voices: 4
+  transcriptions:
+  - id: T000037
+    source: sapp370
+    item: kern/chor192.krn
+    format: kern
+  - id: T000038
+    source: cc389
+    item: vocal_parts_only/MS3/B118.mscx
+    format: mscx
+  - id: T000039
+    source: dcml_chorales
+    item: MS3/192 Gottlob, es geht nunmehr zu Ende.mscx
+    format: mscx
+  - id: T000040
+    source: music21
+    item: music21/corpus/bach/bwv321.mxl
+    format: mxl
+- id: W00011.V1.M01
+  bwv: '338'
+  title: Herr, straf mich nicht in deinem Zorn
+  nominal_voices: 4
+  transcriptions:
+  - id: T000041
+    source: sapp370
+    item: kern/chor221.krn
+    format: kern
+  - id: T000042
+    source: cc389
+    item: vocal_parts_only/MS3/B149.mscx
+    format: mscx
+  - id: T000043
+    source: dcml_chorales
+    item: MS3/221 Herr, straf mich nicht in deinem Zorn.mscx
+    format: mscx
+  - id: T000044
+    source: music21
+    item: music21/corpus/bach/bwv338.mxl
+    format: mxl
+- id: W00012.V1.M03
+  bwv: '154.3'
+  title: 'Chorale: Werde munter, mein Gemüte'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000045
+    source: sapp370
+    item: kern/chor233.krn
+    format: kern
+  - id: T000046
+    source: cc389
+    item: vocal_parts_only/MS3/B365.mscx
+    format: mscx
+  - id: T000047
+    source: dcml_chorales
+    item: MS3/233 Werde munter, mein Gemüte.mscx
+    format: mscx
+  - id: T000048
+    source: music21
+    item: music21/corpus/bach/bwv154.3.mxl
+    format: mxl
+- id: W00013.V1.M01
+  bwv: '361'
+  title: Jesu, meines Herzens Freud
+  nominal_voices: 4
+  transcriptions:
+  - id: T000049
+    source: sapp370
+    item: kern/chor264.krn
+    format: kern
+  - id: T000050
+    source: cc389
+    item: vocal_parts_only/MS3/B202.mscx
+    format: mscx
+  - id: T000051
+    source: dcml_chorales
+    item: MS3/264 Jesu, meines Herzens Freud.mscx
+    format: mscx
+  - id: T000052
+    source: music21
+    item: music21/corpus/bach/bwv361.mxl
+    format: mxl
+- id: W00014.V1.M01
+  bwv: '340'
+  title: Herzlich lieb hab ich dich, o Herr
+  nominal_voices: 4
+  transcriptions:
+  - id: T000053
+    source: sapp370
+    item: kern/chor277.krn
+    format: kern
+  - id: T000054
+    source: cc389
+    item: vocal_parts_only/MS3/B152.mscx
+    format: mscx
+  - id: T000055
+    source: dcml_chorales
+    item: MS3/277 Herzlieb lieb hab ich dich, o Herr.mscx
+    format: mscx
+  - id: T000056
+    source: music21
+    item: music21/corpus/bach/bwv340.mxl
+    format: mxl
+- id: W00015.V1.M07
+  bwv: '227.7'
+  title: 'Chorale: Jesu, meine Freude'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000057
+    source: sapp370
+    item: kern/chor283.krn
+    format: kern
+  - id: T000058
+    source: cc389
+    item: vocal_parts_only/MS3/B199.mscx
+    format: mscx
+  - id: T000059
+    source: dcml_chorales
+    item: MS3/283 Jesu, meine Freude.mscx
+    format: mscx
+  - id: T000060
+    source: music21
+    item: music21/corpus/bach/bwv227.7.mxl
+    format: mxl
+- id: W00016.V1.M01
+  bwv: '287'
+  title: Dank sei Gott in der Höhe
+  nominal_voices: 4
+  transcriptions:
+  - id: T000061
+    source: sapp370
+    item: kern/chor311.krn
+    format: kern
+  - id: T000062
+    source: cc389
+    item: vocal_parts_only/MS3/B054.mscx
+    format: mscx
+  - id: T000063
+    source: dcml_chorales
+    item: MS3/310 Dank sei Gott in der Höhe.mscx
+    format: mscx
+  - id: T000064
+    source: music21
+    item: music21/corpus/bach/bwv287.mxl
+    format: mxl
+- id: W00017.V1.M06
+  bwv: '156.6'
+  title: 'Chorale: Herr, wie du willt, so schicks mit mir'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000065
+    source: sapp370
+    item: kern/chor317.krn
+    format: kern
+  - id: T000066
+    source: cc389
+    item: vocal_parts_only/MS3/B150.mscx
+    format: mscx
+  - id: T000067
+    source: dcml_chorales
+    item: MS3/316 Herr, wie du willst, so schicks mit mir.mscx
+    format: mscx
+  - id: T000068
+    source: music21
+    item: music21/corpus/bach/bwv156.6.mxl
+    format: mxl
+- id: W00018.V1.M01
+  bwv: '428'
+  title: Wenn mein Stündlein vorhanden ist
+  nominal_voices: 4
+  transcriptions:
+  - id: T000069
+    source: sapp370
+    item: kern/chor322.krn
+    format: kern
+  - id: T000070
+    source: cc389
+    item: vocal_parts_only/MS3/B353.mscx
+    format: mscx
+  - id: T000071
+    source: dcml_chorales
+    item: MS3/321 Wenn mein Stündlein vorhanden ist.mscx
+    format: mscx
+  - id: T000072
+    source: music21
+    item: music21/corpus/bach/bwv428.mxl
+    format: mxl
+- id: W00019.V1.M05
+  bwv: '155.5'
+  title: 'Chorale: Es ist das Heil uns kommen her'
+  nominal_voices: 4
+  transcriptions:
+  - id: T000073
+    source: sapp370
+    item: kern/chor335.krn
+    format: kern
+  - id: T000074
+    source: cc389
+    item: vocal_parts_only/MS3/B088.mscx
+    format: mscx
+  - id: T000075
+    source: dcml_chorales
+    item: MS3/334 Es ist das Heil uns kommen her.mscx
+    format: mscx
+  - id: T000076
+    source: music21
+    item: music21/corpus/bach/bwv155.5.mxl
+    format: mxl
+- id: W00020.V1.M01
+  bwv: '354'
+  title: Jesu, der du meine Seele
+  nominal_voices: 4
+  transcriptions:
+  - id: T000077
+    source: sapp370
+    item: kern/chor369.krn
+    format: kern
+  - id: T000078
+    source: cc389
+    item: vocal_parts_only/MS3/B187.mscx
+    format: mscx
+  - id: T000079
+    source: dcml_chorales
+    item: MS3/368 Jesu, der du meine Seele.mscx
+    format: mscx
+  - id: T000080
+    source: music21
+    item: music21/corpus/bach/bwv354.mxl
+    format: mxl
+- id: W00022.V1.M01
+  bwv: '772'
+  title: Invention 1
+  nominal_voices: 2
+  transcriptions:
+  - id: T000081
+    source: kern_inventions
+    item: kern/inven01.krn
+    format: kern
+  - id: T000082
+    source: mutopia
+    item: ftp/BachJS/BWV772/bach-invention-01
+    file: bach-invention-01.ly
+    format: lilypond
+- id: W00023.V1.M01
+  bwv: '773'
+  title: Invention 2
+  nominal_voices: 2
+  transcriptions:
+  - id: T000083
+    source: kern_inventions
+    item: kern/inven02.krn
+    format: kern
+  - id: T000084
+    source: mutopia
+    item: ftp/BachJS/BWV773/bach-invention-02
+    file: bach-invention-02.ly
+    format: lilypond
+- id: W00024.V1.M01
+  bwv: '774'
+  title: Invention 3
+  nominal_voices: 2
+  transcriptions:
+  - id: T000085
+    source: kern_inventions
+    item: kern/inven03.krn
+    format: kern
+  - id: T000086
+    source: mutopia
+    item: ftp/BachJS/BWV774/bach-invention-03
+    file: bach-invention-03.ly
+    format: lilypond
+- id: W00025.V1.M01
+  bwv: '775'
+  title: Invention 4
+  nominal_voices: 2
+  transcriptions:
+  - id: T000087
+    source: kern_inventions
+    item: kern/inven04.krn
+    format: kern
+  - id: T000088
+    source: mutopia
+    item: ftp/BachJS/BWV775/bach-invention-04
+    file: bach-invention-04.ly
+    format: lilypond
+- id: W00026.V1.M01
+  bwv: '776'
+  title: Invention 5
+  nominal_voices: 2
+  transcriptions:
+  - id: T000089
+    source: kern_inventions
+    item: kern/inven05.krn
+    format: kern
+  - id: T000090
+    source: mutopia
+    item: ftp/BachJS/BWV776/bach-invention-05
+    file: bach-invention-05.ly
+    format: lilypond
+- id: W00027.V1.M01
+  bwv: '777'
+  title: Invention 6
+  nominal_voices: 2
+  transcriptions:
+  - id: T000091
+    source: kern_inventions
+    item: kern/inven06.krn
+    format: kern
+  - id: T000092
+    source: mutopia
+    item: ftp/BachJS/BWV777/bach-invention-06
+    file: bach-invention-06.ly
+    format: lilypond
+- id: W00028.V1.M01
+  bwv: '778'
+  title: Invention 7
+  nominal_voices: 2
+  transcriptions:
+  - id: T000093
+    source: kern_inventions
+    item: kern/inven07.krn
+    format: kern
+  - id: T000094
+    source: mutopia
+    item: ftp/BachJS/BWV778/bach-invention-07
+    file: bach-invention-07.ly
+    format: lilypond
+- id: W00029.V1.M01
+  bwv: '779'
+  title: Invention 8
+  nominal_voices: 2
+  transcriptions:
+  - id: T000095
+    source: kern_inventions
+    item: kern/inven08.krn
+    format: kern
+  - id: T000096
+    source: mutopia
+    item: ftp/BachJS/BWV779/bach-invention-08
+    file: bach-invention-08.ly
+    format: lilypond
+- id: W00030.V1.M01
+  bwv: '780'
+  title: Invention 9
+  nominal_voices: 2
+  transcriptions:
+  - id: T000097
+    source: kern_inventions
+    item: kern/inven09.krn
+    format: kern
+  - id: T000098
+    source: mutopia
+    item: ftp/BachJS/BWV780/bach-invention-09
+    file: bach-invention-09.ly
+    format: lilypond
+- id: W00031.V1.M01
+  bwv: '781'
+  title: Invention 10
+  nominal_voices: 2
+  transcriptions:
+  - id: T000099
+    source: kern_inventions
+    item: kern/inven10.krn
+    format: kern
+  - id: T000100
+    source: mutopia
+    item: ftp/BachJS/BWV781/bach-invention-10
+    file: bach-invention-10.ly
+    format: lilypond
+- id: W00032.V1.M01
+  bwv: '782'
+  title: Invention 11
+  nominal_voices: 2
+  transcriptions:
+  - id: T000101
+    source: kern_inventions
+    item: kern/inven11.krn
+    format: kern
+  - id: T000102
+    source: mutopia
+    item: ftp/BachJS/BWV782/bach-invention-11
+    file: bach-invention-11.ly
+    format: lilypond
+- id: W00033.V1.M01
+  bwv: '783'
+  title: Invention 12
+  nominal_voices: 2
+  transcriptions:
+  - id: T000103
+    source: kern_inventions
+    item: kern/inven12.krn
+    format: kern
+  - id: T000104
+    source: mutopia
+    item: ftp/BachJS/BWV783/bach-invention-12
+    file: bach-invention-12.ly
+    format: lilypond
+- id: W00034.V1.M01
+  bwv: '784'
+  title: Invention 13
+  nominal_voices: 2
+  transcriptions:
+  - id: T000105
+    source: kern_inventions
+    item: kern/inven13.krn
+    format: kern
+  - id: T000106
+    source: mutopia
+    item: ftp/BachJS/BWV784/bach-invention-13
+    file: bach-invention-13.ly
+    format: lilypond
+- id: W00035.V1.M01
+  bwv: '785'
+  title: Invention 14
+  nominal_voices: 2
+  transcriptions:
+  - id: T000107
+    source: kern_inventions
+    item: kern/inven14.krn
+    format: kern
+  - id: T000108
+    source: mutopia
+    item: ftp/BachJS/BWV785/bach-invention-14
+    file: bach-invention-14.ly
+    format: lilypond
+- id: W00036.V1.M01
+  bwv: '786'
+  title: Invention 15
+  nominal_voices: 2
+  transcriptions:
+  - id: T000109
+    source: kern_inventions
+    item: kern/inven15.krn
+    format: kern
+  - id: T000110
+    source: mutopia
+    item: ftp/BachJS/BWV786/bach-invention-15
+    file: bach-invention-15.ly
+    format: lilypond
+- id: W00037.V1.M01
+  bwv: '787'
+  title: Sinfonia 1
+  nominal_voices: 3
+  transcriptions:
+  - id: T000111
+    source: kern_inventions
+    item: kern/sinfo01.krn
+    format: kern
+  - id: T000112
+    source: mutopia
+    item: ftp/BachJS/BWV787/bwv787
+    file: bwv787.ly
+    format: lilypond
+- id: W00038.V1.M01
+  bwv: '788'
+  title: Sinfonia 2
+  nominal_voices: 3
+  transcriptions:
+  - id: T000113
+    source: kern_inventions
+    item: kern/sinfo02.krn
+    format: kern
+  - id: T000114
+    source: mutopia
+    item: ftp/BachJS/BWV788/bwv788
+    file: bwv788.ly
+    format: lilypond
+- id: W00039.V1.M01
+  bwv: '789'
+  title: Sinfonia 3
+  nominal_voices: 3
+  transcriptions:
+  - id: T000115
+    source: kern_inventions
+    item: kern/sinfo03.krn
+    format: kern
+  - id: T000116
+    source: mutopia
+    item: ftp/BachJS/BWV789/bwv789
+    file: bwv789.ly
+    format: lilypond
+- id: W00040.V1.M01
+  bwv: '790'
+  title: Sinfonia 4
+  nominal_voices: 3
+  transcriptions:
+  - id: T000117
+    source: kern_inventions
+    item: kern/sinfo04.krn
+    format: kern
+  - id: T000118
+    source: mutopia
+    item: ftp/BachJS/BWV790/bwv790
+    file: bwv790.ly
+    format: lilypond
+- id: W00041.V1.M01
+  bwv: '791'
+  title: Sinfonia 5
+  nominal_voices: 3
+  transcriptions:
+  - id: T000119
+    source: kern_inventions
+    item: kern/sinfo05.krn
+    format: kern
+  - id: T000120
+    source: mutopia
+    item: ftp/BachJS/BWV791/bwv791
+    file: bwv791.ly
+    format: lilypond
+- id: W00042.V1.M01
+  bwv: '792'
+  title: Sinfonia 6
+  nominal_voices: 3
+  transcriptions:
+  - id: T000121
+    source: kern_inventions
+    item: kern/sinfo06.krn
+    format: kern
+  - id: T000122
+    source: mutopia
+    item: ftp/BachJS/BWV792/bwv792
+    file: bwv792.ly
+    format: lilypond
+- id: W00043.V1.M01
+  bwv: '793'
+  title: Sinfonia 7
+  nominal_voices: 3
+  transcriptions:
+  - id: T000123
+    source: kern_inventions
+    item: kern/sinfo07.krn
+    format: kern
+  - id: T000124
+    source: mutopia
+    item: ftp/BachJS/BWV793/bwv793
+    file: bwv793.ly
+    format: lilypond
+- id: W00044.V1.M01
+  bwv: '794'
+  title: Sinfonia 8
+  nominal_voices: 3
+  transcriptions:
+  - id: T000125
+    source: kern_inventions
+    item: kern/sinfo08.krn
+    format: kern
+  - id: T000126
+    source: mutopia
+    item: ftp/BachJS/BWV794/bwv794
+    file: bwv794.ly
+    format: lilypond
+- id: W00045.V1.M01
+  bwv: '795'
+  title: Sinfonia 9
+  nominal_voices: 3
+  transcriptions:
+  - id: T000127
+    source: kern_inventions
+    item: kern/sinfo09.krn
+    format: kern
+  - id: T000128
+    source: mutopia
+    item: ftp/BachJS/BWV795/bwv795
+    file: bwv795.ly
+    format: lilypond
+- id: W00046.V1.M01
+  bwv: '796'
+  title: Sinfonia 10
+  nominal_voices: 3
+  transcriptions:
+  - id: T000129
+    source: kern_inventions
+    item: kern/sinfo10.krn
+    format: kern
+  - id: T000130
+    source: mutopia
+    item: ftp/BachJS/BWV796/bwv796
+    file: bwv796.ly
+    format: lilypond
+- id: W00047.V1.M01
+  bwv: '797'
+  title: Sinfonia 11
+  nominal_voices: 3
+  transcriptions:
+  - id: T000131
+    source: kern_inventions
+    item: kern/sinfo11.krn
+    format: kern
+  - id: T000132
+    source: mutopia
+    item: ftp/BachJS/BWV797/bwv797
+    file: bwv797.ly
+    format: lilypond
+- id: W00048.V1.M01
+  bwv: '798'
+  title: Sinfonia 12
+  nominal_voices: 3
+  transcriptions:
+  - id: T000133
+    source: kern_inventions
+    item: kern/sinfo12.krn
+    format: kern
+  - id: T000134
+    source: mutopia
+    item: ftp/BachJS/BWV798/bwv798
+    file: bwv798.ly
+    format: lilypond
+- id: W00049.V1.M01
+  bwv: '799'
+  title: Sinfonia 13
+  nominal_voices: 3
+  transcriptions:
+  - id: T000135
+    source: kern_inventions
+    item: kern/sinfo13.krn
+    format: kern
+  - id: T000136
+    source: mutopia
+    item: ftp/BachJS/BWV799/bwv799
+    file: bwv799.ly
+    format: lilypond
+- id: W00050.V1.M01
+  bwv: '800'
+  title: Sinfonia 14
+  nominal_voices: 3
+  transcriptions:
+  - id: T000137
+    source: kern_inventions
+    item: kern/sinfo14.krn
+    format: kern
+  - id: T000138
+    source: mutopia
+    item: ftp/BachJS/BWV800/bwv800
+    file: bwv800.ly
+    format: lilypond
+- id: W00051.V1.M01
+  bwv: '801'
+  title: Sinfonia 15
+  nominal_voices: 3
+  transcriptions:
+  - id: T000139
+    source: kern_inventions
+    item: kern/sinfo15.krn
+    format: kern
+  - id: T000140
+    source: mutopia
+    item: ftp/BachJS/BWV801/bwv801
+    file: bwv801.ly
+    format: lilypond
+- id: W00054.V1.M02
+  bwv: 846/2
+  title: Fugue 1 a 4 (WTC 1)
+  nominal_voices: 4
+  transcriptions:
+  - id: T000141
+    source: kern_wtc
+    item: kern/wtc1f01.krn
+    format: kern
+  - id: T000142
+    source: mutopia
+    item: ftp/BachJS/BWV846/wtk1-fugue1
+    file: wtk1-fugue1.ly
+    format: lilypond
+- id: W00055.V1.M02
+  bwv: 847/2
+  title: Fugue 2 a 3 (WTC 1)
+  nominal_voices: 3
+  transcriptions:
+  - id: T000143
+    source: kern_wtc
+    item: kern/wtc1f02.krn
+    format: kern
+  - id: T000144
+    source: mutopia
+    item: ftp/BachJS/BWV847/fuga2
+    file: fuga2.ly
+    format: lilypond
+- id: W00056.V1.M02
+  bwv: 848/2
+  title: Fugue 3 a 3 (WTC 1)
+  nominal_voices: 3
+  transcriptions:
+  - id: T000145
+    source: kern_wtc
+    item: kern/wtc1f03.krn
+    format: kern
+  - id: T000146
+    source: mutopia
+    item: ftp/BachJS/BWV848/bwv848b
+    file: bwv848b.ly
+    format: lilypond
+- id: W00057.V1.M02
+  bwv: 849/2
+  title: Fugue 4 a 5 (WTC 1)
+  nominal_voices: 5
+  transcriptions:
+  - id: T000147
+    source: kern_wtc
+    item: kern/wtc1f04.krn
+    format: kern
+  - id: T000148
+    source: mutopia
+    item: ftp/BachJS/BWV849/bwv849b
+    file: bwv849b.ly
+    format: lilypond
+- id: W00058.V1.M02
+  bwv: 850/2
+  title: Fugue 5 a 4 (WTC 1)
+  nominal_voices: 4
+  transcriptions:
+  - id: T000149
+    source: kern_wtc
+    item: kern/wtc1f05.krn
+    format: kern
+  - id: T000150
+    source: mutopia
+    item: ftp/BachJS/BWV850/bwv850b
+    file: bwv850b-lys/bwv850b.ly
+    format: lilypond
+- id: W00059.V1.M02
+  bwv: 851/2
+  title: Fugue 6 a 3 (WTC 1)
+  nominal_voices: 3
+  transcriptions:
+  - id: T000151
+    source: kern_wtc
+    item: kern/wtc1f06.krn
+    format: kern
+  - id: T000152
+    source: mutopia
+    item: ftp/BachJS/BWV851/bwv851_fugue06
+    file: bwv851_fugue06.ly
+    format: lilypond
+- id: W00060.V1.M02
+  bwv: 856/2
+  title: Fugue 11 a 3 (WTC 1)
+  nominal_voices: 3
+  transcriptions:
+  - id: T000153
+    source: kern_wtc
+    item: kern/wtc1f11.krn
+    format: kern
+  - id: T000154
+    source: mutopia
+    item: ftp/BachJS/BWV856/BWV856_Fugue11
+    file: BWV856_Fugue11.ly
+    format: lilypond
+- id: W00061.V1.M02
+  bwv: 870/2
+  title: Fugue 1 a 3 (WTC 2)
+  nominal_voices: 3
+  transcriptions:
+  - id: T000155
+    source: kern_wtc
+    item: kern/wtc2f01.krn
+    format: kern
+  - id: T000156
+    source: mutopia
+    item: ftp/BachJS/BWV870/wtk2fuga1
+    file: wtk2fuga1.ly
+    format: lilypond
+- id: W00062.V1.M01
+  bwv: '1080'
+  title: Contrapunctus 1
+  nominal_voices: 4
+  transcriptions:
+  - id: T000158
+    source: sapp_aof
+    item: kern/artfugue-001.krn
+    format: kern
+  - id: T000157
+    source: mutopia
+    item: ftp/BachJS/BWV1080/contrapunctusI
+    file: contrapunctusI-lys/contrapunctusI.ly
+    format: lilypond
+    exclude_staves:
+    - upper
+    - lower
+- id: W00062.V1.M02
+  bwv: '1080'
+  title: Contrapunctus 2
+  nominal_voices: 4
+  transcriptions:
+  - id: T000160
+    source: sapp_aof
+    item: kern/artfugue-002.krn
+    format: kern
+  - id: T000159
+    source: mutopia
+    item: ftp/BachJS/BWV1080/contrapunctusII
+    file: contrapunctusII.ly
+    format: lilypond
+- id: W00062.V1.M03
+  bwv: '1080'
+  title: Contrapunctus 3
+  nominal_voices: 4
+  transcriptions:
+  - id: T000162
+    source: sapp_aof
+    item: kern/artfugue-003.krn
+    format: kern
+  - id: T000161
+    source: mutopia
+    item: ftp/BachJS/BWV1080/contrapunctusIII
+    file: contrapunctusIII.ly
+    format: lilypond
+- id: W00062.V1.M04
+  bwv: '1080'
+  title: Contrapunctus 4
+  nominal_voices: 4
+  transcriptions:
+  - id: T000164
+    source: sapp_aof
+    item: kern/artfugue-004.krn
+    format: kern
+  - id: T000163
+    source: mutopia
+    item: ftp/BachJS/BWV1080/contrapunctusIV
+    file: contrapunctusIV.ly
+    format: lilypond
+- id: W00063.V1.M01
+  bwv: '599'
+  title: Nun komm, der Heiden Heiland
+  nominal_voices: 4
+  transcriptions:
+  - id: T000165
+    source: mutopia
+    item: ftp/BachJS/BWV599/bwv599
+    file: bwv599.ly
+    format: lilypond
+- id: W00064.V1.M01
+  bwv: '582'
+  title: Passacaglia and Fugue
+  nominal_voices: null
+  transcriptions:
+  - id: T000166
+    source: mutopia
+    item: ftp/BachJS/BWV582/bwv582
+    file: bwv582.ly
+    format: lilypond
+- id: W00065.V1.M02
+  bwv: 1001/2
+  title: Fuga
+  nominal_voices: null
+  transcriptions:
+  - id: T000167
+    source: mutopia
+    item: ftp/BachJS/BWV1001/bwv-1001_2
+    file: bwv-1001_2.ly
+    format: lilypond
+  - id: T000168
+    source: dcml_solo
+    item: MS3/BWV1001_02_Fuga.mscx
+    format: mscx
