@@ -1,0 +1,611 @@
+{
+ "schema_version": "0.1",
+ "generated": "2026-12-07",
+ "tiers": {
+  "open_core": "redistributable in public repo",
+  "restricted_local": "local research only, never committed",
+  "reference_only": "reference/metadata or per-file audit",
+  "exclude": "not acquired"
+ },
+ "sources": [
+  {
+   "maintainer": "Craig Stuart Sapp (CCARH)",
+   "url": "https://github.com/craigsapp/bach-370-chorales",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 370,
+    "distinct_bwv_tags": 347
+   },
+   "genres": [
+    "four-part chorale"
+   ],
+   "editorial_basis": "Breitkopf & Härtel 371 Choralgesänge, 4th ed. (Dörffel, c.1875)",
+   "licence": "CC BY-NC-SA 4.0",
+   "ml_reuse": "Non-commercial only; share-alike on derivatives",
+   "tier": "restricted_local",
+   "version": "5010adee06e7ca977f25d1ab48d61e76e5065d29 (2026-11-25)",
+   "voice_identity": "A: one **kern spine per SATB voice, instrument tags",
+   "verified_by": "git clone + file inspection",
+   "download": "git clone",
+   "id": "craigsapp-370",
+   "name": "Bach 370 Chorales (Sapp digital edition)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "CCARH (musedata GitHub org)",
+   "url": "https://github.com/musedata/humdrum-bach-chorales-185",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 185
+   },
+   "genres": [
+    "chorale"
+   ],
+   "editorial_basis": "Bach-Gesellschaft Ausgabe (vol. xxxix)",
+   "licence": "CCARH MuseData licence: academic research, single-user, no derivative editions for distribution",
+   "ml_reuse": "Not granted; academic research only",
+   "tier": "restricted_local",
+   "version": "1ffbbe6e7b9d (2024-08-19)",
+   "voice_identity": "A (spine per voice)",
+   "verified_by": "git clone + LICENSE.txt",
+   "download": "git clone",
+   "id": "musedata-chorales-185",
+   "name": "MuseData/Humdrum Bach chorales 185 (cantata chorales)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "CCARH",
+   "url": "https://github.com/musedata/humdrum-bach-brandenburg",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 21
+   },
+   "genres": [
+    "concerto"
+   ],
+   "editorial_basis": "Bach-Gesellschaft xix",
+   "licence": "CCARH MuseData licence (restrictive, see above)",
+   "ml_reuse": "Not granted",
+   "tier": "restricted_local",
+   "version": "ec7aa22c9f27 (2014-06-04)",
+   "voice_identity": "A for instrumental parts (13 spines in BWV 1046a)",
+   "verified_by": "git clone + LICENSE.txt",
+   "download": "git clone",
+   "id": "musedata-brandenburg",
+   "name": "MuseData/Humdrum Brandenburg Concertos",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "humdrum-tools (encoders: W. Hewlett/CCARH; D. Huron)",
+   "url": "https://github.com/humdrum-tools/bach-wtc",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 96
+   },
+   "genres": [
+    "prelude",
+    "fugue"
+   ],
+   "editorial_basis": "Bach-Gesellschaft xiv",
+   "licence": "No repo licence; per-file !!!YEC: Copyright 1994/2000 CCARH or David Huron, 'Rights to all derivative editions reserved'",
+   "ml_reuse": "Not granted; treat as restricted",
+   "tier": "restricted_local",
+   "version": "0b4f4d84b90b (2023-12-10)",
+   "voice_identity": "A for fugues: one spine per fugal voice (e.g. C-major fugue 4, C-sharp-minor 5)",
+   "verified_by": "git clone + header tally",
+   "download": "git clone",
+   "id": "humdrum-wtc",
+   "name": "Well-Tempered Clavier I & II (KernScores)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "humdrum-tools (encoder D. Huron)",
+   "url": "https://github.com/humdrum-tools/inventions",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 30
+   },
+   "genres": [
+    "invention",
+    "sinfonia"
+   ],
+   "editorial_basis": "Bach-Gesellschaft",
+   "licence": "Per-file: Copyright 1994 David Huron, rights reserved",
+   "ml_reuse": "Not granted",
+   "tier": "restricted_local",
+   "version": "93183f6fdb9a (2024-04-01)",
+   "voice_identity": "A: 2 spines (inventions), 3 spines (sinfonias)",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "id": "humdrum-inventions",
+   "name": "Inventions and Sinfonias (KernScores)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Craig Stuart Sapp",
+   "url": "https://github.com/craigsapp/art-of-the-fugue",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 20
+   },
+   "genres": [
+    "fugue",
+    "canon"
+   ],
+   "editorial_basis": "BGA 25.1 (Rust) with BGA 47 reference; IMSLP scan links per file",
+   "licence": "None stated (no LICENSE file, no !!!YEC) → all rights reserved by default",
+   "ml_reuse": "Unknown; ask maintainer",
+   "tier": "restricted_local",
+   "version": "c970eb9e723a (2025-02-04)",
+   "voice_identity": "A: spine per voice, !!!voices metadata",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "action": "Request licence from maintainer",
+   "id": "sapp-art-of-fugue",
+   "name": "Art of Fugue (Sapp)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Craig Stuart Sapp",
+   "url": "https://github.com/craigsapp/bach-musical-offering",
+   "formats": [
+    "kern"
+   ],
+   "counts": {
+    "files": 6
+   },
+   "genres": [
+    "ricercar",
+    "canon"
+   ],
+   "editorial_basis": "BGA 31.2",
+   "licence": "None stated → all rights reserved by default",
+   "ml_reuse": "Unknown; ask maintainer",
+   "tier": "restricted_local",
+   "version": "2487a50d62be (2024-04-02)",
+   "voice_identity": "A",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "action": "Request licence from maintainer",
+   "id": "sapp-musical-offering",
+   "name": "Musical Offering (Sapp)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "CCARH / Stanford",
+   "url": "https://kern.humdrum.org/",
+   "formats": [
+    "kern",
+    "generated MusicXML/MIDI"
+   ],
+   "counts": null,
+   "genres": [
+    "multiple"
+   ],
+   "licence": "Mixed; some material behind login ('copyright restricted materials')",
+   "ml_reuse": "Per file",
+   "tier": "reference_only",
+   "verified_by": "cached copy via web fetch only; live site not reachable from research environment",
+   "notes": "Bach cantata kern encodings (from MuseData) are expected here but not verified; GitHub mirrors preferred",
+   "id": "kernscores-site",
+   "name": "KernScores website",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Cuthbert Lab (MIT)",
+   "url": "https://github.com/cuthbertLab/music21",
+   "formats": [
+    "mxl",
+    "xml",
+    "krn",
+    "rntxt"
+   ],
+   "counts": {
+    "mxl": 408,
+    "xml": 2,
+    "krn": 3,
+    "riemenschneider_rntxt": 20
+   },
+   "genres": [
+    "chorale"
+   ],
+   "editorial_basis": "Not stated per file; MuseScore 2.1 / Finale exports, IDs by cantata.movement",
+   "licence": "Software BSD-3; corpus licence.txt: 'Some encodings ... may not be used for commercial uses'; no per-file rights elements",
+   "ml_reuse": "Unclear",
+   "tier": "restricted_local",
+   "version": "40e95ae567fe (2026-11-18)",
+   "voice_identity": "B: SATB as parts; some include instrumental doublings",
+   "verified_by": "sparse git clone + tally",
+   "download": "pip / git",
+   "id": "music21-corpus",
+   "name": "music21 bundled corpus (bach/)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "DCML, EPFL",
+   "url": "https://github.com/DCMLab/bach_chorales",
+   "formats": [
+    "mscx",
+    "tsv"
+   ],
+   "counts": {
+    "mscx": 361
+   },
+   "genres": [
+    "chorale"
+   ],
+   "editorial_basis": "Ulrich Kaiser (2002) CD-ROM engravings",
+   "licence": "CC0 1.0",
+   "ml_reuse": "Unrestricted",
+   "tier": "open_core",
+   "version": "b8169ca06d9e (2023-09-20)",
+   "voice_identity": "C: 2 staves (closed score); README warns 'many incorrect accidentals'",
+   "verified_by": "git clone + README",
+   "download": "git clone",
+   "notes": "Open licence but known pitch-spelling errors: usable only after cross-source correction",
+   "id": "dcml-chorales",
+   "name": "DCML Bach Chorales (Kaiser Capella → MuseScore)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Chorale Corpus initiative (Kiel, Linz, KCL)",
+   "url": "https://github.com/Chorale-Corpus/Bach_JS",
+   "formats": [
+    "mscx (submodule)",
+    "mei",
+    "musicxml",
+    "tsv"
+   ],
+   "counts": {
+    "chorales": 389,
+    "audio_aligned": 303
+   },
+   "genres": [
+    "chorale"
+   ],
+   "editorial_basis": "Breitkopf ed. no. 3765",
+   "licence": "CC BY-NC-SA 4.0; source README: 'prohibits ... training of machine learning models for use in commercial products'",
+   "ml_reuse": "Non-commercial research only",
+   "tier": "restricted_local",
+   "version": "909dc011c716 (v1.1, 2026-08-04)",
+   "voice_identity": "A: 4 staves SATB (vocal_parts_only)",
+   "verified_by": "git clone + CITATION.cff",
+   "download": "git clone --recursive; release datapackage",
+   "id": "chorale-corpus-bach-js",
+   "name": "Chorale Corpus: 389 Chorale Settings (Alberda)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "MusicCogCompLab (D. Sears)",
+   "url": "https://github.com/MusicCogCompLab/BCMH",
+   "formats": [
+    "kern (zip)"
+   ],
+   "counts": {
+    "chorales": 100
+   },
+   "genres": [
+    "chorale reduction + Roman numerals"
+   ],
+   "editorial_basis": "Derived from KernScores",
+   "licence": "CC BY 4.0 (repo)",
+   "ml_reuse": "Allowed with citation, BUT derived from KernScores whose upstream licence is NC: chain-of-title unclear",
+   "tier": "restricted_local",
+   "version": "97dfc249b90a (2023-06-02)",
+   "voice_identity": "N/A (homorhythmic reductions)",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "notes": "Use annotations only after upstream rights clarified",
+   "id": "bcmh",
+   "name": "Bach Chorales Melody-Harmony Corpus",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "McGill DDMAL (Ju et al.)",
+   "url": "https://zenodo.org/records/5084914",
+   "formats": [
+    "musicxml",
+    "kern",
+    "mei"
+   ],
+   "counts": {
+    "chorales": 139,
+    "files": 143
+   },
+   "genres": [
+    "chorale with figured bass"
+   ],
+   "editorial_basis": "Neue Bach-Ausgabe",
+   "licence": "CC BY 4.0",
+   "ml_reuse": "Allowed with attribution (NBA-derived: note editorial basis)",
+   "tier": "open_core",
+   "version": "v2.0",
+   "verified_by": "Zenodo record (cached fetch)",
+   "download": "Zenodo",
+   "id": "bcfb",
+   "name": "Bach Chorales Figured Bass (BCFB)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Mark Gotham",
+   "url": "https://github.com/MarkGotham/When-in-Rome",
+   "formats": [
+    "rntxt",
+    "mxl",
+    "remote.json"
+   ],
+   "counts": {
+    "chorale_analyses": 371,
+    "wtc1_analyses": 26,
+    "wtc2_analyses": 5,
+    "variation_sets": 2
+   },
+   "genres": [
+    "harmonic analysis"
+   ],
+   "licence": "CC BY-SA 4.0 (analyses); scores often remote with own licences",
+   "ml_reuse": "Allowed with attribution/SA for analyses",
+   "tier": "open_core",
+   "version": "1c61fe41b8c2 (2026-05-27)",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "layer": "annotation",
+   "id": "when-in-rome",
+   "name": "When in Rome (Roman-numeral meta-corpus)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "DCML",
+   "url": "https://github.com/DCMLab/bach_solo",
+   "formats": [
+    "mscx",
+    "tsv",
+    "pdf"
+   ],
+   "counts": {
+    "mscx": 136,
+    "works": 13
+   },
+   "genres": [
+    "solo violin",
+    "solo cello",
+    "solo flute"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "ml_reuse": "Non-commercial",
+   "tier": "restricted_local",
+   "version": "b8cc9b8922e9 (2026-11-26)",
+   "voice_identity": "B: single staff, implied polyphony not separated",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "layer": "score + harmony annotations",
+   "id": "dcml-bach-solo",
+   "name": "DCML Bach Solo (BWV 1001-1013)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "DCML",
+   "url": "https://github.com/DCMLab/bach_en_fr_suites",
+   "formats": [
+    "mscx",
+    "tsv",
+    "pdf"
+   ],
+   "counts": {
+    "mscx": 178
+   },
+   "genres": [
+    "keyboard suite"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "ml_reuse": "Non-commercial",
+   "tier": "restricted_local",
+   "version": "9cd6d362ed82 (2025-04-27)",
+   "voice_identity": "B",
+   "verified_by": "git clone",
+   "download": "git clone",
+   "layer": "score + harmony annotations",
+   "id": "dcml-en-fr-suites",
+   "name": "DCML English & French Suites",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Mutopia volunteers",
+   "url": "https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS",
+   "formats": [
+    "lilypond"
+   ],
+   "counts": {
+    "bwv_dirs": 265,
+    "pieces": 415,
+    "ly_files": 788
+   },
+   "genres": [
+    "organ",
+    "keyboard",
+    "solo strings",
+    "chamber",
+    "some vocal"
+   ],
+   "licence": "Per piece: Public Domain 197, CC BY-SA 3.0 174, CC BY-SA 4.0 14, CC BY-SA 2.5 14, CC BY 3.0 5, unmarked 11",
+   "ml_reuse": "Allowed (PD/BY/BY-SA) with attribution; SA applies to derived scores",
+   "tier": "open_core",
+   "version": "2144afd6f52d (2024-11-07)",
+   "voice_identity": "B: explicit \\voiceOne/\\new Voice in 269 files, varies by typesetter",
+   "verified_by": "sparse git clone + header tally",
+   "download": "git sparse checkout",
+   "notes": "LilyPond 2.6-2.24 sources; needs convert-ly + event extraction; ~34 pieces mention arrangement/transcription",
+   "id": "mutopia",
+   "name": "Mutopia Project (BachJS)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Foscarin et al.",
+   "url": "https://github.com/fosfrancesco/asap-dataset",
+   "formats": [
+    "musicxml",
+    "midi"
+   ],
+   "counts": {
+    "bach_score_dirs": 59
+   },
+   "genres": [
+    "WTC preludes/fugues",
+    "Italian Concerto"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "ml_reuse": "Non-commercial",
+   "tier": "restricted_local",
+   "version": "afc815c75c42 (2023-06-15)",
+   "verified_by": "git clone",
+   "notes": "Scores originate from MuseScore community; useful as an independent transcription for cross-checks",
+   "id": "asap",
+   "name": "ASAP dataset (Bach subset)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "UCSD (Long et al.)",
+   "url": "https://zenodo.org/records/15571083",
+   "formats": [
+    "mxl",
+    "midi",
+    "pdf",
+    "json"
+   ],
+   "counts": {
+    "scores": "250k+ (all composers)",
+    "no_license_conflict": 222856
+   },
+   "licence": "Dataset CC BY 4.0; per-file licence column; 12.29% licence conflicts",
+   "ml_reuse": "Per file; MuseScore-sourced quality is uneven",
+   "tier": "reference_only",
+   "version": "v9 (2025-06-01)",
+   "verified_by": "Zenodo record (cached fetch)",
+   "notes": "Candidate gap-filler only after per-file licence + quality checks; Bach subset not yet counted",
+   "id": "pdmx",
+   "name": "PDMX (MuseScore public-domain MusicXML)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Kimiko Ishizaka / MuseScore",
+   "url": "https://opengoldbergvariations.org/",
+   "formats": [
+    "mscz (MuseScore.com)",
+    "pdf"
+   ],
+   "licence": "CC0",
+   "ml_reuse": "Unrestricted",
+   "tier": "open_core",
+   "verified_by": "project site (cached fetch); source files hosted on MuseScore.com, not yet located for scripted access",
+   "action": "Locate canonical source files (IMSLP or MuseScore.com) and confirm licence on file",
+   "id": "openwtc-goldberg",
+   "name": "Open Well-Tempered Clavier / Open Goldberg Variations",
+   "access_date": "2026-12-07"
+  },
+  {
+   "url": "https://imslp.org/",
+   "formats": [
+    "pdf scans",
+    "some musicxml/mscz/ly"
+   ],
+   "licence": "Per file: PD, CC0, CC BY, CC BY-SA; NC deprecated",
+   "ml_reuse": "Per file",
+   "tier": "reference_only",
+   "verified_by": "licensing policy page (cached fetch); not reachable from research environment",
+   "notes": "Primary use: BGA/NBA-era scans for verification; any symbolic file audited individually",
+   "id": "imslp",
+   "name": "IMSLP",
+   "access_date": "2026-12-07"
+  },
+  {
+   "url": "https://www.cpdl.org/",
+   "formats": [
+    "pdf",
+    "some musicxml/mscz/sib"
+   ],
+   "licence": "CPDL licence (GPL-like copyleft) default; CC where marked",
+   "ml_reuse": "Copyleft; ML-reuse not addressed",
+   "tier": "reference_only",
+   "verified_by": "copyright page (cached fetch)",
+   "id": "cpdl",
+   "name": "CPDL",
+   "access_date": "2026-12-07"
+  },
+  {
+   "url": "https://musescore.com/",
+   "formats": [
+    "mscz"
+   ],
+   "licence": "User-chosen per score; platform ToS governs access",
+   "ml_reuse": "Do not scrape",
+   "tier": "exclude",
+   "verified_by": "not checked directly; platform has acted against bulk downloaders",
+   "notes": "Only individually licensed CC0/PD files obtained by permitted means",
+   "id": "musescore-com",
+   "name": "MuseScore.com",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Bach-Archiv Leipzig + SBB, SLUB, SUB Hamburg, Univ. Leipzig",
+   "url": "https://www.bach-digital.de/",
+   "formats": [
+    "metadata (MyCoRe)",
+    "manuscript images"
+   ],
+   "licence": "CC BY-NC 4.0 (per Wikipedia summary; to be confirmed on site)",
+   "ml_reuse": "Metadata NC",
+   "tier": "reference_only",
+   "verified_by": "cached Wikipedia; site unreachable from research environment",
+   "notes": "Authoritative work/source identifiers (BDW IDs); store IDs + links, do not bulk-copy NC metadata into open catalogue",
+   "id": "bach-digital",
+   "name": "Bach Digital",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "Breitkopf & Härtel",
+   "formats": [
+    "print"
+   ],
+   "licence": "Copyrighted publication",
+   "tier": "reference_only",
+   "notes": "Cite numbers and concordances; do not transcribe text",
+   "id": "bwv3",
+   "name": "BWV³ (Bach-Werke-Verzeichnis, 3rd ed., 2022)",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "G. Hadjeres",
+   "url": "https://github.com/Ghadjeres/DeepBach",
+   "licence": "MIT (code)",
+   "tier": "reference_only",
+   "version": "6d75cb940f3a (2022-08-17)",
+   "notes": "Uses music21 chorales; no independent data",
+   "id": "deepbach",
+   "name": "DeepBach",
+   "access_date": "2026-12-07"
+  },
+  {
+   "maintainer": "F. Liang",
+   "url": "https://github.com/feynmanliang/bachbot",
+   "licence": "MIT (code)",
+   "tier": "reference_only",
+   "version": "6656e866ea67 (2016-10-21)",
+   "notes": "Uses music21 chorales; no independent data",
+   "id": "bachbot",
+   "name": "BachBot",
+   "access_date": "2026-12-07"
+  }
+ ]
+}

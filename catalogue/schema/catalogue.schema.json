@@ -1,0 +1,560 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/chillipalmer/Bach-corpus/catalogue/schema/catalogue.schema.json",
+ "title": "Bach corpus catalogue (draft 0.1)",
+ "$defs": {
+  "claim": {
+   "type": "object",
+   "required": [
+    "value",
+    "source"
+   ],
+   "properties": {
+    "value": {},
+    "source": {
+     "type": "string"
+    },
+    "citation": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "confidence": {
+     "enum": [
+      "high",
+      "medium",
+      "low",
+      null
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "work": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "authenticity",
+    "completeness"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^W\\d{5}$"
+    },
+    "bwv": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "bwv_history": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "catalogue": {
+        "enum": [
+         "BWV1",
+         "BWV2",
+         "BWV2a",
+         "BWV3",
+         "Anh"
+        ]
+       },
+       "number": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "bach_digital_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "other_ids": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    },
+    "title": {
+     "type": "string"
+    },
+    "aliases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "lang": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "is_collection": {
+     "type": "boolean"
+    },
+    "parent_work": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "genre": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "subgenre": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "instrumentation": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "normalised": {
+        "type": "string"
+       },
+       "original": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "key": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "date": {
+     "type": "object",
+     "properties": {
+      "earliest": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "latest": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "text": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "claims": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/claim"
+       }
+      }
+     }
+    },
+    "period": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "place": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "authenticity": {
+     "enum": [
+      "authentic",
+      "authentic_borrowed_material",
+      "bach_arrangement",
+      "collaborative",
+      "disputed",
+      "formerly_attributed",
+      "reconstruction",
+      "other_composer",
+      "lost"
+     ]
+    },
+    "authenticity_claims": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/claim"
+     }
+    },
+    "completeness": {
+     "enum": [
+      "complete",
+      "fragment",
+      "unfinished",
+      "reconstructed",
+      "lost",
+      null
+     ]
+    },
+    "acquisition_status": {
+     "enum": [
+      "none",
+      "partial",
+      "complete",
+      null
+     ]
+    },
+    "validation_status": {
+     "enum": [
+      "unvalidated",
+      "in_review",
+      "validated",
+      null
+     ]
+    },
+    "notes": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "version": {
+   "type": "object",
+   "required": [
+    "id",
+    "work_id"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^W\\d{5}\\.V\\d+$"
+    },
+    "work_id": {
+     "type": "string"
+    },
+    "label": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "bwv": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "date": {
+     "$ref": "#/$defs/work/properties/date"
+    },
+    "notes": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "movement": {
+   "type": "object",
+   "required": [
+    "id",
+    "version_id",
+    "order"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^W\\d{5}\\.V\\d+\\.M\\d{2,3}$"
+    },
+    "version_id": {
+     "type": "string"
+    },
+    "order": {
+     "type": "integer"
+    },
+    "number_label": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "title": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "key": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "meter": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "scoring": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "nominal_voices": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "chorale_tune": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Tune ID e.g. Zahn number"
+    },
+    "other_ids": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "edition": {
+   "type": "object",
+   "required": [
+    "id",
+    "type"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^E\\d{4}$"
+    },
+    "type": {
+     "enum": [
+      "autograph",
+      "manuscript_copy",
+      "first_print",
+      "historical_edition",
+      "critical_edition",
+      "modern_edition"
+     ]
+    },
+    "siglum": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "bach_digital_source_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "title": {
+     "type": "string"
+    },
+    "editor": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "publisher": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "year": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "scan_urls": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "transcription": {
+   "type": "object",
+   "required": [
+    "id",
+    "source_id",
+    "format",
+    "licence",
+    "tier"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^T\\d{6}$"
+    },
+    "movement_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "work_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "edition_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "source_id": {
+     "type": "string"
+    },
+    "encoder": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "method": {
+     "enum": [
+      "manual",
+      "omr",
+      "conversion",
+      "unknown"
+     ]
+    },
+    "format": {
+     "type": "string"
+    },
+    "licence": {
+     "type": "string"
+    },
+    "tier": {
+     "enum": [
+      "open_core",
+      "restricted_local",
+      "reference_only",
+      "exclude"
+     ]
+    },
+    "files": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    },
+    "voice_grade": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "N/A",
+      null
+     ]
+    },
+    "quality_grade": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "Unverified"
+     ]
+    },
+    "is_preferred": {
+     "type": "boolean"
+    },
+    "preference_reason": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "derived_from": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "notes": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "relationship": {
+   "type": "object",
+   "required": [
+    "subject",
+    "type",
+    "object"
+   ],
+   "properties": {
+    "subject": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "version_of",
+      "revision_of",
+      "parody_of",
+      "arrangement_of",
+      "transcription_of",
+      "borrows_material_from",
+      "shares_chorale_melody",
+      "same_harmonisation_as",
+      "part_of_collection",
+      "reconstruction_of",
+      "contrafactum_of",
+      "doubtful_attribution_alternative"
+     ]
+    },
+    "object": {
+     "type": "string"
+    },
+    "claims": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/claim"
+     }
+    }
+   }
+  }
+ }
+}

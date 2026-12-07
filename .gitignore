@@ -1,0 +1,6 @@
+# Restricted-tier data is never committed (see docs/phase1/01-source-audit.md)
+data/restricted/
+data/raw/**/restricted/
+*.restricted.*
+__pycache__/
+.venv/
