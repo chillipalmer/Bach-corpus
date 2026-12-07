@@ -65,8 +65,9 @@ def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
         return parse_notes_tsv(path, tid)
     if fmt == "lilypond":
         from .lily import parse_ly
-        ev, meta = parse_ly(path, tid, exclude_staves=tuple(opts.get("exclude_staves", ())))
-        if len(meta.get("scores", [])) > 1:
+        ev, meta = parse_ly(path, tid, exclude_staves=tuple(opts.get("exclude_staves", ())),
+                            score_no=opts.get("score_no"), cache_dir=opts.get("_lily_cache"))
+        if len(meta.get("scores", [])) > 1 and opts.get("score_no") is None:
             meta["warnings"].append(f"file contains {len(meta['scores'])} \\score blocks; all were read")
         return ev, meta
     if fmt in ("musicxml", "mxl"):
@@ -83,51 +84,62 @@ def archived_path(ctx: Ctx, manifest: dict, t: dict) -> tuple[Path, str, str]:
     return ctx.root / row["archive_path"], row["tier"], row["licence"]
 
 
-def run_pilot(ctx: Ctx) -> dict:
+def run_pilot(ctx: Ctx, jobs: int = 1) -> dict:
+    """Process every movement (convert, validate, compare, grade). Movements are independent, so
+    with jobs > 1 they run in parallel worker processes; output order follows the config."""
     manifest = load_manifest(ctx.root)
-    results: dict = {"movements": []}
-    for mv in ctx.config["movements"]:
-        mres = {"movement_id": mv["id"], "bwv": mv.get("bwv"), "title": mv["title"],
-                "nominal_voices": mv.get("nominal_voices"), "transcriptions": [], "comparisons": []}
-        loaded = {}
-        for t in mv["transcriptions"]:
-            tres = {"id": t["id"], "source": t["source"], "format": t["format"]}
-            try:
-                path, tier, licence = archived_path(ctx, manifest, t)
-                events, meta = convert(t["format"], path, t["id"], t)
-                tres.update(tier=tier, licence=licence)
-                tres["validation"] = validate(events, mv.get("nominal_voices"))
-                if meta.get("errors"):
-                    tres["validation"]["errors"] = [f"conversion: {x}" for x in meta["errors"][:20]] + \
-                        tres["validation"]["errors"]
-                    tres["validation"]["ok"] = False
-                tres["conversion_warnings"] = meta.get("warnings", [])[:20]
-                base = ctx.root / ("data" if tier == "open_core" else "data/restricted")
-                write_events(events, base / "canonical" / "events" / f"{t['id']}.tsv")
-                if tier == "open_core":
-                    from .musicxml import write_musicxml
-                    try:
-                        tres["musicxml_warnings"] = write_musicxml(
-                            events, ctx.root / "data/derived/voices_musicxml" / f"{t['id']}.mxl",
-                            title=f"{mv['title']} [{t['id']}]")
-                    except Exception as exc:  # noqa: BLE001
-                        tres["musicxml_warnings"] = [f"failed: {exc}"]
-                loaded[t["id"]] = events
-            except Exception as exc:  # noqa: BLE001  (one failure must not stop the pilot)
-                tres["error"] = f"{type(exc).__name__}: {exc}"
-            mres["transcriptions"].append(tres)
-        ids = [t["id"] for t in mv["transcriptions"] if t["id"] in loaded]
-        for i, a in enumerate(ids):
-            for b in ids[i + 1:]:
-                c = compare(loaded[a], loaded[b])
-                c.update(a=a, b=b)
-                mres["comparisons"].append(c)
-        for tres in mres["transcriptions"]:
-            if "validation" in tres:
-                tres["grades"] = grade(tres, mres)
-                maybe_separate(ctx, tres, mres, loaded.get(tres["id"]))
-        results["movements"].append(mres)
-    return results
+    mvs = ctx.config["movements"]
+    if jobs <= 1:
+        out = [process_movement(ctx, manifest, mv) for mv in mvs]
+    else:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(max_workers=jobs) as ex:
+            out = list(ex.map(process_movement, [ctx] * len(mvs), [manifest] * len(mvs), mvs, chunksize=4))
+    return {"movements": out}
+
+
+def process_movement(ctx: Ctx, manifest: dict, mv: dict) -> dict:
+    mres = {"movement_id": mv["id"], "bwv": mv.get("bwv"), "title": mv["title"],
+            "nominal_voices": mv.get("nominal_voices"), "transcriptions": [], "comparisons": []}
+    loaded = {}
+    for t in mv["transcriptions"]:
+        tres = {"id": t["id"], "source": t["source"], "format": t["format"],
+                **{k: t[k] for k in ("arrangement", "match_status", "score_no") if k in t}}
+        try:
+            path, tier, licence = archived_path(ctx, manifest, t)
+            events, meta = convert(t["format"], path, t["id"], {**t, "_lily_cache": ctx.cache.parent / "lily"})
+            tres.update(tier=tier, licence=licence)
+            tres["validation"] = validate(events, mv.get("nominal_voices"))
+            if meta.get("errors"):
+                tres["validation"]["errors"] = [f"conversion: {x}" for x in meta["errors"][:20]] + \
+                    tres["validation"]["errors"]
+                tres["validation"]["ok"] = False
+            tres["conversion_warnings"] = meta.get("warnings", [])[:20]
+            base = ctx.root / ("data" if tier == "open_core" else "data/restricted")
+            write_events(events, base / "canonical" / "events" / f"{t['id']}.tsv")
+            if tier == "open_core":
+                from .musicxml import write_musicxml
+                try:
+                    tres["musicxml_warnings"] = write_musicxml(
+                        events, ctx.root / "data/derived/voices_musicxml" / f"{t['id']}.mxl",
+                        title=f"{mv['title']} [{t['id']}]")
+                except Exception as exc:  # noqa: BLE001
+                    tres["musicxml_warnings"] = [f"failed: {exc}"]
+            loaded[t["id"]] = events
+        except Exception as exc:  # noqa: BLE001  (one failure must not stop the pilot)
+            tres["error"] = f"{type(exc).__name__}: {exc}"
+        mres["transcriptions"].append(tres)
+    ids = [t["id"] for t in mv["transcriptions"] if t["id"] in loaded]
+    for i, a in enumerate(ids):
+        for b in ids[i + 1:]:
+            c = compare(loaded[a], loaded[b])
+            c.update(a=a, b=b)
+            mres["comparisons"].append(c)
+    for tres in mres["transcriptions"]:
+        if "validation" in tres:
+            tres["grades"] = grade(tres, mres)
+            maybe_separate(ctx, tres, mres, loaded.get(tres["id"]))
+    return mres
 
 
 def maybe_separate(ctx: Ctx, tres: dict, mres: dict, events) -> None:
@@ -152,7 +164,8 @@ def grade(tres: dict, mres: dict) -> dict:
     identity and cross-source voice consistency (where measured) >= 0.98; B = voices explicit but count
     or consistency off; C = voices ambiguous / must be inferred.
     Quality grade: A = no validation errors and >=99.5% pitch/onset agreement with an independent
-    transcription; B = no errors and >=97%; C = errors or <97%; Unverified = no independent comparison.
+    transcription and no timeline drift (see compare.py; drift caps the grade at B);
+    B = no errors and >=97%; C = errors or <97%; Unverified = no independent comparison.
     """
     v = tres["validation"]
     nominal = mres.get("nominal_voices")
@@ -189,7 +202,10 @@ def grade(tres: dict, mres: dict) -> dict:
         qg = "C"
     else:
         qg = "D"
-    return {"voice": vg, "quality": qg, "explicit_voice_share": round(explicit, 4),
+    drift = bool(best and best.get("alignment") == "drift-tolerant")
+    if drift and qg == "A":
+        qg = "B"  # notes agree but the timelines drift apart somewhere: a real discrepancy to locate
+    return {"timeline_drift": drift,"voice": vg, "quality": qg, "explicit_voice_share": round(explicit, 4),
             "best_agreement": best["pitch_onset_agreement"] if best else None,
             "voice_consistency": vc, "main_voice_count": len(v["main_voices"])}
 

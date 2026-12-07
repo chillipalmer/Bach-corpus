@@ -17,6 +17,7 @@ voices created by << { } \\\\ { } >>) keep their name; anonymous contexts get an
 from __future__ import annotations
 
 import os
+import json
 import shutil
 import subprocess
 import tempfile
@@ -168,26 +169,60 @@ def assign_voice_sources(events: list[Event], instances: dict[str, set[str]] | N
                 e.voice_source = "ambiguous"
 
 
-def parse_ly(ly_file: str | Path, transcription_id: str, keep_workdir: Path | None = None,
-             exclude_staves: tuple[str, ...] = ()) -> tuple[list[Event], dict]:
-    ly_file = Path(ly_file)
+def _dir_digest(d: Path) -> str:
+    import hashlib
+    h = hashlib.sha256()
+    for f in sorted(x for x in d.rglob("*") if x.is_file()):
+        h.update(str(f.relative_to(d)).encode())
+        h.update(f.read_bytes())
+    return h.hexdigest()
+
+
+def lily_log(ly_file: Path, cache_dir: Path | None = None) -> tuple[str | None, list[str], list[str], str]:
+    """Run LilyPond with the event logger and return (tsv_text, warnings, errors, tmp_prefix).
+    With cache_dir, results are cached by a digest of the piece directory plus the file name."""
+    key = None
+    if cache_dir is not None:
+        key = f"{_dir_digest(ly_file.parent)[:24]}-{ly_file.name}"
+        hit = cache_dir / f"{key}.json"
+        if hit.exists():
+            d = json.loads(hit.read_text())
+            return d["tsv"], d["warnings"], d["errors"], d["prefix"]
     tmp = Path(tempfile.mkdtemp(prefix="bc-ly-"))
     try:
-        shutil.copytree(ly_file.parent, tmp, dirs_exist_ok=True)
+        shutil.copytree(ly_file.parent, tmp, dirs_exist_ok=True, symlinks=True)
         tsv, log, lp_errors = run_lilypond(tmp / ly_file.name, tmp)
-        if not tsv.exists():
-            return [], {"warnings": log, "errors": ["no events produced"] + lp_errors}
+        text = tsv.read_text() if tsv.exists() else None
+        prefix = str(tmp) + "/"
+        log = [x.replace(prefix, "") for x in log]
+        lp_errors = [x.replace(prefix, "") for x in lp_errors]
+        if text is not None:
+            text = text.replace(prefix, "")
+        if key is not None:
+            cache_dir.mkdir(parents=True, exist_ok=True)
+            (cache_dir / f"{key}.json").write_text(json.dumps(
+                {"tsv": text, "warnings": log, "errors": lp_errors, "prefix": ""}))
+        return text, log, lp_errors, ""
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def parse_ly(ly_file: str | Path, transcription_id: str, keep_workdir: Path | None = None,
+             exclude_staves: tuple[str, ...] = (), score_no: int | None = None,
+             cache_dir: Path | None = None) -> tuple[list[Event], dict]:
+    ly_file = Path(ly_file)
+    text, log, errors, _ = lily_log(ly_file, cache_dir)
+    if text is None:
+        return [], {"warnings": log, "errors": ["no events produced"] + errors}
+    with tempfile.TemporaryDirectory(prefix="bc-lyt-") as td:
+        tsv = Path(td) / "events.tsv"
+        tsv.write_text(text)
         if keep_workdir:
             keep_workdir.mkdir(parents=True, exist_ok=True)
             shutil.copy(tsv, keep_workdir / f"{transcription_id}.lilylog.tsv")
-        scores = sorted({int(x.split("\t", 1)[0]) for x in tsv.read_text().splitlines() if x})
-        events = parse_logger_tsv(tsv, transcription_id, exclude_staves=exclude_staves)
-        prefix = str(tmp) + "/"
-        for e in events:  # provenance relative to the archived piece directory
-            if e.provenance:
-                e.provenance = e.provenance.replace(prefix, "").lstrip("./")
-        errors = [x.replace(str(tmp) + "/", "") for x in lp_errors]
-        log = [x.replace(str(tmp) + "/", "") for x in log]
-        return events, {"warnings": log, "errors": errors, "scores": scores}
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
+        scores = sorted({int(x.split("\t", 1)[0]) for x in text.splitlines() if x})
+        events = parse_logger_tsv(tsv, transcription_id, score_no=score_no, exclude_staves=exclude_staves)
+    for e in events:
+        if e.provenance:
+            e.provenance = e.provenance.lstrip("./")
+    return events, {"warnings": log, "errors": errors, "scores": scores}

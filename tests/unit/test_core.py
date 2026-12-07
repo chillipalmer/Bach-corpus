@@ -72,3 +72,14 @@ def test_catalogue_matches_schema():
         sub = {"$schema": schema["$schema"], "$defs": schema["$defs"], "$ref": f"#/$defs/{ref}"}
         for line in (ROOT / "catalogue" / f"{name}.jsonl").read_text().splitlines():
             jsonschema.validate(json.loads(line), sub)
+
+
+def test_compare_tolerates_timeline_drift():
+    # B has one extra quarter of rest after note 4: exact onsets fail afterwards, alignment recovers.
+    pitches = [60, 64, 62, 67, 65, 59, 71, 60, 69, 66, 63, 72, 57, 61, 68, 70, 58, 74, 55, 73] * 2
+    a = [ev("v", Fraction(i, 4), Fraction(1, 4), m, seq=i) for i, m in enumerate(pitches)]
+    b = [ev("v", Fraction(i, 4) + (Fraction(1, 4) if i >= 4 else 0), Fraction(1, 4), m, seq=i)
+         for i, m in enumerate(pitches)]
+    c = compare(a, b)
+    assert c["strict_agreement"] <= 0.2
+    assert c["pitch_onset_agreement"] == 1.0 and c["alignment"] == "drift-tolerant" and c["drift_segments"] == 2

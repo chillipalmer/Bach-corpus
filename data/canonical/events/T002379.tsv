@@ -1,0 +1,586 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T002379	0	st1	right	st1:right	explicit	1	1	0/1	1/2	0/1	true	false	false						""	""	false					false	bwv751.ly:44:2	""	T002379:0	0.0	0.5
+T002379	1	st2	left	st2:left	explicit	1	1	0/1	1/2	0/1	true	false	false						""	""	false					false	bwv751.ly:55:2	""	T002379:1	0.0	0.5
+T002379	2	st3	pedal	st3:pedal	explicit	1	1	0/1	3/2	0/1	false	false	false	G	0	2	43	start	""	""	false					false	bwv751.ly:97:2	""	T002379:2	0.0	1.5
+T002379	3	st1	right	st1:right	explicit	1	1	1/2	1/2	1/2	true	false	false						""	""	false					false	bwv751.ly:44:5	""	T002379:3	0.5	0.5
+T002379	4	st2	left	st2:left	explicit	1	1	1/2	1/2	1/2	true	false	false						""	""	false					false	bwv751.ly:55:5	""	T002379:4	0.5	0.5
+T002379	5	st1	right	st1:right	explicit	1	1	1/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:7	""	T002379:5	1.0	0.5
+T002379	6	st2	left	st2:left	explicit	1	1	1/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:55:7	""	T002379:6	1.0	0.5
+T002379	7	st1	right	st1:right	explicit	2	2	3/2	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:11	""	T002379:7	1.5	1.0
+T002379	8	st2	left	st2:left	explicit	2	2	3/2	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:55:10	""	T002379:8	1.5	0.5
+T002379	9	st3	pedal	st3:pedal	explicit	2	2	3/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:6	""	T002379:9	1.5	1.5
+T002379	10	st2	left	st2:left	explicit	2	2	2/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:55:12	""	T002379:10	2.0	0.25
+T002379	11	st2	left	st2:left	explicit	2	2	9/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:55:15	""	T002379:11	2.25	0.25
+T002379	12	st1	right	st1:right	explicit	2	2	5/2	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:14	""	T002379:12	2.5	0.5
+T002379	13	st1	right	st1:left	explicit	2	2	5/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:56:24	""	T002379:13	2.5	0.5
+T002379	14	st1	right	st1:right	explicit	3	3	3/1	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:44:17	""	T002379:14	3.0	1.0
+T002379	15	st1	right	st1:left	explicit	3	3	3/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:56:28	""	T002379:15	3.0	0.5
+T002379	16	st3	pedal	st3:pedal	explicit	3	3	3/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:8	""	T002379:16	3.0	1.5
+T002379	17	st1	right	st1:left	explicit	3	3	7/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:56:31	""	T002379:17	3.5	0.25
+T002379	18	st1	right	st1:left	explicit	3	3	15/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:56:34	""	T002379:18	3.75	0.25
+T002379	19	st1	right	st1:right	explicit	3	3	4/1	1/2	1/1	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:44:20	""	T002379:19	4.0	0.5
+T002379	20	st1	right	st1:left	explicit	3	3	4/1	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:56:36	""	T002379:20	4.0	0.5
+T002379	21	st1	right	st1:right	explicit	4	4	9/2	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:23	""	T002379:21	4.5	1.0
+T002379	22	st2	left	st2:left	explicit	4	4	9/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:23	""	T002379:22	4.5	0.25
+T002379	23	st3	pedal	st3:pedal	explicit	4	4	9/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:10	""	T002379:23	4.5	1.5
+T002379	24	st2	left	st2:left	explicit	4	4	19/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:57:26	""	T002379:24	4.75	0.25
+T002379	25	st2	left	st2:left	explicit	4	4	5/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:57:28	""	T002379:25	5.0	0.25
+T002379	26	st2	left	st2:left	explicit	4	4	21/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:30	""	T002379:26	5.25	0.25
+T002379	27	st1	right	st1:right	explicit	4	4	11/2	1/2	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:44:26	""	T002379:27	5.5	0.5
+T002379	28	st2	left	st2:left	explicit	4	4	11/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:57:32	""	T002379:28	5.5	0.5
+T002379	29	st1	right	st1:right	explicit	5	5	6/1	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:29	""	T002379:29	6.0	1.0
+T002379	30	st2	left	st2:left	explicit	5	5	6/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:35	""	T002379:30	6.0	0.25
+T002379	31	st3	pedal	st3:pedal	explicit	5	5	6/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:12	""	T002379:31	6.0	1.5
+T002379	32	st2	left	st2:left	explicit	5	5	25/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:57:38	""	T002379:32	6.25	0.25
+T002379	33	st2	left	st2:left	explicit	5	5	13/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:40	""	T002379:33	6.5	0.25
+T002379	34	st2	left	st2:left	explicit	5	5	27/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:57:42	""	T002379:34	6.75	0.25
+T002379	35	st1	right	st1:right	explicit	5	5	7/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:32	""	T002379:35	7.0	0.5
+T002379	36	st2	left	st2:left	explicit	5	5	7/1	1/4	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:44	""	T002379:36	7.0	0.25
+T002379	37	st2	left	st2:left	explicit	5	5	29/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:57:46	""	T002379:37	7.25	0.25
+T002379	38	st1	right	st1:right	explicit	6	6	15/2	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:36	""	T002379:38	7.5	1.0
+T002379	39	st2	left	st2:left	explicit	6	6	15/2	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:48	""	T002379:39	7.5	0.5
+T002379	40	st3	pedal	st3:pedal	explicit	6	6	15/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:14	""	T002379:40	7.5	1.5
+T002379	41	st2	left	st2:left	explicit	6	6	8/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:57:51	""	T002379:41	8.0	0.25
+T002379	42	st2	left	st2:left	explicit	6	6	33/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:57:54	""	T002379:42	8.25	0.25
+T002379	43	st1	right	st1:right	explicit	6	6	17/2	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:44:39	""	T002379:43	8.5	0.5
+T002379	44	st1	right	st1:left	explicit	6	6	17/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:58:24	""	T002379:44	8.5	0.5
+T002379	45	st1	right	st1:right	explicit	7	7	9/1	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:44:42	""	T002379:45	9.0	1.0
+T002379	46	st1	right	st1:left	explicit	7	7	9/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:58:27	""	T002379:46	9.0	0.5
+T002379	47	st3	pedal	st3:pedal	explicit	7	7	9/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:16	""	T002379:47	9.0	1.5
+T002379	48	st1	right	st1:left	explicit	7	7	19/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:58:29	""	T002379:48	9.5	0.25
+T002379	49	st1	right	st1:left	explicit	7	7	39/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:58:32	""	T002379:49	9.75	0.25
+T002379	50	st1	right	st1:right	explicit	7	7	10/1	1/2	1/1	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:44:45	""	T002379:50	10.0	0.5
+T002379	51	st1	right	st1:left	explicit	7	7	10/1	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:58:34	""	T002379:51	10.0	0.5
+T002379	52	st1	right	st1:right	explicit	8	8	21/2	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:48	""	T002379:52	10.5	1.0
+T002379	53	st2	left	st2:left	explicit	8	8	21/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:59:23	""	T002379:53	10.5	0.25
+T002379	54	st3	pedal	st3:pedal	explicit	8	8	21/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:18	""	T002379:54	10.5	1.5
+T002379	55	st2	left	st2:left	explicit	8	8	43/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:59:26	""	T002379:55	10.75	0.25
+T002379	56	st2	left	st2:left	explicit	8	8	11/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:59:28	""	T002379:56	11.0	0.25
+T002379	57	st2	left	st2:left	explicit	8	8	45/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:59:30	""	T002379:57	11.25	0.25
+T002379	58	st1	right	st1:right	explicit	8	8	23/2	1/2	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:44:51	""	T002379:58	11.5	0.5
+T002379	59	st2	left	st2:left	explicit	8	8	23/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:59:32	""	T002379:59	11.5	0.5
+T002379	60	st1	right	st1:right	explicit	9	9	12/1	3/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:54	""	T002379:60	12.0	1.5
+T002379	61	st2	left	st2:left	explicit	9	9	12/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:59:35	""	T002379:61	12.0	0.25
+T002379	62	st3	pedal	st3:pedal	explicit	9	9	12/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:20	""	T002379:62	12.0	1.5
+T002379	63	st1	right	st1:left	explicit	9	9	49/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:60:24	""	T002379:63	12.25	0.25
+T002379	64	st1	right	st1:left	explicit	9	9	25/2	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	bwv751.ly:60:27	""	T002379:64	12.5	0.25
+T002379	65	st1	right	st1:left	explicit	9	9	51/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:60:29	""	T002379:65	12.75	0.25
+T002379	66	st1	right	st1:left	explicit	9	9	13/1	1/4	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:60:31	""	T002379:66	13.0	0.25
+T002379	67	st1	right	st1:left	explicit	9	9	53/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:60:33	""	T002379:67	13.25	0.25
+T002379	68	st1	right	st1:right	explicit	10	10	27/2	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:58	""	T002379:68	13.5	1.0
+T002379	69	st1	right	st1:left	explicit	10	10	27/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:60:35	""	T002379:69	13.5	0.25
+T002379	70	st3	pedal	st3:pedal	explicit	10	10	27/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:22	""	T002379:70	13.5	1.5
+T002379	71	st1	right	st1:left	explicit	10	10	55/4	1/4	1/4	false	false	false	F	0	4	65		""	""	false					false	bwv751.ly:60:37	""	T002379:71	13.75	0.25
+T002379	72	st1	right	st1:left	explicit	10	10	14/1	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:60:40	""	T002379:72	14.0	0.25
+T002379	73	st1	right	st1:left	explicit	10	10	57/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:60:42	""	T002379:73	14.25	0.25
+T002379	74	st1	right	st1:right	explicit	10	10	29/2	1/2	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:44:61	""	T002379:74	14.5	0.5
+T002379	75	st1	right	st1:left	explicit	10	10	29/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:60:44	""	T002379:75	14.5	0.5
+T002379	76	st1	right	st1:right	explicit	11	11	15/1	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:44:64	""	T002379:76	15.0	1.0
+T002379	77	st1	right	st1:left	explicit	11	11	15/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:60:47	""	T002379:77	15.0	0.5
+T002379	78	st3	pedal	st3:pedal	explicit	11	11	15/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:24	""	T002379:78	15.0	1.5
+T002379	79	st1	right	st1:left	explicit	11	11	31/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:60:49	""	T002379:79	15.5	0.25
+T002379	80	st1	right	st1:left	explicit	11	11	63/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:60:52	""	T002379:80	15.75	0.25
+T002379	81	st1	right	st1:right	explicit	11	11	16/1	1/2	1/1	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:44:67	""	T002379:81	16.0	0.5
+T002379	82	st1	right	st1:left	explicit	11	11	16/1	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:60:54	""	T002379:82	16.0	0.5
+T002379	83	st1	right	st1:right	explicit	12	12	33/2	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:44:70	""	T002379:83	16.5	0.5
+T002379	84	st1	right	st1:left	explicit	12	12	33/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:60:57	""	T002379:84	16.5	0.25
+T002379	85	st3	pedal	st3:pedal	explicit	12	12	33/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:26	""	T002379:85	16.5	1.5
+T002379	86	st1	right	st1:left	explicit	12	12	67/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:60:60	""	T002379:86	16.75	0.25
+T002379	87	st1	right	st1:right	explicit	12	12	17/1	1/2	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:44:72	""	T002379:87	17.0	0.5
+T002379	88	st1	right	st1:left	explicit	12	12	17/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:60:62	""	T002379:88	17.0	0.25
+T002379	89	st1	right	st1:left	explicit	12	12	69/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:60:64	""	T002379:89	17.25	0.25
+T002379	90	st1	right	st1:right	explicit	12	12	35/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:44:74	""	T002379:90	17.5	0.5
+T002379	91	st1	right	st1:left	explicit	12	12	35/2	1/4	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:60:66	""	T002379:91	17.5	0.25
+T002379	92	st1	right	st1:left	explicit	12	12	71/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:60:68	""	T002379:92	17.75	0.25
+T002379	93	st1	right	st1:right	explicit	13	13	18/1	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:2	""	T002379:93	18.0	1.0
+T002379	94	st1	right	st1:left	explicit	13	13	18/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:61:2	""	T002379:94	18.0	0.25
+T002379	95	st3	pedal	st3:pedal	explicit	13	13	18/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:28	""	T002379:95	18.0	1.5
+T002379	96	st1	right	st1:left	explicit	13	13	73/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:5	""	T002379:96	18.25	0.25
+T002379	97	st1	right	st1:left	explicit	13	13	37/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:61:7	""	T002379:97	18.5	0.25
+T002379	98	st1	right	st1:left	explicit	13	13	75/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:9	""	T002379:98	18.75	0.25
+T002379	99	st1	right	st1:right	explicit	13	13	19/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:5	""	T002379:99	19.0	0.5
+T002379	100	st1	right	st1:left	explicit	13	13	19/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:61:11	""	T002379:100	19.0	0.5
+T002379	101	st1	right	st1:right	explicit	14	14	39/2	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:8	""	T002379:101	19.5	1.0
+T002379	102	st1	right	st1:left	explicit	14	14	39/2	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:14	""	T002379:102	19.5	0.25
+T002379	103	st3	pedal	st3:pedal	explicit	14	14	39/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:30	""	T002379:103	19.5	1.5
+T002379	104	st1	right	st1:left	explicit	14	14	79/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:61:17	""	T002379:104	19.75	0.25
+T002379	105	st1	right	st1:left	explicit	14	14	20/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:19	""	T002379:105	20.0	0.25
+T002379	106	st1	right	st1:left	explicit	14	14	81/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:61:21	""	T002379:106	20.25	0.25
+T002379	107	st1	right	st1:right	explicit	14	14	41/2	1/2	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:11	""	T002379:107	20.5	0.5
+T002379	108	st1	right	st1:left	explicit	14	14	41/2	1/4	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:61:23	""	T002379:108	20.5	0.25
+T002379	109	st1	right	st1:left	explicit	14	14	83/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:25	""	T002379:109	20.75	0.25
+T002379	110	st1	right	st1:right	explicit	15	15	21/1	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:14	""	T002379:110	21.0	1.0
+T002379	111	st1	right	st1:left	explicit	15	15	21/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:61:27	""	T002379:111	21.0	0.25
+T002379	112	st3	pedal	st3:pedal	explicit	15	15	21/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:32	""	T002379:112	21.0	1.5
+T002379	113	st1	right	st1:left	explicit	15	15	85/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:61:29	""	T002379:113	21.25	0.25
+T002379	114	st1	right	st1:left	explicit	15	15	43/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:31	""	T002379:114	21.5	0.25
+T002379	115	st1	right	st1:left	explicit	15	15	87/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:61:33	""	T002379:115	21.75	0.25
+T002379	116	st1	right	st1:right	explicit	15	15	22/1	1/2	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:17	""	T002379:116	22.0	0.5
+T002379	117	st1	right	st1:left	explicit	15	15	22/1	1/4	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:61:35	""	T002379:117	22.0	0.25
+T002379	118	st1	right	st1:left	explicit	15	15	89/4	1/4	5/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:61:37	""	T002379:118	22.25	0.25
+T002379	119	st1	right	st1:right	explicit	16	16	45/2	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:20	""	T002379:119	22.5	1.0
+T002379	120	st2	left	st2:left	explicit	16	16	45/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:62:23	""	T002379:120	22.5	0.25
+T002379	121	st3	pedal	st3:pedal	explicit	16	16	45/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:34	""	T002379:121	22.5	1.5
+T002379	122	st2	left	st2:left	explicit	16	16	91/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:62:25	""	T002379:122	22.75	0.25
+T002379	123	st2	left	st2:left	explicit	16	16	23/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:62:27	""	T002379:123	23.0	0.25
+T002379	124	st2	left	st2:left	explicit	16	16	93/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:62:29	""	T002379:124	23.25	0.25
+T002379	125	st1	right	st1:right	explicit	16	16	47/2	1/2	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:23	""	T002379:125	23.5	0.5
+T002379	126	st1	right	st1:left	explicit	16	16	47/2	1/4	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:24	""	T002379:126	23.5	0.25
+T002379	127	st1	right	st1:left	explicit	16	16	95/4	1/8	5/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:63:26	""	T002379:127	23.75	0.125
+T002379	128	st1	right	st1:left	explicit	16	16	191/8	1/8	11/8	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:29	""	T002379:128	23.875	0.125
+T002379	129	st1	right	st1:right	explicit	17	17	24/1	3/2	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:26	""	T002379:129	24.0	1.5
+T002379	130	st1	right	st1:left	explicit	17	17	24/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:63:31	""	T002379:130	24.0	0.25
+T002379	131	st3	pedal	st3:pedal	explicit	17	17	24/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:36	""	T002379:131	24.0	1.5
+T002379	132	st1	right	st1:left	explicit	17	17	97/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:63:34	""	T002379:132	24.25	0.25
+T002379	133	st1	right	st1:left	explicit	17	17	49/2	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:63:36	""	T002379:133	24.5	0.25
+T002379	134	st1	right	st1:left	explicit	17	17	99/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:63:40	""	T002379:134	24.75	0.25
+T002379	135	st1	right	st1:left	explicit	17	17	25/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:63:42	""	T002379:135	25.0	0.5
+T002379	136	st1	right	st1:right	explicit	18	18	51/2	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:45:32	""	T002379:136	25.5	0.25
+T002379	137	st3	pedal	st3:pedal	explicit	18	18	51/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:38	""	T002379:137	25.5	1.5
+T002379	138	st1	right	st1:right	explicit	18	18	103/4	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:35	""	T002379:138	25.75	0.25
+T002379	139	st1	right	st1:left	explicit	18	18	26/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:63:50	""	T002379:139	26.0	0.25
+T002379	140	st1	right	st1:right	explicit	18	18	105/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:45:39	""	T002379:140	26.25	0.25
+T002379	141	st1	right	st1:right	explicit	18	18	53/2	1/4	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:45:41	""	T002379:141	26.5	0.25
+T002379	142	st1	right	st1:left	explicit	18	18	107/4	1/4	5/4	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:63:56	""	T002379:142	26.75	0.25
+T002379	143	st1	right	st1:right	explicit	19	19	27/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:45:45	""	T002379:143	27.0	0.25
+T002379	144	st3	pedal	st3:pedal	explicit	19	19	27/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:40	""	T002379:144	27.0	1.5
+T002379	145	st1	right	st1:right	explicit	19	19	109/4	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:47	""	T002379:145	27.25	0.25
+T002379	146	st1	right	st1:left	explicit	19	19	55/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:63:62	""	T002379:146	27.5	0.25
+T002379	147	st1	right	st1:right	explicit	19	19	111/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:45:51	""	T002379:147	27.75	0.25
+T002379	148	st1	right	st1:right	explicit	19	19	28/1	1/4	1/1	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:45:53	""	T002379:148	28.0	0.25
+T002379	149	st1	right	st1:left	explicit	19	19	113/4	1/4	5/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:63:68	""	T002379:149	28.25	0.25
+T002379	150	st1	right	st1:right	explicit	20	20	57/2	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:57	""	T002379:150	28.5	0.25
+T002379	151	st3	pedal	st3:pedal	explicit	20	20	57/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:42	""	T002379:151	28.5	1.5
+T002379	152	st1	right	st1:right	explicit	20	20	115/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:59	""	T002379:152	28.75	0.25
+T002379	153	st1	right	st1:left	explicit	20	20	29/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:63:74	""	T002379:153	29.0	0.25
+T002379	154	st1	right	st1:right	explicit	20	20	117/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:63	""	T002379:154	29.25	0.25
+T002379	155	st1	right	st1:right	explicit	20	20	59/2	1/4	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:65	""	T002379:155	29.5	0.25
+T002379	156	st1	right	st1:left	explicit	20	20	119/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:80	""	T002379:156	29.75	0.25
+T002379	157	st1	right	st1:right	explicit	21	21	30/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:69	""	T002379:157	30.0	0.25
+T002379	158	st3	pedal	st3:pedal	explicit	21	21	30/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:44	""	T002379:158	30.0	1.5
+T002379	159	st1	right	st1:right	explicit	21	21	121/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:45:71	""	T002379:159	30.25	0.25
+T002379	160	st1	right	st1:left	explicit	21	21	61/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:63:86	""	T002379:160	30.5	0.25
+T002379	161	st1	right	st1:right	explicit	21	21	123/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:45:75	""	T002379:161	30.75	0.25
+T002379	162	st1	right	st1:right	explicit	21	21	31/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:79	""	T002379:162	31.0	0.5
+T002379	163	st1	right	st1:right	explicit	22	22	63/2	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:82	""	T002379:163	31.5	0.25
+T002379	164	st3	pedal	st3:pedal	explicit	22	22	63/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:46	""	T002379:164	31.5	1.5
+T002379	165	st1	right	st1:right	explicit	22	22	127/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:45:85	""	T002379:165	31.75	0.25
+T002379	166	st1	right	st1:left	explicit	22	22	32/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:101	""	T002379:166	32.0	0.25
+T002379	167	st1	right	st1:right	explicit	22	22	129/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:45:89	""	T002379:167	32.25	0.25
+T002379	168	st1	right	st1:right	explicit	22	22	65/2	1/4	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:91	""	T002379:168	32.5	0.25
+T002379	169	st1	right	st1:left	explicit	22	22	131/4	1/4	5/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:63:108	""	T002379:169	32.75	0.25
+T002379	170	st1	right	st1:right	explicit	23	23	33/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:95	""	T002379:170	33.0	0.25
+T002379	171	st3	pedal	st3:pedal	explicit	23	23	33/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:48	""	T002379:171	33.0	1.5
+T002379	172	st1	right	st1:right	explicit	23	23	133/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:97	""	T002379:172	33.25	0.25
+T002379	173	st1	right	st1:left	explicit	23	23	67/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:63:116	""	T002379:173	33.5	0.25
+T002379	174	st1	right	st1:right	explicit	23	23	135/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:101	""	T002379:174	33.75	0.25
+T002379	175	st1	right	st1:right	explicit	23	23	34/1	1/4	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:103	""	T002379:175	34.0	0.25
+T002379	176	st1	right	st1:left	explicit	23	23	137/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:122	""	T002379:176	34.25	0.25
+T002379	177	st1	right	st1:right	explicit	24	24	69/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:107	""	T002379:177	34.5	0.25
+T002379	178	st3	pedal	st3:pedal	explicit	24	24	69/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:97:50	""	T002379:178	34.5	1.5
+T002379	179	st1	right	st1:right	explicit	24	24	139/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:45:109	""	T002379:179	34.75	0.25
+T002379	180	st1	right	st1:left	explicit	24	24	35/1	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:63:128	""	T002379:180	35.0	0.25
+T002379	181	st1	right	st1:right	explicit	24	24	141/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:113	""	T002379:181	35.25	0.25
+T002379	182	st1	right	st1:right	explicit	24	24	71/2	1/4	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:45:115	""	T002379:182	35.5	0.25
+T002379	183	st1	right	st1:left	explicit	24	24	143/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:63:134	""	T002379:183	35.75	0.25
+T002379	184	st1	right	st1:right	explicit	25	25	36/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:119	""	T002379:184	36.0	0.25
+T002379	185	st3	pedal	st3:pedal	explicit	25	25	36/1	3/2	0/1	false	false	false	G	0	2	43	stop	""	""	false					false	bwv751.ly:97:52	""	T002379:185	36.0	1.5
+T002379	186	st1	right	st1:right	explicit	25	25	145/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:121	""	T002379:186	36.25	0.25
+T002379	187	st1	right	st1:left	explicit	25	25	73/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:63:140	""	T002379:187	36.5	0.25
+T002379	188	st1	right	st1:right	explicit	25	25	147/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:45:125	""	T002379:188	36.75	0.25
+T002379	189	st1	right	st1:right	explicit	25	25	37/1	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:45:127	""	T002379:189	37.0	0.5
+T002379	190	st1	right	st1:right	explicit	26	26	75/2	1/1	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:46:2	""	T002379:190	37.5	1.0
+T002379	191	st2	left	st2:left	explicit	26	26	75/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:66:2	""	T002379:191	37.5	0.25
+T002379	192	st2	left	st2:left	explicit	26	26	151/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:66:5	""	T002379:192	37.75	0.25
+T002379	193	st2	left	st2:left	explicit	26	26	38/1	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:66:7	""	T002379:193	38.0	0.25
+T002379	194	st2	left	st2:left	explicit	26	26	153/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:66:9	""	T002379:194	38.25	0.25
+T002379	195	st1	right	st1:right	explicit	26	26	77/2	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:46:6	""	T002379:195	38.5	0.5
+T002379	196	st2	left	st2:left	explicit	26	26	77/2	1/2	1/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:66:11	""	T002379:196	38.5	0.5
+T002379	197	st1	right	st1:right	explicit	27	27	39/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:46:9	""	T002379:197	39.0	1.0
+T002379	198	st1	right	st1:left	explicit	27	27	39/1	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:68:2	""	T002379:198	39.0	0.25
+T002379	199	st1	right	st1:left	explicit	27	27	157/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:68:5	""	T002379:199	39.25	0.25
+T002379	200	st1	right	st1:left	explicit	27	27	79/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:68:7	""	T002379:200	39.5	0.25
+T002379	201	st1	right	st1:left	explicit	27	27	159/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:68:9	""	T002379:201	39.75	0.25
+T002379	202	st1	right	st1:right	explicit	27	27	40/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:46:14	""	T002379:202	40.0	0.5
+T002379	203	st1	right	st1:left	explicit	27	27	40/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:68:11	""	T002379:203	40.0	0.5
+T002379	204	st1	right	st1:right	explicit	28	28	81/2	3/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:19	""	T002379:204	40.5	0.75
+T002379	205	st1	right	st1:left	explicit	28	28	81/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:68:15	""	T002379:205	40.5	0.25
+T002379	206	st3	pedal	st3:pedal	explicit	28	28	81/2	1/1	0/1	false	false	false	E	0	2	40		""	""	false					false	bwv751.ly:98:8	""	T002379:206	40.5	1.0
+T002379	207	st1	right	st1:left	explicit	28	28	163/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:68:18	""	T002379:207	40.75	0.25
+T002379	208	st1	right	st1:left	explicit	28	28	41/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:68:20	""	T002379:208	41.0	0.25
+T002379	209	st1	right	st1:right	explicit	28	28	165/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:23	""	T002379:209	41.25	0.25
+T002379	210	st1	right	st1:left	explicit	28	28	165/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:68:22	""	T002379:210	41.25	0.25
+T002379	211	st1	right	st1:right	explicit	28	28	83/2	1/4	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:46:26	""	T002379:211	41.5	0.25
+T002379	212	st2	left	st2:left	explicit	28	28	83/2	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:70:2	""	T002379:212	41.5	0.5
+T002379	213	st3	pedal	st3:pedal	explicit	28	28	83/2	1/2	1/1	false	false	false	E	0	2	40		""	""	false					false	bwv751.ly:98:11	""	T002379:213	41.5	0.5
+T002379	214	st1	right	st1:right	explicit	28	28	167/4	1/4	5/4	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:46:28	""	T002379:214	41.75	0.25
+T002379	215	st1	right	st1:right	explicit	29	29	42/1	3/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:46:30	""	T002379:215	42.0	1.5
+T002379	216	st2	left	st2:left	explicit	29	29	42/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:70:5	""	T002379:216	42.0	0.25
+T002379	217	st3	pedal	st3:pedal	explicit	29	29	42/1	1/1	0/1	false	false	false	F	1	2	42		""	""	false					false	bwv751.ly:98:14	""	T002379:217	42.0	1.0
+T002379	218	st1	right	st1:left	explicit	29	29	169/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:72:2	""	T002379:218	42.25	0.25
+T002379	219	st1	right	st1:left	explicit	29	29	85/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:72:5	""	T002379:219	42.5	0.25
+T002379	220	st1	right	st1:left	explicit	29	29	171/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:72:7	""	T002379:220	42.75	0.25
+T002379	221	st1	right	st1:left	explicit	29	29	43/1	1/4	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:72:9	""	T002379:221	43.0	0.25
+T002379	222	st3	pedal	st3:pedal	explicit	29	29	43/1	1/2	1/1	false	false	false	F	1	2	42		""	""	false					false	bwv751.ly:98:19	""	T002379:222	43.0	0.5
+T002379	223	st1	right	st1:left	explicit	29	29	173/4	1/4	5/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:72:13	""	T002379:223	43.25	0.25
+T002379	224	st1	right	st1:right	explicit	30	30	87/2	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:46:34	""	T002379:224	43.5	1.0
+T002379	225	st1	right	st1:left	explicit	30	30	87/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:15	""	T002379:225	43.5	0.25
+T002379	226	st3	pedal	st3:pedal	explicit	30	30	87/2	3/4	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv751.ly:98:24	""	T002379:226	43.5	0.75
+T002379	227	st1	right	st1:left	explicit	30	30	175/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:72:17	""	T002379:227	43.75	0.25
+T002379	228	st1	right	st1:left	explicit	30	30	44/1	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:72:19	""	T002379:228	44.0	0.25
+T002379	229	st1	right	st1:left	explicit	30	30	177/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:72:21	""	T002379:229	44.25	0.25
+T002379	230	st3	pedal	st3:pedal	explicit	30	30	177/4	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:98:28	""	T002379:230	44.25	0.25
+T002379	231	st1	right	st1:right	explicit	30	30	89/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:46:37	""	T002379:231	44.5	0.5
+T002379	232	st1	right	st1:left	explicit	30	30	89/2	1/2	1/1	false	false	false	G	0	4	67	start	""	""	false					false	bwv751.ly:72:25	""	T002379:232	44.5	0.5
+T002379	233	st3	pedal	st3:pedal	explicit	30	30	89/2	1/4	1/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:98:31	""	T002379:233	44.5	0.25
+T002379	234	st3	pedal	st3:pedal	explicit	30	30	179/4	1/4	5/4	false	false	false	C	0	3	48		""	""	false					false	bwv751.ly:98:33	""	T002379:234	44.75	0.25
+T002379	235	st1	right	st1:right	explicit	31	31	45/1	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:40	""	T002379:235	45.0	1.0
+T002379	236	st1	right	st1:left	explicit	31	31	45/1	1/4	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	bwv751.ly:72:30	""	T002379:236	45.0	0.25
+T002379	237	st3	pedal	st3:pedal	explicit	31	31	45/1	3/2	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv751.ly:98:37	""	T002379:237	45.0	1.5
+T002379	238	st1	right	st1:left	explicit	31	31	181/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:72:33	""	T002379:238	45.25	0.25
+T002379	239	st1	right	st1:left	explicit	31	31	91/2	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:72:35	""	T002379:239	45.5	0.25
+T002379	240	st1	right	st1:left	explicit	31	31	183/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:72:39	""	T002379:240	45.75	0.25
+T002379	241	st1	right	st1:right	explicit	31	31	46/1	1/2	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:43	""	T002379:241	46.0	0.5
+T002379	242	st1	right	st1:left	explicit	31	31	46/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:72:41	""	T002379:242	46.0	0.5
+T002379	243	st1	right	st1:right	explicit	32	32	93/2	3/2	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:46	""	T002379:243	46.5	1.5
+T002379	244	st1	right	st1:left	explicit	32	32	93/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:72:46	""	T002379:244	46.5	0.25
+T002379	245	st3	pedal	st3:pedal	explicit	32	32	93/2	1/1	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:98:41	""	T002379:245	46.5	1.0
+T002379	246	st1	right	st1:left	explicit	32	32	187/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:49	""	T002379:246	46.75	0.25
+T002379	247	st1	right	st1:left	explicit	32	32	47/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:72:51	""	T002379:247	47.0	0.25
+T002379	248	st1	right	st1:left	explicit	32	32	189/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:53	""	T002379:248	47.25	0.25
+T002379	249	st1	right	st1:left	explicit	32	32	95/2	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:72:55	""	T002379:249	47.5	0.25
+T002379	250	st3	pedal	st3:pedal	explicit	32	32	95/2	1/2	1/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:98:44	""	T002379:250	47.5	0.5
+T002379	251	st1	right	st1:left	explicit	32	32	191/4	1/4	5/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:57	""	T002379:251	47.75	0.25
+T002379	252	st1	right	st1:right	explicit	33	33	48/1	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:50	""	T002379:252	48.0	1.0
+T002379	253	st1	right	st1:left	explicit	33	33	48/1	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:72:59	""	T002379:253	48.0	0.25
+T002379	254	st3	pedal	st3:pedal	explicit	33	33	48/1	1/1	0/1	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:98:47	""	T002379:254	48.0	1.0
+T002379	255	st1	right	st1:left	explicit	33	33	193/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:72:61	""	T002379:255	48.25	0.25
+T002379	256	st1	right	st1:left	explicit	33	33	97/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:72:63	""	T002379:256	48.5	0.25
+T002379	257	st1	right	st1:left	explicit	33	33	195/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:72:65	""	T002379:257	48.75	0.25
+T002379	258	st1	right	st1:right	explicit	33	33	49/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:46:53	""	T002379:258	49.0	0.5
+T002379	259	st1	right	st1:left	explicit	33	33	49/1	1/4	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:67	""	T002379:259	49.0	0.25
+T002379	260	st3	pedal	st3:pedal	explicit	33	33	49/1	1/2	1/1	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:98:50	""	T002379:260	49.0	0.5
+T002379	261	st1	right	st1:left	explicit	33	33	197/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:72:69	""	T002379:261	49.25	0.25
+T002379	262	st1	right	st1:right	explicit	34	34	99/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:58	""	T002379:262	49.5	0.25
+T002379	263	st1	right	st1:left	explicit	34	34	99/2	1/1	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:72:71	""	T002379:263	49.5	1.0
+T002379	264	st3	pedal	st3:pedal	explicit	34	34	99/2	3/2	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv751.ly:98:53	""	T002379:264	49.5	1.5
+T002379	265	st1	right	st1:right	explicit	34	34	199/4	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:46:61	""	T002379:265	49.75	0.25
+T002379	266	st1	right	st1:right	explicit	34	34	50/1	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:46:63	""	T002379:266	50.0	0.25
+T002379	267	st1	right	st1:right	explicit	34	34	201/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:46:65	""	T002379:267	50.25	0.25
+T002379	268	st1	right	st1:right	explicit	34	34	101/2	1/4	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:46:67	""	T002379:268	50.5	0.25
+T002379	269	st1	right	st1:left	explicit	34	34	101/2	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:72:74	""	T002379:269	50.5	0.5
+T002379	270	st1	right	st1:right	explicit	34	34	203/4	1/4	5/4	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:46:69	""	T002379:270	50.75	0.25
+T002379	271	st1	right	st1:right	explicit	35	35	51/1	1/4	0/1	false	false	false	C	1	5	73		""	""	false					false	bwv751.ly:46:71	""	T002379:271	51.0	0.25
+T002379	272	st1	right	st1:left	explicit	35	35	51/1	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:72:78	""	T002379:272	51.0	1.0
+T002379	273	st1	right	st1:right	explicit	35	35	205/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:75	""	T002379:273	51.25	0.25
+T002379	274	st1	right	st1:right	explicit	35	35	103/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:46:77	""	T002379:274	51.5	0.25
+T002379	275	st1	right	st1:right	explicit	35	35	207/4	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv751.ly:46:79	""	T002379:275	51.75	0.25
+T002379	276	st1	right	st1:right	explicit	35	35	52/1	1/4	1/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:46:83	""	T002379:276	52.0	0.25
+T002379	277	st1	right	st1:left	explicit	35	35	52/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:72:81	""	T002379:277	52.0	0.5
+T002379	278	st1	right	st1:right	explicit	35	35	209/4	1/4	5/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:85	""	T002379:278	52.25	0.25
+T002379	279	st1	right	st1:right	explicit	36	36	105/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:87	""	T002379:279	52.5	0.25
+T002379	280	st1	right	st1:left	explicit	36	36	105/2	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:72:86	""	T002379:280	52.5	0.5
+T002379	281	st1	right	st1:right	explicit	36	36	211/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:89	""	T002379:281	52.75	0.25
+T002379	282	st1	right	st1:right	explicit	36	36	53/1	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:46:91	""	T002379:282	53.0	0.25
+T002379	283	st1	right	st1:left	explicit	36	36	53/1	1/2	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:88	""	T002379:283	53.0	0.5
+T002379	284	st1	right	st1:right	explicit	36	36	213/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:95	""	T002379:284	53.25	0.25
+T002379	285	st1	right	st1:right	explicit	36	36	107/2	1/4	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:46:97	""	T002379:285	53.5	0.25
+T002379	286	st1	right	st1:left	explicit	36	36	107/2	1/2	1/1	false	false	false	C	1	4	61		""	""	false					false	bwv751.ly:72:90	""	T002379:286	53.5	0.5
+T002379	287	st1	right	st1:right	explicit	36	36	215/4	1/4	5/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:46:99	""	T002379:287	53.75	0.25
+T002379	288	st1	right	st1:right	explicit	37	37	54/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:46:101	""	T002379:288	54.0	1.0
+T002379	289	st1	right	st1:left	explicit	37	37	54/1	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:72:94	""	T002379:289	54.0	1.0
+T002379	290	st3	pedal	st3:pedal	explicit	37	37	54/1	3/2	0/1	false	false	false	D	0	2	38	start	""	""	false					false	bwv751.ly:99:2	""	T002379:290	54.0	1.5
+T002379	291	st1	right	st1:right	explicit	37	37	55/1	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:46:106	""	T002379:291	55.0	0.5
+T002379	292	st2	left	st2:left	explicit	37	37	55/1	1/2	1/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:2	""	T002379:292	55.0	0.5
+T002379	293	st1	right	st1:right	explicit	38	38	111/2	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:47:2	""	T002379:293	55.5	1.0
+T002379	294	st2	left	st2:left	explicit	38	38	111/2	1/2	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:9	""	T002379:294	55.5	0.5
+T002379	295	st3	pedal	st3:pedal	explicit	38	38	111/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:4	""	T002379:295	55.5	1.5
+T002379	296	st2	left	st2:left	explicit	38	38	56/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:74:14	""	T002379:296	56.0	0.25
+T002379	297	st2	left	st2:left	explicit	38	38	225/4	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:17	""	T002379:297	56.25	0.25
+T002379	298	st1	right	st1:right	explicit	38	38	113/2	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:47:5	""	T002379:298	56.5	0.5
+T002379	299	st2	left	st2:left	explicit	38	38	113/2	1/2	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:21	""	T002379:299	56.5	0.5
+T002379	300	st1	right	st1:right	explicit	39	39	57/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:47:8	""	T002379:300	57.0	1.0
+T002379	301	st2	left	st2:left	explicit	39	39	57/1	1/2	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:24	""	T002379:301	57.0	0.5
+T002379	302	st3	pedal	st3:pedal	explicit	39	39	57/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:6	""	T002379:302	57.0	1.5
+T002379	303	st2	left	st2:left	explicit	39	39	115/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:26	""	T002379:303	57.5	0.25
+T002379	304	st2	left	st2:left	explicit	39	39	231/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:29	""	T002379:304	57.75	0.25
+T002379	305	st1	right	st1:right	explicit	39	39	58/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:47:13	""	T002379:305	58.0	0.5
+T002379	306	st2	left	st2:left	explicit	39	39	58/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:31	""	T002379:306	58.0	0.5
+T002379	307	st1	right	st1:right	explicit	40	40	117/2	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:16	""	T002379:307	58.5	1.0
+T002379	308	st2	left	st2:left	explicit	40	40	117/2	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:34	""	T002379:308	58.5	0.25
+T002379	309	st3	pedal	st3:pedal	explicit	40	40	117/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:8	""	T002379:309	58.5	1.5
+T002379	310	st2	left	st2:left	explicit	40	40	235/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv751.ly:74:39	""	T002379:310	58.75	0.25
+T002379	311	st2	left	st2:left	explicit	40	40	59/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:74:41	""	T002379:311	59.0	0.25
+T002379	312	st2	left	st2:left	explicit	40	40	237/4	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:43	""	T002379:312	59.25	0.25
+T002379	313	st1	right	st1:right	explicit	40	40	119/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:47:19	""	T002379:313	59.5	0.5
+T002379	314	st2	left	st2:left	explicit	40	40	119/2	1/2	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:47	""	T002379:314	59.5	0.5
+T002379	315	st1	right	st1:right	explicit	41	41	60/1	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:22	""	T002379:315	60.0	1.0
+T002379	316	st2	left	st2:left	explicit	41	41	60/1	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:50	""	T002379:316	60.0	0.25
+T002379	317	st3	pedal	st3:pedal	explicit	41	41	60/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:10	""	T002379:317	60.0	1.5
+T002379	318	st2	left	st2:left	explicit	41	41	241/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:55	""	T002379:318	60.25	0.25
+T002379	319	st2	left	st2:left	explicit	41	41	121/2	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:57	""	T002379:319	60.5	0.25
+T002379	320	st2	left	st2:left	explicit	41	41	243/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:74:61	""	T002379:320	60.75	0.25
+T002379	321	st1	right	st1:right	explicit	41	41	61/1	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:47:25	""	T002379:321	61.0	0.5
+T002379	322	st2	left	st2:left	explicit	41	41	61/1	1/4	1/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:63	""	T002379:322	61.0	0.25
+T002379	323	st2	left	st2:left	explicit	41	41	245/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:67	""	T002379:323	61.25	0.25
+T002379	324	st1	right	st1:right	explicit	42	42	123/2	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:47:29	""	T002379:324	61.5	1.0
+T002379	325	st2	left	st2:left	explicit	42	42	123/2	1/2	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:69	""	T002379:325	61.5	0.5
+T002379	326	st3	pedal	st3:pedal	explicit	42	42	123/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:12	""	T002379:326	61.5	1.5
+T002379	327	st2	left	st2:left	explicit	42	42	62/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:74:74	""	T002379:327	62.0	0.25
+T002379	328	st2	left	st2:left	explicit	42	42	249/4	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:77	""	T002379:328	62.25	0.25
+T002379	329	st1	right	st1:right	explicit	42	42	125/2	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:47:32	""	T002379:329	62.5	0.5
+T002379	330	st2	left	st2:left	explicit	42	42	125/2	1/2	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:81	""	T002379:330	62.5	0.5
+T002379	331	st1	right	st1:right	explicit	43	43	63/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:47:35	""	T002379:331	63.0	1.0
+T002379	332	st2	left	st2:left	explicit	43	43	63/1	1/2	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:84	""	T002379:332	63.0	0.5
+T002379	333	st3	pedal	st3:pedal	explicit	43	43	63/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:14	""	T002379:333	63.0	1.5
+T002379	334	st2	left	st2:left	explicit	43	43	127/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:87	""	T002379:334	63.5	0.25
+T002379	335	st2	left	st2:left	explicit	43	43	255/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:90	""	T002379:335	63.75	0.25
+T002379	336	st1	right	st1:right	explicit	43	43	64/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:47:40	""	T002379:336	64.0	0.5
+T002379	337	st2	left	st2:left	explicit	43	43	64/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:92	""	T002379:337	64.0	0.5
+T002379	338	st1	right	st1:right	explicit	44	44	129/2	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:43	""	T002379:338	64.5	1.0
+T002379	339	st2	left	st2:left	explicit	44	44	129/2	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:95	""	T002379:339	64.5	0.25
+T002379	340	st3	pedal	st3:pedal	explicit	44	44	129/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:16	""	T002379:340	64.5	1.5
+T002379	341	st2	left	st2:left	explicit	44	44	259/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv751.ly:74:100	""	T002379:341	64.75	0.25
+T002379	342	st2	left	st2:left	explicit	44	44	65/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:74:102	""	T002379:342	65.0	0.25
+T002379	343	st2	left	st2:left	explicit	44	44	261/4	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:104	""	T002379:343	65.25	0.25
+T002379	344	st1	right	st1:right	explicit	44	44	131/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:47:46	""	T002379:344	65.5	0.5
+T002379	345	st2	left	st2:left	explicit	44	44	131/2	1/2	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:108	""	T002379:345	65.5	0.5
+T002379	346	st1	right	st1:right	explicit	45	45	66/1	3/2	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:49	""	T002379:346	66.0	1.5
+T002379	347	st2	left	st2:left	explicit	45	45	66/1	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:111	""	T002379:347	66.0	0.25
+T002379	348	st3	pedal	st3:pedal	explicit	45	45	66/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:18	""	T002379:348	66.0	1.5
+T002379	349	st2	left	st2:left	explicit	45	45	265/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:74:116	""	T002379:349	66.25	0.25
+T002379	350	st2	left	st2:left	explicit	45	45	133/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:74:119	""	T002379:350	66.5	0.25
+T002379	351	st2	left	st2:left	explicit	45	45	267/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:121	""	T002379:351	66.75	0.25
+T002379	352	st2	left	st2:left	explicit	45	45	67/1	1/4	1/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:123	""	T002379:352	67.0	0.25
+T002379	353	st2	left	st2:left	explicit	45	45	269/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:125	""	T002379:353	67.25	0.25
+T002379	354	st1	right	st1:right	explicit	46	46	135/2	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:53	""	T002379:354	67.5	1.0
+T002379	355	st2	left	st2:left	explicit	46	46	135/2	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:127	""	T002379:355	67.5	0.25
+T002379	356	st3	pedal	st3:pedal	explicit	46	46	135/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:20	""	T002379:356	67.5	1.5
+T002379	357	st2	left	st2:left	explicit	46	46	271/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:74:131	""	T002379:357	67.75	0.25
+T002379	358	st2	left	st2:left	explicit	46	46	68/1	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:134	""	T002379:358	68.0	0.25
+T002379	359	st2	left	st2:left	explicit	46	46	273/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:136	""	T002379:359	68.25	0.25
+T002379	360	st1	right	st1:right	explicit	46	46	137/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:47:56	""	T002379:360	68.5	0.5
+T002379	361	st2	left	st2:left	explicit	46	46	137/2	1/2	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:138	""	T002379:361	68.5	0.5
+T002379	362	st1	right	st1:right	explicit	47	47	69/1	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:47:59	""	T002379:362	69.0	1.0
+T002379	363	st2	left	st2:left	explicit	47	47	69/1	1/2	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:141	""	T002379:363	69.0	0.5
+T002379	364	st3	pedal	st3:pedal	explicit	47	47	69/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:22	""	T002379:364	69.0	1.5
+T002379	365	st2	left	st2:left	explicit	47	47	139/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:146	""	T002379:365	69.5	0.25
+T002379	366	st2	left	st2:left	explicit	47	47	279/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:149	""	T002379:366	69.75	0.25
+T002379	367	st1	right	st1:right	explicit	47	47	70/1	1/2	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:47:62	""	T002379:367	70.0	0.5
+T002379	368	st2	left	st2:left	explicit	47	47	70/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:151	""	T002379:368	70.0	0.5
+T002379	369	st1	right	st1:right	explicit	48	48	141/2	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:47:65	""	T002379:369	70.5	0.5
+T002379	370	st2	left	st2:left	explicit	48	48	141/2	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:154	""	T002379:370	70.5	0.25
+T002379	371	st3	pedal	st3:pedal	explicit	48	48	141/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:24	""	T002379:371	70.5	1.5
+T002379	372	st2	left	st2:left	explicit	48	48	283/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:157	""	T002379:372	70.75	0.25
+T002379	373	st1	right	st1:right	explicit	48	48	71/1	1/2	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:47:70	""	T002379:373	71.0	0.5
+T002379	374	st2	left	st2:left	explicit	48	48	71/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:159	""	T002379:374	71.0	0.25
+T002379	375	st2	left	st2:left	explicit	48	48	285/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:74:161	""	T002379:375	71.25	0.25
+T002379	376	st1	right	st1:right	explicit	48	48	143/2	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:47:72	""	T002379:376	71.5	0.5
+T002379	377	st2	left	st2:left	explicit	48	48	143/2	1/4	1/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:163	""	T002379:377	71.5	0.25
+T002379	378	st2	left	st2:left	explicit	48	48	287/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:165	""	T002379:378	71.75	0.25
+T002379	379	st1	right	st1:right	explicit	49	49	72/1	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:2	""	T002379:379	72.0	1.0
+T002379	380	st2	left	st2:left	explicit	49	49	72/1	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:167	""	T002379:380	72.0	0.25
+T002379	381	st3	pedal	st3:pedal	explicit	49	49	72/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:26	""	T002379:381	72.0	1.5
+T002379	382	st2	left	st2:left	explicit	49	49	289/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:171	""	T002379:382	72.25	0.25
+T002379	383	st2	left	st2:left	explicit	49	49	145/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:74:173	""	T002379:383	72.5	0.25
+T002379	384	st2	left	st2:left	explicit	49	49	291/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:74:175	""	T002379:384	72.75	0.25
+T002379	385	st1	right	st1:right	explicit	49	49	73/1	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:5	""	T002379:385	73.0	0.5
+T002379	386	st2	left	st2:left	explicit	49	49	73/1	1/2	1/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:74:177	""	T002379:386	73.0	0.5
+T002379	387	st1	right	st1:right	explicit	50	50	147/2	1/1	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:8	""	T002379:387	73.5	1.0
+T002379	388	st2	left	st2:left	explicit	50	50	147/2	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:2	""	T002379:388	73.5	0.25
+T002379	389	st3	pedal	st3:pedal	explicit	50	50	147/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:28	""	T002379:389	73.5	1.5
+T002379	390	st2	left	st2:left	explicit	50	50	295/4	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:5	""	T002379:390	73.75	0.25
+T002379	391	st2	left	st2:left	explicit	50	50	74/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:9	""	T002379:391	74.0	0.25
+T002379	392	st2	left	st2:left	explicit	50	50	297/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:75:11	""	T002379:392	74.25	0.25
+T002379	393	st1	right	st1:right	explicit	50	50	149/2	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:11	""	T002379:393	74.5	0.5
+T002379	394	st2	left	st2:left	explicit	50	50	149/2	1/4	1/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:13	""	T002379:394	74.5	0.25
+T002379	395	st2	left	st2:left	explicit	50	50	299/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:17	""	T002379:395	74.75	0.25
+T002379	396	st1	right	st1:right	explicit	51	51	75/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:14	""	T002379:396	75.0	1.0
+T002379	397	st2	left	st2:left	explicit	51	51	75/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:75:19	""	T002379:397	75.0	0.25
+T002379	398	st3	pedal	st3:pedal	explicit	51	51	75/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:30	""	T002379:398	75.0	1.5
+T002379	399	st2	left	st2:left	explicit	51	51	301/4	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:21	""	T002379:399	75.25	0.25
+T002379	400	st2	left	st2:left	explicit	51	51	151/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:25	""	T002379:400	75.5	0.25
+T002379	401	st2	left	st2:left	explicit	51	51	303/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:75:27	""	T002379:401	75.75	0.25
+T002379	402	st1	right	st1:right	explicit	51	51	76/1	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:19	""	T002379:402	76.0	0.5
+T002379	403	st2	left	st2:left	explicit	51	51	76/1	1/4	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:29	""	T002379:403	76.0	0.25
+T002379	404	st2	left	st2:left	explicit	51	51	305/4	1/4	5/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:75:31	""	T002379:404	76.25	0.25
+T002379	405	st1	right	st1:right	explicit	52	52	153/2	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:22	""	T002379:405	76.5	1.0
+T002379	406	st2	left	st2:left	explicit	52	52	153/2	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:33	""	T002379:406	76.5	0.25
+T002379	407	st3	pedal	st3:pedal	explicit	52	52	153/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:32	""	T002379:407	76.5	1.5
+T002379	408	st2	left	st2:left	explicit	52	52	307/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv751.ly:75:37	""	T002379:408	76.75	0.25
+T002379	409	st2	left	st2:left	explicit	52	52	77/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv751.ly:75:39	""	T002379:409	77.0	0.25
+T002379	410	st2	left	st2:left	explicit	52	52	309/4	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:41	""	T002379:410	77.25	0.25
+T002379	411	st1	right	st1:right	explicit	52	52	155/2	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:25	""	T002379:411	77.5	0.5
+T002379	412	st2	left	st2:left	explicit	52	52	155/2	1/4	1/1	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:45	""	T002379:412	77.5	0.25
+T002379	413	st2	left	st2:left	explicit	52	52	311/4	1/8	5/4	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:75:47	""	T002379:413	77.75	0.125
+T002379	414	st2	left	st2:left	explicit	52	52	623/8	1/8	11/8	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:75:52	""	T002379:414	77.875	0.125
+T002379	415	st1	right	st1:right	explicit	53	53	78/1	3/2	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:28	""	T002379:415	78.0	1.5
+T002379	416	st2	left	st2:left	explicit	53	53	78/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:75:54	""	T002379:416	78.0	0.25
+T002379	417	st3	pedal	st3:pedal	explicit	53	53	78/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:34	""	T002379:417	78.0	1.5
+T002379	418	st2	left	st2:left	explicit	53	53	313/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:75:57	""	T002379:418	78.25	0.25
+T002379	419	st2	left	st2:left	explicit	53	53	157/2	1/4	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv751.ly:75:59	""	T002379:419	78.5	0.25
+T002379	420	st2	left	st2:left	explicit	53	53	315/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:75:63	""	T002379:420	78.75	0.25
+T002379	421	st1	right	st1:left	explicit	53	53	79/1	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:77:2	""	T002379:421	79.0	0.5
+T002379	422	st1	right	st1:right	explicit	54	54	159/2	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:48:34	""	T002379:422	79.5	0.25
+T002379	423	st3	pedal	st3:pedal	explicit	54	54	159/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:36	""	T002379:423	79.5	1.5
+T002379	424	st1	right	st1:right	explicit	54	54	319/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:37	""	T002379:424	79.75	0.25
+T002379	425	st1	right	st1:left	explicit	54	54	80/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:79:7	""	T002379:425	80.0	0.25
+T002379	426	st1	right	st1:right	explicit	54	54	321/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:48:43	""	T002379:426	80.25	0.25
+T002379	427	st1	right	st1:right	explicit	54	54	161/2	1/4	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:48:45	""	T002379:427	80.5	0.25
+T002379	428	st1	right	st1:left	explicit	54	54	323/4	1/4	5/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:79:13	""	T002379:428	80.75	0.25
+T002379	429	st1	right	st1:right	explicit	55	55	81/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:48:49	""	T002379:429	81.0	0.25
+T002379	430	st3	pedal	st3:pedal	explicit	55	55	81/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:38	""	T002379:430	81.0	1.5
+T002379	431	st1	right	st1:right	explicit	55	55	325/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:51	""	T002379:431	81.25	0.25
+T002379	432	st1	right	st1:left	explicit	55	55	163/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:79:19	""	T002379:432	81.5	0.25
+T002379	433	st1	right	st1:right	explicit	55	55	327/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:48:57	""	T002379:433	81.75	0.25
+T002379	434	st1	right	st1:right	explicit	55	55	82/1	1/4	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:48:59	""	T002379:434	82.0	0.25
+T002379	435	st1	right	st1:left	explicit	55	55	329/4	1/4	5/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:79:25	""	T002379:435	82.25	0.25
+T002379	436	st1	right	st1:right	explicit	56	56	165/2	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:63	""	T002379:436	82.5	0.25
+T002379	437	st3	pedal	st3:pedal	explicit	56	56	165/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:40	""	T002379:437	82.5	1.5
+T002379	438	st1	right	st1:right	explicit	56	56	331/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:67	""	T002379:438	82.75	0.25
+T002379	439	st2	left	st2:left	explicit	56	56	83/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:81:6	""	T002379:439	83.0	0.25
+T002379	440	st1	right	st1:right	explicit	56	56	333/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:71	""	T002379:440	83.25	0.25
+T002379	441	st1	right	st1:right	explicit	56	56	167/2	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:75	""	T002379:441	83.5	0.25
+T002379	442	st2	left	st2:left	explicit	56	56	335/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:81:12	""	T002379:442	83.75	0.25
+T002379	443	st1	right	st1:right	explicit	57	57	84/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:79	""	T002379:443	84.0	0.25
+T002379	444	st3	pedal	st3:pedal	explicit	57	57	84/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:42	""	T002379:444	84.0	1.5
+T002379	445	st1	right	st1:right	explicit	57	57	337/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:48:81	""	T002379:445	84.25	0.25
+T002379	446	st2	left	st2:left	explicit	57	57	169/2	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:81:18	""	T002379:446	84.5	0.25
+T002379	447	st1	right	st1:right	explicit	57	57	339/4	1/4	3/4	false	false	false	C	1	4	61		""	""	false					false	bwv751.ly:48:85	""	T002379:447	84.75	0.25
+T002379	448	st1	right	st1:right	explicit	57	57	85/1	1/2	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:89	""	T002379:448	85.0	0.5
+T002379	449	st1	right	st1:right	explicit	58	58	171/2	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:92	""	T002379:449	85.5	0.25
+T002379	450	st3	pedal	st3:pedal	explicit	58	58	171/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:44	""	T002379:450	85.5	1.5
+T002379	451	st1	right	st1:right	explicit	58	58	343/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:48:95	""	T002379:451	85.75	0.25
+T002379	452	st2	left	st2:left	explicit	58	58	86/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:81:34	""	T002379:452	86.0	0.25
+T002379	453	st1	right	st1:right	explicit	58	58	345/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:48:100	""	T002379:453	86.25	0.25
+T002379	454	st1	right	st1:right	explicit	58	58	173/2	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:102	""	T002379:454	86.5	0.25
+T002379	455	st1	right	st1:left	explicit	58	58	347/4	1/4	5/4	false	false	false	C	1	4	61		""	""	false					false	bwv751.ly:83:2	""	T002379:455	86.75	0.25
+T002379	456	st1	right	st1:right	explicit	59	59	87/1	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:106	""	T002379:456	87.0	0.25
+T002379	457	st3	pedal	st3:pedal	explicit	59	59	87/1	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:46	""	T002379:457	87.0	1.5
+T002379	458	st1	right	st1:right	explicit	59	59	349/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:110	""	T002379:458	87.25	0.25
+T002379	459	st2	left	st2:left	explicit	59	59	175/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:85:6	""	T002379:459	87.5	0.25
+T002379	460	st1	right	st1:right	explicit	59	59	351/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:114	""	T002379:460	87.75	0.25
+T002379	461	st1	right	st1:right	explicit	59	59	88/1	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:118	""	T002379:461	88.0	0.25
+T002379	462	st2	left	st2:left	explicit	59	59	353/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:85:12	""	T002379:462	88.25	0.25
+T002379	463	st1	right	st1:right	explicit	60	60	177/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:122	""	T002379:463	88.5	0.25
+T002379	464	st3	pedal	st3:pedal	explicit	60	60	177/2	3/2	0/1	false	false	false	D	0	2	38	continue	""	""	false					false	bwv751.ly:99:48	""	T002379:464	88.5	1.5
+T002379	465	st1	right	st1:right	explicit	60	60	355/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:48:124	""	T002379:465	88.75	0.25
+T002379	466	st2	left	st2:left	explicit	60	60	89/1	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv751.ly:85:18	""	T002379:466	89.0	0.25
+T002379	467	st1	right	st1:right	explicit	60	60	357/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:128	""	T002379:467	89.25	0.25
+T002379	468	st1	right	st1:right	explicit	60	60	179/2	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:48:130	""	T002379:468	89.5	0.25
+T002379	469	st2	left	st2:left	explicit	60	60	359/4	1/4	5/4	false	false	false	G	0	3	55		""	""	false					false	bwv751.ly:85:26	""	T002379:469	89.75	0.25
+T002379	470	st1	right	st1:right	explicit	61	61	90/1	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:134	""	T002379:470	90.0	0.25
+T002379	471	st3	pedal	st3:pedal	explicit	61	61	90/1	3/2	0/1	false	false	false	D	0	2	38	stop	""	""	false					false	bwv751.ly:99:50	""	T002379:471	90.0	1.5
+T002379	472	st1	right	st1:right	explicit	61	61	361/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:138	""	T002379:472	90.25	0.25
+T002379	473	st2	left	st2:left	explicit	61	61	181/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:85:32	""	T002379:473	90.5	0.25
+T002379	474	st1	right	st1:right	explicit	61	61	363/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:48:142	""	T002379:474	90.75	0.25
+T002379	475	st1	right	st1:right	explicit	61	61	91/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:48:144	""	T002379:475	91.0	0.5
+T002379	476	st1	right	st1:right	explicit	62	62	183/2	1/1	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:49:2	""	T002379:476	91.5	1.0
+T002379	477	st2	left	st2:left	explicit	62	62	183/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:87:2	""	T002379:477	91.5	0.25
+T002379	478	st2	left	st2:left	explicit	62	62	367/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:87:5	""	T002379:478	91.75	0.25
+T002379	479	st2	left	st2:left	explicit	62	62	92/1	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:87:7	""	T002379:479	92.0	0.25
+T002379	480	st2	left	st2:left	explicit	62	62	369/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:87:9	""	T002379:480	92.25	0.25
+T002379	481	st1	right	st1:right	explicit	62	62	185/2	1/2	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:49:5	""	T002379:481	92.5	0.5
+T002379	482	st2	left	st2:left	explicit	62	62	185/2	1/2	1/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:87:11	""	T002379:482	92.5	0.5
+T002379	483	st1	right	st1:right	explicit	63	63	93/1	1/1	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:49:8	""	T002379:483	93.0	1.0
+T002379	484	st1	right	st1:left	explicit	63	63	93/1	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:89:2	""	T002379:484	93.0	0.25
+T002379	485	st1	right	st1:left	explicit	63	63	373/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:5	""	T002379:485	93.25	0.25
+T002379	486	st1	right	st1:left	explicit	63	63	187/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:7	""	T002379:486	93.5	0.25
+T002379	487	st1	right	st1:left	explicit	63	63	375/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:9	""	T002379:487	93.75	0.25
+T002379	488	st1	right	st1:right	explicit	63	63	94/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:49:13	""	T002379:488	94.0	0.5
+T002379	489	st1	right	st1:left	explicit	63	63	94/1	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:89:11	""	T002379:489	94.0	0.5
+T002379	490	st1	right	st1:right	explicit	64	64	189/2	3/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:18	""	T002379:490	94.5	0.75
+T002379	491	st1	right	st1:left	explicit	64	64	189/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:89:14	""	T002379:491	94.5	0.25
+T002379	492	st3	pedal	st3:pedal	explicit	64	64	189/2	1/1	0/1	false	false	false	E	0	2	40		""	""	false					false	bwv751.ly:100:6	""	T002379:492	94.5	1.0
+T002379	493	st1	right	st1:left	explicit	64	64	379/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:89:17	""	T002379:493	94.75	0.25
+T002379	494	st1	right	st1:left	explicit	64	64	95/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:19	""	T002379:494	95.0	0.25
+T002379	495	st1	right	st1:right	explicit	64	64	381/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:49:22	""	T002379:495	95.25	0.25
+T002379	496	st1	right	st1:left	explicit	64	64	381/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:21	""	T002379:496	95.25	0.25
+T002379	497	st1	right	st1:right	explicit	64	64	191/2	1/4	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:49:25	""	T002379:497	95.5	0.25
+T002379	498	st1	right	st1:left	explicit	64	64	191/2	1/2	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:89:23	""	T002379:498	95.5	0.5
+T002379	499	st3	pedal	st3:pedal	explicit	64	64	191/2	1/2	1/1	false	false	false	E	0	2	40		""	""	false					false	bwv751.ly:100:9	""	T002379:499	95.5	0.5
+T002379	500	st1	right	st1:right	explicit	64	64	383/4	1/4	5/4	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:49:27	""	T002379:500	95.75	0.25
+T002379	501	st1	right	st1:right	explicit	65	65	96/1	3/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:49:29	""	T002379:501	96.0	1.5
+T002379	502	st1	right	st1:left	explicit	65	65	96/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:89:26	""	T002379:502	96.0	0.25
+T002379	503	st3	pedal	st3:pedal	explicit	65	65	96/1	1/1	0/1	false	false	false	F	1	2	42		""	""	false					false	bwv751.ly:100:12	""	T002379:503	96.0	1.0
+T002379	504	st1	right	st1:left	explicit	65	65	385/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:89:29	""	T002379:504	96.25	0.25
+T002379	505	st1	right	st1:left	explicit	65	65	193/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:89:32	""	T002379:505	96.5	0.25
+T002379	506	st1	right	st1:left	explicit	65	65	387/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:89:34	""	T002379:506	96.75	0.25
+T002379	507	st1	right	st1:left	explicit	65	65	97/1	1/4	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:89:36	""	T002379:507	97.0	0.25
+T002379	508	st3	pedal	st3:pedal	explicit	65	65	97/1	1/2	1/1	false	false	false	F	1	2	42		""	""	false					false	bwv751.ly:100:17	""	T002379:508	97.0	0.5
+T002379	509	st1	right	st1:left	explicit	65	65	389/4	1/4	5/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:89:40	""	T002379:509	97.25	0.25
+T002379	510	st1	right	st1:right	explicit	66	66	195/2	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:49:33	""	T002379:510	97.5	1.0
+T002379	511	st1	right	st1:left	explicit	66	66	195/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:44	""	T002379:511	97.5	0.25
+T002379	512	st3	pedal	st3:pedal	explicit	66	66	195/2	3/4	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv751.ly:100:22	""	T002379:512	97.5	0.75
+T002379	513	st1	right	st1:left	explicit	66	66	391/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:89:48	""	T002379:513	97.75	0.25
+T002379	514	st1	right	st1:left	explicit	66	66	98/1	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:89:50	""	T002379:514	98.0	0.25
+T002379	515	st1	right	st1:left	explicit	66	66	393/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:89:52	""	T002379:515	98.25	0.25
+T002379	516	st3	pedal	st3:pedal	explicit	66	66	393/4	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:100:26	""	T002379:516	98.25	0.25
+T002379	517	st1	right	st1:right	explicit	66	66	197/2	1/2	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:49:36	""	T002379:517	98.5	0.5
+T002379	518	st1	right	st1:left	explicit	66	66	197/2	1/2	1/1	false	false	false	G	0	4	67	start	""	""	false					false	bwv751.ly:89:56	""	T002379:518	98.5	0.5
+T002379	519	st3	pedal	st3:pedal	explicit	66	66	197/2	1/4	1/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:100:29	""	T002379:519	98.5	0.25
+T002379	520	st3	pedal	st3:pedal	explicit	66	66	395/4	1/4	5/4	false	false	false	C	0	3	48		""	""	false					false	bwv751.ly:100:31	""	T002379:520	98.75	0.25
+T002379	521	st1	right	st1:right	explicit	67	67	99/1	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:49:39	""	T002379:521	99.0	1.0
+T002379	522	st1	right	st1:left	explicit	67	67	99/1	1/4	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	bwv751.ly:89:61	""	T002379:522	99.0	0.25
+T002379	523	st3	pedal	st3:pedal	explicit	67	67	99/1	3/2	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv751.ly:100:33	""	T002379:523	99.0	1.5
+T002379	524	st1	right	st1:left	explicit	67	67	397/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:89:64	""	T002379:524	99.25	0.25
+T002379	525	st1	right	st1:left	explicit	67	67	199/2	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:89:66	""	T002379:525	99.5	0.25
+T002379	526	st1	right	st1:left	explicit	67	67	399/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:89:70	""	T002379:526	99.75	0.25
+T002379	527	st1	right	st1:right	explicit	67	67	100/1	1/2	1/1	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:49:42	""	T002379:527	100.0	0.5
+T002379	528	st1	right	st1:left	explicit	67	67	100/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:89:72	""	T002379:528	100.0	0.5
+T002379	529	st1	right	st1:right	explicit	68	68	201/2	3/2	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:45	""	T002379:529	100.5	1.5
+T002379	530	st1	right	st1:left	explicit	68	68	201/2	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:89:77	""	T002379:530	100.5	0.25
+T002379	531	st3	pedal	st3:pedal	explicit	68	68	201/2	1/1	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:100:37	""	T002379:531	100.5	1.0
+T002379	532	st1	right	st1:left	explicit	68	68	403/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:80	""	T002379:532	100.75	0.25
+T002379	533	st1	right	st1:left	explicit	68	68	101/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:82	""	T002379:533	101.0	0.25
+T002379	534	st1	right	st1:left	explicit	68	68	405/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:84	""	T002379:534	101.25	0.25
+T002379	535	st1	right	st1:left	explicit	68	68	203/2	1/4	1/1	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:89:86	""	T002379:535	101.5	0.25
+T002379	536	st3	pedal	st3:pedal	explicit	68	68	203/2	1/2	1/1	false	false	false	B	0	2	47		""	""	false					false	bwv751.ly:100:40	""	T002379:536	101.5	0.5
+T002379	537	st1	right	st1:left	explicit	68	68	407/4	1/4	5/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:88	""	T002379:537	101.75	0.25
+T002379	538	st1	right	st1:right	explicit	69	69	102/1	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:49	""	T002379:538	102.0	1.0
+T002379	539	st1	right	st1:left	explicit	69	69	102/1	1/4	0/1	true	false	false						""	""	false					false	bwv751.ly:89:90	""	T002379:539	102.0	0.25
+T002379	540	st3	pedal	st3:pedal	explicit	69	69	102/1	1/1	0/1	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:100:43	""	T002379:540	102.0	1.0
+T002379	541	st1	right	st1:left	explicit	69	69	409/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:92	""	T002379:541	102.25	0.25
+T002379	542	st1	right	st1:left	explicit	69	69	205/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:89:94	""	T002379:542	102.5	0.25
+T002379	543	st1	right	st1:left	explicit	69	69	411/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:96	""	T002379:543	102.75	0.25
+T002379	544	st1	right	st1:right	explicit	69	69	103/1	1/2	1/1	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:49:52	""	T002379:544	103.0	0.5
+T002379	545	st1	right	st1:left	explicit	69	69	103/1	1/4	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:89:98	""	T002379:545	103.0	0.25
+T002379	546	st3	pedal	st3:pedal	explicit	69	69	103/1	1/2	1/1	false	false	false	A	0	2	45		""	""	false					false	bwv751.ly:100:46	""	T002379:546	103.0	0.5
+T002379	547	st1	right	st1:left	explicit	69	69	413/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:89:100	""	T002379:547	103.25	0.25
+T002379	548	st1	right	st1:right	explicit	70	70	207/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:57	""	T002379:548	103.5	0.25
+T002379	549	st2	left	st2:left	explicit	70	70	207/2	3/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:91:2	""	T002379:549	103.5	0.75
+T002379	550	st3	pedal	st3:pedal	explicit	70	70	207/2	3/2	0/1	false	false	false	G	0	2	43	start	""	""	false					false	bwv751.ly:100:49	""	T002379:550	103.5	1.5
+T002379	551	st1	right	st1:right	explicit	70	70	415/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:49:60	""	T002379:551	103.75	0.25
+T002379	552	st1	right	st1:right	explicit	70	70	104/1	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:49:62	""	T002379:552	104.0	0.25
+T002379	553	st1	right	st1:right	explicit	70	70	417/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:49:64	""	T002379:553	104.25	0.25
+T002379	554	st2	left	st2:left	explicit	70	70	417/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv751.ly:91:6	""	T002379:554	104.25	0.25
+T002379	555	st1	right	st1:right	explicit	70	70	209/2	1/4	1/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:68	""	T002379:555	104.5	0.25
+T002379	556	st2	left	st2:left	explicit	70	70	209/2	1/4	1/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:91:9	""	T002379:556	104.5	0.25
+T002379	557	st1	right	st1:right	explicit	70	70	419/4	1/4	5/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:49:70	""	T002379:557	104.75	0.25
+T002379	558	st2	left	st2:left	explicit	70	70	419/4	1/4	5/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:91:11	""	T002379:558	104.75	0.25
+T002379	559	st1	right	st1:right	explicit	71	71	105/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:72	""	T002379:559	105.0	0.25
+T002379	560	st2	left	st2:left	explicit	71	71	105/1	3/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:91:14	""	T002379:560	105.0	0.75
+T002379	561	st3	pedal	st3:pedal	explicit	71	71	105/1	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:100:53	""	T002379:561	105.0	1.5
+T002379	562	st1	right	st1:right	explicit	71	71	421/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv751.ly:49:74	""	T002379:562	105.25	0.25
+T002379	563	st1	right	st1:right	explicit	71	71	211/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv751.ly:49:78	""	T002379:563	105.5	0.25
+T002379	564	st1	right	st1:right	explicit	71	71	423/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv751.ly:49:80	""	T002379:564	105.75	0.25
+T002379	565	st1	right	st1:left	explicit	71	71	423/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:93:2	""	T002379:565	105.75	0.25
+T002379	566	st1	right	st1:right	explicit	71	71	106/1	1/4	1/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:49:82	""	T002379:566	106.0	0.25
+T002379	567	st1	right	st1:left	explicit	71	71	106/1	1/4	1/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:93:5	""	T002379:567	106.0	0.25
+T002379	568	st1	right	st1:right	explicit	71	71	425/4	1/4	5/4	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:49:84	""	T002379:568	106.25	0.25
+T002379	569	st1	right	st1:left	explicit	71	71	425/4	1/4	5/4	false	false	false	E	0	4	64		""	""	false					false	bwv751.ly:93:7	""	T002379:569	106.25	0.25
+T002379	570	st1	right	st1:right	explicit	72	72	213/2	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv751.ly:49:86	""	T002379:570	106.5	0.25
+T002379	571	st1	right	st1:left	explicit	72	72	213/2	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:93:9	""	T002379:571	106.5	0.5
+T002379	572	st3	pedal	st3:pedal	explicit	72	72	213/2	3/2	0/1	false	false	false	G	0	2	43	continue	""	""	false					false	bwv751.ly:100:55	""	T002379:572	106.5	1.5
+T002379	573	st1	right	st1:right	explicit	72	72	427/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	bwv751.ly:49:88	""	T002379:573	106.75	0.25
+T002379	574	st1	right	st1:right	explicit	72	72	107/1	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv751.ly:49:90	""	T002379:574	107.0	0.25
+T002379	575	st1	right	st1:left	explicit	72	72	107/1	1/2	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:93:12	""	T002379:575	107.0	0.5
+T002379	576	st1	right	st1:right	explicit	72	72	429/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:49:92	""	T002379:576	107.25	0.125
+T002379	577	st1	right	st1:right	explicit	72	72	859/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	bwv751.ly:49:95	""	T002379:577	107.375	0.125
+T002379	578	st1	right	st1:right	explicit	72	72	215/2	1/4	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv751.ly:49:97	""	T002379:578	107.5	0.25
+T002379	579	st1	right	st1:left	explicit	72	72	215/2	1/2	1/1	false	false	false	C	0	4	60		""	""	false					false	bwv751.ly:93:14	""	T002379:579	107.5	0.5
+T002379	580	st1	right	st1:right	explicit	72	72	431/4	1/4	5/4	false	false	false	F	1	5	78		""	""	false					false	bwv751.ly:49:100	""	T002379:580	107.75	0.25
+T002379	581	st1	right	st1:right	explicit	73	73	108/1	3/2	0/1	false	false	false	G	0	5	79		""	""	false					false	bwv751.ly:49:104	""	T002379:581	108.0	1.5
+T002379	582	st1	right	st1:left	explicit	73	73	108/1	3/2	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv751.ly:93:17	""	T002379:582	108.0	1.5
+T002379	583	st1	right	st1:left	explicit	73	73	108/1	3/2	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv751.ly:93:19	""	T002379:583	108.0	1.5
+T002379	584	st3	pedal	st3:pedal	explicit	73	73	108/1	3/2	0/1	false	false	false	G	0	2	43	stop	""	""	false					false	bwv751.ly:100:57	""	T002379:584	108.0	1.5

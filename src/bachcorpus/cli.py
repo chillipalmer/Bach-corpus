@@ -14,6 +14,7 @@ def main(argv=None):
     ap.add_argument("command", choices=["acquire", "pilot", "all"])
     ap.add_argument("config", type=Path)
     ap.add_argument("--root", type=Path, default=Path("."))
+    ap.add_argument("--jobs", type=int, default=1)
     ap.add_argument("--cache", type=Path, default=Path("data/cache/git"))
     a = ap.parse_args(argv)
     ctx = Ctx(root=a.root.resolve(), cache=(a.root / a.cache).resolve(), config=load_config(a.config))
@@ -21,7 +22,7 @@ def main(argv=None):
         for r in run_acquire(ctx):
             print(json.dumps(r))
     if a.command in ("pilot", "all"):
-        res = run_pilot(ctx)
+        res = run_pilot(ctx, a.jobs)
         out = save_results(ctx, res)
         print(f"results written to {out}")
 

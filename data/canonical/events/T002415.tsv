@@ -1,0 +1,687 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T002415	0	st1	up	st1:1	explicit	1	1	0/1	1/16	0/1	true	false	false						""	""	false					false	11hub.ly:11:0	""	T002415:0	0.0	0.0625
+T002415	1	st1	up	st1:2	explicit	1	1	0/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:41:0	""	T002415:1	0.0	0.25
+T002415	2	st2	down	st2:anon1	explicit	1	1	0/1	1/1	0/1	false	false	false	B	-1	3	58	start	""	""	false					false	11hub.ly:70:10	""	T002415:2	0.0	1.0
+T002415	3	st1	up	st1:1	explicit	1	1	1/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:4	""	T002415:3	0.0625	0.0625
+T002415	4	st1	up	st1:1	explicit	1	1	1/8	1/32	1/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:11:9	""	T002415:4	0.125	0.03125
+T002415	5	st1	up	st1:1	explicit	1	1	5/32	1/32	5/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:11:22	""	T002415:5	0.15625	0.03125
+T002415	6	st1	up	st1:1	explicit	1	1	3/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:24	""	T002415:6	0.1875	0.0625
+T002415	7	st1	up	st1:1	explicit	1	1	1/4	1/16	1/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:11:31	""	T002415:7	0.25	0.0625
+T002415	8	st1	up	st1:2	explicit	1	1	1/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:41:3	""	T002415:8	0.25	0.125
+T002415	9	st1	up	st1:1	explicit	1	1	5/16	1/16	5/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:33	""	T002415:9	0.3125	0.0625
+T002415	10	st1	up	st1:1	explicit	1	1	3/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:11:37	""	T002415:10	0.375	0.0625
+T002415	11	st1	up	st1:2	explicit	1	1	3/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:41:7	""	T002415:11	0.375	0.125
+T002415	12	st1	up	st1:1	explicit	1	1	7/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:39	""	T002415:12	0.4375	0.0625
+T002415	13	st1	up	st1:1	explicit	1	1	1/2	1/16	1/2	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:11:43	""	T002415:13	0.5	0.0625
+T002415	14	st1	up	st1:2	explicit	1	1	1/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:41:9	""	T002415:14	0.5	0.25
+T002415	15	st1	up	st1:1	explicit	1	1	9/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:47	""	T002415:15	0.5625	0.0625
+T002415	16	st1	up	st1:1	explicit	1	1	5/8	1/32	5/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:11:51	""	T002415:16	0.625	0.03125
+T002415	17	st1	up	st1:1	explicit	1	1	21/32	1/32	21/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:11:64	""	T002415:17	0.65625	0.03125
+T002415	18	st1	up	st1:1	explicit	1	1	11/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:66	""	T002415:18	0.6875	0.0625
+T002415	19	st1	up	st1:1	explicit	1	1	3/4	1/16	3/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:11:73	""	T002415:19	0.75	0.0625
+T002415	20	st1	up	st1:2	explicit	1	1	3/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:41:12	""	T002415:20	0.75	0.125
+T002415	21	st1	up	st1:1	explicit	1	1	13/16	1/16	13/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:75	""	T002415:21	0.8125	0.0625
+T002415	22	st1	up	st1:1	explicit	1	1	7/8	1/16	7/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:11:79	""	T002415:22	0.875	0.0625
+T002415	23	st1	up	st1:2	explicit	1	1	7/8	1/8	7/8	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:41:15	""	T002415:23	0.875	0.125
+T002415	24	st1	up	st1:1	explicit	1	1	15/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:11:82	""	T002415:24	0.9375	0.0625
+T002415	25	st1	up	st1:1	explicit	2	2	1/1	1/16	0/1	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:12:0	""	T002415:25	1.0	0.0625
+T002415	26	st1	up	st1:2	explicit	2	2	1/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:42:0	""	T002415:26	1.0	0.25
+T002415	27	st2	down	st2:anon1	explicit	2	2	1/1	1/2	0/1	false	false	false	B	-1	3	58	continue	""	""	false					false	11hub.ly:71:0	""	T002415:27	1.0	0.5
+T002415	28	st1	up	st1:1	explicit	2	2	17/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:12:4	""	T002415:28	1.0625	0.0625
+T002415	29	st1	up	st1:1	explicit	2	2	9/8	1/32	1/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:12:9	""	T002415:29	1.125	0.03125
+T002415	30	st1	up	st1:1	explicit	2	2	37/32	1/32	5/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:12:22	""	T002415:30	1.15625	0.03125
+T002415	31	st1	up	st1:1	explicit	2	2	19/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:12:24	""	T002415:31	1.1875	0.0625
+T002415	32	st1	up	st1:1	explicit	2	2	5/4	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:12:31	""	T002415:32	1.25	0.0625
+T002415	33	st1	up	st1:2	explicit	2	2	5/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:42:3	""	T002415:33	1.25	0.125
+T002415	34	st1	up	st1:1	explicit	2	2	21/16	1/16	5/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:12:34	""	T002415:34	1.3125	0.0625
+T002415	35	st1	up	st1:1	explicit	2	2	11/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:12:39	""	T002415:35	1.375	0.0625
+T002415	36	st1	up	st1:2	explicit	2	2	11/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:42:7	""	T002415:36	1.375	0.125
+T002415	37	st1	up	st1:1	explicit	2	2	23/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:12:42	""	T002415:37	1.4375	0.0625
+T002415	38	st1	up	st1:1	explicit	2	2	3/2	1/16	1/2	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:12:47	""	T002415:38	1.5	0.0625
+T002415	39	st1	up	st1:2	explicit	2	2	3/2	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:42:17	""	T002415:39	1.5	0.125
+T002415	40	st2	down	st2:anon1	explicit	2	2	3/2	1/8	1/2	false	false	false	B	-1	3	58	stop	""	""	false					false	11hub.ly:71:6	""	T002415:40	1.5	0.125
+T002415	41	st1	up	st1:1	explicit	2	2	25/16	1/32	9/16	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:12:53	""	T002415:41	1.5625	0.03125
+T002415	42	st1	up	st1:1	explicit	2	2	51/32	1/32	19/32	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:12:57	""	T002415:42	1.59375	0.03125
+T002415	43	st1	up	st1:1	explicit	2	2	13/8	1/16	5/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:12:59	""	T002415:43	1.625	0.0625
+T002415	44	st2	down	st2:2	ambiguous	2	2	13/8	1/4	5/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:42:40	""	T002415:44	1.625	0.25
+T002415	45	st2	down	st2:anon1	explicit	2	2	13/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:71:11	""	T002415:45	1.625	0.125
+T002415	46	st1	up	st1:1	explicit	2	2	27/16	1/16	11/16	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:12:63	""	T002415:46	1.6875	0.0625
+T002415	47	st1	up	st1:1	explicit	2	2	7/4	1/32	3/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:12:68	""	T002415:47	1.75	0.03125
+T002415	48	st2	down	st2:anon1	explicit	2	2	7/4	1/8	3/4	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:71:14	""	T002415:48	1.75	0.125
+T002415	49	st1	up	st1:1	explicit	2	2	57/32	1/32	25/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:12:74	""	T002415:49	1.78125	0.03125
+T002415	50	st1	up	st1:1	explicit	2	2	29/16	1/8	13/16	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:12:76	""	T002415:50	1.8125	0.125
+T002415	51	st2	down	st2:2	ambiguous	2	2	15/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:42:45	""	T002415:51	1.875	0.125
+T002415	52	st2	down	st2:anon1	explicit	2	2	15/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:71:17	""	T002415:52	1.875	0.125
+T002415	53	st1	up	st1:1	explicit	2	2	31/16	1/32	15/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:12:80	""	T002415:53	1.9375	0.03125
+T002415	54	st1	up	st1:1	explicit	2	2	63/32	1/32	31/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:12:84	""	T002415:54	1.96875	0.03125
+T002415	55	st1	up	st1:1	explicit	3	3	2/1	1/32	0/1	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:13:0	""	T002415:55	2.0	0.03125
+T002415	56	st2	down	st2:2	ambiguous	3	3	2/1	1/8	0/1	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:43:0	""	T002415:56	2.0	0.125
+T002415	57	st2	down	st2:anon1	explicit	3	3	2/1	1/8	0/1	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:72:0	""	T002415:57	2.0	0.125
+T002415	58	st1	up	st1:1	explicit	3	3	65/32	1/32	1/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:13:5	""	T002415:58	2.03125	0.03125
+T002415	59	st1	up	st1:1	explicit	3	3	33/16	1/8	1/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:7	""	T002415:59	2.0625	0.125
+T002415	60	st1	up	st1:2	explicit	3	3	17/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:43:33	""	T002415:60	2.125	0.125
+T002415	61	st2	down	st2:anon1	explicit	3	3	17/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:72:5	""	T002415:61	2.125	0.125
+T002415	62	st1	up	st1:1	explicit	3	3	35/16	1/32	3/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:13:12	""	T002415:62	2.1875	0.03125
+T002415	63	st1	up	st1:1	explicit	3	3	71/32	1/32	7/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:13:16	""	T002415:63	2.21875	0.03125
+T002415	64	st1	up	st1:1	explicit	3	3	9/4	1/32	1/4	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:19	""	T002415:64	2.25	0.03125
+T002415	65	st1	up	st1:2	explicit	3	3	9/4	1/4	1/4	false	false	false	G	0	4	67	start	""	""	false					false	11hub.ly:43:35	""	T002415:65	2.25	0.25
+T002415	66	st2	down	st2:anon1	explicit	3	3	9/4	1/8	1/4	true	false	false						""	""	false					false	11hub.ly:72:7	""	T002415:66	2.25	0.125
+T002415	67	st1	up	st1:1	explicit	3	3	73/32	1/32	9/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:13:24	""	T002415:67	2.28125	0.03125
+T002415	68	st1	up	st1:1	explicit	3	3	37/16	1/8	5/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:13:26	""	T002415:68	2.3125	0.125
+T002415	69	st2	down	st2:anon1	explicit	3	3	19/8	1/8	3/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:72:9	""	T002415:69	2.375	0.125
+T002415	70	st1	up	st1:1	explicit	3	3	39/16	1/32	7/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:13:29	""	T002415:70	2.4375	0.03125
+T002415	71	st1	up	st1:1	explicit	3	3	79/32	1/32	15/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:33	""	T002415:71	2.46875	0.03125
+T002415	72	st1	up	st1:1	explicit	3	3	5/2	1/32	1/2	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:13:38	""	T002415:72	2.5	0.03125
+T002415	73	st1	up	st1:2	explicit	3	3	5/2	1/8	1/2	false	false	false	G	0	4	67	stop	""	""	false					false	11hub.ly:43:39	""	T002415:73	2.5	0.125
+T002415	74	st2	down	st2:anon1	explicit	3	3	5/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:72:14	""	T002415:74	2.5	0.25
+T002415	75	st1	up	st1:1	explicit	3	3	81/32	1/32	17/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:41	""	T002415:75	2.53125	0.03125
+T002415	76	st1	up	st1:1	explicit	3	3	41/16	1/8	9/16	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:13:45	""	T002415:76	2.5625	0.125
+T002415	77	st1	up	st1:2	explicit	3	3	21/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:43:42	""	T002415:77	2.625	0.125
+T002415	78	st1	up	st1:1	explicit	3	3	43/16	1/32	11/16	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:13:48	""	T002415:78	2.6875	0.03125
+T002415	79	st1	up	st1:1	explicit	3	3	87/32	1/32	23/32	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:13:52	""	T002415:79	2.71875	0.03125
+T002415	80	st1	up	st1:1	explicit	3	3	11/4	1/32	3/4	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:13:55	""	T002415:80	2.75	0.03125
+T002415	81	st1	up	st1:2	explicit	3	3	11/4	1/4	3/4	false	false	false	F	0	4	65	start	""	""	false					false	11hub.ly:43:45	""	T002415:81	2.75	0.25
+T002415	82	st2	down	st2:anon1	explicit	3	3	11/4	1/8	3/4	true	false	false						""	""	false					false	11hub.ly:72:17	""	T002415:82	2.75	0.125
+T002415	83	st1	up	st1:1	explicit	3	3	89/32	1/32	25/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:58	""	T002415:83	2.78125	0.03125
+T002415	84	st1	up	st1:1	explicit	3	3	45/16	1/8	13/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:13:62	""	T002415:84	2.8125	0.125
+T002415	85	st2	down	st2:anon1	explicit	3	3	23/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:72:20	""	T002415:85	2.875	0.125
+T002415	86	st1	up	st1:1	explicit	3	3	47/16	1/32	15/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:13:65	""	T002415:86	2.9375	0.03125
+T002415	87	st1	up	st1:1	explicit	3	3	95/32	1/32	31/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:13:71	""	T002415:87	2.96875	0.03125
+T002415	88	st1	up	st1:1	explicit	4	4	3/1	1/32	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:14:0	""	T002415:88	3.0	0.03125
+T002415	89	st1	up	st1:2	explicit	4	4	3/1	1/8	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	11hub.ly:44:0	""	T002415:89	3.0	0.125
+T002415	90	st2	down	st2:anon1	explicit	4	4	3/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:73:0	""	T002415:90	3.0	0.25
+T002415	91	st1	up	st1:1	explicit	4	4	97/32	1/32	1/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:14:5	""	T002415:91	3.03125	0.03125
+T002415	92	st1	up	st1:1	explicit	4	4	49/16	1/8	1/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:14:7	""	T002415:92	3.0625	0.125
+T002415	93	st1	up	st1:2	explicit	4	4	25/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:44:3	""	T002415:93	3.125	0.0625
+T002415	94	st1	up	st1:1	explicit	4	4	51/16	1/32	3/16	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:14:10	""	T002415:94	3.1875	0.03125
+T002415	95	st1	up	st1:2	explicit	4	4	51/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:44:7	""	T002415:95	3.1875	0.0625
+T002415	96	st1	up	st1:1	explicit	4	4	103/32	1/32	7/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:14:14	""	T002415:96	3.21875	0.03125
+T002415	97	st1	up	st1:1	explicit	4	4	13/4	1/32	1/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:14:19	""	T002415:97	3.25	0.03125
+T002415	98	st1	up	st1:2	explicit	4	4	13/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:44:9	""	T002415:98	3.25	0.125
+T002415	99	st2	down	st2:anon1	explicit	4	4	13/4	1/8	1/4	true	false	false						""	""	false					false	11hub.ly:73:4	""	T002415:99	3.25	0.125
+T002415	100	st1	up	st1:1	explicit	4	4	105/32	1/32	9/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:14:22	""	T002415:100	3.28125	0.03125
+T002415	101	st1	up	st1:1	explicit	4	4	53/16	1/32	5/16	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:14:24	""	T002415:101	3.3125	0.03125
+T002415	102	st1	up	st1:1	explicit	4	4	107/32	1/32	11/32	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:14:26	""	T002415:102	3.34375	0.03125
+T002415	103	st1	up	st1:1	explicit	4	4	27/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:14:28	""	T002415:103	3.375	0.0625
+T002415	104	st1	up	st1:2	explicit	4	4	27/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:44:12	""	T002415:104	3.375	0.125
+T002415	105	st2	down	st2:anon1	explicit	4	4	27/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:73:7	""	T002415:105	3.375	0.125
+T002415	106	st1	up	st1:1	explicit	4	4	55/16	1/16	7/16	false	false	false	B	-1	4	70	start	""	""	false					false	11hub.ly:14:32	""	T002415:106	3.4375	0.0625
+T002415	107	st1	up	st1:1	explicit	4	4	7/2	1/8	1/2	false	false	false	B	-1	4	70	stop	""	""	false					false	11hub.ly:14:39	""	T002415:107	3.5	0.125
+T002415	108	st1	up	st1:2	explicit	4	4	7/2	1/2	1/2	false	false	false	F	0	4	65	start	""	""	false					false	11hub.ly:44:15	""	T002415:108	3.5	0.5
+T002415	109	st2	down	st2:anon1	explicit	4	4	7/2	1/16	1/2	true	false	false						""	""	false					false	11hub.ly:73:9	""	T002415:109	3.5	0.0625
+T002415	110	st2	down	st2:anon1	explicit	4	4	57/16	1/16	9/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:73:13	""	T002415:110	3.5625	0.0625
+T002415	111	st1	up	st1:1	explicit	4	4	29/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:14:44	""	T002415:111	3.625	0.125
+T002415	112	st2	down	st2:anon1	explicit	4	4	29/8	1/32	5/8	false	false	false	F	0	3	53		mordent_upper	""	false					false	11hub.ly:73:17	""	T002415:112	3.625	0.03125
+T002415	113	st2	down	st2:anon1	explicit	4	4	117/32	1/32	21/32	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:73:28	""	T002415:113	3.65625	0.03125
+T002415	114	st2	down	st2:anon1	explicit	4	4	59/16	1/16	11/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:73:30	""	T002415:114	3.6875	0.0625
+T002415	115	st1	up	st1:1	explicit	4	4	15/4	1/8	3/4	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:14:46	""	T002415:115	3.75	0.125
+T002415	116	st2	down	st2:anon1	explicit	4	4	15/4	1/16	3/4	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:73:35	""	T002415:116	3.75	0.0625
+T002415	117	st2	down	st2:anon1	explicit	4	4	61/16	1/16	13/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:73:37	""	T002415:117	3.8125	0.0625
+T002415	118	st1	up	st1:1	explicit	4	4	31/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:14:50	""	T002415:118	3.875	0.125
+T002415	119	st2	down	st2:anon1	explicit	4	4	31/8	1/16	7/8	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:73:39	""	T002415:119	3.875	0.0625
+T002415	120	st2	down	st2:anon1	explicit	4	4	63/16	1/16	15/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:73:41	""	T002415:120	3.9375	0.0625
+T002415	121	st1	up	st1:1	explicit	5	5	4/1	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:16:0	""	T002415:121	4.0	0.125
+T002415	122	st1	up	st1:2	explicit	5	5	4/1	1/2	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	11hub.ly:46:0	""	T002415:122	4.0	0.5
+T002415	123	st2	down	st2:anon1	explicit	5	5	4/1	1/16	0/1	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:76:0	""	T002415:123	4.0	0.0625
+T002415	124	st2	down	st2:anon1	explicit	5	5	65/16	1/16	1/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:5	""	T002415:124	4.0625	0.0625
+T002415	125	st1	up	st1:1	explicit	5	5	33/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:16:2	""	T002415:125	4.125	0.0625
+T002415	126	st2	down	st2:anon1	explicit	5	5	33/8	1/32	1/8	false	false	false	F	0	3	53		mordent_upper	""	false					false	11hub.ly:76:7	""	T002415:126	4.125	0.03125
+T002415	127	st2	down	st2:anon1	explicit	5	5	133/32	1/32	5/32	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:76:18	""	T002415:127	4.15625	0.03125
+T002415	128	st1	up	st1:1	explicit	5	5	67/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:16:6	""	T002415:128	4.1875	0.0625
+T002415	129	st2	down	st2:anon1	explicit	5	5	67/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:20	""	T002415:129	4.1875	0.0625
+T002415	130	st1	up	st1:1	explicit	5	5	17/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:16:10	""	T002415:130	4.25	0.125
+T002415	131	st2	down	st2:anon1	explicit	5	5	17/4	1/16	1/4	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:76:25	""	T002415:131	4.25	0.0625
+T002415	132	st2	down	st2:anon1	explicit	5	5	69/16	1/16	5/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:27	""	T002415:132	4.3125	0.0625
+T002415	133	st1	up	st1:1	explicit	5	5	35/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:16:13	""	T002415:133	4.375	0.125
+T002415	134	st2	down	st2:anon1	explicit	5	5	35/8	1/16	3/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:76:29	""	T002415:134	4.375	0.0625
+T002415	135	st2	down	st2:anon1	explicit	5	5	71/16	1/16	7/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:33	""	T002415:135	4.4375	0.0625
+T002415	136	st1	up	st1:1	explicit	5	5	9/2	1/8	1/2	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:16:15	""	T002415:136	4.5	0.125
+T002415	137	st1	up	st1:2	explicit	5	5	9/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:46:3	""	T002415:137	4.5	0.125
+T002415	138	st2	down	st2:anon1	explicit	5	5	9/2	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:76:35	""	T002415:138	4.5	0.0625
+T002415	139	st2	down	st2:anon1	explicit	5	5	73/16	1/16	9/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:39	""	T002415:139	4.5625	0.0625
+T002415	140	st1	up	st1:1	explicit	5	5	37/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:16:18	""	T002415:140	4.625	0.0625
+T002415	141	st1	up	st1:2	explicit	5	5	37/8	3/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:46:6	""	T002415:141	4.625	0.375
+T002415	142	st2	down	st2:anon1	explicit	5	5	37/8	1/32	5/8	false	false	false	F	0	3	53		mordent_upper	""	false					false	11hub.ly:76:42	""	T002415:142	4.625	0.03125
+T002415	143	st2	down	st2:anon1	explicit	5	5	149/32	1/32	21/32	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:76:53	""	T002415:143	4.65625	0.03125
+T002415	144	st1	up	st1:1	explicit	5	5	75/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:16:22	""	T002415:144	4.6875	0.0625
+T002415	145	st2	down	st2:anon1	explicit	5	5	75/16	1/16	11/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:55	""	T002415:145	4.6875	0.0625
+T002415	146	st1	up	st1:1	explicit	5	5	19/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:16:24	""	T002415:146	4.75	0.125
+T002415	147	st2	down	st2:anon1	explicit	5	5	19/4	1/16	3/4	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:76:60	""	T002415:147	4.75	0.0625
+T002415	148	st2	down	st2:anon1	explicit	5	5	77/16	1/16	13/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:63	""	T002415:148	4.8125	0.0625
+T002415	149	st1	up	st1:1	explicit	5	5	39/8	1/8	7/8	false	false	false	G	0	5	79	start	""	""	false					false	11hub.ly:16:27	""	T002415:149	4.875	0.125
+T002415	150	st2	down	st2:anon1	explicit	5	5	39/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:76:66	""	T002415:150	4.875	0.0625
+T002415	151	st2	down	st2:anon1	explicit	5	5	79/16	1/16	15/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:76:69	""	T002415:151	4.9375	0.0625
+T002415	152	st1	up	st1:1	explicit	6	6	5/1	1/8	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	11hub.ly:17:0	""	T002415:152	5.0	0.125
+T002415	153	st1	up	st1:2	explicit	6	6	5/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:47:0	""	T002415:153	5.0	0.25
+T002415	154	st2	down	st2:anon1	explicit	6	6	5/1	1/16	0/1	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:77:0	""	T002415:154	5.0	0.0625
+T002415	155	st2	down	st2:anon1	explicit	6	6	81/16	1/32	1/16	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:77:4	""	T002415:155	5.0625	0.03125
+T002415	156	st2	down	st2:anon1	explicit	6	6	163/32	1/32	3/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:77:8	""	T002415:156	5.09375	0.03125
+T002415	157	st1	up	st1:1	explicit	6	6	41/8	1/4	1/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:17:2	""	T002415:157	5.125	0.25
+T002415	158	st2	down	st2:anon1	explicit	6	6	41/8	1/16	1/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:77:10	""	T002415:158	5.125	0.0625
+T002415	159	st2	down	st2:anon1	explicit	6	6	83/16	1/16	3/16	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:77:14	""	T002415:159	5.1875	0.0625
+T002415	160	st1	up	st1:2	explicit	6	6	21/4	1/8	1/4	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:47:3	""	T002415:160	5.25	0.125
+T002415	161	st2	down	st2:anon1	explicit	6	6	21/4	1/32	1/4	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:77:17	""	T002415:161	5.25	0.03125
+T002415	162	st2	down	st2:anon1	explicit	6	6	169/32	1/32	9/32	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:77:23	""	T002415:162	5.28125	0.03125
+T002415	163	st2	down	st2:anon1	explicit	6	6	85/16	1/8	5/16	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:77:25	""	T002415:163	5.3125	0.125
+T002415	164	st1	up	st1:1	explicit	6	6	43/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:17:5	""	T002415:164	5.375	0.125
+T002415	165	st1	up	st1:2	explicit	6	6	43/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:47:8	""	T002415:165	5.375	0.125
+T002415	166	st2	down	st2:anon1	explicit	6	6	87/16	1/32	7/16	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:77:30	""	T002415:166	5.4375	0.03125
+T002415	167	st2	down	st2:anon1	explicit	6	6	175/32	1/32	15/32	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:77:34	""	T002415:167	5.46875	0.03125
+T002415	168	st1	up	st1:1	explicit	6	6	11/2	1/2	1/2	false	false	false	F	0	5	77	start	""	""	false					false	11hub.ly:17:8	""	T002415:168	5.5	0.5
+T002415	169	st1	up	st1:2	explicit	6	6	11/2	1/8	1/2	true	false	false						""	""	false					false	11hub.ly:47:10	""	T002415:169	5.5	0.125
+T002415	170	st2	down	st2:anon1	explicit	6	6	11/2	1/32	1/2	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:77:37	""	T002415:170	5.5	0.03125
+T002415	171	st2	down	st2:anon1	explicit	6	6	177/32	1/32	17/32	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:77:40	""	T002415:171	5.53125	0.03125
+T002415	172	st2	down	st2:anon1	explicit	6	6	89/16	1/8	9/16	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:77:42	""	T002415:172	5.5625	0.125
+T002415	173	st1	up	st1:2	explicit	6	6	45/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:47:19	""	T002415:173	5.625	0.125
+T002415	174	st2	down	st2:anon1	explicit	6	6	91/16	1/32	11/16	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:77:45	""	T002415:174	5.6875	0.03125
+T002415	175	st2	down	st2:anon1	explicit	6	6	183/32	1/32	23/32	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:77:49	""	T002415:175	5.71875	0.03125
+T002415	176	st1	up	st1:2	explicit	6	6	23/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:47:21	""	T002415:176	5.75	0.125
+T002415	177	st2	down	st2:anon1	explicit	6	6	23/4	1/32	3/4	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:77:54	""	T002415:177	5.75	0.03125
+T002415	178	st2	down	st2:anon1	explicit	6	6	185/32	1/32	25/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:77:57	""	T002415:178	5.78125	0.03125
+T002415	179	st2	down	st2:anon1	explicit	6	6	93/16	1/8	13/16	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:77:59	""	T002415:179	5.8125	0.125
+T002415	180	st1	up	st1:2	explicit	6	6	47/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:47:23	""	T002415:180	5.875	0.125
+T002415	181	st2	down	st2:anon1	explicit	6	6	95/16	1/32	15/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:77:63	""	T002415:181	5.9375	0.03125
+T002415	182	st2	down	st2:anon1	explicit	6	6	191/32	1/32	31/32	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:77:67	""	T002415:182	5.96875	0.03125
+T002415	183	st1	up	st1:1	explicit	7	7	6/1	1/8	0/1	false	false	false	F	0	5	77	stop	""	""	false					false	11hub.ly:18:0	""	T002415:183	6.0	0.125
+T002415	184	st1	up	st1:2	explicit	7	7	6/1	1/2	0/1	false	false	false	B	-1	4	70	start	""	""	false					false	11hub.ly:48:0	""	T002415:184	6.0	0.5
+T002415	185	st2	down	st2:anon1	explicit	7	7	6/1	1/32	0/1	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:78:0	""	T002415:185	6.0	0.03125
+T002415	186	st2	down	st2:anon1	explicit	7	7	193/32	1/32	1/32	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:78:3	""	T002415:186	6.03125	0.03125
+T002415	187	st2	down	st2:anon1	explicit	7	7	97/16	1/8	1/16	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:78:5	""	T002415:187	6.0625	0.125
+T002415	188	st1	up	st1:1	explicit	7	7	49/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:18:3	""	T002415:188	6.125	0.125
+T002415	189	st2	down	st2:anon1	explicit	7	7	99/16	1/32	3/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:78:10	""	T002415:189	6.1875	0.03125
+T002415	190	st2	down	st2:anon1	explicit	7	7	199/32	1/32	7/32	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:78:14	""	T002415:190	6.21875	0.03125
+T002415	191	st1	up	st1:1	explicit	7	7	25/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:18:5	""	T002415:191	6.25	0.125
+T002415	192	st2	down	st2:anon1	explicit	7	7	25/4	1/32	1/4	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:78:28	""	T002415:192	6.25	0.03125
+T002415	193	st2	down	st2:anon1	explicit	7	7	201/32	1/32	9/32	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:78:31	""	T002415:193	6.28125	0.03125
+T002415	194	st2	down	st2:anon1	explicit	7	7	101/16	1/8	5/16	false	false	false	A	-1	4	68		""	""	false					false	11hub.ly:78:33	""	T002415:194	6.3125	0.125
+T002415	195	st1	up	st1:1	explicit	7	7	51/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:18:7	""	T002415:195	6.375	0.125
+T002415	196	st2	down	st2:anon1	explicit	7	7	103/16	1/32	7/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:78:38	""	T002415:196	6.4375	0.03125
+T002415	197	st2	down	st2:anon1	explicit	7	7	207/32	1/32	15/32	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:78:42	""	T002415:197	6.46875	0.03125
+T002415	198	st1	up	st1:1	explicit	7	7	13/2	1/8	1/2	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:18:11	""	T002415:198	6.5	0.125
+T002415	199	st1	up	st1:2	explicit	7	7	13/2	1/4	1/2	false	false	false	B	-1	4	70	stop	""	""	false					false	11hub.ly:48:6	""	T002415:199	6.5	0.25
+T002415	200	st2	down	st2:anon1	explicit	7	7	13/2	1/32	1/2	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:78:45	""	T002415:200	6.5	0.03125
+T002415	201	st2	down	st2:anon1	explicit	7	7	209/32	1/32	17/32	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:78:48	""	T002415:201	6.53125	0.03125
+T002415	202	st2	down	st2:anon1	explicit	7	7	105/16	1/8	9/16	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:78:50	""	T002415:202	6.5625	0.125
+T002415	203	st1	up	st1:1	explicit	7	7	53/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:18:14	""	T002415:203	6.625	0.125
+T002415	204	st2	down	st2:anon1	explicit	7	7	107/16	1/32	11/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:78:54	""	T002415:204	6.6875	0.03125
+T002415	205	st2	down	st2:anon1	explicit	7	7	215/32	1/32	23/32	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:78:58	""	T002415:205	6.71875	0.03125
+T002415	206	st1	up	st1:1	explicit	7	7	27/4	1/4	3/4	false	false	false	C	0	6	84	start	""	""	false					false	11hub.ly:18:16	""	T002415:206	6.75	0.25
+T002415	207	st1	up	st1:2	explicit	7	7	27/4	1/8	3/4	true	false	false						""	""	false					false	11hub.ly:48:11	""	T002415:207	6.75	0.125
+T002415	208	st2	down	st2:anon1	explicit	7	7	27/4	1/32	3/4	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:78:62	""	T002415:208	6.75	0.03125
+T002415	209	st2	down	st2:anon1	explicit	7	7	217/32	1/32	25/32	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:78:65	""	T002415:209	6.78125	0.03125
+T002415	210	st2	down	st2:anon1	explicit	7	7	109/16	1/32	13/16	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:78:67	""	T002415:210	6.8125	0.03125
+T002415	211	st2	down	st2:anon1	explicit	7	7	219/32	1/32	27/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:78:69	""	T002415:211	6.84375	0.03125
+T002415	212	st1	up	st1:2	explicit	7	7	55/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:48:19	""	T002415:212	6.875	0.125
+T002415	213	st2	down	st2:anon1	explicit	7	7	55/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:78:73	""	T002415:213	6.875	0.0625
+T002415	214	st2	down	st2:anon1	explicit	7	7	111/16	1/16	15/16	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:78:77	""	T002415:214	6.9375	0.0625
+T002415	215	st1	up	st1:1	explicit	8	8	7/1	1/8	0/1	false	false	false	C	0	6	84	stop	""	""	false					false	11hub.ly:19:0	""	T002415:215	7.0	0.125
+T002415	216	st1	up	st1:2	explicit	8	8	7/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:49:0	""	T002415:216	7.0	0.25
+T002415	217	st2	down	st2:anon1	explicit	8	8	7/1	1/32	0/1	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:79:0	""	T002415:217	7.0	0.03125
+T002415	218	st2	down	st2:anon1	explicit	8	8	225/32	1/32	1/32	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:79:5	""	T002415:218	7.03125	0.03125
+T002415	219	st2	down	st2:anon1	explicit	8	8	113/16	1/8	1/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:8	""	T002415:219	7.0625	0.125
+T002415	220	st1	up	st1:1	explicit	8	8	57/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:19:3	""	T002415:220	7.125	0.125
+T002415	221	st2	down	st2:anon1	explicit	8	8	115/16	1/32	3/16	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:79:11	""	T002415:221	7.1875	0.03125
+T002415	222	st2	down	st2:anon1	explicit	8	8	231/32	1/32	7/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:15	""	T002415:222	7.21875	0.03125
+T002415	223	st1	up	st1:1	explicit	8	8	29/4	1/4	1/4	false	false	false	B	-1	5	82	start	""	""	false					false	11hub.ly:19:6	""	T002415:223	7.25	0.25
+T002415	224	st1	up	st1:2	explicit	8	8	29/4	1/8	1/4	true	false	false						""	""	false					false	11hub.ly:49:3	""	T002415:224	7.25	0.125
+T002415	225	st2	down	st2:anon1	explicit	8	8	29/4	1/32	1/4	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:79:18	""	T002415:225	7.25	0.03125
+T002415	226	st2	down	st2:anon1	explicit	8	8	233/32	1/32	9/32	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:79:22	""	T002415:226	7.28125	0.03125
+T002415	227	st2	down	st2:anon1	explicit	8	8	117/16	1/32	5/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:79:24	""	T002415:227	7.3125	0.03125
+T002415	228	st2	down	st2:anon1	explicit	8	8	235/32	1/32	11/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:79:26	""	T002415:228	7.34375	0.03125
+T002415	229	st1	up	st1:2	explicit	8	8	59/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:49:11	""	T002415:229	7.375	0.125
+T002415	230	st2	down	st2:anon1	explicit	8	8	59/8	1/16	3/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:79:28	""	T002415:230	7.375	0.0625
+T002415	231	st2	down	st2:anon1	explicit	8	8	119/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:55	""	T002415:231	7.4375	0.0625
+T002415	232	st1	up	st1:1	explicit	8	8	15/2	1/8	1/2	false	false	false	B	-1	5	82	stop	""	""	false					false	11hub.ly:19:12	""	T002415:232	7.5	0.125
+T002415	233	st1	up	st1:2	explicit	8	8	15/2	1/4	1/2	false	false	false	C	0	5	72	start	""	""	false					false	11hub.ly:49:14	""	T002415:233	7.5	0.25
+T002415	234	st2	down	st2:anon1	explicit	8	8	15/2	1/32	1/2	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:79:59	""	T002415:234	7.5	0.03125
+T002415	235	st2	down	st2:anon1	explicit	8	8	241/32	1/32	17/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:65	""	T002415:235	7.53125	0.03125
+T002415	236	st2	down	st2:anon1	explicit	8	8	121/16	1/16	9/16	false	false	false	C	0	4	60	start	""	""	false					false	11hub.ly:79:67	""	T002415:236	7.5625	0.0625
+T002415	237	st1	up	st1:1	explicit	8	8	61/8	1/16	5/8	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:19:17	""	T002415:237	7.625	0.0625
+T002415	238	st2	down	st2:anon1	explicit	8	8	61/8	1/32	5/8	false	false	false	C	0	4	60	stop	""	""	false					false	11hub.ly:79:72	""	T002415:238	7.625	0.03125
+T002415	239	st2	down	st2:anon1	explicit	8	8	245/32	1/32	21/32	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:79:76	""	T002415:239	7.65625	0.03125
+T002415	240	st1	up	st1:1	explicit	8	8	123/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:19:21	""	T002415:240	7.6875	0.0625
+T002415	241	st2	down	st2:anon1	explicit	8	8	123/16	1/32	11/16	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:79:80	""	T002415:241	7.6875	0.03125
+T002415	242	st2	down	st2:anon1	explicit	8	8	247/32	1/32	23/32	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:79:82	""	T002415:242	7.71875	0.03125
+T002415	243	st1	up	st1:1	explicit	8	8	31/4	1/16	3/4	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:19:23	""	T002415:243	7.75	0.0625
+T002415	244	st1	up	st1:2	explicit	8	8	31/4	1/8	3/4	false	false	false	C	0	5	72	stop	""	""	false					false	11hub.ly:49:18	""	T002415:244	7.75	0.125
+T002415	245	st2	down	st2:anon1	explicit	8	8	31/4	1/32	3/4	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:79:87	""	T002415:245	7.75	0.03125
+T002415	246	st2	down	st2:anon1	explicit	8	8	249/32	1/32	25/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:90	""	T002415:246	7.78125	0.03125
+T002415	247	st1	up	st1:1	explicit	8	8	125/16	1/16	13/16	false	false	false	F	1	5	78		""	""	false					false	11hub.ly:19:25	""	T002415:247	7.8125	0.0625
+T002415	248	st2	down	st2:anon1	explicit	8	8	125/16	1/32	13/16	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:79:92	""	T002415:248	7.8125	0.03125
+T002415	249	st2	down	st2:anon1	explicit	8	8	251/32	1/32	27/32	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:79:95	""	T002415:249	7.84375	0.03125
+T002415	250	st1	up	st1:1	explicit	8	8	63/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:19:29	""	T002415:250	7.875	0.125
+T002415	251	st1	up	st1:2	explicit	8	8	63/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:49:21	""	T002415:251	7.875	0.125
+T002415	252	st2	down	st2:anon1	explicit	8	8	63/8	1/32	7/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:79:97	""	T002415:252	7.875	0.03125
+T002415	253	st2	down	st2:anon1	explicit	8	8	253/32	1/32	29/32	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:79:99	""	T002415:253	7.90625	0.03125
+T002415	254	st2	down	st2:anon1	explicit	8	8	127/16	1/32	15/16	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:79:103	""	T002415:254	7.9375	0.03125
+T002415	255	st2	down	st2:anon1	explicit	8	8	255/32	1/32	31/32	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:79:105	""	T002415:255	7.96875	0.03125
+T002415	256	st1	up	st1:1	explicit	9	9	8/1	1/8	0/1	false	false	false	F	1	5	78		""	""	false					false	11hub.ly:20:0	""	T002415:256	8.0	0.125
+T002415	257	st1	up	st1:2	explicit	9	9	8/1	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:50:0	""	T002415:257	8.0	0.0625
+T002415	258	st2	down	st2:anon1	explicit	9	9	8/1	1/16	0/1	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:80:0	""	T002415:258	8.0	0.0625
+T002415	259	st1	up	st1:2	explicit	9	9	129/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:5	""	T002415:259	8.0625	0.0625
+T002415	260	st2	down	st2:anon1	explicit	9	9	129/16	1/16	1/16	true	false	false						""	""	false					false	11hub.ly:80:5	""	T002415:260	8.0625	0.0625
+T002415	261	st1	up	st1:1	explicit	9	9	65/8	1/8	1/8	false	false	false	F	1	5	78		""	""	false					false	11hub.ly:20:4	""	T002415:261	8.125	0.125
+T002415	262	st1	up	st1:2	explicit	9	9	65/8	1/32	1/8	false	false	false	D	0	4	62		mordent_upper	""	false					false	11hub.ly:50:8	""	T002415:262	8.125	0.03125
+T002415	263	st2	down	st2:anon1	explicit	9	9	65/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:80:7	""	T002415:263	8.125	0.125
+T002415	264	st1	up	st1:2	explicit	9	9	261/32	1/32	5/32	false	false	false	C	1	4	61		""	""	false					false	11hub.ly:50:19	""	T002415:264	8.15625	0.03125
+T002415	265	st1	up	st1:2	explicit	9	9	131/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:23	""	T002415:265	8.1875	0.0625
+T002415	266	st1	up	st1:1	explicit	9	9	33/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:20:8	""	T002415:266	8.25	0.125
+T002415	267	st1	up	st1:2	explicit	9	9	33/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:50:28	""	T002415:267	8.25	0.0625
+T002415	268	st2	down	st2:anon1	explicit	9	9	33/4	1/4	1/4	true	false	false						""	""	false					false	11hub.ly:80:10	""	T002415:268	8.25	0.25
+T002415	269	st1	up	st1:2	explicit	9	9	133/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:30	""	T002415:269	8.3125	0.0625
+T002415	270	st1	up	st1:1	explicit	9	9	67/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:20:10	""	T002415:270	8.375	0.125
+T002415	271	st1	up	st1:2	explicit	9	9	67/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	11hub.ly:50:32	""	T002415:271	8.375	0.0625
+T002415	272	st1	up	st1:2	explicit	9	9	135/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:36	""	T002415:272	8.4375	0.0625
+T002415	273	st1	up	st1:1	explicit	9	9	17/2	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:20:12	""	T002415:273	8.5	0.125
+T002415	274	st1	up	st1:2	explicit	9	9	17/2	1/16	1/2	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:50:38	""	T002415:274	8.5	0.0625
+T002415	275	st2	down	st2:anon1	explicit	9	9	17/2	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:80:26	""	T002415:275	8.5	0.125
+T002415	276	st1	up	st1:2	explicit	9	9	137/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:41	""	T002415:276	8.5625	0.0625
+T002415	277	st1	up	st1:1	explicit	9	9	69/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:20:17	""	T002415:277	8.625	0.125
+T002415	278	st1	up	st1:2	explicit	9	9	69/8	1/32	5/8	false	false	false	D	0	4	62		mordent_upper	""	false					false	11hub.ly:50:43	""	T002415:278	8.625	0.03125
+T002415	279	st2	down	st2:anon1	explicit	9	9	69/8	1/8	5/8	true	false	false						""	""	false					false	11hub.ly:80:30	""	T002415:279	8.625	0.125
+T002415	280	st1	up	st1:2	explicit	9	9	277/32	1/32	21/32	false	false	false	C	1	4	61		""	""	false					false	11hub.ly:50:54	""	T002415:280	8.65625	0.03125
+T002415	281	st1	up	st1:2	explicit	9	9	139/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:58	""	T002415:281	8.6875	0.0625
+T002415	282	st1	up	st1:1	explicit	9	9	35/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:20:20	""	T002415:282	8.75	0.125
+T002415	283	st1	up	st1:2	explicit	9	9	35/4	1/16	3/4	false	false	false	F	1	4	66		""	""	false					false	11hub.ly:50:63	""	T002415:283	8.75	0.0625
+T002415	284	st2	down	st2:anon1	explicit	9	9	35/4	1/4	3/4	true	false	false						""	""	false					false	11hub.ly:80:32	""	T002415:284	8.75	0.25
+T002415	285	st1	up	st1:2	explicit	9	9	141/16	1/16	13/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:67	""	T002415:285	8.8125	0.0625
+T002415	286	st1	up	st1:1	explicit	9	9	71/8	1/8	7/8	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:20:22	""	T002415:286	8.875	0.125
+T002415	287	st1	up	st1:2	explicit	9	9	71/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:50:69	""	T002415:287	8.875	0.0625
+T002415	288	st1	up	st1:2	explicit	9	9	143/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:50:71	""	T002415:288	8.9375	0.0625
+T002415	289	st1	up	st1:1	explicit	10	10	9/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:22:0	""	T002415:289	9.0	0.125
+T002415	290	st1	up	st1:2	explicit	10	10	9/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:52:0	""	T002415:290	9.0	0.125
+T002415	291	st2	down	st2:anon1	explicit	10	10	9/1	1/16	0/1	true	false	false						""	""	false					false	11hub.ly:83:0	""	T002415:291	9.0	0.0625
+T002415	292	st2	down	st2:anon1	explicit	10	10	145/16	1/16	1/16	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:4	""	T002415:292	9.0625	0.0625
+T002415	293	st1	up	st1:1	explicit	10	10	73/8	1/8	1/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:22:3	""	T002415:293	9.125	0.125
+T002415	294	st1	up	st1:2	explicit	10	10	73/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:52:4	""	T002415:294	9.125	0.125
+T002415	295	st2	down	st2:anon1	explicit	10	10	73/8	1/32	1/8	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:6	""	T002415:295	9.125	0.03125
+T002415	296	st2	down	st2:anon1	explicit	10	10	293/32	1/32	5/32	false	false	false	C	1	3	49		""	""	false					false	11hub.ly:83:10	""	T002415:296	9.15625	0.03125
+T002415	297	st2	down	st2:anon1	explicit	10	10	147/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:14	""	T002415:297	9.1875	0.0625
+T002415	298	st1	up	st1:1	explicit	10	10	37/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:22:6	""	T002415:298	9.25	0.125
+T002415	299	st1	up	st1:2	explicit	10	10	37/4	1/8	1/4	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:52:6	""	T002415:299	9.25	0.125
+T002415	300	st2	down	st2:anon1	explicit	10	10	37/4	1/16	1/4	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:83:18	""	T002415:300	9.25	0.0625
+T002415	301	st2	down	st2:anon1	explicit	10	10	149/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:20	""	T002415:301	9.3125	0.0625
+T002415	302	st1	up	st1:1	explicit	10	10	75/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:22:8	""	T002415:302	9.375	0.125
+T002415	303	st1	up	st1:2	explicit	10	10	75/8	1/8	3/8	false	false	false	A	0	4	69	start	""	""	false					false	11hub.ly:52:10	""	T002415:303	9.375	0.125
+T002415	304	st2	down	st2:anon1	explicit	10	10	75/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	11hub.ly:83:22	""	T002415:304	9.375	0.0625
+T002415	305	st2	down	st2:anon1	explicit	10	10	151/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:26	""	T002415:305	9.4375	0.0625
+T002415	306	st1	up	st1:1	explicit	10	10	19/2	1/32	1/2	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:22:10	""	T002415:306	9.5	0.03125
+T002415	307	st1	up	st1:2	explicit	10	10	19/2	1/8	1/2	false	false	false	A	0	4	69	stop	""	""	false					false	11hub.ly:52:13	""	T002415:307	9.5	0.125
+T002415	308	st2	down	st2:anon1	explicit	10	10	19/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:83:28	""	T002415:308	9.5	0.125
+T002415	309	st1	up	st1:1	explicit	10	10	305/32	1/32	17/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:22:17	""	T002415:309	9.53125	0.03125
+T002415	310	st1	up	st1:1	explicit	10	10	153/16	1/8	9/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:22:19	""	T002415:310	9.5625	0.125
+T002415	311	st1	up	st1:2	explicit	10	10	77/8	1/8	5/8	false	false	false	G	0	4	67	start	""	""	false					false	11hub.ly:52:15	""	T002415:311	9.625	0.125
+T002415	312	st2	down	st2:anon1	explicit	10	10	77/8	1/8	5/8	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:83:31	""	T002415:312	9.625	0.125
+T002415	313	st1	up	st1:1	explicit	10	10	155/16	1/32	11/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:22:22	""	T002415:313	9.6875	0.03125
+T002415	314	st1	up	st1:1	explicit	10	10	311/32	1/32	23/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:22:26	""	T002415:314	9.71875	0.03125
+T002415	315	st1	up	st1:1	explicit	10	10	39/4	1/32	3/4	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:22:31	""	T002415:315	9.75	0.03125
+T002415	316	st1	up	st1:2	explicit	10	10	39/4	1/8	3/4	false	false	false	G	0	4	67	stop	""	""	false					false	11hub.ly:52:18	""	T002415:316	9.75	0.125
+T002415	317	st2	down	st2:anon1	explicit	10	10	39/4	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:83:36	""	T002415:317	9.75	0.125
+T002415	318	st1	up	st1:1	explicit	10	10	313/32	1/32	25/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:22:34	""	T002415:318	9.78125	0.03125
+T002415	319	st1	up	st1:1	explicit	10	10	157/16	1/8	13/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:22:38	""	T002415:319	9.8125	0.125
+T002415	320	st1	up	st1:2	explicit	10	10	79/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	11hub.ly:52:20	""	T002415:320	9.875	0.125
+T002415	321	st2	down	st2:anon1	explicit	10	10	79/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:83:38	""	T002415:321	9.875	0.125
+T002415	322	st1	up	st1:1	explicit	10	10	159/16	1/32	15/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:22:41	""	T002415:322	9.9375	0.03125
+T002415	323	st1	up	st1:1	explicit	10	10	319/32	1/32	31/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:22:47	""	T002415:323	9.96875	0.03125
+T002415	324	st1	up	st1:1	explicit	11	11	10/1	1/16	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:23:0	""	T002415:324	10.0	0.0625
+T002415	325	st1	up	st1:2	explicit	11	11	10/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:53:0	""	T002415:325	10.0	0.125
+T002415	326	st2	down	st2:anon1	explicit	11	11	10/1	1/8	0/1	false	false	false	G	0	2	43		""	""	false					false	11hub.ly:84:0	""	T002415:326	10.0	0.125
+T002415	327	st1	up	st1:1	explicit	11	11	161/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:23:7	""	T002415:327	10.0625	0.0625
+T002415	328	st1	up	st1:1	explicit	11	11	81/8	1/32	1/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:23:9	""	T002415:328	10.125	0.03125
+T002415	329	st1	up	st1:2	explicit	11	11	81/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:53:2	""	T002415:329	10.125	0.125
+T002415	330	st2	down	st2:anon1	explicit	11	11	81/8	1/4	1/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:84:3	""	T002415:330	10.125	0.25
+T002415	331	st1	up	st1:1	explicit	11	11	325/32	1/32	5/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:23:13	""	T002415:331	10.15625	0.03125
+T002415	332	st1	up	st1:1	explicit	11	11	163/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:23:15	""	T002415:332	10.1875	0.0625
+T002415	333	st1	up	st1:1	explicit	11	11	41/4	1/4	1/4	false	false	false	B	-1	5	82	start	""	""	false					false	11hub.ly:23:20	""	T002415:333	10.25	0.25
+T002415	334	st1	up	st1:2	explicit	11	11	41/4	1/16	1/4	true	false	false						""	""	false					false	11hub.ly:53:10	""	T002415:334	10.25	0.0625
+T002415	335	st1	up	st1:2	explicit	11	11	165/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:53:21	""	T002415:335	10.3125	0.0625
+T002415	336	st1	up	st1:2	explicit	11	11	83/8	1/32	3/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:53:24	""	T002415:336	10.375	0.03125
+T002415	337	st2	down	st2:anon1	explicit	11	11	83/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:84:7	""	T002415:337	10.375	0.125
+T002415	338	st1	up	st1:2	explicit	11	11	333/32	1/32	13/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:53:28	""	T002415:338	10.40625	0.03125
+T002415	339	st1	up	st1:2	explicit	11	11	167/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:53:30	""	T002415:339	10.4375	0.0625
+T002415	340	st1	up	st1:1	explicit	11	11	21/2	1/8	1/2	false	false	false	B	-1	5	82	stop	""	""	false					false	11hub.ly:23:27	""	T002415:340	10.5	0.125
+T002415	341	st1	up	st1:2	explicit	11	11	21/2	1/16	1/2	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:53:35	""	T002415:341	10.5	0.0625
+T002415	342	st2	down	st2:anon1	explicit	11	11	21/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:84:10	""	T002415:342	10.5	0.125
+T002415	343	st1	up	st1:2	explicit	11	11	169/16	1/8	9/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:53:39	""	T002415:343	10.5625	0.125
+T002415	344	st1	up	st1:1	explicit	11	11	85/8	1/8	5/8	false	false	false	A	0	5	81	start	""	""	false					false	11hub.ly:23:32	""	T002415:344	10.625	0.125
+T002415	345	st2	down	st2:anon1	explicit	11	11	85/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:84:12	""	T002415:345	10.625	0.125
+T002415	346	st1	up	st1:2	explicit	11	11	171/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:53:43	""	T002415:346	10.6875	0.0625
+T002415	347	st1	up	st1:1	explicit	11	11	43/4	1/16	3/4	false	false	false	A	0	5	81	stop	""	""	false					false	11hub.ly:23:35	""	T002415:347	10.75	0.0625
+T002415	348	st1	up	st1:2	explicit	11	11	43/4	1/8	3/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:53:47	""	T002415:348	10.75	0.125
+T002415	349	st2	down	st2:anon1	explicit	11	11	43/4	1/8	3/4	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:84:14	""	T002415:349	10.75	0.125
+T002415	350	st1	up	st1:1	explicit	11	11	173/16	1/8	13/16	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:23:39	""	T002415:350	10.8125	0.125
+T002415	351	st1	up	st1:2	explicit	11	11	87/8	1/8	7/8	false	false	false	B	-1	4	70	start	""	""	false					false	11hub.ly:53:50	""	T002415:351	10.875	0.125
+T002415	352	st2	down	st2:anon1	explicit	11	11	87/8	1/8	7/8	false	false	false	G	0	2	43		""	""	false					false	11hub.ly:84:19	""	T002415:352	10.875	0.125
+T002415	353	st1	up	st1:1	explicit	11	11	175/16	1/16	15/16	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:23:42	""	T002415:353	10.9375	0.0625
+T002415	354	st1	up	st1:1	explicit	12	12	11/1	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:24:0	""	T002415:354	11.0	0.0625
+T002415	355	st1	up	st1:2	explicit	12	12	11/1	1/8	0/1	false	false	false	B	-1	4	70	stop	""	""	false					false	11hub.ly:54:0	""	T002415:355	11.0	0.125
+T002415	356	st2	down	st2:anon1	explicit	12	12	11/1	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:85:0	""	T002415:356	11.0	0.125
+T002415	357	st1	up	st1:1	explicit	12	12	177/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:3	""	T002415:357	11.0625	0.0625
+T002415	358	st1	up	st1:1	explicit	12	12	89/8	1/32	1/8	false	false	false	C	0	5	72		mordent_upper	""	false					false	11hub.ly:24:5	""	T002415:358	11.125	0.03125
+T002415	359	st1	up	st1:2	explicit	12	12	89/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:54:4	""	T002415:359	11.125	0.125
+T002415	360	st2	down	st2:anon1	explicit	12	12	89/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:85:2	""	T002415:360	11.125	0.125
+T002415	361	st1	up	st1:1	explicit	12	12	357/32	1/32	5/32	false	false	false	B	0	4	71		""	""	false					false	11hub.ly:24:16	""	T002415:361	11.15625	0.03125
+T002415	362	st1	up	st1:1	explicit	12	12	179/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:18	""	T002415:362	11.1875	0.0625
+T002415	363	st1	up	st1:1	explicit	12	12	45/4	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:24:23	""	T002415:363	11.25	0.0625
+T002415	364	st1	up	st1:2	explicit	12	12	45/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:54:7	""	T002415:364	11.25	0.125
+T002415	365	st2	down	st2:anon1	explicit	12	12	45/4	1/4	1/4	true	false	false						""	""	false					false	11hub.ly:85:4	""	T002415:365	11.25	0.25
+T002415	366	st1	up	st1:1	explicit	12	12	181/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:25	""	T002415:366	11.3125	0.0625
+T002415	367	st1	up	st1:1	explicit	12	12	91/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:24:27	""	T002415:367	11.375	0.0625
+T002415	368	st1	up	st1:2	explicit	12	12	91/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:54:9	""	T002415:368	11.375	0.125
+T002415	369	st1	up	st1:1	explicit	12	12	183/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:29	""	T002415:369	11.4375	0.0625
+T002415	370	st1	up	st1:1	explicit	12	12	23/2	1/16	1/2	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:24:31	""	T002415:370	11.5	0.0625
+T002415	371	st1	up	st1:2	explicit	12	12	23/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:54:11	""	T002415:371	11.5	0.125
+T002415	372	st2	down	st2:anon1	explicit	12	12	23/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:85:7	""	T002415:372	11.5	0.125
+T002415	373	st1	up	st1:1	explicit	12	12	185/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:34	""	T002415:373	11.5625	0.0625
+T002415	374	st1	up	st1:1	explicit	12	12	93/8	1/32	5/8	false	false	false	C	0	5	72		mordent_upper	""	false					false	11hub.ly:24:36	""	T002415:374	11.625	0.03125
+T002415	375	st1	up	st1:2	explicit	12	12	93/8	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:54:13	""	T002415:375	11.625	0.125
+T002415	376	st2	down	st2:anon1	explicit	12	12	93/8	1/8	5/8	true	false	false						""	""	false					false	11hub.ly:85:10	""	T002415:376	11.625	0.125
+T002415	377	st1	up	st1:1	explicit	12	12	373/32	1/32	21/32	false	false	false	B	0	4	71		""	""	false					false	11hub.ly:24:47	""	T002415:377	11.65625	0.03125
+T002415	378	st1	up	st1:1	explicit	12	12	187/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:49	""	T002415:378	11.6875	0.0625
+T002415	379	st1	up	st1:1	explicit	12	12	47/4	1/16	3/4	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:24:54	""	T002415:379	11.75	0.0625
+T002415	380	st1	up	st1:2	explicit	12	12	47/4	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:54:15	""	T002415:380	11.75	0.125
+T002415	381	st2	down	st2:anon1	explicit	12	12	47/4	1/4	3/4	true	false	false						""	""	false					false	11hub.ly:85:12	""	T002415:381	11.75	0.25
+T002415	382	st1	up	st1:1	explicit	12	12	189/16	1/16	13/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:56	""	T002415:382	11.8125	0.0625
+T002415	383	st1	up	st1:1	explicit	12	12	95/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:24:58	""	T002415:383	11.875	0.0625
+T002415	384	st1	up	st1:2	explicit	12	12	95/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:54:17	""	T002415:384	11.875	0.125
+T002415	385	st1	up	st1:1	explicit	12	12	191/16	1/16	15/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:24:60	""	T002415:385	11.9375	0.0625
+T002415	386	st1	up	st1:1	explicit	13	13	12/1	1/32	0/1	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:25:0	""	T002415:386	12.0	0.03125
+T002415	387	st1	up	st1:2	explicit	13	13	12/1	1/8	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:55:0	""	T002415:387	12.0	0.125
+T002415	388	st2	down	st2:anon1	explicit	13	13	12/1	1/8	0/1	true	false	false						""	""	false					false	11hub.ly:86:0	""	T002415:388	12.0	0.125
+T002415	389	st1	up	st1:1	explicit	13	13	385/32	1/32	1/32	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:6	""	T002415:389	12.03125	0.03125
+T002415	390	st1	up	st1:1	explicit	13	13	193/16	1/8	1/16	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:25:8	""	T002415:390	12.0625	0.125
+T002415	391	st1	up	st1:2	explicit	13	13	97/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:55:4	""	T002415:391	12.125	0.125
+T002415	392	st2	down	st2:anon1	explicit	13	13	97/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:86:3	""	T002415:392	12.125	0.125
+T002415	393	st1	up	st1:1	explicit	13	13	195/16	1/32	3/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:25:11	""	T002415:393	12.1875	0.03125
+T002415	394	st1	up	st1:1	explicit	13	13	391/32	1/32	7/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:25:15	""	T002415:394	12.21875	0.03125
+T002415	395	st1	up	st1:1	explicit	13	13	49/4	1/32	1/4	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:25:18	""	T002415:395	12.25	0.03125
+T002415	396	st1	up	st1:2	explicit	13	13	49/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:55:7	""	T002415:396	12.25	0.125
+T002415	397	st2	down	st2:anon1	explicit	13	13	49/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:86:6	""	T002415:397	12.25	0.125
+T002415	398	st1	up	st1:1	explicit	13	13	393/32	1/32	9/32	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:25:24	""	T002415:398	12.28125	0.03125
+T002415	399	st1	up	st1:1	explicit	13	13	197/16	1/8	5/16	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:25:26	""	T002415:399	12.3125	0.125
+T002415	400	st1	up	st1:2	explicit	13	13	99/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:55:9	""	T002415:400	12.375	0.125
+T002415	401	st2	down	st2:anon1	explicit	13	13	99/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	11hub.ly:86:8	""	T002415:401	12.375	0.125
+T002415	402	st1	up	st1:1	explicit	13	13	199/16	1/32	7/16	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:29	""	T002415:402	12.4375	0.03125
+T002415	403	st1	up	st1:1	explicit	13	13	399/32	1/32	15/32	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:25:33	""	T002415:403	12.46875	0.03125
+T002415	404	st1	up	st1:1	explicit	13	13	25/2	1/32	1/2	false	false	false	C	0	6	84		""	""	false					false	11hub.ly:25:36	""	T002415:404	12.5	0.03125
+T002415	405	st1	up	st1:2	explicit	13	13	25/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:55:11	""	T002415:405	12.5	0.25
+T002415	406	st2	down	st2:anon1	explicit	13	13	25/2	1/8	1/2	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:86:10	""	T002415:406	12.5	0.125
+T002415	407	st1	up	st1:1	explicit	13	13	401/32	1/32	17/32	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:25:40	""	T002415:407	12.53125	0.03125
+T002415	408	st1	up	st1:1	explicit	13	13	201/16	1/32	9/16	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:43	""	T002415:408	12.5625	0.03125
+T002415	409	st1	up	st1:1	explicit	13	13	403/32	1/32	19/32	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:25:45	""	T002415:409	12.59375	0.03125
+T002415	410	st1	up	st1:1	explicit	13	13	101/8	1/32	5/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:47	""	T002415:410	12.625	0.03125
+T002415	411	st2	down	st2:anon1	explicit	13	13	101/8	1/8	5/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:86:12	""	T002415:411	12.625	0.125
+T002415	412	st1	up	st1:1	explicit	13	13	405/32	1/32	21/32	false	false	false	E	0	5	76		""	""	false					false	11hub.ly:25:49	""	T002415:412	12.65625	0.03125
+T002415	413	st1	up	st1:1	explicit	13	13	203/16	1/32	11/16	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:51	""	T002415:413	12.6875	0.03125
+T002415	414	st1	up	st1:1	explicit	13	13	407/32	1/32	23/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:25:53	""	T002415:414	12.71875	0.03125
+T002415	415	st1	up	st1:1	explicit	13	13	51/4	3/16	3/4	false	false	false	E	0	5	76		mordent_upper	""	false					false	11hub.ly:25:56	""	T002415:415	12.75	0.1875
+T002415	416	st1	up	st1:2	explicit	13	13	51/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:55:14	""	T002415:416	12.75	0.25
+T002415	417	st2	down	st2:anon1	explicit	13	13	51/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:86:17	""	T002415:417	12.75	0.125
+T002415	418	st2	down	st2:anon1	explicit	13	13	103/8	1/8	7/8	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:86:19	""	T002415:418	12.875	0.125
+T002415	419	st1	up	st1:1	explicit	13	13	207/16	1/16	15/16	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:25:67	""	T002415:419	12.9375	0.0625
+T002415	420	st1	up	st1:1	explicit	14	14	13/1	3/16	0/1	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:26:0	""	T002415:420	13.0	0.1875
+T002415	421	st1	up	st1:2	explicit	14	14	13/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:56:10	""	T002415:421	13.0	0.125
+T002415	422	st2	down	st2:anon1	explicit	14	14	13/1	1/8	0/1	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:87:0	""	T002415:422	13.0	0.125
+T002415	423	st2	down	st2:2	ambiguous	14	14	105/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:56:42	""	T002415:423	13.125	0.125
+T002415	424	st2	down	st2:anon1	explicit	14	14	105/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:87:3	""	T002415:424	13.125	0.125
+T002415	425	st1	up	st1:1	explicit	14	14	211/16	1/32	3/16	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:26:4	""	T002415:425	13.1875	0.03125
+T002415	426	st1	up	st1:1	explicit	14	14	423/32	1/32	7/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:26:9	""	T002415:426	13.21875	0.03125
+T002415	427	st1	up	st1:1	explicit	14	14	53/4	1/32	1/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:26:13	""	T002415:427	13.25	0.03125
+T002415	428	st2	down	st2:2	ambiguous	14	14	53/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:56:45	""	T002415:428	13.25	0.125
+T002415	429	st2	down	st2:anon1	explicit	14	14	53/4	1/4	1/4	true	false	false						""	""	false					false	11hub.ly:87:5	""	T002415:429	13.25	0.25
+T002415	430	st1	up	st1:1	explicit	14	14	425/32	1/32	9/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:26:16	""	T002415:430	13.28125	0.03125
+T002415	431	st1	up	st1:1	explicit	14	14	213/16	1/8	5/16	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:26:18	""	T002415:431	13.3125	0.125
+T002415	432	st2	down	st2:2	ambiguous	14	14	107/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:56:47	""	T002415:432	13.375	0.125
+T002415	433	st1	up	st1:1	explicit	14	14	215/16	1/32	7/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:26:22	""	T002415:433	13.4375	0.03125
+T002415	434	st1	up	st1:1	explicit	14	14	431/32	1/32	15/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:26:26	""	T002415:434	13.46875	0.03125
+T002415	435	st1	up	st1:1	explicit	14	14	27/2	1/32	1/2	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:26:29	""	T002415:435	13.5	0.03125
+T002415	436	st1	up	st1:2	explicit	14	14	27/2	1/2	1/2	false	false	false	B	-1	3	58	start	""	""	false					false	11hub.ly:56:78	""	T002415:436	13.5	0.5
+T002415	437	st2	down	st2:anon1	explicit	14	14	27/2	1/8	1/2	true	false	false						""	""	false					false	11hub.ly:87:8	""	T002415:437	13.5	0.125
+T002415	438	st1	up	st1:1	explicit	14	14	433/32	1/32	17/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:26:32	""	T002415:438	13.53125	0.03125
+T002415	439	st1	up	st1:1	explicit	14	14	217/16	1/8	9/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:26:34	""	T002415:439	13.5625	0.125
+T002415	440	st2	down	st2:anon1	explicit	14	14	109/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:87:11	""	T002415:440	13.625	0.125
+T002415	441	st1	up	st1:1	explicit	14	14	219/16	1/32	11/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:26:39	""	T002415:441	13.6875	0.03125
+T002415	442	st1	up	st1:1	explicit	14	14	439/32	1/32	23/32	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:26:43	""	T002415:442	13.71875	0.03125
+T002415	443	st1	up	st1:1	explicit	14	14	55/4	1/32	3/4	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:26:47	""	T002415:443	13.75	0.03125
+T002415	444	st2	down	st2:anon1	explicit	14	14	55/4	1/8	3/4	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:87:14	""	T002415:444	13.75	0.125
+T002415	445	st1	up	st1:1	explicit	14	14	441/32	1/32	25/32	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:26:50	""	T002415:445	13.78125	0.03125
+T002415	446	st1	up	st1:1	explicit	14	14	221/16	1/8	13/16	false	false	false	A	-1	5	80		""	""	false					false	11hub.ly:26:52	""	T002415:446	13.8125	0.125
+T002415	447	st2	down	st2:anon1	explicit	14	14	111/8	1/8	7/8	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:87:16	""	T002415:447	13.875	0.125
+T002415	448	st1	up	st1:1	explicit	14	14	223/16	1/32	15/16	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:26:57	""	T002415:448	13.9375	0.03125
+T002415	449	st1	up	st1:1	explicit	14	14	447/32	1/32	31/32	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:26:61	""	T002415:449	13.96875	0.03125
+T002415	450	st1	up	st1:1	explicit	15	15	14/1	1/32	0/1	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:28:0	""	T002415:450	14.0	0.03125
+T002415	451	st1	up	st1:2	explicit	15	15	14/1	1/8	0/1	false	false	false	B	-1	3	58	stop	""	""	false					false	11hub.ly:58:0	""	T002415:451	14.0	0.125
+T002415	452	st2	down	st2:anon1	explicit	15	15	14/1	1/4	0/1	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:90:0	""	T002415:452	14.0	0.25
+T002415	453	st1	up	st1:1	explicit	15	15	449/32	1/32	1/32	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:28:3	""	T002415:453	14.03125	0.03125
+T002415	454	st1	up	st1:1	explicit	15	15	225/16	1/8	1/16	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:28:5	""	T002415:454	14.0625	0.125
+T002415	455	st1	up	st1:2	explicit	15	15	113/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:58:5	""	T002415:455	14.125	0.125
+T002415	456	st1	up	st1:1	explicit	15	15	227/16	1/32	3/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:28:9	""	T002415:456	14.1875	0.03125
+T002415	457	st1	up	st1:1	explicit	15	15	455/32	1/32	7/32	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:28:13	""	T002415:457	14.21875	0.03125
+T002415	458	st1	up	st1:1	explicit	15	15	57/4	1/32	1/4	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:28:17	""	T002415:458	14.25	0.03125
+T002415	459	st1	up	st1:2	explicit	15	15	57/4	1/4	1/4	false	false	false	C	0	4	60	start	""	""	false					false	11hub.ly:58:7	""	T002415:459	14.25	0.25
+T002415	460	st2	down	st2:anon1	explicit	15	15	57/4	1/8	1/4	true	false	false						""	""	false					false	11hub.ly:90:4	""	T002415:460	14.25	0.125
+T002415	461	st1	up	st1:1	explicit	15	15	457/32	1/32	9/32	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:28:20	""	T002415:461	14.28125	0.03125
+T002415	462	st1	up	st1:1	explicit	15	15	229/16	1/32	5/16	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:28:22	""	T002415:462	14.3125	0.03125
+T002415	463	st1	up	st1:1	explicit	15	15	459/32	1/32	11/32	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:28:24	""	T002415:463	14.34375	0.03125
+T002415	464	st1	up	st1:1	explicit	15	15	115/8	1/16	3/8	false	false	false	C	0	6	84		""	""	false					false	11hub.ly:28:28	""	T002415:464	14.375	0.0625
+T002415	465	st2	down	st2:anon1	explicit	15	15	115/8	1/8	3/8	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:90:7	""	T002415:465	14.375	0.125
+T002415	466	st1	up	st1:1	explicit	15	15	231/16	1/16	7/16	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:28:32	""	T002415:466	14.4375	0.0625
+T002415	467	st1	up	st1:1	explicit	15	15	29/2	1/32	1/2	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:28:37	""	T002415:467	14.5	0.03125
+T002415	468	st1	up	st1:2	explicit	15	15	29/2	1/8	1/2	false	false	false	C	0	4	60	stop	""	""	false					false	11hub.ly:58:11	""	T002415:468	14.5	0.125
+T002415	469	st2	down	st2:anon1	explicit	15	15	29/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:90:10	""	T002415:469	14.5	0.25
+T002415	470	st1	up	st1:1	explicit	15	15	465/32	1/32	17/32	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:28:42	""	T002415:470	14.53125	0.03125
+T002415	471	st1	up	st1:1	explicit	15	15	233/16	1/8	9/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:28:45	""	T002415:471	14.5625	0.125
+T002415	472	st1	up	st1:2	explicit	15	15	117/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:58:14	""	T002415:472	14.625	0.125
+T002415	473	st1	up	st1:1	explicit	15	15	235/16	1/32	11/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:28:48	""	T002415:473	14.6875	0.03125
+T002415	474	st1	up	st1:1	explicit	15	15	471/32	1/32	23/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:28:52	""	T002415:474	14.71875	0.03125
+T002415	475	st1	up	st1:1	explicit	15	15	59/4	1/32	3/4	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:28:55	""	T002415:475	14.75	0.03125
+T002415	476	st1	up	st1:2	explicit	15	15	59/4	1/4	3/4	false	false	false	B	-1	3	58	start	""	""	false					false	11hub.ly:58:17	""	T002415:476	14.75	0.25
+T002415	477	st2	down	st2:anon1	explicit	15	15	59/4	1/8	3/4	true	false	false						""	""	false					false	11hub.ly:90:13	""	T002415:477	14.75	0.125
+T002415	478	st1	up	st1:1	explicit	15	15	473/32	1/32	25/32	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:28:59	""	T002415:478	14.78125	0.03125
+T002415	479	st1	up	st1:1	explicit	15	15	237/16	1/32	13/16	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:28:61	""	T002415:479	14.8125	0.03125
+T002415	480	st1	up	st1:1	explicit	15	15	475/32	1/32	27/32	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:28:63	""	T002415:480	14.84375	0.03125
+T002415	481	st1	up	st1:1	explicit	15	15	119/8	1/16	7/8	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:28:65	""	T002415:481	14.875	0.0625
+T002415	482	st2	down	st2:anon1	explicit	15	15	119/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:90:16	""	T002415:482	14.875	0.125
+T002415	483	st1	up	st1:1	explicit	15	15	239/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:28:71	""	T002415:483	14.9375	0.0625
+T002415	484	st1	up	st1:1	explicit	16	16	15/1	1/32	0/1	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:29:0	""	T002415:484	15.0	0.03125
+T002415	485	st1	up	st1:2	explicit	16	16	15/1	1/8	0/1	false	false	false	B	-1	3	58	stop	""	""	false					false	11hub.ly:59:0	""	T002415:485	15.0	0.125
+T002415	486	st2	down	st2:anon1	explicit	16	16	15/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:91:0	""	T002415:486	15.0	0.25
+T002415	487	st1	up	st1:1	explicit	16	16	481/32	1/32	1/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:29:6	""	T002415:487	15.03125	0.03125
+T002415	488	st1	up	st1:1	explicit	16	16	241/16	1/8	1/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:29:8	""	T002415:488	15.0625	0.125
+T002415	489	st1	up	st1:2	explicit	16	16	121/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:59:5	""	T002415:489	15.125	0.0625
+T002415	490	st1	up	st1:1	explicit	16	16	243/16	1/32	3/16	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:29:11	""	T002415:490	15.1875	0.03125
+T002415	491	st1	up	st1:2	explicit	16	16	243/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:59:9	""	T002415:491	15.1875	0.0625
+T002415	492	st1	up	st1:1	explicit	16	16	487/32	1/32	7/32	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:29:15	""	T002415:492	15.21875	0.03125
+T002415	493	st1	up	st1:1	explicit	16	16	61/4	1/32	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:29:19	""	T002415:493	15.25	0.03125
+T002415	494	st1	up	st1:2	explicit	16	16	61/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	11hub.ly:59:11	""	T002415:494	15.25	0.25
+T002415	495	st2	down	st2:anon1	explicit	16	16	61/4	1/8	1/4	true	false	false						""	""	false					false	11hub.ly:91:4	""	T002415:495	15.25	0.125
+T002415	496	st1	up	st1:1	explicit	16	16	489/32	1/32	9/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:29:22	""	T002415:496	15.28125	0.03125
+T002415	497	st1	up	st1:1	explicit	16	16	245/16	1/32	5/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:29:24	""	T002415:497	15.3125	0.03125
+T002415	498	st1	up	st1:1	explicit	16	16	491/32	1/32	11/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:29:28	""	T002415:498	15.34375	0.03125
+T002415	499	st1	up	st1:1	explicit	16	16	123/8	1/32	3/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:29:30	""	T002415:499	15.375	0.03125
+T002415	500	st2	down	st2:anon1	explicit	16	16	123/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:91:7	""	T002415:500	15.375	0.125
+T002415	501	st1	up	st1:1	explicit	16	16	493/32	1/32	13/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:29:34	""	T002415:501	15.40625	0.03125
+T002415	502	st1	up	st1:1	explicit	16	16	247/16	1/32	7/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:29:36	""	T002415:502	15.4375	0.03125
+T002415	503	st1	up	st1:1	explicit	16	16	495/32	1/32	15/32	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:29:38	""	T002415:503	15.46875	0.03125
+T002415	504	st1	up	st1:1	explicit	16	16	31/2	1/4	1/2	false	false	false	D	0	5	74	start	""	""	false					false	11hub.ly:29:41	""	T002415:504	15.5	0.25
+T002415	505	st1	up	st1:2	explicit	16	16	31/2	1/32	1/2	true	false	false						""	""	false					false	11hub.ly:59:14	""	T002415:505	15.5	0.03125
+T002415	506	st2	down	st2:anon1	explicit	16	16	31/2	1/8	1/2	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:91:9	""	T002415:506	15.5	0.125
+T002415	507	st1	up	st1:2	explicit	16	16	497/32	1/32	17/32	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:59:26	""	T002415:507	15.53125	0.03125
+T002415	508	st1	up	st1:2	explicit	16	16	249/16	1/32	9/16	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:59:29	""	T002415:508	15.5625	0.03125
+T002415	509	st1	up	st1:2	explicit	16	16	499/32	1/32	19/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:59:31	""	T002415:509	15.59375	0.03125
+T002415	510	st1	up	st1:2	explicit	16	16	125/8	1/16	5/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:59:33	""	T002415:510	15.625	0.0625
+T002415	511	st2	down	st2:anon1	explicit	16	16	125/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:91:14	""	T002415:511	15.625	0.125
+T002415	512	st1	up	st1:2	explicit	16	16	251/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:59:39	""	T002415:512	15.6875	0.0625
+T002415	513	st1	up	st1:1	explicit	16	16	63/4	3/16	3/4	false	false	false	D	0	5	74	stop	""	""	false					false	11hub.ly:29:46	""	T002415:513	15.75	0.1875
+T002415	514	st1	up	st1:2	explicit	16	16	63/4	1/16	3/4	false	false	false	G	0	4	67		""	""	false					false	11hub.ly:59:42	""	T002415:514	15.75	0.0625
+T002415	515	st2	down	st2:anon1	explicit	16	16	63/4	1/8	3/4	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:91:16	""	T002415:515	15.75	0.125
+T002415	516	st1	up	st1:2	explicit	16	16	253/16	1/16	13/16	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:59:44	""	T002415:516	15.8125	0.0625
+T002415	517	st1	up	st1:2	explicit	16	16	127/8	1/8	7/8	false	false	false	E	-1	4	63	start	""	""	false					false	11hub.ly:59:46	""	T002415:517	15.875	0.125
+T002415	518	st2	down	st2:anon1	explicit	16	16	127/8	1/8	7/8	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:91:19	""	T002415:518	15.875	0.125
+T002415	519	st1	up	st1:1	explicit	16	16	255/16	1/16	15/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:29:50	""	T002415:519	15.9375	0.0625
+T002415	520	st1	up	st1:1	explicit	17	17	16/1	1/16	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:30:0	""	T002415:520	16.0	0.0625
+T002415	521	st1	up	st1:2	explicit	17	17	16/1	1/8	0/1	false	false	false	E	-1	4	63	stop	""	""	false					false	11hub.ly:60:0	""	T002415:521	16.0	0.125
+T002415	522	st2	down	st2:anon1	explicit	17	17	16/1	1/16	0/1	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:92:0	""	T002415:522	16.0	0.0625
+T002415	523	st1	up	st1:1	explicit	17	17	257/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:30:6	""	T002415:523	16.0625	0.0625
+T002415	524	st2	down	st2:anon1	explicit	17	17	257/16	1/16	1/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:4	""	T002415:524	16.0625	0.0625
+T002415	525	st1	up	st1:1	explicit	17	17	129/8	1/8	1/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:30:8	""	T002415:525	16.125	0.125
+T002415	526	st1	up	st1:2	explicit	17	17	129/8	1/8	1/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:60:3	""	T002415:526	16.125	0.125
+T002415	527	st2	down	st2:anon1	explicit	17	17	129/8	1/32	1/8	false	false	false	F	0	2	41		mordent_upper	""	false					false	11hub.ly:92:8	""	T002415:527	16.125	0.03125
+T002415	528	st2	down	st2:anon1	explicit	17	17	517/32	1/32	5/32	false	false	false	E	0	2	40		""	""	false					false	11hub.ly:92:19	""	T002415:528	16.15625	0.03125
+T002415	529	st2	down	st2:anon1	explicit	17	17	259/16	1/16	3/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:21	""	T002415:529	16.1875	0.0625
+T002415	530	st1	up	st1:1	explicit	17	17	65/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:30:12	""	T002415:530	16.25	0.125
+T002415	531	st1	up	st1:2	explicit	17	17	65/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:60:7	""	T002415:531	16.25	0.125
+T002415	532	st2	down	st2:anon1	explicit	17	17	65/4	1/16	1/4	false	false	false	G	0	2	43		""	""	false					false	11hub.ly:92:26	""	T002415:532	16.25	0.0625
+T002415	533	st2	down	st2:anon1	explicit	17	17	261/16	1/16	5/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:28	""	T002415:533	16.3125	0.0625
+T002415	534	st1	up	st1:1	explicit	17	17	131/8	1/8	3/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:30:14	""	T002415:534	16.375	0.125
+T002415	535	st1	up	st1:2	explicit	17	17	131/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:60:9	""	T002415:535	16.375	0.125
+T002415	536	st2	down	st2:anon1	explicit	17	17	131/8	1/16	3/8	false	false	false	A	0	2	45		""	""	false					false	11hub.ly:92:30	""	T002415:536	16.375	0.0625
+T002415	537	st2	down	st2:anon1	explicit	17	17	263/16	1/16	7/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:32	""	T002415:537	16.4375	0.0625
+T002415	538	st1	up	st1:1	explicit	17	17	33/2	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:30:17	""	T002415:538	16.5	0.125
+T002415	539	st1	up	st1:2	explicit	17	17	33/2	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:60:11	""	T002415:539	16.5	0.125
+T002415	540	st2	down	st2:anon1	explicit	17	17	33/2	1/16	1/2	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:92:34	""	T002415:540	16.5	0.0625
+T002415	541	st2	down	st2:anon1	explicit	17	17	265/16	1/16	9/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:39	""	T002415:541	16.5625	0.0625
+T002415	542	st1	up	st1:1	explicit	17	17	133/8	1/8	5/8	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:30:19	""	T002415:542	16.625	0.125
+T002415	543	st1	up	st1:2	explicit	17	17	133/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:60:15	""	T002415:543	16.625	0.125
+T002415	544	st2	down	st2:anon1	explicit	17	17	133/8	1/32	5/8	false	false	false	F	0	2	41		mordent_upper	""	false					false	11hub.ly:92:41	""	T002415:544	16.625	0.03125
+T002415	545	st2	down	st2:anon1	explicit	17	17	533/32	1/32	21/32	false	false	false	E	0	2	40		""	""	false					false	11hub.ly:92:52	""	T002415:545	16.65625	0.03125
+T002415	546	st2	down	st2:anon1	explicit	17	17	267/16	1/16	11/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:54	""	T002415:546	16.6875	0.0625
+T002415	547	st1	up	st1:1	explicit	17	17	67/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:30:24	""	T002415:547	16.75	0.125
+T002415	548	st1	up	st1:2	explicit	17	17	67/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:60:17	""	T002415:548	16.75	0.125
+T002415	549	st2	down	st2:anon1	explicit	17	17	67/4	1/16	3/4	false	false	false	A	0	2	45		""	""	false					false	11hub.ly:92:59	""	T002415:549	16.75	0.0625
+T002415	550	st2	down	st2:anon1	explicit	17	17	269/16	1/16	13/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:61	""	T002415:550	16.8125	0.0625
+T002415	551	st1	up	st1:1	explicit	17	17	135/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:30:26	""	T002415:551	16.875	0.125
+T002415	552	st1	up	st1:2	explicit	17	17	135/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:60:19	""	T002415:552	16.875	0.125
+T002415	553	st2	down	st2:anon1	explicit	17	17	135/8	1/16	7/8	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:92:63	""	T002415:553	16.875	0.0625
+T002415	554	st2	down	st2:anon1	explicit	17	17	271/16	1/16	15/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:92:67	""	T002415:554	16.9375	0.0625
+T002415	555	st1	up	st1:1	explicit	18	18	17/1	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:31:0	""	T002415:555	17.0	0.125
+T002415	556	st1	up	st1:2	explicit	18	18	17/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:61:0	""	T002415:556	17.0	0.125
+T002415	557	st2	down	st2:anon1	explicit	18	18	17/1	1/16	0/1	false	false	false	C	0	3	48		""	""	false					false	11hub.ly:93:0	""	T002415:557	17.0	0.0625
+T002415	558	st2	down	st2:anon1	explicit	18	18	273/16	1/16	1/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:93:4	""	T002415:558	17.0625	0.0625
+T002415	559	st1	up	st1:1	explicit	18	18	137/8	1/8	1/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:31:2	""	T002415:559	17.125	0.125
+T002415	560	st1	up	st1:2	explicit	18	18	137/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:61:2	""	T002415:560	17.125	0.125
+T002415	561	st2	down	st2:anon1	explicit	18	18	137/8	1/32	1/8	false	false	false	F	0	2	41		mordent_upper	""	false					false	11hub.ly:93:7	""	T002415:561	17.125	0.03125
+T002415	562	st2	down	st2:anon1	explicit	18	18	549/32	1/32	5/32	false	false	false	E	0	2	40		""	""	false					false	11hub.ly:93:18	""	T002415:562	17.15625	0.03125
+T002415	563	st2	down	st2:anon1	explicit	18	18	275/16	1/16	3/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:93:20	""	T002415:563	17.1875	0.0625
+T002415	564	st1	up	st1:1	explicit	18	18	69/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:31:5	""	T002415:564	17.25	0.125
+T002415	565	st1	up	st1:2	explicit	18	18	69/4	1/4	1/4	false	false	false	B	-1	4	70	start	""	""	false					false	11hub.ly:61:4	""	T002415:565	17.25	0.25
+T002415	566	st2	down	st2:anon1	explicit	18	18	69/4	1/16	1/4	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:93:25	""	T002415:566	17.25	0.0625
+T002415	567	st2	down	st2:anon1	explicit	18	18	277/16	1/16	5/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:93:28	""	T002415:567	17.3125	0.0625
+T002415	568	st1	up	st1:1	explicit	18	18	139/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:31:7	""	T002415:568	17.375	0.125
+T002415	569	st2	down	st2:anon1	explicit	18	18	139/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	11hub.ly:93:31	""	T002415:569	17.375	0.0625
+T002415	570	st2	down	st2:anon1	explicit	18	18	279/16	1/16	7/16	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:93:34	""	T002415:570	17.4375	0.0625
+T002415	571	st1	up	st1:1	explicit	18	18	35/2	1/32	1/2	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:31:9	""	T002415:571	17.5	0.03125
+T002415	572	st1	up	st1:2	explicit	18	18	35/2	1/8	1/2	false	false	false	B	-1	4	70	stop	""	""	false					false	11hub.ly:61:10	""	T002415:572	17.5	0.125
+T002415	573	st2	down	st2:anon1	explicit	18	18	35/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:93:37	""	T002415:573	17.5	0.125
+T002415	574	st1	up	st1:1	explicit	18	18	561/32	1/32	17/32	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:31:14	""	T002415:574	17.53125	0.03125
+T002415	575	st1	up	st1:1	explicit	18	18	281/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:31:16	""	T002415:575	17.5625	0.0625
+T002415	576	st1	up	st1:1	explicit	18	18	141/8	1/32	5/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:31:22	""	T002415:576	17.625	0.03125
+T002415	577	st1	up	st1:2	explicit	18	18	141/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:61:15	""	T002415:577	17.625	0.125
+T002415	578	st2	down	st2:anon1	explicit	18	18	141/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:93:41	""	T002415:578	17.625	0.0625
+T002415	579	st1	up	st1:1	explicit	18	18	565/32	1/32	21/32	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:31:27	""	T002415:579	17.65625	0.03125
+T002415	580	st1	up	st1:1	explicit	18	18	283/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:31:29	""	T002415:580	17.6875	0.0625
+T002415	581	st2	down	st2:anon1	explicit	18	18	283/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:93:45	""	T002415:581	17.6875	0.0625
+T002415	582	st1	up	st1:1	explicit	18	18	71/4	1/8	3/4	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:31:34	""	T002415:582	17.75	0.125
+T002415	583	st1	up	st1:2	explicit	18	18	71/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:61:18	""	T002415:583	17.75	0.125
+T002415	584	st2	down	st2:anon1	explicit	18	18	71/4	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:93:48	""	T002415:584	17.75	0.125
+T002415	585	st1	up	st1:1	explicit	18	18	143/8	3/32	7/8	false	false	false	A	0	4	69		mordent_upper	""	false					false	11hub.ly:31:39	""	T002415:585	17.875	0.09375
+T002415	586	st1	up	st1:2	explicit	18	18	143/8	1/8	7/8	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:61:20	""	T002415:586	17.875	0.125
+T002415	587	st2	down	st2:anon1	explicit	18	18	143/8	1/8	7/8	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:93:51	""	T002415:587	17.875	0.125
+T002415	588	st1	up	st1:1	explicit	18	18	575/32	1/32	31/32	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:31:51	""	T002415:588	17.96875	0.03125
+T002415	589	st1	up	st1:1	explicit	19	19	18/1	1/16	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:0	""	T002415:589	18.0	0.0625
+T002415	590	st1	up	st1:2	explicit	19	19	18/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:62:0	""	T002415:590	18.0	0.125
+T002415	591	st2	down	st2:1	ambiguous	19	19	18/1	1/8	0/1	true	false	false						""	""	false					false	11hub.ly:96:4	""	T002415:591	18.0	0.125
+T002415	592	st2	down	st2:2	ambiguous	19	19	18/1	1/8	0/1	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:100:4	""	T002415:592	18.0	0.125
+T002415	593	st1	up	st1:1	explicit	19	19	289/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:7	""	T002415:593	18.0625	0.0625
+T002415	594	st1	up	st1:1	explicit	19	19	145/8	1/32	1/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:32:11	""	T002415:594	18.125	0.03125
+T002415	595	st1	up	st1:2	explicit	19	19	145/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:62:2	""	T002415:595	18.125	0.125
+T002415	596	st2	down	st2:1	ambiguous	19	19	145/8	1/4	1/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:96:7	""	T002415:596	18.125	0.25
+T002415	597	st2	down	st2:2	ambiguous	19	19	145/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:100:9	""	T002415:597	18.125	0.125
+T002415	598	st1	up	st1:1	explicit	19	19	581/32	1/32	5/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:32:24	""	T002415:598	18.15625	0.03125
+T002415	599	st1	up	st1:1	explicit	19	19	291/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:26	""	T002415:599	18.1875	0.0625
+T002415	600	st1	up	st1:1	explicit	19	19	73/4	1/16	1/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:32:33	""	T002415:600	18.25	0.0625
+T002415	601	st1	up	st1:2	explicit	19	19	73/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:62:4	""	T002415:601	18.25	0.125
+T002415	602	st2	down	st2:2	ambiguous	19	19	73/4	1/4	1/4	true	false	false						""	""	false					false	11hub.ly:100:11	""	T002415:602	18.25	0.25
+T002415	603	st1	up	st1:1	explicit	19	19	293/16	1/16	5/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:35	""	T002415:603	18.3125	0.0625
+T002415	604	st1	up	st1:1	explicit	19	19	147/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:32:39	""	T002415:604	18.375	0.0625
+T002415	605	st1	up	st1:2	explicit	19	19	147/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:62:7	""	T002415:605	18.375	0.125
+T002415	606	st2	down	st2:1	ambiguous	19	19	147/8	1/8	3/8	false	false	false	A	-1	3	56		""	""	false					false	11hub.ly:96:13	""	T002415:606	18.375	0.125
+T002415	607	st1	up	st1:1	explicit	19	19	295/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:41	""	T002415:607	18.4375	0.0625
+T002415	608	st1	up	st1:1	explicit	19	19	37/2	1/16	1/2	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:32:45	""	T002415:608	18.5	0.0625
+T002415	609	st1	up	st1:2	explicit	19	19	37/2	1/8	1/2	true	false	false						""	""	false					false	11hub.ly:62:9	""	T002415:609	18.5	0.125
+T002415	610	st2	down	st2:1	ambiguous	19	19	37/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:96:19	""	T002415:610	18.5	0.125
+T002415	611	st2	down	st2:1	ambiguous	19	19	37/2	1/8	1/2	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:96:21	""	T002415:611	18.5	0.125
+T002415	612	st2	down	st2:2	ambiguous	19	19	37/2	1/8	1/2	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:100:14	""	T002415:612	18.5	0.125
+T002415	613	st1	up	st1:1	explicit	19	19	297/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:49	""	T002415:613	18.5625	0.0625
+T002415	614	st1	up	st1:1	explicit	19	19	149/8	1/32	5/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:32:53	""	T002415:614	18.625	0.03125
+T002415	615	st1	up	st1:2	explicit	19	19	149/8	1/8	5/8	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:62:17	""	T002415:615	18.625	0.125
+T002415	616	st2	down	st2:1	ambiguous	19	19	149/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:96:27	""	T002415:616	18.625	0.125
+T002415	617	st2	down	st2:1	ambiguous	19	19	149/8	1/8	5/8	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:96:29	""	T002415:617	18.625	0.125
+T002415	618	st2	down	st2:2	ambiguous	19	19	149/8	1/8	5/8	true	false	false						""	""	false					false	11hub.ly:100:19	""	T002415:618	18.625	0.125
+T002415	619	st1	up	st1:1	explicit	19	19	597/32	1/32	21/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:32:66	""	T002415:619	18.65625	0.03125
+T002415	620	st1	up	st1:1	explicit	19	19	299/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:68	""	T002415:620	18.6875	0.0625
+T002415	621	st1	up	st1:1	explicit	19	19	75/4	1/16	3/4	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:32:75	""	T002415:621	18.75	0.0625
+T002415	622	st1	up	st1:2	explicit	19	19	75/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:62:20	""	T002415:622	18.75	0.125
+T002415	623	st2	down	st2:1	ambiguous	19	19	75/4	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:96:35	""	T002415:623	18.75	0.125
+T002415	624	st2	down	st2:1	ambiguous	19	19	75/4	1/8	3/4	false	false	false	A	-1	3	56		""	""	false					false	11hub.ly:96:37	""	T002415:624	18.75	0.125
+T002415	625	st2	down	st2:2	ambiguous	19	19	75/4	1/4	3/4	true	false	false						""	""	false					false	11hub.ly:100:21	""	T002415:625	18.75	0.25
+T002415	626	st1	up	st1:1	explicit	19	19	301/16	1/16	13/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:77	""	T002415:626	18.8125	0.0625
+T002415	627	st1	up	st1:1	explicit	19	19	151/8	1/16	7/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:32:81	""	T002415:627	18.875	0.0625
+T002415	628	st1	up	st1:2	explicit	19	19	151/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:62:22	""	T002415:628	18.875	0.125
+T002415	629	st2	down	st2:1	ambiguous	19	19	151/8	1/8	7/8	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:96:43	""	T002415:629	18.875	0.125
+T002415	630	st2	down	st2:1	ambiguous	19	19	151/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:96:46	""	T002415:630	18.875	0.125
+T002415	631	st1	up	st1:1	explicit	19	19	303/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:32:84	""	T002415:631	18.9375	0.0625
+T002415	632	st1	up	st1:1	explicit	20	20	19/1	1/16	0/1	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:34:0	""	T002415:632	19.0	0.0625
+T002415	633	st1	up	st1:2	explicit	20	20	19/1	1/8	0/1	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:64:0	""	T002415:633	19.0	0.125
+T002415	634	st2	down	st2:1	ambiguous	20	20	19/1	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:97:5	""	T002415:634	19.0	0.125
+T002415	635	st2	down	st2:1	ambiguous	20	20	19/1	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:97:7	""	T002415:635	19.0	0.125
+T002415	636	st2	down	st2:2	ambiguous	20	20	19/1	1/8	0/1	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:101:4	""	T002415:636	19.0	0.125
+T002415	637	st1	up	st1:1	explicit	20	20	305/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:34:4	""	T002415:637	19.0625	0.0625
+T002415	638	st1	up	st1:1	explicit	20	20	153/8	1/32	1/8	false	false	false	B	-1	4	70		mordent_upper	""	false					false	11hub.ly:34:9	""	T002415:638	19.125	0.03125
+T002415	639	st1	up	st1:2	explicit	20	20	153/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	11hub.ly:64:4	""	T002415:639	19.125	0.125
+T002415	640	st2	down	st2:1	ambiguous	20	20	153/8	1/8	1/8	false	false	false	A	-1	3	56	start	""	""	false					false	11hub.ly:97:11	""	T002415:640	19.125	0.125
+T002415	641	st2	down	st2:1	ambiguous	20	20	153/8	1/8	1/8	false	false	false	D	0	4	62	start	""	""	false					false	11hub.ly:97:16	""	T002415:641	19.125	0.125
+T002415	642	st2	down	st2:2	ambiguous	20	20	153/8	1/8	1/8	true	false	false						""	""	false					false	11hub.ly:101:9	""	T002415:642	19.125	0.125
+T002415	643	st1	up	st1:1	explicit	20	20	613/32	1/32	5/32	false	false	false	A	0	4	69		""	""	false					false	11hub.ly:34:22	""	T002415:643	19.15625	0.03125
+T002415	644	st1	up	st1:1	explicit	20	20	307/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:34:24	""	T002415:644	19.1875	0.0625
+T002415	645	st1	up	st1:1	explicit	20	20	77/4	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:34:31	""	T002415:645	19.25	0.0625
+T002415	646	st1	up	st1:2	explicit	20	20	77/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:64:7	""	T002415:646	19.25	0.125
+T002415	647	st2	down	st2:1	ambiguous	20	20	77/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	11hub.ly:97:21	""	T002415:647	19.25	0.125
+T002415	648	st2	down	st2:1	ambiguous	20	20	77/4	1/8	1/4	false	false	false	D	0	4	62	stop	""	""	false					false	11hub.ly:97:23	""	T002415:648	19.25	0.125
+T002415	649	st2	down	st2:2	ambiguous	20	20	77/4	1/4	1/4	true	false	false						""	""	false					false	11hub.ly:101:11	""	T002415:649	19.25	0.25
+T002415	650	st1	up	st1:1	explicit	20	20	309/16	1/16	5/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:34:34	""	T002415:650	19.3125	0.0625
+T002415	651	st1	up	st1:1	explicit	20	20	155/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:34:39	""	T002415:651	19.375	0.0625
+T002415	652	st1	up	st1:2	explicit	20	20	155/8	1/8	3/8	false	false	false	E	-1	4	63		""	""	false					false	11hub.ly:64:10	""	T002415:652	19.375	0.125
+T002415	653	st2	down	st2:1	ambiguous	20	20	155/8	1/8	3/8	false	false	false	G	-1	3	54		""	""	false					false	11hub.ly:97:28	""	T002415:653	19.375	0.125
+T002415	654	st2	down	st2:1	ambiguous	20	20	155/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	11hub.ly:97:32	""	T002415:654	19.375	0.125
+T002415	655	st1	up	st1:1	explicit	20	20	311/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:34:42	""	T002415:655	19.4375	0.0625
+T002415	656	st1	up	st1:1	explicit	20	20	39/2	1/16	1/2	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:34:47	""	T002415:656	19.5	0.0625
+T002415	657	st1	up	st1:2	explicit	20	20	39/2	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	11hub.ly:64:13	""	T002415:657	19.5	0.125
+T002415	658	st2	down	st2:1	ambiguous	20	20	39/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:97:36	""	T002415:658	19.5	0.125
+T002415	659	st2	down	st2:1	ambiguous	20	20	39/2	1/8	1/2	false	false	false	B	-1	3	58		""	""	false					false	11hub.ly:97:38	""	T002415:659	19.5	0.125
+T002415	660	st2	down	st2:2	ambiguous	20	20	39/2	1/8	1/2	true	false	false						""	""	false					false	11hub.ly:101:14	""	T002415:660	19.5	0.125
+T002415	661	st1	up	st1:1	explicit	20	20	313/16	1/32	9/16	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:34:53	""	T002415:661	19.5625	0.03125
+T002415	662	st1	up	st1:1	explicit	20	20	627/32	1/32	19/32	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:34:57	""	T002415:662	19.59375	0.03125
+T002415	663	st1	up	st1:1	explicit	20	20	157/8	1/16	5/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:34:59	""	T002415:663	19.625	0.0625
+T002415	664	st1	up	st1:2	explicit	20	20	157/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:64:15	""	T002415:664	19.625	0.125
+T002415	665	st2	down	st2:1	ambiguous	20	20	157/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	11hub.ly:97:43	""	T002415:665	19.625	0.125
+T002415	666	st2	down	st2:2	ambiguous	20	20	157/8	1/8	5/8	false	false	false	D	0	2	38		""	""	false					false	11hub.ly:101:17	""	T002415:666	19.625	0.125
+T002415	667	st1	up	st1:1	explicit	20	20	315/16	1/16	11/16	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:34:63	""	T002415:667	19.6875	0.0625
+T002415	668	st1	up	st1:1	explicit	20	20	79/4	1/16	3/4	false	false	false	G	0	5	79		""	""	false					false	11hub.ly:34:68	""	T002415:668	19.75	0.0625
+T002415	669	st1	up	st1:2	explicit	20	20	79/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:64:19	""	T002415:669	19.75	0.125
+T002415	670	st1	up	st1:2	explicit	20	20	79/4	1/8	3/4	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:64:21	""	T002415:670	19.75	0.125
+T002415	671	st2	down	st2:1	ambiguous	20	20	79/4	1/8	3/4	false	false	false	E	-1	3	51		""	""	false					false	11hub.ly:97:45	""	T002415:671	19.75	0.125
+T002415	672	st2	down	st2:2	ambiguous	20	20	79/4	1/8	3/4	false	false	false	E	-1	2	39		""	""	false					false	11hub.ly:101:20	""	T002415:672	19.75	0.125
+T002415	673	st1	up	st1:1	explicit	20	20	317/16	1/16	13/16	false	false	false	B	-1	5	82		""	""	false					false	11hub.ly:34:70	""	T002415:673	19.8125	0.0625
+T002415	674	st1	up	st1:1	explicit	20	20	159/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:34:74	""	T002415:674	19.875	0.0625
+T002415	675	st1	up	st1:2	explicit	20	20	159/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	11hub.ly:64:26	""	T002415:675	19.875	0.125
+T002415	676	st1	up	st1:2	explicit	20	20	159/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	11hub.ly:64:28	""	T002415:676	19.875	0.125
+T002415	677	st2	down	st2:1	ambiguous	20	20	159/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	11hub.ly:97:48	""	T002415:677	19.875	0.125
+T002415	678	st2	down	st2:2	ambiguous	20	20	159/8	1/8	7/8	false	false	false	F	0	2	41		""	""	false					false	11hub.ly:101:23	""	T002415:678	19.875	0.125
+T002415	679	st1	up	st1:1	explicit	20	20	319/16	1/16	15/16	false	false	false	A	0	5	81		""	""	false					false	11hub.ly:34:76	""	T002415:679	19.9375	0.0625
+T002415	680	st1	up	st1:1	explicit	21	21	20/1	1/1	0/1	false	false	false	B	-1	5	82		""	""	true					false	11hub.ly:35:0	""	T002415:680	20.0	1.0
+T002415	681	st1	up	st1:2	explicit	21	21	20/1	1/1	0/1	false	false	false	B	-1	4	70		""	""	false					false	11hub.ly:65:1	""	T002415:681	20.0	1.0
+T002415	682	st1	up	st1:2	explicit	21	21	20/1	1/1	0/1	false	false	false	D	0	5	74		""	""	false					false	11hub.ly:65:5	""	T002415:682	20.0	1.0
+T002415	683	st1	up	st1:2	explicit	21	21	20/1	1/1	0/1	false	false	false	F	0	5	77		""	""	false					false	11hub.ly:65:7	""	T002415:683	20.0	1.0
+T002415	684	st2	down	st2:1	ambiguous	21	21	20/1	1/1	0/1	false	false	false	B	-1	2	46		""	""	false					false	11hub.ly:98:4	""	T002415:684	20.0	1.0
+T002415	685	st2	down	st2:2	ambiguous	21	21	20/1	1/1	0/1	false	false	false	B	-1	1	34		""	""	false					false	11hub.ly:102:4	""	T002415:685	20.0	1.0

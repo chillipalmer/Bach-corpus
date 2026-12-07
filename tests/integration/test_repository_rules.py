@@ -39,10 +39,11 @@ def test_tracked_raw_files_match_manifest_checksums():
 
 
 def test_derived_open_outputs_only_from_open_transcriptions():
-    res = ROOT / "reports/pilot/pilot_results.json"
-    if not res.exists():
-        return
-    tiers = {t["id"]: t.get("tier") for m in json.loads(res.read_text())["movements"] for t in m["transcriptions"]}
+    tiers = {}
+    for res in (ROOT / "reports/pilot/pilot_results.json", ROOT / "reports/bulk/bulk_results.json"):
+        if res.exists():  # the bulk run (later) overrides the pilot run
+            tiers.update({t["id"]: t.get("tier") for m in json.loads(res.read_text())["movements"]
+                          for t in m["transcriptions"]})
     for p in tracked_files():
         rel = p.relative_to(ROOT).as_posix()
         if rel.startswith(("data/canonical/", "data/derived/")):
