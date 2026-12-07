@@ -125,8 +125,24 @@ def run_pilot(ctx: Ctx) -> dict:
         for tres in mres["transcriptions"]:
             if "validation" in tres:
                 tres["grades"] = grade(tres, mres)
+                maybe_separate(ctx, tres, mres, loaded.get(tres["id"]))
         results["movements"].append(mres)
     return results
+
+
+def maybe_separate(ctx: Ctx, tres: dict, mres: dict, events) -> None:
+    """Open transcriptions whose engraved voices are not grade A get an additional, clearly
+    labelled inferred voice layer (voice ids sep1..sepN, voice_source "inferred"). The canonical
+    event table keeps the engraved voices untouched."""
+    nominal = mres.get("nominal_voices")
+    if events is None or tres.get("tier") != "open_core" or not nominal or tres["grades"]["voice"] == "A":
+        return
+    from .voicesep import separate
+    sep, meta = separate(events, nominal)
+    write_events(sep, ctx.root / "data/derived/voices_separated" / f"{tres['id']}.tsv")
+    tres["voice_separation"] = {"layer": f"data/derived/voices_separated/{tres['id']}.tsv",
+                                "voices": nominal, "overflow_notes": meta["overflow_notes"],
+                                "method": "bachcorpus.voicesep (streaming assignment, tuned defaults)"}
 
 
 def grade(tres: dict, mres: dict) -> dict:
@@ -183,13 +199,14 @@ def save_results(ctx: Ctx, results: dict) -> Path:
     file keeps statistics and locations only."""
     import copy
 
-    out = ctx.root / "reports" / "pilot"
+    out = ctx.root / ctx.config.get("report_dir", "reports/pilot")
+    results_file = ctx.config.get("results_file", "pilot_results.json")
     (out / "restricted").mkdir(parents=True, exist_ok=True)
-    (out / "restricted" / "pilot_results_full.json").write_text(
+    (out / "restricted" / "results_full.json").write_text(
         json.dumps(results, indent=1, default=str, ensure_ascii=False))
     public = copy.deepcopy(results)
     for m in public["movements"]:
         for c in m["comparisons"]:
             c.pop("examples", None)
-    (out / "pilot_results.json").write_text(json.dumps(public, indent=1, default=str, ensure_ascii=False))
+    (out / results_file).write_text(json.dumps(public, indent=1, default=str, ensure_ascii=False))
     return out

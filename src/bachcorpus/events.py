@@ -92,3 +92,35 @@ def write_events(events: list[Event], path) -> None:
         df.write_parquet(path)
     else:
         df.write_csv(path, separator="\t")
+
+
+def read_events(path) -> list[Event]:
+    """Inverse of write_events for TSV files."""
+    import csv
+
+    def opt_int(x):
+        return int(x) if x not in (None, "") else None
+
+    def opt_frac(x):
+        return Fraction(x) if x not in (None, "") else None
+
+    out: list[Event] = []
+    with open(path, encoding="utf-8") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            out.append(Event(
+                transcription_id=r["transcription_id"], seq=int(r["seq"]), part_id=r["part_id"],
+                staff=r["staff"] or None, voice_id=r["voice_id"], voice_source=r["voice_source"],
+                measure_label=r["measure_label"] or None, measure_index=int(r["measure_index"]),
+                onset=Fraction(r["onset"]), duration=Fraction(r["duration"]),
+                metric_position=opt_frac(r["metric_position"]), is_rest=r["is_rest"] == "true",
+                is_grace=r["is_grace"] == "true", is_chord_member=r["is_chord_member"] == "true",
+                step=r["step"] or None, alter=opt_int(r["alter"]), octave=opt_int(r["octave"]),
+                midi=opt_int(r["midi"]), tie=r["tie"] or None,
+                ornaments=[x for x in r["ornaments"].split(",") if x],
+                articulations=[x for x in r["articulations"].split(",") if x],
+                fermata=r["fermata"] == "true", lyric=r["lyric"] or None, key_sig=r["key_sig"] or None,
+                time_sig=r["time_sig"] or None, clef=r["clef"] or None, editorial=r["editorial"] == "true",
+                provenance=r["provenance"] or None,
+                warnings=[x for x in r["warnings"].split(";") if x],
+            ))
+    return out
