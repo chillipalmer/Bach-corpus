@@ -42,6 +42,8 @@ import make_pilot_config as pilot  # noqa: E402
 from bachcorpus.kern import parse_kern  # noqa: E402
 from bachcorpus.lily import lily_log, parse_ly  # noqa: E402
 
+KS_INV = "2398bbbef2bd0ac8b2dadafd53eed7048d261289"
+KS_SIN = "81ab75c5421db183671405c49a28644b2f8adedd"
 SOURCES = dict(pilot.SOURCES)
 SOURCES.update({
     "sapp_mo": dict(url="https://github.com/craigsapp/bach-musical-offering",
@@ -55,6 +57,15 @@ SOURCES.update({
                                  commit="ec7aa22c9f2748351a9fc2e3015a62a89f157d87",
                                  licence="CCARH MuseData licence (research use; no redistribution)",
                                  tier="restricted_local"),
+    **{f"ksnortum_{k}": dict(url=f"https://github.com/ksnortum/{r}", commit=c, licence="CC BY-SA 4.0",
+                             tier="open_core", lineage="engraver:Knute Snortum")
+       for k, r, c in (("wtc1", "bach-well-tempered-1", "cfddd9b9a8f507cf662fe7d2880ca97e0694ca4e"),
+                       ("wtc2", "bach-well-tempered-2", "27f5de11ef2458d93238217b10f2e98a1782aa7e"),
+                       ("goldberg", "bach-goldberg", "970dc7ccf194639ec97dddfb660fde3d775de35c"),
+                       ("inventions", "bach-15-two-part-inventions", KS_INV),
+                       ("sinfonias", "bach-15-sinfonias", KS_SIN))},
+    "madrisan": dict(url="https://github.com/madrisan/open-scores", commit="9218f66c40b13b2f27b9aa6656752d4e6359a5e0",
+                     licence="CC BY-NC-SA 4.0", tier="restricted_local", lineage="engraver:madrisan"),
     "dcml_suites": dict(url="https://github.com/DCMLab/bach_en_fr_suites",
                         commit="9cd6d362ed8246ed8edfc425944862ed88ddf1a5", licence="CC BY-NC-SA 4.0",
                         tier="restricted_local"),
@@ -83,7 +94,11 @@ CLONES = {"sapp370": "craigsapp_bach-370-chorales", "cc389": "johentsch_389_chor
           "kern_wtc": "humdrum-tools_bach-wtc", "sapp_aof": "craigsapp_art-of-the-fugue", "mutopia": "mutopia",
           "dcml_solo": "DCMLab_bach_solo", "sapp_mo": "craigsapp_bach-musical-offering",
           "musedata_chorales": "musedata_humdrum-bach-chorales-185",
-          "musedata_brandenburg": "musedata_humdrum-bach-brandenburg", "dcml_suites": "DCMLab_bach_en_fr_suites"}
+          "musedata_brandenburg": "musedata_humdrum-bach-brandenburg", "dcml_suites": "DCMLab_bach_en_fr_suites",
+          "ksnortum_wtc1": "gh/ksnortum_bach-well-tempered-1", "ksnortum_wtc2": "gh/ksnortum_bach-well-tempered-2",
+          "ksnortum_goldberg": "gh/ksnortum_bach-goldberg",
+          "ksnortum_inventions": "gh/ksnortum_bach-15-two-part-inventions",
+          "ksnortum_sinfonias": "gh/ksnortum_bach-15-sinfonias", "madrisan": "gh/madrisan_open-scores"}
 
 # Standard voice counts of the WTC fugues (book -> 24 values)
 WTC_FUGUE_VOICES = {1: [4, 3, 3, 5, 4, 3, 3, 3, 3, 2, 3, 4, 3, 4, 3, 4, 4, 4, 3, 4, 3, 5, 4, 4],
@@ -475,69 +490,131 @@ def mutopia(cat: Cat, src: Path, cache: Path, jobs: int, log: dict):
         log["main_file_choice"].append({"item": str(d.relative_to(base)), "chosen": choice, "candidates": len(lys)})
     pieces.sort()
     refs = reference_fps(cat, src, cache)
-    mutopia_fps: dict[str, tuple] = {}
     for d, ly in pieces:
-        rel_dir = d.relative_to(src / "mutopia").as_posix()
         hdr = mutopia_header(ly)
         bwv = bwv_key(d.parent.name[3:])
         arr = is_arrangement(bwv, hdr.get("instrument")) or bool(re.search(r"guitar|[-_]g$", d.name + ly.stem))
-        try:
-            events_all, meta = parse_ly(ly, "X", cache_dir=lily_cache)
-        except Exception as exc:  # noqa: BLE001
-            log["render_failures"].append({"file": str(ly.relative_to(base)), "errors": [str(exc)]})
+        enc = (hdr.get("maintainer") or hdr.get("enteredby") or "unknown").strip()
+        place_ly(cat, "mutopia", src / "mutopia", d, ly, [bwv], hdr, arr, f"engraver:{enc}", lily_cache, refs,
+                 log, "mutopia", order_hint=re.search(r"[_-]v?(\d{1,2})(?:[_-][a-z]+)?$", d.name))
+
+
+FPS: dict[str, tuple] = {}  # fingerprints of movements created from LilyPond sources in this run
+
+
+def place_ly(cat, sid, root, d, ly, bwvs, hdr, arr, lineage, lily_cache, refs, log, log_key, order_hint=None,
+             frozen=frozenset()):
+    """Render one LilyPond file and attach each score block to the best-matching movement among the
+    works of `bwvs`, or create a new movement (single-BWV files only, never for arrangements, never
+    inside a work listed in `frozen`, whose movement list is already fixed by earlier sources)."""
+    rel_dir = d.relative_to(root).as_posix() or "."
+    try:
+        events_all, meta = parse_ly(ly, "X", cache_dir=lily_cache)
+    except Exception as exc:  # noqa: BLE001
+        log["render_failures"].append({"source": sid, "file": str(ly.relative_to(root)), "errors": [str(exc)]})
+        return
+    if not events_all:
+        log["render_failures"].append({"source": sid, "file": str(ly.relative_to(root)),
+                                       "errors": meta.get("errors", [])[:3]})
+        return
+    scores = meta.get("scores") or [None]
+    for sno in scores:
+        ev = events_all
+        if len(scores) > 1:
+            ev, _ = parse_ly(ly, "X", score_no=sno, cache_dir=lily_cache)
+        notes = [e for e in ev if not e.is_rest]
+        if len(notes) < 16:
+            log["skipped_blocks"].append({"source": sid, "item": rel_dir, "file": ly.name, "score_no": sno,
+                                          "reason": f"only {len(notes)} notes (incipit/example)"})
             continue
-        if not events_all:
-            continue
-        scores = meta.get("scores") or [None]
-        for sno in scores:
-            ev = events_all
-            if len(scores) > 1:
-                ev, _ = parse_ly(ly, "X", score_no=sno, cache_dir=lily_cache)
-            notes = [e for e in ev if not e.is_rest]
-            if len(notes) < 16:
-                log["skipped_blocks"].append({"item": rel_dir, "file": ly.name, "score_no": sno,
-                                              "reason": f"only {len(notes)} notes (incipit/example)"})
-                continue
-            fp = skyline(ev)
-            n = bwv_number(bwv)
+        fp = skyline(ev)
+        wids = [cat.by_bwv[b] for b in bwvs if b in cat.by_bwv]
+        cands = [m for m in cat.cfg["movements"] if any(m["id"].startswith(w + ".") for w in wids)]
+        scored = sorted(((fp_sim(fp, refs.get(m["id"]) or FPS.get(m["id"]) or ((), ())), m)
+                         for m in cands), key=lambda x: -x[0])
+        best = scored[0] if scored else (0.0, None)
+        runner = scored[1][0] if len(scored) > 1 else 0.0
+        file_rel = ly.relative_to(d).as_posix()
+        extra = {"file": file_rel, "lineage": lineage}
+        if len(scores) > 1:
+            extra["score_no"] = sno
+        if arr:
+            extra["arrangement"] = hdr.get("instrument") or "arrangement (from file name)"
+        decision = {"source": sid, "item": rel_dir, "file": file_rel, "score_no": sno, "bwv": ",".join(bwvs[:3]),
+                    "instrument": hdr.get("instrument"), "licence": hdr.get("license") or hdr.get("copyright"),
+                    "best": best[1]["id"] if best[1] else None, "score": round(best[0], 3),
+                    "runner_up": round(runner, 3), "arrangement": arr}
+        if best[1] is not None and best[0] >= 0.55 and best[0] - runner >= 0.05:
+            tid = cat.add_t(best[1], sid, rel_dir, "lilypond", **extra)
+            decision.update(action="attached", movement=best[1]["id"], transcription=tid)
+        elif arr or len(bwvs) != 1:
+            decision.update(action="not catalogued (arrangement or multi-work file without a matching movement)")
+        elif cat.by_bwv.get(bwvs[0]) in frozen:
+            decision.update(action="not catalogued (no confident match in an already catalogued work)")
+        else:
+            bwv = bwvs[0]
             wid = cat.by_bwv.get(bwv)
-            cands = [m for m in cat.cfg["movements"] if wid and m["id"].startswith(wid + ".")]
-            scored = sorted(((fp_sim(fp, refs.get(m["id"]) or mutopia_fps.get(m["id"]) or ((), ())), m)
-                             for m in cands), key=lambda x: -x[0])
-            best = scored[0] if scored else (0.0, None)
-            runner = scored[1][0] if len(scored) > 1 else 0.0
-            file_rel = ly.relative_to(d).as_posix()
-            enc = (hdr.get("maintainer") or hdr.get("enteredby") or "unknown").strip()
-            extra = {"file": file_rel, "lineage": f"mutopia:{enc}"}
-            if len(scores) > 1:
-                extra["score_no"] = sno
-            if arr:
-                extra["arrangement"] = hdr.get("instrument") or "guitar (from file name)"
-            decision = {"item": rel_dir, "file": file_rel, "score_no": sno, "bwv": bwv,
-                        "instrument": hdr.get("instrument"), "licence": hdr.get("license") or hdr.get("copyright"),
-                        "best": best[1]["id"] if best[1] else None, "score": round(best[0], 3),
-                        "runner_up": round(runner, 3), "arrangement": arr}
-            if best[1] is not None and best[0] >= 0.55 and best[0] - runner >= 0.05:
-                tid = cat.add_t(best[1], "mutopia", rel_dir, "lilypond", **extra)
-                decision.update(action="attached", movement=best[1]["id"], transcription=tid)
-            elif arr:
-                decision.update(action="not catalogued (arrangement without a matching movement)")
-            else:
-                if wid is None:
-                    title = hdr.get("title") or hdr.get("mutopiatitle") or f"BWV {bwv}"
-                    wid = cat.work(bwv, title=title, genre=genre_for(n),
-                                   notes="Catalogued from Mutopia metadata; title and scope to be checked "
-                                         "against BWV3 / Bach Digital")
-                hint = re.search(r"[_-]v?(\d{1,2})(?:[_-][a-z]+)?$", d.name)
-                order = cat.next_order(wid)
-                if hint and len(scores) == 1 and f"{wid}.V1.M{int(hint.group(1)):02d}" not in cat.mv_cfg:
-                    order = int(hint.group(1))
-                name = hdr.get("piece") or hdr.get("subtitle") or hdr.get("title") or f"Movement {order}"
-                mv = cat.movement(wid, order, name, None, f"{bwv}/{order}", provisional=True)
-                tid = cat.add_t(mv, "mutopia", rel_dir, "lilypond", **extra)
-                mutopia_fps[mv["id"]] = fp
-                decision.update(action="new movement", movement=mv["id"], transcription=tid)
-            log["mutopia"].append(decision)
+            if wid is None:
+                title = hdr.get("title") or hdr.get("mutopiatitle") or f"BWV {bwv}"
+                wid = cat.work(bwv, title=title, genre=genre_for(bwv_number(bwv)),
+                               notes=f"Catalogued from {sid} metadata; title and scope to be checked "
+                                     "against BWV3 / Bach Digital")
+            order = cat.next_order(wid)
+            if order_hint and len(scores) == 1 and f"{wid}.V1.M{int(order_hint.group(1)):02d}" not in cat.mv_cfg:
+                order = int(order_hint.group(1))
+            name = hdr.get("piece") or hdr.get("subtitle") or hdr.get("title") or f"Movement {order}"
+            mv = cat.movement(wid, order, name, None, f"{bwv}/{order}", provisional=True)
+            tid = cat.add_t(mv, sid, rel_dir, "lilypond", **extra)
+            FPS[mv["id"]] = fp
+            decision.update(action="new movement", movement=mv["id"], transcription=tid)
+        log[log_key].append(decision)
+
+
+def extra_lilypond(cat: Cat, src: Path, cache: Path, jobs: int, log: dict):
+    """Further LilyPond collections found on GitHub (2026-12-08)."""
+    lily_cache = cache / "lily"
+    plan = []  # (sid, root, item_dir, ly, bwvs, lineage)
+    for sid in ("ksnortum_wtc1", "ksnortum_wtc2", "ksnortum_goldberg", "ksnortum_inventions", "ksnortum_sinfonias"):
+        root = src / CLONES[sid]
+        for ly in sorted(root.glob("*-individual.ly")):
+            m = re.search(r"bwv-(\d+)", ly.name)
+            if m:
+                plan.append((sid, root, root, ly, [m.group(1)], "engraver:Knute Snortum"))
+        for ly in sorted(root.glob("*-no*-*.ly")):  # invention-no1-C-maj.ly, sinfonia-no1-C-maj.ly
+            m = re.match(r"(invention|sinfonia)-no(\d+)-", ly.name)
+            if m:
+                bwv = str((772 if m.group(1) == "invention" else 787) + int(m.group(2)) - 1)
+                plan.append((sid, root, root, ly, [bwv], "engraver:Knute Snortum"))
+    root = src / CLONES["madrisan"] / "src" / "johann-sebastian-bach"
+    skip = ("global", "logo", "index", "macros", "preface", "manuscript", "header")
+    for d in sorted(p for p in root.rglob("*") if p.is_dir()):
+        m = re.search(r"BWV(\d+)(?:-(\d+))?", d.name)
+        if not m:
+            continue
+        lys = [x for x in sorted(d.glob("*.ly")) if not x.stem.lower().startswith(skip)
+               and re.search(r"\\score|\\book", x.read_text(errors="replace"))]
+        if not lys:
+            continue
+        lo, hi = int(m.group(1)), int(m.group(2) or m.group(1))
+        bwvs = [str(n) for n in range(lo, hi + 1)] if hi - lo < 40 else [str(lo)]
+        for ly in lys:
+            plan.append(("madrisan", src / CLONES["madrisan"], d, ly, bwvs, "engraver:madrisan"))
+    with ProcessPoolExecutor(max_workers=jobs) as ex:
+        list(ex.map(_render, [(str(x[3]), str(lily_cache)) for x in plan]))
+    refs = reference_fps(cat, src, cache)
+    frozen = frozenset(cat.by_bwv.values())
+    for sid, root, d, ly, bwvs, lineage in plan:
+        named = re.search(r"BWV ?(\d+)", ly.name)
+        if named and named.group(1) not in bwvs:  # e.g. a BWV 1087 canon filed under the Goldberg dir
+            log["extra_lilypond"].append({"source": sid, "item": d.name, "file": ly.name, "bwv": named.group(1),
+                                          "action": "not catalogued (file names another BWV than its folder)"})
+            continue
+        hdr = mutopia_header(ly)
+        name = (d.name + " " + ly.stem).lower()
+        arr = bool(re.search(r"busoni|liszt|kempff|stradal|nemerovsky|ruoshi|stark|petri|arr", name)) or \
+            is_arrangement(bwvs[0], hdr.get("instrument"))
+        place_ly(cat, sid, root, d, ly, bwvs, hdr, arr, lineage, lily_cache, refs, log, "extra_lilypond",
+                 frozen=frozen)
 
 
 def check_clones(src: Path):
@@ -555,7 +632,7 @@ def main():
     a = ap.parse_args()
     check_clones(a.src)
     cache = ROOT / "data" / "cache"
-    log = {"main_file_choice": [],
+    log = {"extra_lilypond": [], "main_file_choice": [],
            "chorale_bwv_notes": [], "unattached": [], "render_failures": [], "skipped_blocks": [], "mutopia": []}
     cat = Cat()
     chorales(cat, a.src, log)
@@ -564,13 +641,14 @@ def main():
     dcml_movements(cat, a.src)
     brandenburg(cat, a.src)
     mutopia(cat, a.src, cache, a.jobs, log)
+    extra_lilypond(cat, a.src, cache, a.jobs, log)
     for m in cat.cfg["movements"]:  # pilot Mutopia transcriptions get their lineage too
         for t in m["transcriptions"]:
             if t["source"] == "mutopia" and "lineage" not in t:
                 hdr = {}
                 for ly in sorted((a.src / "mutopia" / t["item"]).rglob("*.ly")):
                     hdr = {**mutopia_header(ly), **hdr}
-                t["lineage"] = f"mutopia:{(hdr.get('maintainer') or hdr.get('enteredby') or 'unknown').strip()}"
+                t["lineage"] = f"engraver:{(hdr.get('maintainer') or hdr.get('enteredby') or 'unknown').strip()}"
 
     cat.cfg.update(version=1, description="Phase 1 bulk corpus (priorities 1 and 2)", sources=SOURCES,
                    report_dir="reports/bulk", results_file="bulk_results.json")

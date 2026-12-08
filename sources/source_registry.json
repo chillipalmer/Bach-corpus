@@ -620,6 +620,126 @@
       "id": "bachbot",
       "name": "BachBot",
       "access_date": "2026-12-07"
+    },
+    {
+      "id": "ksnortum-wtc1",
+      "name": "Knute Snortum LilyPond engraving (bach-well-tempered-1)",
+      "maintainer": "Knute Snortum",
+      "url": "https://github.com/ksnortum/bach-well-tempered-1",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-SA 4.0",
+      "tier": "open_core",
+      "ml_reuse": "Allowed with attribution; SA applies to derived scores",
+      "version": "cfddd9b9",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:Knute Snortum",
+      "download": "git clone (pinned commit)",
+      "notes": "Independent engraving; used as a second open witness for cross-source verification",
+      "counts": {
+        "transcriptions": 48
+      }
+    },
+    {
+      "id": "ksnortum-wtc2",
+      "name": "Knute Snortum LilyPond engraving (bach-well-tempered-2)",
+      "maintainer": "Knute Snortum",
+      "url": "https://github.com/ksnortum/bach-well-tempered-2",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-SA 4.0",
+      "tier": "open_core",
+      "ml_reuse": "Allowed with attribution; SA applies to derived scores",
+      "version": "27f5de11",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:Knute Snortum",
+      "download": "git clone (pinned commit)",
+      "notes": "Independent engraving; used as a second open witness for cross-source verification",
+      "counts": {
+        "transcriptions": 50
+      }
+    },
+    {
+      "id": "ksnortum-goldberg",
+      "name": "Knute Snortum LilyPond engraving (bach-goldberg)",
+      "maintainer": "Knute Snortum",
+      "url": "https://github.com/ksnortum/bach-goldberg",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-SA 4.0",
+      "tier": "open_core",
+      "ml_reuse": "Allowed with attribution; SA applies to derived scores",
+      "version": "970dc7cc",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:Knute Snortum",
+      "download": "git clone (pinned commit)",
+      "notes": "Independent engraving; used as a second open witness for cross-source verification",
+      "counts": {
+        "transcriptions": 32
+      }
+    },
+    {
+      "id": "ksnortum-inventions",
+      "name": "Knute Snortum LilyPond engraving (bach-15-two-part-inventions)",
+      "maintainer": "Knute Snortum",
+      "url": "https://github.com/ksnortum/bach-15-two-part-inventions",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-SA 4.0",
+      "tier": "open_core",
+      "ml_reuse": "Allowed with attribution; SA applies to derived scores",
+      "version": "2398bbbe",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:Knute Snortum",
+      "download": "git clone (pinned commit)",
+      "notes": "Independent engraving; used as a second open witness for cross-source verification",
+      "counts": {
+        "transcriptions": 15
+      }
+    },
+    {
+      "id": "ksnortum-sinfonias",
+      "name": "Knute Snortum LilyPond engraving (bach-15-sinfonias)",
+      "maintainer": "Knute Snortum",
+      "url": "https://github.com/ksnortum/bach-15-sinfonias",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-SA 4.0",
+      "tier": "open_core",
+      "ml_reuse": "Allowed with attribution; SA applies to derived scores",
+      "version": "81ab75c5",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:Knute Snortum",
+      "download": "git clone (pinned commit)",
+      "notes": "Independent engraving; used as a second open witness for cross-source verification",
+      "counts": {
+        "transcriptions": 15
+      }
+    },
+    {
+      "id": "madrisan-open-scores",
+      "name": "madrisan/open-scores (LilyPond)",
+      "maintainer": "Davide Madrisan",
+      "url": "https://github.com/madrisan/open-scores",
+      "formats": [
+        "lilypond"
+      ],
+      "licence": "CC BY-NC-SA 4.0",
+      "tier": "restricted_local",
+      "ml_reuse": "Non-commercial only; kept local, never committed",
+      "version": "9218f66c",
+      "access_date": "2026-12-08",
+      "lineage": "engraver:madrisan",
+      "download": "git clone (pinned commit)",
+      "notes": "Keyboard, organ and some cantata movements; arrangements (Busoni, Liszt, Kempff, etc.) flagged and excluded from verification",
+      "counts": {
+        "transcriptions": 207
+      }
     }
   ]
 }

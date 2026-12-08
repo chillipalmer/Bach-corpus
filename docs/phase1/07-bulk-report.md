@@ -102,10 +102,47 @@ with open text (licence fix), cello suites from 15 to 42.
 2. WTC II and the Musical Offering canons have little or no open text anywhere reachable.
 3. Movement order and titles for works catalogued only from Mutopia are provisional (the BWV list has
    no movement lists); 15 catalogued keys (mostly Anhang) are not in the reference list.
-4. Goldberg and organ works have a single open source, so they stay Unverified however clean they are.
+4. Organ works have a single open source, so they stay Unverified however clean they are. (Goldberg and
+   WTC II now have a second open engraving; see "Instrumental gaps" below.)
 
 ## Licence update: KernScores encodings opened (2026-12-08)
 
 Craig Sapp agreed to reuse of the KernScores encodings and regards them as public domain, attribution not
 required (record: `sources/permissions/2026-12-08-sapp.md`). Moved to the open tier: the 370 chorales,
 Art of Fugue, Musical Offering, MuseData chorales and Brandenburgs, WTC and Inventions.
+
+## Instrumental gaps: second pass (2026-12-08)
+
+Searched GitHub for further LilyPond / MusicXML / kern collections covering the missing instrumental works.
+Added (pinned commits, `scripts/bulk/make_bulk_config.py`, `extra_lilypond`):
+
+| Source | Licence | Tier | Transcriptions |
+|---|---|---|---|
+| Knute Snortum: WTC I, WTC II, Goldberg, Inventions, Sinfonias | CC BY-SA 4.0 | open_core | 160 |
+| madrisan/open-scores (keyboard, organ, a few cantata movements) | CC BY-NC-SA 4.0 | restricted_local | 149 |
+
+Matching rules: each score block is fingerprinted and attached to an existing movement only when the match
+is confident (>=0.55, margin >=0.05). New movements are created only for works not catalogued before this
+pass; unmatched blocks inside already catalogued works are logged, not catalogued (51, mostly madrisan WTC
+fugues whose layout defeats the fingerprint), as are arrangements (Busoni, Liszt, Kempff, Petri, etc.) and
+files that name a different BWV than their folder. Transcription IDs from earlier runs are unchanged.
+
+Results (open text, independent cross-check against a different lineage):
+
+| Collection | Movements | Verified A/B before | After |
+|---|---|---|---|
+| WTC I | 48 | 27 | 43 |
+| WTC II | 48 | 5 | 39 |
+| Goldberg Variations | 31 | 0 | 31 |
+| Sinfonias | 15 | 14 | 15 |
+| Art of Fugue | 21 | 16 | 20 |
+
+Corpus-wide, movements verified A/B rose from 515 to 604. Coverage against the BWV list: 11 works gained
+restricted-only text (BWV 831, 898-902, 904, the BWV 106 Sonatina, BWV 54 aria, among others), so missing
+works fell from 618 to 607. No new open text was found for the missing organ, chamber, concerto or cantata
+works on GitHub: those wait on the KernScores download (which will also fetch its instrumental collections)
+and later OMR.
+
+Voice grades: 23 movements, mostly WTC preludes, dropped from voice A to B because the new engravings
+assign notes to voices differently (voice consistency 0.83-0.97). Preludes have free voice-leading, so this
+is editorial variation rather than an error, but grade A previously rested on a single reference.

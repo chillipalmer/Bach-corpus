@@ -12,6 +12,7 @@ Restricted note content never leaves data/restricted; reports contain only stati
 from __future__ import annotations
 
 import json
+import posixpath
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -77,7 +78,7 @@ def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
 
 
 def archived_path(ctx: Ctx, manifest: dict, t: dict) -> tuple[Path, str, str]:
-    file_rel = t["item"] if "file" not in t else f"{t['item']}/{t['file']}"
+    file_rel = t["item"] if "file" not in t else posixpath.normpath(f"{t['item']}/{t['file']}")
     row = manifest.get((t["source"], file_rel))
     if row is None:
         raise FileNotFoundError(f"{t['source']}:{file_rel} not in manifest (acquire first)")

@@ -7,7 +7,7 @@ within 'full' works is not yet checked against a movement list.
 
 | Genre | Listed | Full, open | Full, restricted only | Partial, open | Partial, restricted only | Missing |
 |---|---|---|---|---|---|---|
-| Cantatas | 258 | 11 | 0 | 111 | 0 | 136 |
+| Cantatas | 258 | 11 | 2 | 111 | 0 | 134 |
 | Organ preludes and fugues | 62 | 11 | 0 | 0 | 0 | 51 |
 | Organ trios | 4 | 0 | 0 | 0 | 0 | 4 |
 | Other organ works | 5 | 0 | 0 | 0 | 0 | 5 |
@@ -23,8 +23,8 @@ within 'full' works is not yet checked against a movement list.
 | French suites | 9 | 4 | 5 | 0 | 0 | 0 |
 | Other keyboard suites | 9 | 0 | 0 | 0 | 0 | 9 |
 | Keyboard partitas | 6 | 6 | 0 | 0 | 0 | 0 |
-| Keyboard overtures | 17 | 0 | 0 | 0 | 0 | 17 |
-| Preludes and fugues (incl. WTC) | 84 | 59 | 0 | 0 | 0 | 25 |
+| Keyboard overtures | 17 | 0 | 2 | 0 | 0 | 15 |
+| Preludes and fugues (incl. WTC) | 84 | 59 | 7 | 0 | 0 | 18 |
 | Keyboard preludes | 26 | 16 | 0 | 0 | 0 | 10 |
 | Keyboard fugues | 20 | 1 | 0 | 0 | 0 | 19 |
 | Keyboard sonatas | 7 | 0 | 0 | 0 | 0 | 7 |
@@ -44,4 +44,4 @@ within 'full' works is not yet checked against a movement list.
 | Sacred songs | 5 | 0 | 0 | 0 | 0 | 5 |
 | Quodlibet | 1 | 0 | 0 | 0 | 0 | 1 |
 | Organ sonatas | 6 | 2 | 0 | 0 | 0 | 4 |
-| **Total** | 1263 | 513 | 9 | 123 | 0 | 618 |
+| **Total** | 1263 | 513 | 20 | 123 | 0 | 607 |
