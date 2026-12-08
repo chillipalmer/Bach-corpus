@@ -104,6 +104,7 @@ def process_movement(ctx: Ctx, manifest: dict, mv: dict) -> dict:
     loaded = {}
     for t in mv["transcriptions"]:
         tres = {"id": t["id"], "source": t["source"], "format": t["format"],
+                "lineage": t.get("lineage") or ctx.config["sources"][t["source"]].get("lineage", t["source"]),
                 **{k: t[k] for k in ("arrangement", "match_status", "score_no") if k in t}}
         try:
             path, tier, licence = archived_path(ctx, manifest, t)
@@ -171,7 +172,10 @@ def grade(tres: dict, mres: dict) -> dict:
     nominal = mres.get("nominal_voices")
     n = max(v["n_notes"], 1)
     explicit = v["voice_source"].get("explicit", 0) / n
-    comps = [c for c in mres["comparisons"] if tres["id"] in (c["a"], c["b"])]
+    lineage = {t["id"]: t.get("lineage") for t in mres["transcriptions"]}
+    # only comparisons with an independent transcription (different encoding lineage) verify anything
+    comps = [c for c in mres["comparisons"] if tres["id"] in (c["a"], c["b"])
+             and (lineage.get(c["a"]) is None or lineage.get(c["a"]) != lineage.get(c["b"]))]
     best = max(comps, key=lambda c: c["pitch_onset_agreement"], default=None)
     count_ok = nominal is None or len(v["main_voices"]) == nominal
     # Voice consistency only counts against this transcription when the partner is itself a

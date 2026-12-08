@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import os
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -35,11 +36,33 @@ ORN = {"trill": "trill", "prall": "mordent_upper", "mordent": "mordent", "turn":
 ARTS = {"staccato", "staccatissimo", "tenuto", "accent", "marcato", "portato", "espressivo"}
 
 
+def _find_version(workdir: Path, ly_file: Path) -> str | None:
+    pat = re.compile(r'\\version\s+"([\d.]+)"')
+    m = pat.search(ly_file.read_text(errors="replace"))
+    if m:
+        return m.group(1)
+    for f in sorted(workdir.rglob("*version*")) + sorted(workdir.rglob("*.ily")):
+        if f.is_file():
+            m = pat.search(f.read_text(errors="replace"))
+            if m:
+                return m.group(1)
+    return None
+
+
 def run_lilypond(ly_file: Path, workdir: Path, timeout: int = 300) -> tuple[Path, list[str]]:
     """Run convert-ly + lilypond on a copy; return path to events TSV and log lines."""
     log: list[str] = []
-    cv = subprocess.run(["convert-ly", "-e", str(ly_file)], cwd=workdir, capture_output=True, text=True)
-    if cv.returncode != 0:
+    vmain = _find_version(workdir, ly_file)
+    own_v = re.search(r"\\version\s+\"", ly_file.read_text(errors="replace"))
+    cv = subprocess.run(["convert-ly", "-e"] + ([] if own_v or not vmain else [f"--from={vmain}"]) + [str(ly_file)],
+                        cwd=workdir, capture_output=True, text=True)
+    # Included files are converted too; files without their own \version use the main file's version.
+    for f in sorted(x for x in workdir.rglob("*") if x.suffix in (".ly", ".ily", ".lyi") and x != ly_file):
+        has_v = re.search(r"\\version\s+\"", f.read_text(errors="replace"))
+        if has_v or vmain:
+            args = ["convert-ly", "-e"] + ([] if has_v else [f"--from={vmain}"]) + [str(f)]
+            subprocess.run(args, cwd=f.parent, capture_output=True, text=True)
+    if cv.returncode != 0 and not vmain:
         # convert-ly stops at the last rule it can apply; LilyPond may still read the file correctly,
         # so this is a warning. Real failures show up as LilyPond errors or as cross-source mismatches.
         last = [ln for ln in cv.stderr.splitlines() if ln.strip()][-4:]
@@ -107,6 +130,8 @@ def parse_logger_tsv(tsv: Path, transcription_id: str, score_no: int | None = No
                 ev.warnings.append(f"microtonal alteration {alt}")
             ev.step, ev.alter, ev.octave = step, int(alter2), int(octv)
             ev.midi = midi_from_spelling(step, ev.alter, ev.octave)
+            if len(f) > 17 and f[17]:
+                ev.warnings.append(f"transposing instrument: written pitch shifted {f[17]} semitones to concert pitch")
             if "TieEvent" in art_list:
                 ev.tie = "start"
             ev.ornaments = [ORN[a] for a in art_list if a in ORN]
@@ -183,7 +208,9 @@ def lily_log(ly_file: Path, cache_dir: Path | None = None) -> tuple[str | None, 
     With cache_dir, results are cached by a digest of the piece directory plus the file name."""
     key = None
     if cache_dir is not None:
-        key = f"{_dir_digest(ly_file.parent)[:24]}-{ly_file.name}"
+        import hashlib
+        tool = hashlib.sha256(LOGGER.read_bytes() + Path(__file__).read_bytes()).hexdigest()[:8]
+        key = f"{_dir_digest(ly_file.parent)[:24]}-{tool}-{ly_file.name}"
         hit = cache_dir / f"{key}.json"
         if hit.exists():
             d = json.loads(hit.read_text())

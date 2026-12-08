@@ -62,7 +62,7 @@ W00056.V1.M02,848/2,848,Keyboard works,Fugue 3 a 3 (WTC 1),3,2,2,1,A,C,A,0.99796
 W00057.V1.M01,849/1,849,Keyboard works,Prelude 4 (WTC 1),,2,2,1,D,C,D,0.36209,False
 W00057.V1.M02,849/2,849,Keyboard works,Fugue 4 a 5 (WTC 1),5,2,2,1,A,C,A,0.9965,True
 W00058.V1.M01,850/1,850,Keyboard works,Prelude 5 (WTC 1),,2,2,1,A,C,A,0.99863,False
-W00058.V1.M02,850/2,850,Keyboard works,Fugue 5 a 4 (WTC 1),4,2,2,0,,,B,0.98995,False
+W00058.V1.M02,850/2,850,Keyboard works,Fugue 5 a 4 (WTC 1),4,2,2,1,B,C,B,0.98995,True
 W00059.V1.M01,851/1,851,Keyboard works,Prelude 6 (WTC 1),,2,2,1,C,C,A,0.99874,False
 W00059.V1.M02,851/2,851,Keyboard works,Fugue 6 a 3 (WTC 1),3,2,2,1,A,C,A,0.99598,True
 W00060.V1.M01,856/1,856,Keyboard works,Prelude 11 (WTC 1),,2,2,1,A,B,A,1.0,False
@@ -85,15 +85,15 @@ W00062.V1.M13,1080,1080,"Musical Offering, Art of Fugue",Canon alla Duodecima in
 W00062.V1.M14,1080,1080,"Musical Offering, Art of Fugue",Canon (artfugue-014),2,2,2,1,B,A,B,0.99807,False
 W00062.V1.M15,1080,1080,"Musical Offering, Art of Fugue",Contrpunctus XV: Canon in Augmentation in Inversion,2,2,2,1,A,A,A,0.9993,False
 W00062.V1.M16,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 16 (XIII), a 3. (rectus)",3,2,2,1,D,A,D,0.61243,False
-W00062.V1.M17,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 16 (XIII), a 3. (inversus)",3,1,1,0,,,Unverified,,False
+W00062.V1.M17,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 16 (XIII), a 3. (inversus)",3,2,2,1,D,B,D,0.49264,True
 W00062.V1.M18,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 18 (XII), a 4. (rectus)",4,1,1,0,,,Unverified,,False
-W00062.V1.M19,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 18 (XII), a 4. (inversus)",4,1,1,0,,,Unverified,,False
+W00062.V1.M19,1080,1080,"Musical Offering, Art of Fugue","Contrapunctus 18 (XII), a 4. (inversus)",4,2,2,1,D,B,D,0.49907,True
 W00062.V1.M20,1080,1080,"Musical Offering, Art of Fugue",Contrapunctus XIX: Quadruple Fugue on the name B-A-C-H,4,2,2,1,A,A,A,0.9993,False
+W00062.V1.M21,1080/21,1080,"Musical Offering, Art of Fugue",Contrapunctus XVII - Fuga a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
 W00063.V1.M01,599,599,Organ works,"Nun komm, der Heiden Heiland",4,1,1,1,C,B,C,,True
 W00063.V1.M02,599/2,599,Organ works,Nun komm' der Heiden Heiland,,0,0,0,,,,,False
 W00064.V1.M01,582,582,Organ works,Passacaglia and Fugue,,1,1,1,C,B,C,,False
-W00064.V1.M02,582/2,582,Organ works,Complete Score,,1,1,1,C,B,C,,False
-W00064.V1.M03,582/3,582,Organ works,Passacaglia,,0,0,0,,,,,False
+W00064.V1.M02,582/2,582,Organ works,Complete Score,,1,1,1,Unverified,B,Unverified,,False
 W00065.V1.M01,1001/1,1001,"Solo violin, cello, flute",Adagio,,2,2,1,B,C,B,0.97368,False
 W00065.V1.M02,1001/2,1001,"Solo violin, cello, flute",Fuga,,2,2,1,B,C,B,0.98342,False
 W00065.V1.M03,1001/3,1001,"Solo violin, cello, flute",Siciliano,,2,2,1,B,C,B,0.9726,False
@@ -134,7 +134,7 @@ W00081.V1.M08,145.8,145,Cantatas,"Chorale: Jesus, meine Zuversicht",4,4,4,1,B,A,
 W00082.V1.M01,318,318,Chorales and songs,Gottes Sohn ist kommen,4,5,5,1,A,A,A,1.0,False
 W00083.V1.M01,351,351,Chorales and songs,Ich hab mein Sach Gott heimgestellt,4,5,5,1,A,A,A,1.0,False
 W00084.V1.M01,302,302,Chorales and songs,Ein feste Burg ist unser Gott,4,5,5,1,A,A,A,1.0,False
-W00085.V1.M06,28.6,28,Cantatas,Chorale: Zeuch ein zu deinen Toren,4,6,6,2,A,A,A,1.0,False
+W00085.V1.M06,28.6,28,Cantatas,Chorale: Zeuch ein zu deinen Toren,4,6,6,2,B,A,A,1.0,False
 W00086.V1.M01,415,415,Chorales and songs,Valet will ich dir geben,4,5,5,1,A,A,A,1.0,False
 W00087.V1.M06,148.6,148,Cantatas,Chorale: Wo soll ich fliehen hin,4,4,4,1,B,A,A,0.99515,False
 W00088.V1.M07,20.7,20,Cantatas,"Chorale: O Ewigkeit, du Donnerwort",4,6,6,1,B,A,A,1.0,False
@@ -248,8 +248,8 @@ W00165.V1.M08,64.8,64,Cantatas,"Chorale: Jesu, meine Freude",4,4,4,1,B,A,B,0.994
 W00166.V1.M01,367,367,Chorales and songs,In allen meinen Taten,4,5,5,1,A,A,A,1.0,False
 W00167.V1.M01,409,409,Chorales and songs,Seelenbräutigam,4,5,5,1,B,A,A,1.0,False
 W00168.V1.M01,368,368,Chorales and songs,In dulci jubilo,4,5,5,1,A,A,A,1.0,False
-W00169.V1.M01,339,339,Chorales and songs,Wer in dem Schutz des Höchsten ist,4,6,6,2,A,A,A,1.0,False
-W00170.V1.M01,420,420,Chorales and songs,"Warum betrübst du dich, mein Herz",4,5,5,1,A,A,A,0.995,False
+W00169.V1.M01,339,339,Chorales and songs,Wer in dem Schutz des Höchsten ist,4,6,6,2,B,A,A,1.0,False
+W00170.V1.M01,420,420,Chorales and songs,"Warum betrübst du dich, mein Herz",4,5,5,1,B,A,A,0.995,False
 W00171.V1.M01,434,434,Chorales and songs,Wer nur den lieben Gott la&szlig;t walten,4,5,5,1,A,A,A,1.0,False
 W00172.V1.M01,427,427,Chorales and songs,Wenn ich in Angst und Not,4,5,5,1,A,A,A,1.0,False
 W00173.V1.M01,414,414,Chorales and songs,Uns ist ein Kindlein heut geborn,4,4,4,1,B,A,B,0.99398,False
@@ -278,7 +278,7 @@ W00194.V1.M01,410,410,Chorales and songs,"Sei gegrü&szlig;et, Jesu gütig",4,5,
 W00195.V1.M01,400,400,Chorales and songs,"O Herzensangst, o Bangigkeit",4,5,5,1,B,A,A,1.0,False
 W00196.V1.M01,364,364,Chorales and songs,"Jesus Christus, unser Heiland",4,5,5,1,B,A,A,1.0,False
 W00197.V1.M01,365,365,Chorales and songs,"Jesus, meine Zuversicht",4,5,5,1,A,A,A,1.0,False
-W00198.V1.M01,306,306,Chorales and songs,Erstanden ist der heil'ge Christ,4,5,5,1,A,A,A,1.0,False
+W00198.V1.M01,306,306,Chorales and songs,Erstanden ist der heil'ge Christ,4,5,5,1,B,A,B,1.0,False
 W00199.V1.M01,253,253,Chorales and songs,"Ach bleib bei uns, Herr Jesu Christ",4,6,6,1,A,A,A,1.0,False
 W00200.V1.M07,140.7,140,Cantatas,"Chorale: Wachet auf, ruft uns die Stimme",4,4,4,1,B,A,B,0.9894,False
 W00201.V1.M01,265,265,Chorales and songs,Als Jesus Christus in der Nacht,4,5,5,1,A,A,A,1.0,False
@@ -300,7 +300,7 @@ W00216.V1.M01,276,276,Chorales and songs,Christ ist erstanden,4,5,5,1,A,A,A,1.0,
 W00217.V1.M01,283,283,Chorales and songs,"Christus, der uns selig macht",4,6,6,2,A,A,A,1.0,False
 W00218.V1.M01,343,343,Chorales and songs,"Hilf, Gott, la&szlig; mir's gelingen",4,6,6,2,A,A,A,1.0,False
 W00219.V1.M01,284,284,Chorales and songs,"Christus ist erstanden, hat überwunden",4,5,5,1,A,A,A,0.99625,False
-W00220.V1.M01,402,402,Chorales and songs,"O Mensch, bewein dein' Sünde gro&szlig;",4,6,6,2,A,A,A,1.0,False
+W00220.V1.M01,402,402,Chorales and songs,"O Mensch, bewein dein' Sünde gro&szlig;",4,6,6,2,B,A,B,1.0,False
 W00221.V1.M01,407,407,Chorales and songs,O wir armen Sünder,4,5,5,1,A,A,A,0.99746,False
 W00222.V1.M01,403,403,Chorales and songs,"O Mensch, schau Jesum Christum an",4,5,5,1,A,A,A,1.0,False
 W00223.V1.M06,166.6,166,Cantatas,"Chorale: Wer wei&szlig;, wie nahe mir mein Ende",4,5,5,1,A,A,A,1.0,False
@@ -331,7 +331,7 @@ W00247.V1.M01,273,273,Chorales and songs,"Christ, der du bist der helle Tag",4,5
 W00248.V1.M01,296,296,Chorales and songs,Die Nacht ist kommen,4,7,7,1,B,A,A,1.0,False
 W00249.V1.M01,297,297,Chorales and songs,Die Sonn hat sich mit ihrem Glanz,4,5,5,1,A,A,A,1.0,False
 W00250.V1.M01,320,320,Chorales and songs,Gott lebet noch,4,5,5,1,A,A,A,1.0,False
-W00251.V1.M01,325,325,Chorales and songs,"Heilig, heilig",4,6,6,2,A,A,A,1.0,False
+W00251.V1.M01,325,325,Chorales and songs,"Heilig, heilig",4,6,6,2,B,A,B,1.0,False
 W00252.V1.M01,335,335,Chorales and songs,"O Jesu, du mein Bräutigam",4,6,6,2,B,A,A,1.0,False
 W00253.V1.M01,423,423,Chorales and songs,"Was betrübst du dich, mein Herze",4,5,5,1,A,A,A,1.0,False
 W00254.V1.M01,310,310,Chorales and songs,Es wind schier der letzte Tag,4,4,4,0,,,A,1.0,False
@@ -353,7 +353,7 @@ W00269.V1.M06,77.6,77,Cantatas,"Chorale: Ach Gott, vom Himmel seih darein",4,4,4
 W00270.V1.M06,25.6,25,Cantatas,"Chorale: Weg, mein Herz, mit den Gedanken",4,6,6,2,B,A,A,1.0,False
 W00271.V1.M01,378,378,Chorales and songs,Mein' Augen schlie&szlig; ich jetzt,4,5,5,1,A,A,A,1.0,False
 W00272.V1.M01,307,307,Chorales and songs,Es ist gewi&szlig;lich an der Zeit,4,5,5,1,A,A,A,1.0,False
-W00273.V1.M04,158.4,158,Cantatas,Chorale: Christ lag in Todesbanden,4,5,5,1,B,A,A,0.99635,False
+W00273.V1.M04,158.4,158,Cantatas,Chorale: Christ lag in Todesbanden,4,5,5,1,B,A,B,0.99635,False
 W00274.V1.M06,2.6,2,Cantatas,"Chorale: Ach Gott, vom Himmel sieh darein",4,4,4,1,A,A,A,1.0,False
 W00275.V1.M03,48.3,48,Cantatas,Chorale: Ach Gott und Herr,4,4,4,1,B,A,B,1.0,False
 W00275.V1.M07,48.7,48,Cantatas,"Chorale: Herr Jesu Christ, du höchstes Gut",4,4,4,1,B,A,A,1.0,False
@@ -375,11 +375,11 @@ W00290.V1.M01,257,257,Chorales and songs,Wär Gott nicht mit uns diese Zeit,4,5,
 W00291.V1.M01,270,270,Chorales and songs,Befiehl du deine Wege,4,5,5,1,A,A,A,1.0,False
 W00292.V1.M01,331,331,Chorales and songs,"Herr, ich habe mi&szlig;gehandelt",4,5,5,1,A,A,A,1.0,False
 W00293.V1.M01,314,314,Chorales and songs,"Gelobet seist du, Jesu Christ",4,8,8,1,A,A,A,1.0,False
-W00294.V1.M01,392,392,Chorales and songs,Nun ruhen alle Wälder,4,7,7,1,A,A,A,0.99539,False
+W00294.V1.M01,392,392,Chorales and songs,Nun ruhen alle Wälder,4,7,7,1,B,A,A,0.99539,False
 W00295.V1.M01,917,917,Keyboard works,Es ist das Heil uns kommen her,4,4,4,1,A,A,A,1.0,False
 W00296.V1.M07,101.7,101,Cantatas,"Chorale: Nimm von uns, Herr, du treuer Gott",4,4,4,1,D,A,A,1.0,False
 W00297.V1.M07,12.7,12,Cantatas,"Chorale: Was Gott tut, das ist wohlgetan",4,5,5,1,C,A,A,1.0,False
-W00298.V1.M08,113.8,113,Cantatas,"Chorale: Herr Jesu Christ, du höchstes Gut",4,4,4,1,A,A,A,0.99522,False
+W00298.V1.M08,113.8,113,Cantatas,"Chorale: Herr Jesu Christ, du höchstes Gut",4,4,4,1,B,A,A,0.99522,False
 W00299.V1.M01,390,390,Chorales and songs,"Nun lob, mein Seel, den Herren",4,5,5,1,A,A,A,1.0,False
 W00300.V1.M07,78.7,78,Cantatas,"Chorale: Jesu, der du meine Seele",4,4,4,1,A,A,A,0.99647,False
 W00301.V1.M07,19.7,19,Cantatas,"Chorale: Weg, mein Herz, mit den Gedanken",4,3,3,1,D,B,C,0.9619,True
@@ -421,7 +421,7 @@ W00336.V1.M07,44.7,44,Cantatas,Chorale: Nun ruhen alle Wälder,4,4,4,1,A,A,A,1.0
 W00337.V1.M01,358,358,Chorales and songs,"Jesu, meine Freude",4,5,5,1,A,A,A,0.9951,False
 W00338.V1.M01,422,422,Chorales and songs,Warum sollt ich mich denn grämen,4,5,5,1,A,A,A,1.0,False
 W00339.V1.M07,10.7,10,Cantatas,Chorale: Meine Seele erhebet den Herrn,4,4,4,1,A,A,A,1.0,False
-W00340.V1.M01,261,261,Chorales and songs,"Allein zu dir, Herr Jesu Christ",4,5,5,1,A,A,A,1.0,False
+W00340.V1.M01,261,261,Chorales and songs,"Allein zu dir, Herr Jesu Christ",4,5,5,1,B,A,A,1.0,False
 W00341.V1.M01,395,395,Chorales and songs,"O Welt, sieh hier dein Leben",4,5,5,1,A,A,A,1.0,False
 W00342.V1.M01,417,417,Chorales and songs,Von Gott will ich nicht lassen,4,5,5,1,A,A,A,1.0,False
 W00343.V1.M01,359,359,Chorales and songs,Jesu meiner Seelen Wonne,4,6,6,1,B,A,A,1.0,False
@@ -575,13 +575,13 @@ W00396.V1.M03,813/3,813,Keyboard works,Sarabande,,1,1,0,,,C,,False
 W00396.V1.M04,813/4,813,Keyboard works,Air,,1,1,0,,,Unverified,,False
 W00396.V1.M05,813/5,813,Keyboard works,Menuett,,1,1,0,,,Unverified,,False
 W00396.V1.M06,813/6,813,Keyboard works,Gigue,,1,1,0,,,Unverified,,False
-W00397.V1.M01,814/1,814,Keyboard works,Allemande,,2,2,0,,,A,1.0,False
-W00397.V1.M02,814/2,814,Keyboard works,Courante,,2,2,0,,,C,0.96364,False
-W00397.V1.M03,814/3,814,Keyboard works,Sarabande,,2,2,0,,,B,0.97403,False
-W00397.V1.M04,814/4,814,Keyboard works,Gavotte,,2,2,0,,,B,0.98734,False
-W00397.V1.M05,814/5,814,Keyboard works,Menuett,,2,2,0,,,D,0.87654,False
-W00397.V1.M06,814/6,814,Keyboard works,Trio,,2,2,0,,,B,0.97333,False
-W00397.V1.M07,814/7,814,Keyboard works,Gigue,,2,2,0,,,B,0.99232,False
+W00397.V1.M01,814/1,814,Keyboard works,Allemande,,2,2,1,A,B,A,1.0,False
+W00397.V1.M02,814/2,814,Keyboard works,Courante,,2,2,1,C,C,C,0.96364,False
+W00397.V1.M03,814/3,814,Keyboard works,Sarabande,,2,2,1,B,C,B,0.97403,False
+W00397.V1.M04,814/4,814,Keyboard works,Gavotte,,2,2,1,B,C,B,0.98734,False
+W00397.V1.M05,814/5,814,Keyboard works,Menuett,,2,2,1,D,C,D,0.87654,False
+W00397.V1.M06,814/6,814,Keyboard works,Trio,,2,2,1,B,C,B,0.97333,False
+W00397.V1.M07,814/7,814,Keyboard works,Gigue,,2,2,1,B,C,B,0.99232,False
 W00398.V1.M01,815/1,815,Keyboard works,Allemande,,1,1,0,,,Unverified,,False
 W00398.V1.M02,815/2,815,Keyboard works,Courante,,1,1,0,,,Unverified,,False
 W00398.V1.M03,815/3,815,Keyboard works,Sarabande,,1,1,0,,,Unverified,,False
@@ -604,14 +604,14 @@ W00400.V1.M05,817/5,817,Keyboard works,Polonaise,,1,1,0,,,C,,False
 W00400.V1.M06,817/6,817,Keyboard works,Bourree,,2,2,1,A,C,A,0.99815,False
 W00400.V1.M07,817/7,817,Keyboard works,Gigue,,2,2,1,A,C,A,0.99563,False
 W00400.V1.M08,817/8,817,Keyboard works,Menuett,,2,2,1,B,C,B,0.9898,False
-W00401.V1.M01,1002/1,1002,"Solo violin, cello, flute",Allemanda,,1,1,0,,,Unverified,,False
-W00401.V1.M02,1002/2,1002,"Solo violin, cello, flute",Double,,1,1,0,,,Unverified,,False
-W00401.V1.M03,1002/3,1002,"Solo violin, cello, flute",Corrente,,1,1,0,,,Unverified,,False
-W00401.V1.M04,1002/4,1002,"Solo violin, cello, flute",Double,,1,1,0,,,Unverified,,False
-W00401.V1.M05,1002/5,1002,"Solo violin, cello, flute",Sarabande,,1,1,0,,,Unverified,,False
-W00401.V1.M06,1002/6,1002,"Solo violin, cello, flute",Double,,1,1,0,,,Unverified,,False
-W00401.V1.M07,1002/7,1002,"Solo violin, cello, flute",TempoDiBorea,,1,1,0,,,Unverified,,False
-W00401.V1.M08,1002/8,1002,"Solo violin, cello, flute",Double,,1,1,0,,,Unverified,,False
+W00401.V1.M01,1002/1,1002,"Solo violin, cello, flute",Allemanda,,2,2,1,A,C,A,0.99631,False
+W00401.V1.M02,1002/2,1002,"Solo violin, cello, flute",Double,,2,2,1,A,A,A,1.0,False
+W00401.V1.M03,1002/3,1002,"Solo violin, cello, flute",Corrente,,2,2,1,A,A,A,1.0,False
+W00401.V1.M04,1002/4,1002,"Solo violin, cello, flute",Double,,2,2,1,A,A,A,1.0,False
+W00401.V1.M05,1002/5,1002,"Solo violin, cello, flute",Sarabande,,2,2,1,A,C,A,1.0,False
+W00401.V1.M06,1002/6,1002,"Solo violin, cello, flute",Double,,2,2,1,A,A,A,1.0,False
+W00401.V1.M07,1002/7,1002,"Solo violin, cello, flute",TempoDiBorea,,2,2,1,A,C,A,1.0,False
+W00401.V1.M08,1002/8,1002,"Solo violin, cello, flute",Double,,2,2,1,A,B,A,1.0,False
 W00402.V1.M01,1003/1,1003,"Solo violin, cello, flute",Grave,,2,2,1,B,B,B,0.98734,False
 W00402.V1.M02,1003/2,1003,"Solo violin, cello, flute",Fuga,,2,2,1,C,B,B,0.99282,False
 W00402.V1.M03,1003/3,1003,"Solo violin, cello, flute",Andante,,2,2,1,C,B,B,0.99306,False
@@ -631,34 +631,34 @@ W00405.V1.M03,1006/3,1006,"Solo violin, cello, flute",3. Gavotte en Rondeau,,1,1
 W00405.V1.M04,1006/4,1006,"Solo violin, cello, flute",Menuett,,3,3,2,D,B,D,0.52261,False
 W00405.V1.M05,1006/5,1006,"Solo violin, cello, flute",Bourée,,2,2,1,B,B,B,0.99636,False
 W00405.V1.M06,1006/6,1006,"Solo violin, cello, flute",Gigue,,2,2,1,B,A,B,1.0,False
-W00406.V1.M01,1007/1,1007,"Solo violin, cello, flute",Prelude,,2,2,0,,,C,0.9305,False
-W00406.V1.M02,1007/2,1007,"Solo violin, cello, flute",Allemande,,2,2,0,,,A,0.99789,False
-W00406.V1.M03,1007/3,1007,"Solo violin, cello, flute",Courante,,2,2,0,,,A,1.0,False
-W00406.V1.M04,1007/4,1007,"Solo violin, cello, flute",Sarabande,,2,2,0,,,B,0.99355,False
-W00406.V1.M05,1007/5,1007,"Solo violin, cello, flute",MenuetI,,2,2,0,,,B,0.97794,False
-W00406.V1.M06,1007/6,1007,"Solo violin, cello, flute",MenuetII,,2,2,0,,,A,1.0,False
-W00406.V1.M07,1007/7,1007,"Solo violin, cello, flute",Gique,,2,2,0,,,A,1.0,False
-W00407.V1.M01,1008/1,1008,"Solo violin, cello, flute",Prelude,,2,2,0,,,A,1.0,False
-W00407.V1.M02,1008/2,1008,"Solo violin, cello, flute",Allemande,,2,2,0,,,B,0.99465,False
-W00407.V1.M03,1008/3,1008,"Solo violin, cello, flute",Courante,,2,2,0,,,A,0.99733,False
-W00407.V1.M04,1008/4,1008,"Solo violin, cello, flute",Sarabande,,2,2,0,,,A,0.9951,False
-W00407.V1.M05,1008/5,1008,"Solo violin, cello, flute",MenuetI,,2,2,0,,,A,1.0,False
-W00407.V1.M06,1008/6,1008,"Solo violin, cello, flute",MenuetII,,2,2,0,,,A,1.0,False
-W00407.V1.M07,1008/7,1008,"Solo violin, cello, flute",Gique,,2,2,0,,,A,1.0,False
-W00408.V1.M01,1009/1,1009,"Solo violin, cello, flute",Prelude,,2,2,0,,,A,1.0,False
-W00408.V1.M02,1009/2,1009,"Solo violin, cello, flute",Allemande,,2,2,0,,,A,0.99794,False
-W00408.V1.M03,1009/3,1009,"Solo violin, cello, flute",Courante,,2,2,0,,,A,1.0,False
-W00408.V1.M04,1009/4,1009,"Solo violin, cello, flute",Sarabande,,2,2,0,,,A,0.99539,False
-W00408.V1.M05,1009/5,1009,"Solo violin, cello, flute",BourréeI,,2,2,0,,,D,0.54571,False
+W00406.V1.M01,1007/1,1007,"Solo violin, cello, flute",Prelude,,2,2,1,C,B,C,0.9305,False
+W00406.V1.M02,1007/2,1007,"Solo violin, cello, flute",Allemande,,2,2,1,A,B,A,0.99789,False
+W00406.V1.M03,1007/3,1007,"Solo violin, cello, flute",Courante,,2,2,1,A,A,A,1.0,False
+W00406.V1.M04,1007/4,1007,"Solo violin, cello, flute",Sarabande,,2,2,1,B,C,B,0.99355,False
+W00406.V1.M05,1007/5,1007,"Solo violin, cello, flute",MenuetI,,2,2,1,B,B,B,0.97794,False
+W00406.V1.M06,1007/6,1007,"Solo violin, cello, flute",MenuetII,,2,2,1,A,A,A,1.0,False
+W00406.V1.M07,1007/7,1007,"Solo violin, cello, flute",Gique,,2,2,1,A,B,A,1.0,False
+W00407.V1.M01,1008/1,1008,"Solo violin, cello, flute",Prelude,,2,2,1,A,A,A,1.0,False
+W00407.V1.M02,1008/2,1008,"Solo violin, cello, flute",Allemande,,2,2,1,B,C,B,0.99465,False
+W00407.V1.M03,1008/3,1008,"Solo violin, cello, flute",Courante,,2,2,1,A,B,A,0.99733,False
+W00407.V1.M04,1008/4,1008,"Solo violin, cello, flute",Sarabande,,2,2,1,A,C,A,0.9951,False
+W00407.V1.M05,1008/5,1008,"Solo violin, cello, flute",MenuetI,,2,2,1,A,C,A,1.0,False
+W00407.V1.M06,1008/6,1008,"Solo violin, cello, flute",MenuetII,,2,2,1,A,B,A,1.0,False
+W00407.V1.M07,1008/7,1008,"Solo violin, cello, flute",Gique,,2,2,1,A,C,A,1.0,False
+W00408.V1.M01,1009/1,1009,"Solo violin, cello, flute",Prelude,,2,2,1,A,B,A,1.0,False
+W00408.V1.M02,1009/2,1009,"Solo violin, cello, flute",Allemande,,2,2,1,A,B,A,0.99794,False
+W00408.V1.M03,1009/3,1009,"Solo violin, cello, flute",Courante,,2,2,1,A,B,A,1.0,False
+W00408.V1.M04,1009/4,1009,"Solo violin, cello, flute",Sarabande,,2,2,1,A,C,A,0.99539,False
+W00408.V1.M05,1009/5,1009,"Solo violin, cello, flute",BourréeI,,2,2,1,D,B,D,0.54571,False
 W00408.V1.M06,1009/6,1009,"Solo violin, cello, flute",BourréeII,,1,1,0,,,Unverified,,False
-W00408.V1.M07,1009/7,1009,"Solo violin, cello, flute",Gique,,2,2,0,,,A,0.99809,False
-W00409.V1.M01,1010/1,1010,"Solo violin, cello, flute",Prelude,,2,2,0,,,B,0.99398,False
-W00409.V1.M02,1010/2,1010,"Solo violin, cello, flute",Allemande,,2,2,0,,,B,0.99439,False
-W00409.V1.M03,1010/3,1010,"Solo violin, cello, flute",Courante,,2,2,0,,,A,0.99576,False
-W00409.V1.M04,1010/4,1010,"Solo violin, cello, flute",Sarabande,,2,2,0,,,B,0.99074,False
-W00409.V1.M05,1010/5,1010,"Solo violin, cello, flute",BourreeI,,2,2,0,,,A,1.0,False
-W00409.V1.M06,1010/6,1010,"Solo violin, cello, flute",BourreeII,,2,2,0,,,A,1.0,False
-W00409.V1.M07,1010/7,1010,"Solo violin, cello, flute",Gique,,2,2,0,,,A,0.99795,False
+W00408.V1.M07,1009/7,1009,"Solo violin, cello, flute",Gique,,2,2,1,A,C,A,0.99809,False
+W00409.V1.M01,1010/1,1010,"Solo violin, cello, flute",Prelude,,2,2,1,C,B,B,0.99398,False
+W00409.V1.M02,1010/2,1010,"Solo violin, cello, flute",Allemande,,2,2,1,B,B,B,0.99439,False
+W00409.V1.M03,1010/3,1010,"Solo violin, cello, flute",Courante,,2,2,1,A,C,A,0.99576,False
+W00409.V1.M04,1010/4,1010,"Solo violin, cello, flute",Sarabande,,2,2,1,B,C,B,0.99074,False
+W00409.V1.M05,1010/5,1010,"Solo violin, cello, flute",BourreeI,,2,2,1,A,A,A,1.0,False
+W00409.V1.M06,1010/6,1010,"Solo violin, cello, flute",BourreeII,,2,2,1,A,C,A,1.0,False
+W00409.V1.M07,1010/7,1010,"Solo violin, cello, flute",Gique,,2,2,1,A,A,A,0.99795,False
 W00410.V1.M01,1011/1,1011,"Solo violin, cello, flute",Prelude,,3,3,2,A,B,A,0.99855,False
 W00410.V1.M02,1011/2,1011,"Solo violin, cello, flute",Allemande,,3,3,2,B,A,B,0.97602,False
 W00410.V1.M03,1011/3,1011,"Solo violin, cello, flute",Courante,,3,3,2,B,B,B,0.98141,False
@@ -674,20 +674,20 @@ W00411.V1.M04,1012/4,1012,"Solo violin, cello, flute",Sarabande,,3,3,2,B,A,B,0.9
 W00411.V1.M05,1012/5,1012,"Solo violin, cello, flute",GavotteI,,3,3,2,B,A,B,1.0,False
 W00411.V1.M06,1012/6,1012,"Solo violin, cello, flute",GavotteII,,3,3,2,B,A,B,0.9907,False
 W00411.V1.M07,1012/7,1012,"Solo violin, cello, flute",Gique,,3,3,2,A,A,A,0.99542,False
-W00412.V1.M01,1013/1,1013,"Solo violin, cello, flute",Allemande,,3,3,1,A,A,A,1.0,False
+W00412.V1.M01,1013/1,1013,"Solo violin, cello, flute",Allemande,,3,3,1,C,A,C,1.0,False
 W00412.V1.M02,1013/2,1013,"Solo violin, cello, flute",Corrente,,3,3,1,A,A,A,1.0,False
 W00412.V1.M03,1013/3,1013,"Solo violin, cello, flute",Sarabande,,3,3,1,A,A,A,1.0,False
 W00412.V1.M04,1013/4,1013,"Solo violin, cello, flute",BourreeAnglaise,,3,3,1,A,A,A,1.0,False
-W00413.V1.M01,1046/1,1046,Concertos,Brandenburgische Konzerte F,,2,2,1,D,C,D,0.81375,False
+W00413.V1.M01,1046/1,1046,Concertos,Brandenburgische Konzerte F,,2,2,1,D,B,D,0.8253,False
 W00413.V1.M02,1046/2,1046,Concertos,Brandenburgische Konzerte F,,2,2,1,D,A,D,0.88442,False
 W00413.V1.M03,1046/3,1046,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
 W00413.V1.M04,1046/4,1046,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
 W00413.V1.M05,1046/5,1046,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
 W00413.V1.M06,1046/6,1046,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
 W00413.V1.M07,1046/7,1046,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
-W00414.V1.M01,1047/1,1047,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
-W00414.V1.M02,1047/2,1047,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
-W00414.V1.M03,1047/3,1047,Concertos,Brandenburgische Konzerte F,,1,1,0,,,Unverified,,False
+W00414.V1.M01,1047/1,1047,Concertos,Brandenburgische Konzerte F,,2,2,1,D,B,D,0.80292,False
+W00414.V1.M02,1047/2,1047,Concertos,Brandenburgische Konzerte F,,2,2,1,D,A,D,0.72552,False
+W00414.V1.M03,1047/3,1047,Concertos,Brandenburgische Konzerte F,,2,2,1,D,B,D,0.73173,False
 W00415.V1.M01,1048/1,1048,Concertos,Brandenburgische Konzerte G,,1,1,0,,,Unverified,,False
 W00415.V1.M02,1048/2,1048,Concertos,Brandenburgische Konzerte G,,1,1,0,,,Unverified,,False
 W00416.V1.M01,1049/1,1049,Concertos,Brandenburgische Konzerte G,,1,1,0,,,Unverified,,False
@@ -699,13 +699,13 @@ W00417.V1.M03,1050/3,1050,Concertos,Brandenburgische Konzerte D,,2,2,1,D,B,D,0.8
 W00418.V1.M01,1051/1,1051,Concertos,Brandenburgische Konzerte B,,1,1,0,,,Unverified,,False
 W00418.V1.M02,1051/2,1051,Concertos,Brandenburgische Konzerte B,,1,1,0,,,Unverified,,False
 W00418.V1.M03,1051/3,1051,Concertos,Brandenburgische Konzerte B,,1,1,0,,,Unverified,,False
-W00419.V1.M01,1006a/1,1006a,"Solo violin, cello, flute",1. Prélude,,2,2,2,C,B,C,0.94725,False
-W00419.V1.M02,1006a/2,1006a,"Solo violin, cello, flute",2. Loure,,2,2,2,C,A,C,0.9521,False
+W00419.V1.M01,1006a/1,1006a,"Solo violin, cello, flute",1. Prélude,,2,2,2,Unverified,A,Unverified,0.94725,False
+W00419.V1.M02,1006a/2,1006a,"Solo violin, cello, flute",2. Loure,,2,2,2,Unverified,A,Unverified,0.9521,False
 W00419.V1.M03,1006a/3,1006a,"Solo violin, cello, flute",3. Gavotte en Rondeau,,2,2,2,C,A,C,0.96966,False
-W00419.V1.M04,1006a/4,1006a,"Solo violin, cello, flute",4. Menuet I,,2,2,2,B,B,B,0.9789,False
-W00419.V1.M05,1006a/5,1006a,"Solo violin, cello, flute",5. Menuet II,,2,2,2,C,A,C,0.95984,False
-W00419.V1.M06,1006a/6,1006a,"Solo violin, cello, flute",6. Bourrée,,2,2,2,C,A,C,0.96067,False
-W00419.V1.M07,1006a/7,1006a,"Solo violin, cello, flute",7. Gigue,,2,2,2,C,A,C,0.92627,False
+W00419.V1.M04,1006a/4,1006a,"Solo violin, cello, flute",4. Menuet I,,2,2,2,Unverified,A,Unverified,0.9789,False
+W00419.V1.M05,1006a/5,1006a,"Solo violin, cello, flute",5. Menuet II,,2,2,2,Unverified,A,Unverified,0.95984,False
+W00419.V1.M06,1006a/6,1006a,"Solo violin, cello, flute",6. Bourrée,,2,2,2,Unverified,A,Unverified,0.96067,False
+W00419.V1.M07,1006a/7,1006a,"Solo violin, cello, flute",7. Gigue,,2,2,2,Unverified,A,Unverified,0.92627,False
 W00420.V1.M01,1017/1,1017,Chamber music,SONATA IV.,,1,1,1,Unverified,A,Unverified,,False
 W00420.V1.M02,1017/2,1017,Chamber music,SONATA IV.,,1,1,1,Unverified,A,Unverified,,False
 W00420.V1.M03,1017/3,1017,Chamber music,SONATA IV.,,1,1,1,Unverified,A,Unverified,,False
@@ -714,264 +714,279 @@ W00421.V1.M01,1030/1,1030,Chamber music,Andante,,1,1,1,Unverified,B,Unverified,,
 W00421.V1.M02,1030/2,1030,Chamber music,Andante,,1,1,1,C,C,C,,False
 W00421.V1.M03,1030/3,1030,Chamber music,Andante,,1,1,1,C,B,C,,False
 W00422.V1.M01,1031/1,1031,Chamber music,Siciliano,,1,1,1,Unverified,A,Unverified,,False
-W00423.V1.M01,1042/1,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
-W00423.V1.M02,1042/2,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
-W00423.V1.M03,1042/3,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
-W00424.V1.M01,1043/1,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
-W00424.V1.M02,1043/2,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
-W00424.V1.M03,1043/3,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
-W00425.V1.M01,1056R/1,1056R,Concertos,Largo,,1,1,0,,,Unverified,,False
-W00426.V1.M01,1068/1,1068,Orchestral suites,"from Suite No.3 in D, BWV 1068",,2,2,2,D,C,D,0.70662,False
-W00427.V1.M01,1087/1,1087,Later additions (BWV 1081+),1. Canon simplex,,6,6,4,A,A,A,1.0,False
-W00427.V1.M02,1087/2,1087,Later additions (BWV 1081+),1. Canon simplex,,3,3,2,A,A,A,1.0,False
-W00427.V1.M03,1087/3,1087,Later additions (BWV 1081+),1. Canon simplex,,3,3,2,A,A,A,1.0,False
-W00427.V1.M04,1087/4,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M05,1087/5,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M06,1087/6,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M07,1087/7,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M08,1087/8,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M09,1087/9,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M10,1087/10,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M11,1087/11,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,D,A,D,0.80675,False
-W00427.V1.M12,1087/12,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00427.V1.M13,1087/13,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
-W00428.V1.M01,117a/1,117a,Cantatas,Polonaise in F major,,1,1,1,Unverified,C,Unverified,,False
-W00429.V1.M01,230/1,230,Motets,BWV 230,,1,1,1,Unverified,A,Unverified,,False
-W00430.V1.M01,454/1,454,Chorales and songs,Left-aligned header,,1,1,1,Unverified,A,Unverified,,False
-W00431.V1.M01,462/1,462,Chorales and songs,Left-aligned header,,1,1,1,Unverified,A,Unverified,,False
-W00432.V1.M01,508/1,508,Chorales and songs,Moderato,,1,1,1,Unverified,A,Unverified,,False
-W00433.V1.M01,510/1,510,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
-W00434.V1.M01,511/1,511,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
-W00435.V1.M01,512/1,512,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
-W00436.V1.M01,515/1,515,Chorales and songs,Aria,,1,1,1,Unverified,A,Unverified,,False
-W00437.V1.M01,516/1,516,Chorales and songs,Aria “Warum betrübst du dich”,,1,1,1,Unverified,A,Unverified,,False
-W00438.V1.M01,528/1,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
-W00438.V1.M02,528/2,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
-W00438.V1.M03,528/3,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
-W00439.V1.M01,529/1,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
-W00439.V1.M02,529/2,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
-W00439.V1.M03,529/3,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
-W00440.V1.M01,533/1,533,Organ works,Movement 1,,1,1,1,C,C,C,,False
-W00440.V1.M02,533/2,533,Organ works,Movement 2,,1,1,1,Unverified,B,Unverified,,False
-W00441.V1.M01,536/1,536,Organ works,Movement 1,,1,1,1,C,C,C,,False
-W00441.V1.M02,536/2,536,Organ works,Movement 2,,1,1,1,Unverified,B,Unverified,,False
-W00442.V1.M01,542/1,542,Organ works,Fantasia et Fuga,,1,1,1,C,C,C,,False
-W00442.V1.M02,542/2,542,Organ works,Fantasia et Fuga,,1,1,1,Unverified,A,Unverified,,False
-W00443.V1.M01,544/1,544,Organ works,pro Organo pleno,,1,1,1,C,B,C,,False
-W00443.V1.M02,544/2,544,Organ works,pro Organo pleno,,1,1,1,Unverified,A,Unverified,,False
-W00444.V1.M01,549/1,549,Organ works," Bach, prélude et fugue en do mineur BWV 549",,1,1,1,C,B,C,,False
-W00445.V1.M01,565/1,565,Organ works,BWV 565,,1,1,1,C,C,C,,False
-W00446.V1.M01,568/1,568,Organ works,1. Adagio,,1,1,1,Unverified,C,Unverified,,False
-W00447.V1.M01,600/1,600,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00448.V1.M01,601/1,601,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00449.V1.M01,602/1,602,Organ works,Lob sey dem allmächtigen Gott,,1,1,1,Unverified,A,Unverified,,False
-W00450.V1.M01,603/1,603,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00451.V1.M01,604/1,604,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00452.V1.M01,605/1,605,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00453.V1.M01,606/1,606,Organ works,Vom Himmel hoch da komm' ich her,,1,1,1,Unverified,B,Unverified,,False
-W00454.V1.M01,607/1,607,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00455.V1.M01,608/1,608,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00456.V1.M01,609/1,609,Organ works,Movement 1,,2,2,2,D,B,D,0.81867,False
-W00457.V1.M01,610/1,610,Organ works,"Jesu, meine Freude",,1,1,1,Unverified,A,Unverified,,False
-W00458.V1.M01,611/1,611,Organ works,Choral in Alto,,1,1,1,C,B,C,,False
-W00459.V1.M01,612/1,612,Organ works,\,,1,1,1,C,B,C,,False
-W00460.V1.M01,613/1,613,Organ works,Helfft mir Gottes Güte preisen,,1,1,1,Unverified,A,Unverified,,False
-W00461.V1.M01,614/1,614,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00462.V1.M01,615/1,615,Organ works,In dir ist Freude,,1,1,1,Unverified,B,Unverified,,False
-W00463.V1.M01,616/1,616,Organ works,Mit Fried und Freud ich fahr dahin,,1,1,1,Unverified,B,Unverified,,False
-W00464.V1.M01,617/1,617,Organ works,Herr Gott nun schleuß den Himmel auf,,1,1,1,C,B,C,,False
-W00465.V1.M01,618/1,618,Organ works,"O Lamm Gottes, unschuldig",,1,1,1,Unverified,A,Unverified,,False
-W00466.V1.M01,619/1,619,Organ works,"Christe, du Lamm Gottes",,1,1,1,Unverified,A,Unverified,,False
-W00467.V1.M01,620/1,620,Organ works,in Canone al' Ottava,,1,1,1,C,B,C,,False
-W00468.V1.M01,621/1,621,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00469.V1.M01,622/1,622,Organ works,Movement 1,,1,1,1,C,A,C,,False
-W00470.V1.M01,623/1,623,Organ works,"Wir dancken dir H. Jesu Christ, daß du für uns gestorben bist",,1,1,1,Unverified,A,Unverified,,False
-W00471.V1.M01,624/1,624,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00472.V1.M01,625/1,625,Organ works,Movement 1,,2,2,2,C,A,C,0.94172,False
-W00473.V1.M01,626/1,626,Organ works,"Jesus Christus, unser Heiland",,1,1,1,Unverified,A,Unverified,,False
-W00474.V1.M01,627/1,627,Organ works,Christ ist erstanden,,1,1,1,Unverified,A,Unverified,,False
-W00475.V1.M01,628/1,628,Organ works,Erstanden ist der Heil'ge Christ,,1,1,1,Unverified,B,Unverified,,False
-W00476.V1.M01,629/1,629,Organ works,a 2 Clav. & Ped. in Canone,,1,1,1,Unverified,A,Unverified,,False
-W00477.V1.M01,630/1,630,Organ works,Heut triumphieret Gottes Sohn,,1,1,1,Unverified,B,Unverified,,False
-W00478.V1.M01,631a/1,631a,Organ works,"Komm Gott Schöpfer, Heiliger Geist",,1,1,1,C,A,C,,False
-W00479.V1.M01,632/1,632,Organ works,"Herr Jesu Christ, dich zu uns wend",,1,1,1,Unverified,B,Unverified,,False
-W00480.V1.M01,633/1,633,Organ works,"Liebster Jesu, wir sind hier",,1,1,1,Unverified,A,Unverified,,False
-W00481.V1.M01,634/1,634,Organ works,in Canone alla Quinta,,1,1,1,Unverified,A,Unverified,,False
-W00482.V1.M01,635/1,635,Organ works,\,,1,1,1,Unverified,A,Unverified,,False
-W00483.V1.M01,636/1,636,Organ works,Vater unser im Himmelreich,,1,1,1,Unverified,A,Unverified,,False
-W00484.V1.M01,637/1,637,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00485.V1.M01,638/1,638,Organ works,Es ist das Heil uns kommen her,,1,1,1,Unverified,A,Unverified,,False
-W00486.V1.M01,639/1,639,Organ works,Movement 1,,2,2,2,D,A,D,0.89885,False
-W00487.V1.M01,640/1,640,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00488.V1.M01,641/1,641,Organ works,Wenn wir in höchsten Nöten sein,,1,1,1,C,A,C,,False
-W00489.V1.M01,642/1,642,Organ works,Wer nur den lieben Gott lässt walten,,1,1,1,Unverified,B,Unverified,,False
-W00490.V1.M01,643/1,643,Organ works,Alle Menschen müssen sterben,,1,1,1,Unverified,A,Unverified,,False
-W00491.V1.M01,644/1,644,Organ works,"Ach wie nichtig, ach wie flüchtig",,1,1,1,Unverified,B,Unverified,,False
-W00492.V1.M01,645/1,645,Organ works,BWV 645,,1,1,1,Unverified,A,Unverified,,False
-W00493.V1.M01,646/1,646,Organ works,Movement 1,,1,1,1,C,A,C,,False
-W00494.V1.M01,647/1,647,Organ works,Wer nur den lieben Gott lässt walten,,1,1,1,Unverified,A,Unverified,,False
-W00495.V1.M01,648/1,648,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00496.V1.M01,649/1,649,Organ works,à 2 Clav. e Pedale,,1,1,1,Unverified,C,Unverified,,False
-W00497.V1.M01,650/1,650,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00498.V1.M01,651/1,651,Organ works,\,,1,1,1,Unverified,B,Unverified,,False
-W00499.V1.M01,652/1,652,Organ works,"Komm, heiliger Geist, Herre Gott",,1,1,1,C,A,C,,False
-W00500.V1.M01,653/1,653,Organ works,a 2 Clav. e Pedale,,1,1,1,C,A,C,,False
-W00501.V1.M01,653b/1,653b,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00502.V1.M01,654/1,654,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00503.V1.M01,655/1,655,Organ works,à 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00504.V1.M01,656/1,656,Organ works,3 Versus,,1,1,1,Unverified,B,Unverified,,False
-W00505.V1.M01,657/1,657,Organ works,Nun danket alle Gott,,1,1,1,Unverified,A,Unverified,,False
-W00506.V1.M01,658/1,658,Organ works,Movement 1,,1,1,1,Unverified,C,Unverified,,False
-W00507.V1.M01,659/1,659,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00508.V1.M01,660/1,660,Organ works,a due Bassi e Canto fermo,,1,1,1,Unverified,A,Unverified,,False
-W00509.V1.M01,661/1,661,Organ works,In Organo pleno,,1,1,1,Unverified,A,Unverified,,False
-W00510.V1.M01,662/1,662,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
-W00511.V1.M01,663/1,663,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
-W00512.V1.M01,664/1,664,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00513.V1.M01,665/1,665,Organ works,(sub Communione),,1,1,1,C,B,C,,False
-W00514.V1.M01,666/1,666,Organ works,(alio modo),,1,1,1,Unverified,B,Unverified,,False
-W00515.V1.M01,667/1,667,Organ works,In organo pleno,,1,1,1,C,C,C,,False
-W00516.V1.M01,668/1,668,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
-W00517.V1.M01,669/1,669,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00518.V1.M01,670/1,670,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00519.V1.M01,671/1,671,Organ works,Cum Organo pleno,,1,1,1,Unverified,A,Unverified,,False
-W00520.V1.M01,672/1,672,Organ works,"Kyrie, Gott Vater in Ewigkeit",,1,1,1,Unverified,B,Unverified,,False
-W00521.V1.M01,673/1,673,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
-W00522.V1.M01,674/1,674,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
-W00523.V1.M01,675/1,675,Organ works,Allein Gott in der Höh sei Ehr,,1,1,1,Unverified,B,Unverified,,False
-W00524.V1.M01,676/1,676,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00525.V1.M01,677/1,677,Organ works,Manualiter,,1,1,1,Unverified,A,Unverified,,False
-W00526.V1.M01,678/1,678,Organ works,a 2 Clav. e Pedale,,1,1,1,C,A,C,,False
-W00527.V1.M01,679/1,679,Organ works,Manualiter,,1,1,1,Unverified,A,Unverified,,False
-W00528.V1.M01,680/1,680,Organ works,In Organo pleno,,1,1,1,C,B,C,,False
-W00529.V1.M01,681/1,681,Organ works,Manualiter,,1,1,1,C,C,C,,False
-W00530.V1.M01,682/1,682,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00531.V1.M01,683/1,683,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
-W00532.V1.M01,687/1,687,Organ works,Aus tiefer Noth schrei' ich zu dir.,,1,1,1,C,B,C,,False
-W00533.V1.M01,693/1,693,Organ works,Ach Gott und Herr,,1,1,1,Unverified,B,Unverified,,False
-W00534.V1.M01,720/1,720,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
-W00535.V1.M01,721/1,721,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00536.V1.M01,723/1,723,Organ works,"Gelobet seist du, Jesu Christ",,1,1,1,Unverified,B,Unverified,,False
-W00537.V1.M01,724/1,724,Organ works,Gottes Sohn ist kommen,,1,1,1,C,B,C,,False
-W00538.V1.M01,727/1,727,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,B,Unverified,,False
-W00539.V1.M01,734/1,734,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
-W00540.V1.M01,735/1,735,Organ works,Valet will ich dir geben,,1,1,1,C,B,C,,False
-W00541.V1.M01,751/1,751,Organ works,In Dulci Jubilo,,1,1,1,Unverified,A,Unverified,,False
-W00542.V1.M01,769/1,769,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
-W00542.V1.M02,769/2,769,Organ works,Movement 2,,1,1,1,Unverified,A,Unverified,,False
-W00542.V1.M03,769/3,769,Organ works,Movement 3,,1,1,1,Unverified,A,Unverified,,False
-W00542.V1.M04,769/4,769,Organ works,Movement 4,,1,1,1,Unverified,A,Unverified,,False
-W00542.V1.M05,769/5,769,Organ works,Movement 5,,1,1,1,Unverified,C,Unverified,,False
-W00543.V1.M01,802/1,802,Keyboard works,Duetto I,,1,1,1,C,A,C,,False
-W00544.V1.M01,803/1,803,Keyboard works,from the Clavierübung Part III,,1,1,1,Unverified,A,Unverified,,False
-W00545.V1.M01,804/1,804,Keyboard works,BWV 804,,1,1,1,C,A,C,,False
-W00546.V1.M01,805/1,805,Keyboard works,BWV 805,,1,1,1,C,A,C,,False
-W00547.V1.M01,825/1,825,Keyboard works,1. Praeludium,,1,1,1,C,B,C,,False
-W00547.V1.M02,825/2,825,Keyboard works,2. Allemande,,1,1,1,Unverified,C,Unverified,,False
-W00547.V1.M03,825/3,825,Keyboard works,3. Corrente,,1,1,1,C,B,C,,False
-W00547.V1.M04,825/4,825,Keyboard works,4. Sarabande,,1,1,1,C,C,C,,False
-W00547.V1.M05,825/5,825,Keyboard works,5. Menuets,,1,1,1,Unverified,C,Unverified,,False
-W00547.V1.M06,825/6,825,Keyboard works,6. Giga,,1,1,1,Unverified,B,Unverified,,False
-W00548.V1.M01,826/1,826,Keyboard works,Movement 1,,1,1,1,C,C,C,,False
-W00548.V1.M02,826/2,826,Keyboard works,Movement 2,,1,1,1,Unverified,C,Unverified,,False
-W00549.V1.M01,827/1,827,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
-W00549.V1.M02,827/2,827,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
-W00549.V1.M03,827/3,827,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
-W00549.V1.M04,827/4,827,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
-W00549.V1.M05,827/5,827,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
-W00549.V1.M06,827/6,827,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
-W00550.V1.M01,828/1,828,Keyboard works,BWV 828,,1,1,1,Unverified,A,Unverified,,False
-W00550.V1.M02,828/2,828,Keyboard works,BWV 828,,1,1,1,Unverified,A,Unverified,,False
-W00550.V1.M03,828/3,828,Keyboard works,BWV 828,,1,1,1,C,A,C,,False
-W00550.V1.M04,828/4,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
-W00550.V1.M05,828/5,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
-W00550.V1.M06,828/6,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
-W00550.V1.M07,828/7,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
-W00551.V1.M01,829/1,829,Keyboard works,1. Praeambulum,,1,1,1,Unverified,B,Unverified,,False
-W00551.V1.M02,829/2,829,Keyboard works,2. Allemande,,1,1,1,C,C,C,,False
-W00551.V1.M03,829/3,829,Keyboard works,3. Corrente,,1,1,1,Unverified,B,Unverified,,False
-W00551.V1.M04,829/4,829,Keyboard works,4. Sarabande,,1,1,1,Unverified,A,Unverified,,False
-W00551.V1.M05,829/5,829,Keyboard works,5. Tempo di Minuetta,,1,1,1,Unverified,B,Unverified,,False
-W00551.V1.M06,829/6,829,Keyboard works,6. Passepied,,1,1,1,Unverified,A,Unverified,,False
-W00551.V1.M07,829/7,829,Keyboard works,7. Gigue,,1,1,1,C,C,C,,False
-W00552.V1.M01,830/1,830,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
-W00552.V1.M02,830/2,830,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
-W00552.V1.M03,830/3,830,Keyboard works,1. Prelude,,1,1,1,Unverified,B,Unverified,,False
-W00552.V1.M04,830/4,830,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
-W00552.V1.M05,830/5,830,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
-W00552.V1.M06,830/6,830,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
-W00553.V1.M01,895/1,895,Keyboard works,Preludio,,1,1,1,C,C,C,,False
-W00553.V1.M02,895/2,895,Keyboard works,Preludio,,1,1,1,C,C,C,,False
-W00554.V1.M01,903/1,903,Keyboard works,"Chromatic Fantasy and Fugue, BWV 903",,1,1,1,Unverified,C,Unverified,,False
-W00554.V1.M02,903/2,903,Keyboard works,"Chromatic Fantasy and Fugue, BWV 903",,1,1,1,Unverified,A,Unverified,,False
-W00555.V1.M01,910/1,910,Keyboard works,in f sharp minor,,1,1,1,C,C,C,,False
-W00556.V1.M01,924/1,924,Keyboard works,Prelude in C Major,,1,1,1,C,A,C,,False
-W00556.V1.M02,924/2,924,Keyboard works,Prelude in C Major,,1,1,1,Unverified,C,Unverified,,False
-W00557.V1.M01,924a/1,924a,Keyboard works,Prelude,,1,1,1,Unverified,C,Unverified,,False
-W00558.V1.M02,926/2,926,Keyboard works,Praeludium 2,,1,1,1,Unverified,A,Unverified,,False
-W00559.V1.M10,928/10,928,Keyboard works,Praeludium 10,,1,1,1,Unverified,C,Unverified,,False
-W00560.V1.M01,933/1,933,Keyboard works,Bwv 933,,1,1,1,Unverified,A,Unverified,,False
-W00561.V1.M01,934/1,934,Keyboard works,Bwv 934,,1,1,1,Unverified,A,Unverified,,False
-W00562.V1.M01,935/1,935,Keyboard works,Bwv 935,,1,1,1,Unverified,B,Unverified,,False
-W00563.V1.M01,936/1,936,Keyboard works,Bwv 936,,1,1,1,Unverified,A,Unverified,,False
-W00564.V1.M01,937/1,937,Keyboard works,Bwv 937,,1,1,1,Unverified,A,Unverified,,False
-W00565.V1.M01,938/1,938,Keyboard works,\,,1,1,1,Unverified,A,Unverified,,False
-W00566.V1.M01,939/1,939,Keyboard works,Bwv 939,,1,1,1,Unverified,A,Unverified,,False
-W00567.V1.M01,940/1,940,Keyboard works,Bwv 940,,1,1,1,Unverified,B,Unverified,,False
-W00568.V1.M01,941/1,941,Keyboard works,Bwv 941,,1,1,1,Unverified,A,Unverified,,False
-W00569.V1.M01,942/1,942,Keyboard works,Bwv 942,,1,1,1,Unverified,A,Unverified,,False
-W00570.V1.M01,943/1,943,Keyboard works,Bwv 943,,1,1,1,Unverified,A,Unverified,,False
-W00571.V1.M01,944/1,944,Keyboard works,Fantasia und Fuge a-Moll,,1,1,1,Unverified,A,Unverified,,False
-W00571.V1.M02,944/2,944,Keyboard works,Fantasia und Fuge a-Moll,,1,1,1,C,C,C,,False
-W00572.V1.M01,952/1,952,Keyboard works,Fugue in C major,,1,1,1,Unverified,B,Unverified,,False
-W00573.V1.M01,988/1,988,Keyboard works,Aria,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M02,988/2,988,Keyboard works,Variatio 1. a 1 Clav.,,1,1,1,Unverified,B,Unverified,,False
-W00573.V1.M03,988/3,988,Keyboard works,Variatio 2. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M04,988/4,988,Keyboard works,Variatio 3 Canone all' Unisono. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M05,988/5,988,Keyboard works,Variatio 4. a 1 Clav,,1,1,1,C,C,C,,False
-W00573.V1.M06,988/6,988,Keyboard works,Variatio 5. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M07,988/7,988,Keyboard works,Variatio 6 Canone alla Seconda a 1 Clav,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M08,988/8,988,Keyboard works,Variatio 7. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M09,988/9,988,Keyboard works,Variatio 8. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M10,988/10,988,Keyboard works,Variatio 9. Canone alla Terza. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M11,988/11,988,Keyboard works,Variatio 10. Fughetta. a 1 Clav.,,1,1,1,C,C,C,,False
-W00573.V1.M12,988/12,988,Keyboard works,Variatio 11. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M13,988/13,988,Keyboard works,Variatio 12. Canone alla Quarta,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M14,988/14,988,Keyboard works,Variatio 13. a 2 Clav.,,1,1,1,Unverified,B,Unverified,,False
-W00573.V1.M15,988/15,988,Keyboard works,Variatio 14. a 2 Clav,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M16,988/16,988,Keyboard works,Variatio 15. Canone alla Quinta (in moto contrario). a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M17,988/17,988,Keyboard works,Variatio 16. Ouverture. a 1 Clav.,,1,1,1,C,B,C,,False
-W00573.V1.M18,988/18,988,Keyboard works,Variatio 17. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M19,988/19,988,Keyboard works,Variatio 18. Canone alla Sesta.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M20,988/20,988,Keyboard works,Variatio 19. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M21,988/21,988,Keyboard works,    Variatio 20. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M22,988/22,988,Keyboard works,Variatio 21. Canone alla Settima.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M23,988/23,988,Keyboard works,Variatio 22. a 1 Clav.,,1,1,1,C,C,C,,False
-W00573.V1.M24,988/24,988,Keyboard works,Variatio 23. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M25,988/25,988,Keyboard works,Variatio 24. Canone all'Ottava. a 1 Clav. ,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M26,988/26,988,Keyboard works,Variatio 25. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M27,988/27,988,Keyboard works,Variatio 26. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M28,988/28,988,Keyboard works,Variatio 27. Canone alla Nona. a 1 Clav. ,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M29,988/29,988,Keyboard works,Variatio 28. a 2 Clav,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M30,988/30,988,Keyboard works,Variatio 29. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
-W00573.V1.M31,988/31,988,Keyboard works,Variatio 30. Quodlibet. a 1 Clav.,,1,1,1,C,C,C,,False
-W00574.V1.M01,994/1,994,Keyboard works,Applicatio,,1,1,1,Unverified,A,Unverified,,False
-W00575.V1.M01,996/1,996,Lute works,Bourrée in E Minor,,1,1,1,Unverified,A,Unverified,,False
-W00576.V1.M01,997/1,997,Lute works,Preludio,,2,2,1,C,A,C,0.96247,False
-W00577.V1.M02,998/2,998,Lute works,Praeludium und Fuge,,1,1,1,Unverified,A,Unverified,,False
-W00578.V1.M03,Anh.113/3,Anh.113,BWV Anhang,Menuet,,1,1,1,Unverified,A,Unverified,,False
-W00579.V1.M01,Anh.114/1,Anh.114,BWV Anhang,ALLEGRO,,4,4,3,C,A,C,0.94527,False
-W00579.V1.M02,Anh.114/2,Anh.114,BWV Anhang,BWV Anh 114,,1,1,1,Unverified,A,Unverified,,False
-W00579.V1.M03,Anh.114/3,Anh.114,BWV Anhang,BWV Anh 114,,1,1,1,Unverified,A,Unverified,,False
-W00580.V1.M05,Anh.115/5,Anh.115,BWV Anhang,Menuet,,1,1,1,Unverified,B,Unverified,,False
-W00581.V1.M07,Anh.116/7,Anh.116,BWV Anhang,Menuet,,1,1,1,Unverified,A,Unverified,,False
-W00582.V1.M01,Anh.117b/1,Anh.117b,BWV Anhang,Polonaise in F major,,1,1,1,Unverified,A,Unverified,,False
-W00583.V1.M01,Anh.118/1,Anh.118,BWV Anhang,Minuet in B-flat major,,1,1,1,Unverified,A,Unverified,,False
-W00584.V1.M01,Anh.119/1,Anh.119,BWV Anhang,Polonaise in G minor,,1,1,1,Unverified,A,Unverified,,False
-W00585.V1.M01,Anh.120/1,Anh.120,BWV Anhang,Minuet in A minor,,1,1,1,Unverified,A,Unverified,,False
-W00586.V1.M01,Anh.121/1,Anh.121,BWV Anhang,Minuet in C minor,,1,1,1,Unverified,B,Unverified,,False
-W00587.V1.M22,Anh.126/22,Anh.126,BWV Anhang,Musette,,1,1,1,Unverified,A,Unverified,,False
-W00588.V1.M01,Anh.127/1,Anh.127,BWV Anhang,March in E-flat major,,1,1,1,Unverified,C,Unverified,,False
-W00589.V1.M01,Anh.128/1,Anh.128,BWV Anhang,Polonaise in D minor,,1,1,1,Unverified,A,Unverified,,False
-W00590.V1.M01,Anh.131/1,Anh.131,BWV Anhang,Air,,1,1,1,Unverified,A,Unverified,,False
-W00591.V1.M01,Anh.691/1,Anh.691,BWV Anhang,Chorale prelude “Wer nur den lieben Gott läßt walten”,,1,1,1,Unverified,B,Unverified,,False
+W00423.V1.M01,1041/1,1041,Concertos,Movement 1,,1,1,1,C,A,C,,False
+W00423.V1.M02,1041/2,1041,Concertos,Movement 2,,1,1,1,C,A,C,,False
+W00424.V1.M01,1042/1,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
+W00424.V1.M02,1042/2,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
+W00424.V1.M03,1042/3,1042,Concertos,for violin and strings (Score),,1,1,1,Unverified,B,Unverified,,False
+W00425.V1.M01,1043/1,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
+W00425.V1.M02,1043/2,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
+W00425.V1.M03,1043/3,1043,Concertos,Vivace,,1,1,1,Unverified,A,Unverified,,False
+W00426.V1.M01,1055/1,1055,Concertos,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00426.V1.M02,1055/2,1055,Concertos,Movement 2,,1,1,1,Unverified,A,Unverified,,False
+W00426.V1.M03,1055/3,1055,Concertos,Movement 3,,1,1,1,Unverified,A,Unverified,,False
+W00427.V1.M01,1056R/1,1056R,Concertos,Largo,,1,1,1,Unverified,A,Unverified,,False
+W00428.V1.M01,1068/1,1068,Orchestral suites,"from Suite No.3 in D, BWV 1068",,2,2,2,D,C,D,0.70662,False
+W00429.V1.M01,1087/1,1087,Later additions (BWV 1081+),1. Canon simplex,,6,6,4,A,A,A,1.0,False
+W00429.V1.M02,1087/2,1087,Later additions (BWV 1081+),1. Canon simplex,,3,3,2,A,A,A,1.0,False
+W00429.V1.M03,1087/3,1087,Later additions (BWV 1081+),1. Canon simplex,,3,3,2,A,A,A,1.0,False
+W00429.V1.M04,1087/4,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M05,1087/5,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M06,1087/6,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M07,1087/7,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M08,1087/8,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M09,1087/9,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M10,1087/10,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M11,1087/11,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,D,A,D,0.80675,False
+W00429.V1.M12,1087/12,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00429.V1.M13,1087/13,1087,Later additions (BWV 1081+),1. Canon simplex,,2,2,2,A,A,A,1.0,False
+W00430.V1.M01,117a/1,117a,Cantatas,Polonaise in F major,,1,1,1,Unverified,C,Unverified,,False
+W00431.V1.M01,230/1,230,Motets,BWV 230,,1,1,1,Unverified,A,Unverified,,False
+W00432.V1.M01,232/1,232,"Masses, Passions, Oratorios",Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M01,36b/1,36b,Cantatas,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M02,36b/2,36b,Cantatas,Movement 2,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M03,36b/3,36b,Cantatas,Movement 3,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M04,36b/4,36b,Cantatas,Movement 4,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M05,36b/5,36b,Cantatas,Movement 5,,1,1,1,Unverified,B,Unverified,,False
+W00433.V1.M06,36b/6,36b,Cantatas,Movement 6,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M07,36b/7,36b,Cantatas,Movement 7,,1,1,1,Unverified,A,Unverified,,False
+W00433.V1.M08,36b/8,36b,Cantatas,Movement 8,,1,1,1,Unverified,A,Unverified,,False
+W00434.V1.M01,454/1,454,Chorales and songs,Left-aligned header,,1,1,1,Unverified,A,Unverified,,False
+W00435.V1.M01,462/1,462,Chorales and songs,Left-aligned header,,1,1,1,Unverified,A,Unverified,,False
+W00436.V1.M01,508/1,508,Chorales and songs,Moderato,,1,1,1,Unverified,A,Unverified,,False
+W00437.V1.M01,510/1,510,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
+W00438.V1.M01,511/1,511,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
+W00439.V1.M01,512/1,512,Chorales and songs,Chorale setting \,,1,1,1,Unverified,A,Unverified,,False
+W00440.V1.M01,515/1,515,Chorales and songs,Aria,,1,1,1,Unverified,A,Unverified,,False
+W00441.V1.M01,516/1,516,Chorales and songs,Aria “Warum betrübst du dich”,,1,1,1,Unverified,A,Unverified,,False
+W00442.V1.M01,528/1,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
+W00442.V1.M02,528/2,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
+W00442.V1.M03,528/3,528,Organ works,1. Adagio,,1,1,1,Unverified,A,Unverified,,False
+W00443.V1.M01,529/1,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
+W00443.V1.M02,529/2,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
+W00443.V1.M03,529/3,529,Organ works,Sonata V,,1,1,1,C,A,C,,False
+W00444.V1.M01,533/1,533,Organ works,Movement 1,,1,1,1,C,C,C,,False
+W00444.V1.M02,533/2,533,Organ works,Movement 2,,1,1,1,Unverified,B,Unverified,,False
+W00445.V1.M01,536/1,536,Organ works,Movement 1,,1,1,1,C,C,C,,False
+W00445.V1.M02,536/2,536,Organ works,Movement 2,,1,1,1,Unverified,B,Unverified,,False
+W00446.V1.M01,542/1,542,Organ works,Fantasia et Fuga,,1,1,1,C,C,C,,False
+W00446.V1.M02,542/2,542,Organ works,Fantasia et Fuga,,1,1,1,Unverified,A,Unverified,,False
+W00447.V1.M01,544/1,544,Organ works,pro Organo pleno,,1,1,1,C,B,C,,False
+W00447.V1.M02,544/2,544,Organ works,pro Organo pleno,,1,1,1,Unverified,A,Unverified,,False
+W00448.V1.M01,549/1,549,Organ works," Bach, prélude et fugue en do mineur BWV 549",,1,1,1,C,B,C,,False
+W00449.V1.M01,565/1,565,Organ works,BWV 565,,1,1,1,C,C,C,,False
+W00450.V1.M01,568/1,568,Organ works,1. Adagio,,1,1,1,Unverified,C,Unverified,,False
+W00451.V1.M01,600/1,600,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00452.V1.M01,601/1,601,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00453.V1.M01,602/1,602,Organ works,Lob sey dem allmächtigen Gott,,1,1,1,Unverified,A,Unverified,,False
+W00454.V1.M01,603/1,603,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00455.V1.M01,604/1,604,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00456.V1.M01,605/1,605,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00457.V1.M01,606/1,606,Organ works,Vom Himmel hoch da komm' ich her,,1,1,1,Unverified,B,Unverified,,False
+W00458.V1.M01,607/1,607,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00459.V1.M01,608/1,608,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00460.V1.M01,609/1,609,Organ works,Movement 1,,2,2,2,D,B,D,0.81867,False
+W00461.V1.M01,610/1,610,Organ works,"Jesu, meine Freude",,1,1,1,Unverified,A,Unverified,,False
+W00462.V1.M01,611/1,611,Organ works,Choral in Alto,,1,1,1,C,B,C,,False
+W00463.V1.M01,612/1,612,Organ works,\,,1,1,1,C,B,C,,False
+W00464.V1.M01,613/1,613,Organ works,Helfft mir Gottes Güte preisen,,1,1,1,Unverified,A,Unverified,,False
+W00465.V1.M01,614/1,614,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00466.V1.M01,615/1,615,Organ works,In dir ist Freude,,1,1,1,Unverified,B,Unverified,,False
+W00467.V1.M01,616/1,616,Organ works,Mit Fried und Freud ich fahr dahin,,1,1,1,Unverified,B,Unverified,,False
+W00468.V1.M01,617/1,617,Organ works,Herr Gott nun schleuß den Himmel auf,,1,1,1,C,B,C,,False
+W00469.V1.M01,618/1,618,Organ works,"O Lamm Gottes, unschuldig",,1,1,1,Unverified,A,Unverified,,False
+W00470.V1.M01,619/1,619,Organ works,"Christe, du Lamm Gottes",,1,1,1,Unverified,A,Unverified,,False
+W00471.V1.M01,620/1,620,Organ works,in Canone al' Ottava,,1,1,1,C,B,C,,False
+W00472.V1.M01,621/1,621,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00473.V1.M01,622/1,622,Organ works,Movement 1,,1,1,1,C,A,C,,False
+W00474.V1.M01,623/1,623,Organ works,"Wir dancken dir H. Jesu Christ, daß du für uns gestorben bist",,1,1,1,Unverified,A,Unverified,,False
+W00475.V1.M01,624/1,624,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00476.V1.M01,625/1,625,Organ works,Movement 1,,2,2,2,C,A,C,0.94172,False
+W00477.V1.M01,626/1,626,Organ works,"Jesus Christus, unser Heiland",,1,1,1,Unverified,A,Unverified,,False
+W00478.V1.M01,627/1,627,Organ works,Christ ist erstanden,,1,1,1,Unverified,A,Unverified,,False
+W00479.V1.M01,628/1,628,Organ works,Erstanden ist der Heil'ge Christ,,1,1,1,Unverified,B,Unverified,,False
+W00480.V1.M01,629/1,629,Organ works,a 2 Clav. & Ped. in Canone,,1,1,1,Unverified,A,Unverified,,False
+W00481.V1.M01,630/1,630,Organ works,Heut triumphieret Gottes Sohn,,1,1,1,Unverified,B,Unverified,,False
+W00482.V1.M01,631a/1,631a,Organ works,"Komm Gott Schöpfer, Heiliger Geist",,1,1,1,C,A,C,,False
+W00483.V1.M01,632/1,632,Organ works,"Herr Jesu Christ, dich zu uns wend",,1,1,1,Unverified,B,Unverified,,False
+W00484.V1.M01,633/1,633,Organ works,"Liebster Jesu, wir sind hier",,1,1,1,Unverified,A,Unverified,,False
+W00485.V1.M01,634/1,634,Organ works,in Canone alla Quinta,,1,1,1,Unverified,A,Unverified,,False
+W00486.V1.M01,635/1,635,Organ works,\,,1,1,1,Unverified,A,Unverified,,False
+W00487.V1.M01,636/1,636,Organ works,Vater unser im Himmelreich,,1,1,1,Unverified,A,Unverified,,False
+W00488.V1.M01,637/1,637,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00489.V1.M01,638/1,638,Organ works,Es ist das Heil uns kommen her,,1,1,1,Unverified,A,Unverified,,False
+W00490.V1.M01,639/1,639,Organ works,Movement 1,,2,2,2,D,A,D,0.89885,False
+W00491.V1.M01,640/1,640,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00492.V1.M01,641/1,641,Organ works,Wenn wir in höchsten Nöten sein,,1,1,1,C,A,C,,False
+W00493.V1.M01,642/1,642,Organ works,Wer nur den lieben Gott lässt walten,,1,1,1,Unverified,B,Unverified,,False
+W00494.V1.M01,643/1,643,Organ works,Alle Menschen müssen sterben,,1,1,1,Unverified,A,Unverified,,False
+W00495.V1.M01,644/1,644,Organ works,"Ach wie nichtig, ach wie flüchtig",,1,1,1,Unverified,B,Unverified,,False
+W00496.V1.M01,645/1,645,Organ works,BWV 645,,1,1,1,Unverified,A,Unverified,,False
+W00497.V1.M01,646/1,646,Organ works,Movement 1,,1,1,1,C,A,C,,False
+W00498.V1.M01,647/1,647,Organ works,Wer nur den lieben Gott lässt walten,,1,1,1,Unverified,A,Unverified,,False
+W00499.V1.M01,648/1,648,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00500.V1.M01,649/1,649,Organ works,à 2 Clav. e Pedale,,1,1,1,Unverified,C,Unverified,,False
+W00501.V1.M01,650/1,650,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00502.V1.M01,651/1,651,Organ works,\,,1,1,1,Unverified,B,Unverified,,False
+W00503.V1.M01,652/1,652,Organ works,"Komm, heiliger Geist, Herre Gott",,1,1,1,C,A,C,,False
+W00504.V1.M01,653/1,653,Organ works,a 2 Clav. e Pedale,,1,1,1,C,A,C,,False
+W00505.V1.M01,653b/1,653b,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00506.V1.M01,654/1,654,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00507.V1.M01,655/1,655,Organ works,à 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00508.V1.M01,656/1,656,Organ works,3 Versus,,1,1,1,Unverified,B,Unverified,,False
+W00509.V1.M01,657/1,657,Organ works,Nun danket alle Gott,,1,1,1,Unverified,A,Unverified,,False
+W00510.V1.M01,658/1,658,Organ works,Movement 1,,1,1,1,Unverified,C,Unverified,,False
+W00511.V1.M01,659/1,659,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00512.V1.M01,660/1,660,Organ works,a due Bassi e Canto fermo,,1,1,1,Unverified,A,Unverified,,False
+W00513.V1.M01,661/1,661,Organ works,In Organo pleno,,1,1,1,Unverified,A,Unverified,,False
+W00514.V1.M01,662/1,662,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
+W00515.V1.M01,663/1,663,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
+W00516.V1.M01,664/1,664,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00517.V1.M01,665/1,665,Organ works,(sub Communione),,1,1,1,C,B,C,,False
+W00518.V1.M01,666/1,666,Organ works,(alio modo),,1,1,1,Unverified,B,Unverified,,False
+W00519.V1.M01,667/1,667,Organ works,In organo pleno,,1,1,1,C,C,C,,False
+W00520.V1.M01,668/1,668,Organ works,Movement 1,,1,1,1,Unverified,B,Unverified,,False
+W00521.V1.M01,669/1,669,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00522.V1.M01,670/1,670,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00523.V1.M01,671/1,671,Organ works,Cum Organo pleno,,1,1,1,Unverified,A,Unverified,,False
+W00524.V1.M01,672/1,672,Organ works,"Kyrie, Gott Vater in Ewigkeit",,1,1,1,Unverified,B,Unverified,,False
+W00525.V1.M01,673/1,673,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
+W00526.V1.M01,674/1,674,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
+W00527.V1.M01,675/1,675,Organ works,Allein Gott in der Höh sei Ehr,,1,1,1,Unverified,B,Unverified,,False
+W00528.V1.M01,676/1,676,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00529.V1.M01,677/1,677,Organ works,Manualiter,,1,1,1,Unverified,A,Unverified,,False
+W00530.V1.M01,678/1,678,Organ works,a 2 Clav. e Pedale,,1,1,1,C,A,C,,False
+W00531.V1.M01,679/1,679,Organ works,Manualiter,,1,1,1,Unverified,A,Unverified,,False
+W00532.V1.M01,680/1,680,Organ works,In Organo pleno,,1,1,1,C,B,C,,False
+W00533.V1.M01,681/1,681,Organ works,Manualiter,,1,1,1,C,C,C,,False
+W00534.V1.M01,682/1,682,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00535.V1.M01,683/1,683,Organ works,Manualiter,,1,1,1,Unverified,B,Unverified,,False
+W00536.V1.M01,687/1,687,Organ works,Aus tiefer Noth schrei' ich zu dir.,,1,1,1,C,B,C,,False
+W00537.V1.M01,693/1,693,Organ works,Ach Gott und Herr,,1,1,1,Unverified,B,Unverified,,False
+W00538.V1.M01,720/1,720,Organ works,a 2 Clav. e Pedale,,1,1,1,C,B,C,,False
+W00539.V1.M01,721/1,721,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00540.V1.M01,723/1,723,Organ works,"Gelobet seist du, Jesu Christ",,1,1,1,Unverified,B,Unverified,,False
+W00541.V1.M01,724/1,724,Organ works,Gottes Sohn ist kommen,,1,1,1,C,B,C,,False
+W00542.V1.M01,727/1,727,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,B,Unverified,,False
+W00543.V1.M01,734/1,734,Organ works,a 2 Clav. e Pedale,,1,1,1,Unverified,A,Unverified,,False
+W00544.V1.M01,735/1,735,Organ works,Valet will ich dir geben,,1,1,1,C,B,C,,False
+W00545.V1.M01,751/1,751,Organ works,In Dulci Jubilo,,1,1,1,Unverified,A,Unverified,,False
+W00546.V1.M01,769/1,769,Organ works,Movement 1,,1,1,1,Unverified,A,Unverified,,False
+W00546.V1.M02,769/2,769,Organ works,Movement 2,,1,1,1,Unverified,A,Unverified,,False
+W00546.V1.M03,769/3,769,Organ works,Movement 3,,1,1,1,Unverified,A,Unverified,,False
+W00546.V1.M04,769/4,769,Organ works,Movement 4,,1,1,1,Unverified,A,Unverified,,False
+W00546.V1.M05,769/5,769,Organ works,Movement 5,,1,1,1,Unverified,C,Unverified,,False
+W00547.V1.M01,802/1,802,Keyboard works,Duetto I,,1,1,1,C,A,C,,False
+W00548.V1.M01,803/1,803,Keyboard works,from the Clavierübung Part III,,1,1,1,Unverified,A,Unverified,,False
+W00549.V1.M01,804/1,804,Keyboard works,BWV 804,,1,1,1,C,A,C,,False
+W00550.V1.M01,805/1,805,Keyboard works,BWV 805,,1,1,1,C,A,C,,False
+W00551.V1.M01,825/1,825,Keyboard works,1. Praeludium,,1,1,1,C,B,C,,False
+W00551.V1.M02,825/2,825,Keyboard works,2. Allemande,,1,1,1,Unverified,C,Unverified,,False
+W00551.V1.M03,825/3,825,Keyboard works,3. Corrente,,1,1,1,C,B,C,,False
+W00551.V1.M04,825/4,825,Keyboard works,4. Sarabande,,1,1,1,C,C,C,,False
+W00551.V1.M05,825/5,825,Keyboard works,5. Menuets,,1,1,1,Unverified,C,Unverified,,False
+W00551.V1.M06,825/6,825,Keyboard works,6. Giga,,1,1,1,Unverified,B,Unverified,,False
+W00552.V1.M01,826/1,826,Keyboard works,Movement 1,,1,1,1,C,C,C,,False
+W00552.V1.M02,826/2,826,Keyboard works,Movement 2,,1,1,1,Unverified,C,Unverified,,False
+W00553.V1.M01,827/1,827,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
+W00553.V1.M02,827/2,827,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
+W00553.V1.M03,827/3,827,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
+W00553.V1.M04,827/4,827,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
+W00553.V1.M05,827/5,827,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
+W00553.V1.M06,827/6,827,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
+W00554.V1.M01,828/1,828,Keyboard works,BWV 828,,1,1,1,Unverified,A,Unverified,,False
+W00554.V1.M02,828/2,828,Keyboard works,BWV 828,,1,1,1,Unverified,A,Unverified,,False
+W00554.V1.M03,828/3,828,Keyboard works,BWV 828,,1,1,1,C,A,C,,False
+W00554.V1.M04,828/4,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
+W00554.V1.M05,828/5,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
+W00554.V1.M06,828/6,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
+W00554.V1.M07,828/7,828,Keyboard works,BWV 828,,1,1,1,Unverified,B,Unverified,,False
+W00555.V1.M01,829/1,829,Keyboard works,1. Praeambulum,,1,1,1,Unverified,B,Unverified,,False
+W00555.V1.M02,829/2,829,Keyboard works,2. Allemande,,1,1,1,C,C,C,,False
+W00555.V1.M03,829/3,829,Keyboard works,3. Corrente,,1,1,1,Unverified,B,Unverified,,False
+W00555.V1.M04,829/4,829,Keyboard works,4. Sarabande,,1,1,1,Unverified,A,Unverified,,False
+W00555.V1.M05,829/5,829,Keyboard works,5. Tempo di Minuetta,,1,1,1,Unverified,B,Unverified,,False
+W00555.V1.M06,829/6,829,Keyboard works,6. Passepied,,1,1,1,Unverified,A,Unverified,,False
+W00555.V1.M07,829/7,829,Keyboard works,7. Gigue,,1,1,1,C,C,C,,False
+W00556.V1.M01,830/1,830,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
+W00556.V1.M02,830/2,830,Keyboard works,1. Prelude,,1,1,1,Unverified,C,Unverified,,False
+W00556.V1.M03,830/3,830,Keyboard works,1. Prelude,,1,1,1,Unverified,B,Unverified,,False
+W00556.V1.M04,830/4,830,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
+W00556.V1.M05,830/5,830,Keyboard works,1. Prelude,,1,1,1,Unverified,A,Unverified,,False
+W00556.V1.M06,830/6,830,Keyboard works,1. Prelude,,1,1,1,C,C,C,,False
+W00557.V1.M01,895/1,895,Keyboard works,Preludio,,1,1,1,C,C,C,,False
+W00557.V1.M02,895/2,895,Keyboard works,Preludio,,1,1,1,C,C,C,,False
+W00558.V1.M01,903/1,903,Keyboard works,"Chromatic Fantasy and Fugue, BWV 903",,1,1,1,Unverified,C,Unverified,,False
+W00558.V1.M02,903/2,903,Keyboard works,"Chromatic Fantasy and Fugue, BWV 903",,1,1,1,Unverified,A,Unverified,,False
+W00559.V1.M01,910/1,910,Keyboard works,in f sharp minor,,1,1,1,C,C,C,,False
+W00560.V1.M01,924/1,924,Keyboard works,Prelude in C Major,,1,1,1,C,A,C,,False
+W00560.V1.M02,924/2,924,Keyboard works,Prelude in C Major,,1,1,1,Unverified,C,Unverified,,False
+W00561.V1.M01,924a/1,924a,Keyboard works,Prelude,,1,1,1,Unverified,C,Unverified,,False
+W00562.V1.M02,926/2,926,Keyboard works,Praeludium 2,,1,1,1,Unverified,A,Unverified,,False
+W00563.V1.M10,928/10,928,Keyboard works,Praeludium 10,,1,1,1,Unverified,C,Unverified,,False
+W00564.V1.M01,933/1,933,Keyboard works,Bwv 933,,1,1,1,Unverified,A,Unverified,,False
+W00565.V1.M01,934/1,934,Keyboard works,Bwv 934,,1,1,1,Unverified,A,Unverified,,False
+W00566.V1.M01,935/1,935,Keyboard works,Bwv 935,,1,1,1,Unverified,B,Unverified,,False
+W00567.V1.M01,936/1,936,Keyboard works,Bwv 936,,1,1,1,Unverified,A,Unverified,,False
+W00568.V1.M01,937/1,937,Keyboard works,Bwv 937,,1,1,1,Unverified,A,Unverified,,False
+W00569.V1.M01,938/1,938,Keyboard works,\,,1,1,1,Unverified,A,Unverified,,False
+W00570.V1.M01,939/1,939,Keyboard works,Bwv 939,,1,1,1,Unverified,A,Unverified,,False
+W00571.V1.M01,940/1,940,Keyboard works,Bwv 940,,1,1,1,Unverified,B,Unverified,,False
+W00572.V1.M01,941/1,941,Keyboard works,Bwv 941,,1,1,1,Unverified,A,Unverified,,False
+W00573.V1.M01,942/1,942,Keyboard works,Bwv 942,,1,1,1,Unverified,A,Unverified,,False
+W00574.V1.M01,943/1,943,Keyboard works,Bwv 943,,1,1,1,Unverified,A,Unverified,,False
+W00575.V1.M01,944/1,944,Keyboard works,Fantasia und Fuge a-Moll,,1,1,1,Unverified,A,Unverified,,False
+W00575.V1.M02,944/2,944,Keyboard works,Fantasia und Fuge a-Moll,,1,1,1,C,C,C,,False
+W00576.V1.M01,952/1,952,Keyboard works,Fugue in C major,,1,1,1,Unverified,B,Unverified,,False
+W00577.V1.M01,971/1,971,Keyboard works,Movement 1,,1,1,1,C,C,C,,False
+W00578.V1.M01,988/1,988,Keyboard works,Aria,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M02,988/2,988,Keyboard works,Variatio 1. a 1 Clav.,,1,1,1,Unverified,B,Unverified,,False
+W00578.V1.M03,988/3,988,Keyboard works,Variatio 2. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M04,988/4,988,Keyboard works,Variatio 3 Canone all' Unisono. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M05,988/5,988,Keyboard works,Variatio 4. a 1 Clav,,1,1,1,C,C,C,,False
+W00578.V1.M06,988/6,988,Keyboard works,Variatio 5. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M07,988/7,988,Keyboard works,Variatio 6 Canone alla Seconda a 1 Clav,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M08,988/8,988,Keyboard works,Variatio 7. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M09,988/9,988,Keyboard works,Variatio 8. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M10,988/10,988,Keyboard works,Variatio 9. Canone alla Terza. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M11,988/11,988,Keyboard works,Variatio 10. Fughetta. a 1 Clav.,,1,1,1,C,C,C,,False
+W00578.V1.M12,988/12,988,Keyboard works,Variatio 11. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M13,988/13,988,Keyboard works,Variatio 12. Canone alla Quarta,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M14,988/14,988,Keyboard works,Variatio 13. a 2 Clav.,,1,1,1,Unverified,B,Unverified,,False
+W00578.V1.M15,988/15,988,Keyboard works,Variatio 14. a 2 Clav,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M16,988/16,988,Keyboard works,Variatio 15. Canone alla Quinta (in moto contrario). a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M17,988/17,988,Keyboard works,Variatio 16. Ouverture. a 1 Clav.,,1,1,1,C,B,C,,False
+W00578.V1.M18,988/18,988,Keyboard works,Variatio 17. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M19,988/19,988,Keyboard works,Variatio 18. Canone alla Sesta.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M20,988/20,988,Keyboard works,Variatio 19. a 1 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M21,988/21,988,Keyboard works,    Variatio 20. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M22,988/22,988,Keyboard works,Variatio 21. Canone alla Settima.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M23,988/23,988,Keyboard works,Variatio 22. a 1 Clav.,,1,1,1,C,C,C,,False
+W00578.V1.M24,988/24,988,Keyboard works,Variatio 23. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M25,988/25,988,Keyboard works,Variatio 24. Canone all'Ottava. a 1 Clav. ,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M26,988/26,988,Keyboard works,Variatio 25. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M27,988/27,988,Keyboard works,Variatio 26. a 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M28,988/28,988,Keyboard works,Variatio 27. Canone alla Nona. a 1 Clav. ,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M29,988/29,988,Keyboard works,Variatio 28. a 2 Clav,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M30,988/30,988,Keyboard works,Variatio 29. a 1 ovvero 2 Clav.,,1,1,1,Unverified,A,Unverified,,False
+W00578.V1.M31,988/31,988,Keyboard works,Variatio 30. Quodlibet. a 1 Clav.,,1,1,1,C,C,C,,False
+W00579.V1.M01,994/1,994,Keyboard works,Applicatio,,1,1,1,Unverified,A,Unverified,,False
+W00580.V1.M01,996/1,996,Lute works,Bourrée in E Minor,,1,1,1,Unverified,A,Unverified,,False
+W00581.V1.M01,997/1,997,Lute works,Preludio,,2,2,1,C,A,C,0.96247,False
+W00582.V1.M02,998/2,998,Lute works,Praeludium und Fuge,,1,1,1,Unverified,A,Unverified,,False
+W00583.V1.M03,Anh.113/3,Anh.113,BWV Anhang,Menuet,,1,1,1,Unverified,A,Unverified,,False
+W00584.V1.M01,Anh.114/1,Anh.114,BWV Anhang,ALLEGRO,,4,4,3,C,A,C,0.94527,False
+W00584.V1.M02,Anh.114/2,Anh.114,BWV Anhang,BWV Anh 114,,1,1,1,Unverified,A,Unverified,,False
+W00584.V1.M03,Anh.114/3,Anh.114,BWV Anhang,BWV Anh 114,,1,1,1,Unverified,A,Unverified,,False
+W00585.V1.M05,Anh.115/5,Anh.115,BWV Anhang,Menuet,,1,1,1,Unverified,B,Unverified,,False
+W00586.V1.M07,Anh.116/7,Anh.116,BWV Anhang,Menuet,,1,1,1,Unverified,A,Unverified,,False
+W00587.V1.M01,Anh.117b/1,Anh.117b,BWV Anhang,Polonaise in F major,,1,1,1,Unverified,A,Unverified,,False
+W00588.V1.M01,Anh.118/1,Anh.118,BWV Anhang,Minuet in B-flat major,,1,1,1,Unverified,A,Unverified,,False
+W00589.V1.M01,Anh.119/1,Anh.119,BWV Anhang,Polonaise in G minor,,1,1,1,Unverified,A,Unverified,,False
+W00590.V1.M01,Anh.120/1,Anh.120,BWV Anhang,Minuet in A minor,,1,1,1,Unverified,A,Unverified,,False
+W00591.V1.M01,Anh.121/1,Anh.121,BWV Anhang,Minuet in C minor,,1,1,1,Unverified,B,Unverified,,False
+W00592.V1.M22,Anh.126/22,Anh.126,BWV Anhang,Musette,,1,1,1,Unverified,A,Unverified,,False
+W00593.V1.M01,Anh.127/1,Anh.127,BWV Anhang,March in E-flat major,,1,1,1,Unverified,C,Unverified,,False
+W00594.V1.M01,Anh.128/1,Anh.128,BWV Anhang,Polonaise in D minor,,1,1,1,Unverified,A,Unverified,,False
+W00595.V1.M01,Anh.131/1,Anh.131,BWV Anhang,Air,,1,1,1,Unverified,A,Unverified,,False
+W00596.V1.M01,Anh.691/1,Anh.691,BWV Anhang,Chorale prelude “Wer nur den lieben Gott läßt walten”,,1,1,1,Unverified,B,Unverified,,False

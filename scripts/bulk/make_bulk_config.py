@@ -59,6 +59,15 @@ SOURCES.update({
                         commit="9cd6d362ed8246ed8edfc425944862ed88ddf1a5", licence="CC BY-NC-SA 4.0",
                         tier="restricted_local"),
 })
+# Encoding lineage: agreement between two transcriptions only counts as verification when they come
+# from different lineages. Conservative where provenance is undocumented (see 07-bulk-report.md).
+LINEAGE = {"sapp370": "sapp-humdrum", "sapp_aof": "sapp-humdrum", "sapp_mo": "sapp-humdrum",
+           "kern_wtc": "ccarh-musedata", "musedata_chorales": "ccarh-musedata",
+           "musedata_brandenburg": "ccarh-musedata", "kern_inventions": "huron-humdrum",
+           "cc389": "dcml", "dcml_chorales": "dcml", "dcml_suites": "dcml", "dcml_solo": "dcml",
+           "music21": "music21-corpus"}
+for _sid, _lin in LINEAGE.items():
+    SOURCES[_sid] = {**SOURCES[_sid], "lineage": _lin}
 CLONES = {"sapp370": "craigsapp_bach-370-chorales", "cc389": "johentsch_389_chorale_settings",
           "dcml_chorales": "DCMLab_bach_chorales", "music21": "m21", "kern_inventions": "humdrum-tools_inventions",
           "kern_wtc": "humdrum-tools_bach-wtc", "sapp_aof": "craigsapp_art-of-the-fugue", "mutopia": "mutopia",
@@ -80,7 +89,9 @@ SUITE_TITLES = {**{806 + i: f"English Suite {i + 1}" for i in range(6)},
 KEYBOARD_MEDIA = ("harpsichord", "piano", "clavier", "clavichord", "organ", "keyboard", "lute", "lautenwerk")
 VOCAL_WORDS = ("voice", "choir", "satb", "soprano", "alto", "tenor", "bass", "chor")
 # Main files the heuristics cannot find (the file builds include names from variables)
-MAIN_OVERRIDES = {"BWV1002/partita-1": "partita-1-lys/solo-violin-partita-i.ly"}
+# Partita 1: the release file builds include names from a Makefile variable; the per-movement violin
+# scores N-violin.ly are the same music (the viola/cello files are arrangements).
+MAIN_OVERRIDES = {"BWV1002/partita-1": [f"partita-1-lys/{i}-violin.ly" for i in range(1, 9)]}
 PART_WORDS = (r"violin|viola|cello|violone|continuo|oboe|flute|flauto|corno|tromba|fagotto|bass|part|cembalo|"
               r"harpsichord|soprano|alto|tenor|keyboard")
 FOREIGN = ("guitar", "saxophone", "trombone", "trumpet duet", "recorder", "tab")
@@ -132,7 +143,7 @@ def is_arrangement(bwv: str, instr: str | None) -> bool:
     if any(w in i for w in FOREIGN):
         return True
     if cls == "vocal":
-        return not any(w in i for w in VOCAL_WORDS)
+        return not any(w in i for w in VOCAL_WORDS + ("score", "orchestra", "continuo"))
     if cls == "organ":
         return "organ" not in i
     if cls in ("keyboard", "lute"):
@@ -164,7 +175,8 @@ def fp_sim(a, b, n=300) -> float:
 def mutopia_header(ly: Path) -> dict:
     txt = ly.read_text(errors="replace")
     out = {}
-    for k in ("title", "subtitle", "piece", "opus", "instrument", "mutopiatitle", "license", "copyright"):
+    for k in ("title", "subtitle", "piece", "opus", "instrument", "mutopiatitle", "license", "copyright",
+              "maintainer", "enteredby"):
         m = re.search(rf'\b{k}\s*=\s*"([^"]*)"', txt)
         if m:
             out[k] = m.group(1)
@@ -404,12 +416,12 @@ def mutopia(cat: Cat, src: Path, cache: Path, jobs: int, log: dict):
         # Main file. Mutopia pieces have one main file; multi-file pieces add part files and includes.
         rel = d.relative_to(base).as_posix()
         if rel in MAIN_OVERRIDES:
-            pieces.append((d, d / MAIN_OVERRIDES[rel]))
+            pieces.extend((d, d / f) for f in MAIN_OVERRIDES[rel])
             continue
         lys = [x for x in lys if "midi" not in x.stem.lower()]
         txt = {x: x.read_text(errors="replace") for x in lys}
         mains = [x for x in lys if "\\score" in txt[x] or "\\book" in txt[x]]
-        named = ([x for x in lys if x.stem == d.name] or [x for x in mains if x.stem == "score"] or
+        named = ([x for x in mains if x.stem == d.name] or [x for x in mains if x.stem == "score"] or
                  [x for x in mains if "conductor" in x.stem or "full" in x.stem])
         if named:
             pieces.append((d, named[0]))
@@ -485,7 +497,8 @@ def mutopia(cat: Cat, src: Path, cache: Path, jobs: int, log: dict):
             best = scored[0] if scored else (0.0, None)
             runner = scored[1][0] if len(scored) > 1 else 0.0
             file_rel = ly.relative_to(d).as_posix()
-            extra = {"file": file_rel}
+            enc = (hdr.get("maintainer") or hdr.get("enteredby") or "unknown").strip()
+            extra = {"file": file_rel, "lineage": f"mutopia:{enc}"}
             if len(scores) > 1:
                 extra["score_no"] = sno
             if arr:
@@ -541,6 +554,13 @@ def main():
     dcml_movements(cat, a.src)
     brandenburg(cat, a.src)
     mutopia(cat, a.src, cache, a.jobs, log)
+    for m in cat.cfg["movements"]:  # pilot Mutopia transcriptions get their lineage too
+        for t in m["transcriptions"]:
+            if t["source"] == "mutopia" and "lineage" not in t:
+                hdr = {}
+                for ly in sorted((a.src / "mutopia" / t["item"]).rglob("*.ly")):
+                    hdr = {**mutopia_header(ly), **hdr}
+                t["lineage"] = f"mutopia:{(hdr.get('maintainer') or hdr.get('enteredby') or 'unknown').strip()}"
 
     cat.cfg.update(version=1, description="Phase 1 bulk corpus (priorities 1 and 2)", sources=SOURCES,
                    report_dir="reports/bulk", results_file="bulk_results.json")

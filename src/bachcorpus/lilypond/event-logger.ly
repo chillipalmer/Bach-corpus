@@ -3,6 +3,14 @@
 %% Voice / Staff context that produced it. Included via  -dinclude-settings=event-logger.ly
 %% The output path is taken from the environment variable BACHCORPUS_EVENTS.
 
+%% Compatibility: page-header predicates used by older Mutopia files were removed from LilyPond 2.24.
+%% They only affect page headers, never the music, so they are defined as always-true when missing.
+#(for-each (lambda (name)
+   (if (not (defined? name))
+       (module-define! (current-module) name (lambda (layout props) #t))))
+  '(print-page-number-check-first not-first-page not-part-first-page part-first-page first-page
+    not-single-page last-page))
+
 #(define bc-port #f)
 #(define bc-score-no 0)
 #(define (bc-out) (if (not bc-port)
@@ -29,7 +37,10 @@
           (mpos (ly:context-property ctx 'measurePosition))
           (bar (ly:context-property ctx 'currentBarNumber))
           (dur (ly:event-property ev 'duration))
-          (p (ly:event-property ev 'pitch))
+          (tr (ly:context-property ctx 'instrumentTransposition))
+          (p0 (ly:event-property ev 'pitch))
+          ;; transposing instruments (\transposition): log sounding (concert) pitch
+          (p (if (and (ly:pitch? p0) (ly:pitch? tr)) (ly:pitch-transpose p0 tr) p0))
           (origin (ly:event-property ev 'origin))
           (loc (if (ly:input-location? origin) (ly:input-file-line-char-column origin) '("?" 0 0 0))))
      (display (string-join (list
@@ -47,7 +58,9 @@
         (cond ((string=? kind "art") (bc-art-type ev))
               ((string=? kind "tie") "TieEvent")
               (else (bc-art-names ev)))
-        (format #f "~a:~a:~a" (car loc) (cadr loc) (caddr loc))) "\t") (bc-out))
+        (format #f "~a:~a:~a" (car loc) (cadr loc) (caddr loc))
+        (if (and (ly:pitch? tr) (not (= 0 (ly:pitch-semitones tr)))) (number->string (ly:pitch-semitones tr)) ""))
+        "\t") (bc-out))
      (newline (bc-out))))
 
 #(define (bc-logger context)

@@ -1,24 +1,24 @@
 # Phase 1 bulk run: summary
 
-Movements: 976. Transcriptions: 2557 (848 open, 1709 restricted, 0 failed to convert).
-Comparisons: 3778.
+Movements: 991. Transcriptions: 2586 (913 open, 1673 restricted, 0 failed to convert).
+Comparisons: 3791.
 
 ## Coverage by BWV range
 
 | Group | Works | Movements | With open text | Open quality A/B | Open voice A | Verified A/B (any tier) |
 |---|---|---|---|---|---|---|
-| Cantatas | 110 | 127 | 120 | 105 | 118 | 118 |
+| Cantatas | 111 | 135 | 128 | 105 | 125 | 118 |
 | Motets | 3 | 4 | 4 | 3 | 4 | 3 |
-| Masses, Passions, Oratorios | 3 | 33 | 31 | 29 | 31 | 32 |
+| Masses, Passions, Oratorios | 4 | 34 | 32 | 29 | 32 | 32 |
 | Chorales and songs | 195 | 200 | 196 | 174 | 196 | 185 |
-| Organ works | 107 | 122 | 120 | 0 | 63 | 0 |
-| Keyboard works | 123 | 310 | 180 | 73 | 80 | 85 |
+| Organ works | 107 | 121 | 120 | 0 | 63 | 0 |
+| Keyboard works | 124 | 311 | 189 | 79 | 80 | 85 |
 | Lute works | 3 | 3 | 3 | 0 | 3 | 0 |
-| Solo violin, cello, flute | 14 | 85 | 49 | 28 | 32 | 56 |
+| Solo violin, cello, flute | 14 | 85 | 84 | 58 | 43 | 62 |
 | Chamber music | 3 | 8 | 8 | 0 | 5 | 0 |
-| Concertos | 9 | 28 | 9 | 0 | 4 | 0 |
+| Concertos | 11 | 33 | 18 | 0 | 10 | 0 |
 | Orchestral suites | 1 | 1 | 1 | 0 | 0 | 0 |
-| Musical Offering, Art of Fugue | 2 | 26 | 19 | 17 | 15 | 18 |
+| Musical Offering, Art of Fugue | 2 | 27 | 22 | 17 | 16 | 18 |
 | Later additions (BWV 1081+) | 1 | 13 | 13 | 12 | 13 | 12 |
 | BWV Anhang | 14 | 16 | 16 | 0 | 12 | 0 |
 
@@ -29,14 +29,14 @@ movements with a single source stay Unverified however clean they are.
 
 | Tier | Quality A | B | C | D | Unverified | Voice A | B | C |
 |---|---|---|---|---|---|---|---|---|
-| open_core | 336 | 155 | 119 | 30 | 208 | 637 | 118 | 93 |
-| restricted_local | 910 | 422 | 138 | 122 | 117 | 1571 | 74 | 64 |
+| open_core | 349 | 176 | 115 | 37 | 236 | 665 | 134 | 114 |
+| restricted_local | 883 | 427 | 133 | 127 | 103 | 1561 | 61 | 51 |
 
 ## Transcriptions per source
 
 | Source | Transcriptions |
 |---|---|
-| mutopia | 523 |
+| mutopia | 552 |
 | music21 | 408 |
 | cc389 | 389 |
 | sapp370 | 370 |

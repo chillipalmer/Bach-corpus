@@ -1,644 +1,398 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002424	0	st1	upper	st1:anon1	explicit	1	1	0/1	1/8	-1/4	false	false	false	E	0	5	76	start	""	""	false					false	BWV-827.ly:355:15	""	T002424:0	0.0	0.125
-T002424	1	st2	lower	st2:anon2	explicit	1	1	0/1	1/16	-1/4	true	false	false						""	""	false					false	BWV-827.ly:472:15	""	T002424:1	0.0	0.0625
-T002424	2	st2	lower	st2:anon2	explicit	1	1	1/16	1/16	-3/16	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:472:19	""	T002424:2	0.0625	0.0625
-T002424	3	st1	upper	st1:anon1	explicit	1	1	1/8	1/32	-1/8	false	false	false	E	0	5	76	stop	""	""	false					false	BWV-827.ly:355:20	""	T002424:3	0.125	0.03125
-T002424	4	st2	lower	st2:anon2	explicit	1	1	1/8	1/16	-1/8	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:472:24	""	T002424:4	0.125	0.0625
-T002424	5	st1	upper	st1:anon1	explicit	1	1	5/32	1/32	-3/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:355:24	""	T002424:5	0.15625	0.03125
-T002424	6	st1	upper	st1:anon1	explicit	1	1	3/16	1/32	-1/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:355:26	""	T002424:6	0.1875	0.03125
-T002424	7	st2	lower	st2:anon2	explicit	1	1	3/16	1/16	-1/16	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:472:26	""	T002424:7	0.1875	0.0625
-T002424	8	st1	upper	st1:anon1	explicit	1	1	7/32	1/32	-1/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:355:28	""	T002424:8	0.21875	0.03125
-T002424	9	st1	upper	st1:anon1	explicit	1	1	1/4	1/16	0/1	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:358:4	""	T002424:9	0.25	0.0625
-T002424	10	st2	lower	st2:anon2	explicit	1	1	1/4	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:473:4	""	T002424:10	0.25	0.125
-T002424	11	st1	upper	st1:anon1	explicit	1	1	5/16	1/32	1/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:358:8	""	T002424:11	0.3125	0.03125
-T002424	12	st1	upper	st1:anon1	explicit	1	1	11/32	1/32	3/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:358:12	""	T002424:12	0.34375	0.03125
-T002424	13	st1	upper	st1:anon1	explicit	1	1	3/8	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:358:14	""	T002424:13	0.375	0.0625
-T002424	14	st2	lower	st2:anon2	explicit	1	1	3/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:473:8	""	T002424:14	0.375	0.125
-T002424	15	st1	upper	st1:anon1	explicit	1	1	7/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:358:19	""	T002424:15	0.4375	0.03125
-T002424	16	st1	upper	st1:anon1	explicit	1	1	15/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:358:23	""	T002424:16	0.46875	0.03125
-T002424	17	st1	upper	st1:anon1	explicit	1	1	1/2	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:358:25	""	T002424:17	0.5	0.0625
-T002424	18	st2	lower	st2:anon2	explicit	1	1	1/2	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:473:12	""	T002424:18	0.5	0.125
-T002424	19	st1	upper	st1:anon1	explicit	1	1	9/16	1/32	5/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:358:29	""	T002424:19	0.5625	0.03125
-T002424	20	st1	upper	st1:anon1	explicit	1	1	19/32	1/32	11/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:358:33	""	T002424:20	0.59375	0.03125
-T002424	21	st1	upper	st1:anon1	explicit	1	1	5/8	3/32	3/8	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:358:35	""	T002424:21	0.625	0.09375
-T002424	22	st2	lower	st2:anon2	explicit	1	1	5/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:473:16	""	T002424:22	0.625	0.125
-T002424	23	st1	upper	st1:anon1	explicit	1	1	23/32	1/32	15/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:358:40	""	T002424:23	0.71875	0.03125
-T002424	24	st1	upper	st1:anon1	explicit	1	1	3/4	1/32	1/2	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:360:53	""	T002424:24	0.75	0.03125
-T002424	25	st1	upper	st1:anon3	ambiguous	1	1	3/4	1/8	1/2	false	false	false	G	1	4	68	start	""	""	false					false	BWV-827.ly:364:53	""	T002424:25	0.75	0.125
-T002424	26	st2	lower	st2:anon2	explicit	1	1	3/4	1/8	1/2	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:473:21	""	T002424:26	0.75	0.125
-T002424	27	st1	upper	st1:anon1	explicit	1	1	25/32	1/32	17/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:360:59	""	T002424:27	0.78125	0.03125
-T002424	28	st1	upper	st1:anon1	explicit	1	1	13/16	1/32	9/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:360:61	""	T002424:28	0.8125	0.03125
-T002424	29	st1	upper	st1:anon4	ambiguous	1	1	13/16	1/16	9/16	false	false	false	B	0	4	71	start	""	""	false					false	BWV-827.ly:361:61	""	T002424:29	0.8125	0.0625
-T002424	30	st1	upper	st1:anon1	explicit	1	1	27/32	1/32	19/32	false	false	false	D	0	5	74	start	""	""	false					false	BWV-827.ly:360:63	""	T002424:30	0.84375	0.03125
-T002424	31	st1	upper	st1:anon1	explicit	1	1	7/8	1/8	5/8	false	false	false	D	0	5	74	continue	""	""	false					false	BWV-827.ly:360:101	""	T002424:31	0.875	0.125
-T002424	32	st1	upper	st1:anon4	ambiguous	1	1	7/8	1/8	5/8	false	false	false	B	0	4	71	continue	""	""	false					false	BWV-827.ly:362:101	""	T002424:32	0.875	0.125
-T002424	33	st1	upper	st1:anon3	ambiguous	1	1	7/8	1/8	5/8	false	false	false	G	1	4	68	continue	""	""	false					false	BWV-827.ly:364:101	""	T002424:33	0.875	0.125
-T002424	34	st1	upper	st1:anon5	ambiguous	1	1	7/8	1/8	5/8	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:365:101	""	T002424:34	0.875	0.125
-T002424	35	st2	lower	st2:anon2	explicit	1	1	7/8	1/32	5/8	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:473:27	""	T002424:35	0.875	0.03125
-T002424	36	st2	lower	st2:anon2	explicit	1	1	29/32	1/32	21/32	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:473:32	""	T002424:36	0.90625	0.03125
-T002424	37	st2	lower	st2:anon2	explicit	1	1	15/16	1/32	11/16	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:473:35	""	T002424:37	0.9375	0.03125
-T002424	38	st2	lower	st2:anon2	explicit	1	1	31/32	1/32	23/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:473:37	""	T002424:38	0.96875	0.03125
-T002424	39	st1	upper	st1:anon1	explicit	1	1	1/1	1/8	3/4	false	false	false	D	0	5	74	continue	""	""	false					false	BWV-827.ly:360:116	""	T002424:39	1.0	0.125
-T002424	40	st1	upper	st1:anon4	ambiguous	1	1	1/1	1/8	3/4	false	false	false	B	0	4	71	stop	""	""	false					false	BWV-827.ly:362:116	""	T002424:40	1.0	0.125
-T002424	41	st1	upper	st1:anon3	ambiguous	1	1	1/1	1/8	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	BWV-827.ly:364:116	""	T002424:41	1.0	0.125
-T002424	42	st1	upper	st1:anon5	ambiguous	1	1	1/1	1/8	3/4	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:365:116	""	T002424:42	1.0	0.125
-T002424	43	st2	lower	st2:anon2	explicit	1	1	1/1	1/16	3/4	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:473:41	""	T002424:43	1.0	0.0625
-T002424	44	st2	lower	st2:anon2	explicit	1	1	17/16	1/32	13/16	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:473:47	""	T002424:44	1.0625	0.03125
-T002424	45	st2	lower	st2:anon2	explicit	1	1	35/32	1/32	27/32	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:473:51	""	T002424:45	1.09375	0.03125
-T002424	46	st1	upper	st1:anon1	explicit	1	1	9/8	1/16	7/8	false	false	false	D	0	5	74	stop	""	""	false					false	BWV-827.ly:360:122	""	T002424:46	1.125	0.0625
-T002424	47	st2	lower	st2:anon2	explicit	1	1	9/8	1/16	7/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:473:53	""	T002424:47	1.125	0.0625
-T002424	48	st1	upper	st1:anon1	explicit	1	1	19/16	1/32	15/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:360:126	""	T002424:48	1.1875	0.03125
-T002424	49	st2	lower	st2:anon2	explicit	1	1	19/16	1/32	15/16	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:473:57	""	T002424:49	1.1875	0.03125
-T002424	50	st1	upper	st1:anon1	explicit	1	1	39/32	1/32	31/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:360:130	""	T002424:50	1.21875	0.03125
-T002424	51	st2	lower	st2:anon2	explicit	1	1	39/32	1/32	31/32	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:473:62	""	T002424:51	1.21875	0.03125
-T002424	52	st1	upper	st1:1	ambiguous	2	2	5/4	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false					false	BWV-827.ly:368:20	""	T002424:52	1.25	0.25
-T002424	53	st1	upper	st1:2	ambiguous	2	2	5/4	1/32	0/1	true	false	false						""	""	false					false	BWV-827.ly:369:20	""	T002424:53	1.25	0.03125
-T002424	54	st2	lower	st2:anon2	explicit	2	2	5/4	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:474:4	""	T002424:54	1.25	0.125
-T002424	55	st1	upper	st1:2	ambiguous	2	2	41/32	1/32	1/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:369:24	""	T002424:55	1.28125	0.03125
-T002424	56	st1	upper	st1:2	ambiguous	2	2	21/16	1/32	1/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:369:27	""	T002424:56	1.3125	0.03125
-T002424	57	st1	upper	st1:2	ambiguous	2	2	43/32	1/32	3/32	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:369:29	""	T002424:57	1.34375	0.03125
-T002424	58	st1	upper	st1:2	ambiguous	2	2	11/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:369:32	""	T002424:58	1.375	0.0625
-T002424	59	st2	lower	st2:anon2	explicit	2	2	11/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:474:8	""	T002424:59	1.375	0.125
-T002424	60	st1	upper	st1:2	ambiguous	2	2	23/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:369:36	""	T002424:60	1.4375	0.0625
-T002424	61	st1	upper	st1:1	ambiguous	2	2	3/2	3/32	1/4	false	false	false	C	0	5	72	stop	""	""	false					false	BWV-827.ly:368:40	""	T002424:61	1.5	0.09375
-T002424	62	st1	upper	st1:2	ambiguous	2	2	3/2	3/16	1/4	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:369:40	""	T002424:62	1.5	0.1875
-T002424	63	st2	lower	st2:anon2	explicit	2	2	3/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:474:13	""	T002424:63	1.5	0.125
-T002424	64	st1	upper	st1:1	ambiguous	2	2	51/32	1/32	11/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:368:45	""	T002424:64	1.59375	0.03125
-T002424	65	st1	upper	st1:1	ambiguous	2	2	13/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:368:49	""	T002424:65	1.625	0.125
-T002424	66	st2	lower	st2:anon2	explicit	2	2	13/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:474:17	""	T002424:66	1.625	0.125
-T002424	67	st1	upper	st1:2	ambiguous	2	2	27/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:369:52	""	T002424:67	1.6875	0.0625
-T002424	68	st1	upper	st1:3	ambiguous	2	2	27/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:370:52	""	T002424:68	1.6875	0.0625
-T002424	69	st1	upper	st1:1	ambiguous	2	2	7/4	1/8	1/2	false	false	false	F	0	4	65		mordent_upper	""	false					false	BWV-827.ly:368:57	""	T002424:69	1.75	0.125
-T002424	70	st1	upper	st1:2	ambiguous	2	2	7/4	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:369:57	""	T002424:70	1.75	0.125
-T002424	71	st2	lower	st2:anon2	explicit	2	2	7/4	1/8	1/2	false	false	false	C	0	4	60	start	""	""	false					false	BWV-827.ly:474:22	""	T002424:71	1.75	0.125
-T002424	72	st1	upper	st1:1	ambiguous	2	2	15/8	1/8	5/8	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:368:67	""	T002424:72	1.875	0.125
-T002424	73	st1	upper	st1:2	ambiguous	2	2	15/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:369:67	""	T002424:73	1.875	0.125
-T002424	74	st2	lower	st2:anon2	explicit	2	2	15/8	1/32	5/8	false	false	false	C	0	4	60	stop	""	""	false					false	BWV-827.ly:474:28	""	T002424:74	1.875	0.03125
-T002424	75	st2	lower	st2:anon2	explicit	2	2	61/32	1/32	21/32	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:474:33	""	T002424:75	1.90625	0.03125
-T002424	76	st2	lower	st2:anon2	explicit	2	2	31/16	1/32	11/16	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:474:35	""	T002424:76	1.9375	0.03125
-T002424	77	st2	lower	st2:anon2	explicit	2	2	63/32	1/32	23/32	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:474:37	""	T002424:77	1.96875	0.03125
-T002424	78	st1	upper	st1:1	ambiguous	2	2	2/1	1/32	3/4	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:368:72	""	T002424:78	2.0	0.03125
-T002424	79	st2	lower	st2:anon2	explicit	2	2	2/1	1/8	3/4	false	false	false	C	0	4	60	start	""	""	false					false	BWV-827.ly:474:41	""	T002424:79	2.0	0.125
-T002424	80	st1	upper	st1:1	ambiguous	2	2	65/32	1/32	25/32	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:368:77	""	T002424:80	2.03125	0.03125
-T002424	81	st1	upper	st1:1	ambiguous	2	2	33/16	1/32	13/16	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:368:79	""	T002424:81	2.0625	0.03125
-T002424	82	st1	upper	st1:1	ambiguous	2	2	67/32	1/32	27/32	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:368:81	""	T002424:82	2.09375	0.03125
-T002424	83	st1	upper	st1:3	ambiguous	2	2	67/32	1/32	27/32	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:370:88	""	T002424:83	2.09375	0.03125
-T002424	84	st1	upper	st1:1	ambiguous	2	2	17/8	1/16	7/8	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:368:87	""	T002424:84	2.125	0.0625
-T002424	85	st1	upper	st1:3	ambiguous	2	2	17/8	1/8	7/8	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:370:94	""	T002424:85	2.125	0.125
-T002424	86	st2	lower	st2:anon2	explicit	2	2	17/8	1/16	7/8	false	false	false	C	0	4	60	stop	""	""	false					false	BWV-827.ly:474:47	""	T002424:86	2.125	0.0625
-T002424	87	st1	upper	st1:1	ambiguous	2	2	35/16	1/32	15/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:368:91	""	T002424:87	2.1875	0.03125
-T002424	88	st2	lower	st2:anon2	explicit	2	2	35/16	1/32	15/16	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:474:52	""	T002424:88	2.1875	0.03125
-T002424	89	st1	upper	st1:1	ambiguous	2	2	71/32	1/32	31/32	false	false	false	C	0	5	72	start	""	""	false					false	BWV-827.ly:368:95	""	T002424:89	2.21875	0.03125
-T002424	90	st2	lower	st2:anon2	explicit	2	2	71/32	1/32	31/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:474:56	""	T002424:90	2.21875	0.03125
-T002424	91	st1	upper	st1:1	ambiguous	3	3	9/4	1/4	0/1	false	false	false	C	0	5	72	continue	""	""	false					false	BWV-827.ly:382:9	""	T002424:91	2.25	0.25
-T002424	92	st1	upper	st1:2	ambiguous	3	3	9/4	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	BWV-827.ly:383:9	""	T002424:92	2.25	0.0625
-T002424	93	st2	lower	st2:anon2	explicit	3	3	9/4	1/8	0/1	false	false	false	D	0	4	62	start	""	""	false					false	BWV-827.ly:475:4	""	T002424:93	2.25	0.125
-T002424	94	st1	upper	st1:2	ambiguous	3	3	37/16	1/32	1/16	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:383:16	""	T002424:94	2.3125	0.03125
-T002424	95	st1	upper	st1:2	ambiguous	3	3	75/32	1/32	3/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:383:20	""	T002424:95	2.34375	0.03125
-T002424	96	st1	upper	st1:2	ambiguous	3	3	19/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:383:22	""	T002424:96	2.375	0.125
-T002424	97	st2	lower	st2:anon2	explicit	3	3	19/8	1/32	1/8	false	false	false	D	0	4	62	stop	""	""	false					false	BWV-827.ly:475:11	""	T002424:97	2.375	0.03125
-T002424	98	st2	lower	st2:anon2	explicit	3	3	77/32	1/32	5/32	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:475:16	""	T002424:98	2.40625	0.03125
-T002424	99	st2	lower	st2:anon2	explicit	3	3	39/16	1/32	3/16	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:475:18	""	T002424:99	2.4375	0.03125
-T002424	100	st2	lower	st2:anon2	explicit	3	3	79/32	1/32	7/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:475:21	""	T002424:100	2.46875	0.03125
-T002424	101	st1	upper	st1:1	ambiguous	3	3	5/2	1/32	1/4	false	false	false	C	0	5	72	stop	""	""	false					false	BWV-827.ly:382:28	""	T002424:101	2.5	0.03125
-T002424	102	st2	lower	st2:anon2	explicit	3	3	5/2	1/8	1/4	false	false	false	D	0	4	62	start	""	""	false					false	BWV-827.ly:475:25	""	T002424:102	2.5	0.125
-T002424	103	st1	upper	st1:1	ambiguous	3	3	81/32	1/32	9/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:382:33	""	T002424:103	2.53125	0.03125
-T002424	104	st1	upper	st1:1	ambiguous	3	3	41/16	1/32	5/16	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:382:35	""	T002424:104	2.5625	0.03125
-T002424	105	st1	upper	st1:1	ambiguous	3	3	83/32	1/32	11/32	false	false	false	F	1	4	66		""	""	false					false	BWV-827.ly:382:37	""	T002424:105	2.59375	0.03125
-T002424	106	st1	upper	st1:1	ambiguous	3	3	21/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:382:41	""	T002424:106	2.625	0.0625
-T002424	107	st2	lower	st2:anon2	explicit	3	3	21/8	1/16	3/8	false	false	false	D	0	4	62	stop	""	""	false					false	BWV-827.ly:475:31	""	T002424:107	2.625	0.0625
-T002424	108	st1	upper	st1:1	ambiguous	3	3	43/16	1/32	7/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:382:45	""	T002424:108	2.6875	0.03125
-T002424	109	st2	lower	st2:anon2	explicit	3	3	43/16	1/32	7/16	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:475:36	""	T002424:109	2.6875	0.03125
-T002424	110	st1	upper	st1:1	ambiguous	3	3	87/32	1/32	15/32	false	false	false	D	0	5	74	start	""	""	false					false	BWV-827.ly:382:49	""	T002424:110	2.71875	0.03125
-T002424	111	st2	lower	st2:anon2	explicit	3	3	87/32	1/32	15/32	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:475:41	""	T002424:111	2.71875	0.03125
-T002424	112	st1	upper	st1:1	ambiguous	3	3	11/4	1/4	1/2	false	false	false	D	0	5	74	continue	""	""	false					false	BWV-827.ly:382:55	""	T002424:112	2.75	0.25
-T002424	113	st1	upper	st1:2	ambiguous	3	3	11/4	1/16	1/2	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:383:55	""	T002424:113	2.75	0.0625
-T002424	114	st2	lower	st2:anon2	explicit	3	3	11/4	1/8	1/2	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:475:44	""	T002424:114	2.75	0.125
-T002424	115	st1	upper	st1:2	ambiguous	3	3	45/16	1/32	9/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:383:61	""	T002424:115	2.8125	0.03125
-T002424	116	st1	upper	st1:2	ambiguous	3	3	91/32	1/32	19/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:383:65	""	T002424:116	2.84375	0.03125
-T002424	117	st1	upper	st1:2	ambiguous	3	3	23/8	1/8	5/8	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:383:67	""	T002424:117	2.875	0.125
-T002424	118	st2	lower	st2:anon2	explicit	3	3	23/8	1/32	5/8	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:475:51	""	T002424:118	2.875	0.03125
-T002424	119	st2	lower	st2:anon2	explicit	3	3	93/32	1/32	21/32	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:475:56	""	T002424:119	2.90625	0.03125
-T002424	120	st2	lower	st2:anon2	explicit	3	3	47/16	1/32	11/16	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:475:59	""	T002424:120	2.9375	0.03125
-T002424	121	st2	lower	st2:anon2	explicit	3	3	95/32	1/32	23/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:475:61	""	T002424:121	2.96875	0.03125
-T002424	122	st1	upper	st1:1	ambiguous	3	3	3/1	1/32	3/4	false	false	false	D	0	5	74	stop	""	""	false					false	BWV-827.ly:382:75	""	T002424:122	3.0	0.03125
-T002424	123	st1	upper	st1:2	ambiguous	3	3	3/1	1/32	3/4	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:383:75	""	T002424:123	3.0	0.03125
-T002424	124	st2	lower	st2:1	ambiguous	3	3	3/1	1/4	3/4	false	false	false	G	1	3	56	start	""	""	false					false	BWV-827.ly:475:70	""	T002424:124	3.0	0.25
-T002424	125	st2	lower	st2:2	ambiguous	3	3	3/1	1/8	3/4	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:476:28	""	T002424:125	3.0	0.125
-T002424	126	st1	upper	st1:1	ambiguous	3	3	97/32	1/32	25/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:382:80	""	T002424:126	3.03125	0.03125
-T002424	127	st1	upper	st1:1	ambiguous	3	3	49/16	1/32	13/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:382:82	""	T002424:127	3.0625	0.03125
-T002424	128	st1	upper	st1:1	ambiguous	3	3	99/32	1/32	27/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:382:84	""	T002424:128	3.09375	0.03125
-T002424	129	st1	upper	st1:2	ambiguous	3	3	99/32	1/32	27/32	false	false	false	D	0	5	74	start	""	""	false					false	BWV-827.ly:383:84	""	T002424:129	3.09375	0.03125
-T002424	130	st1	upper	st1:1	ambiguous	3	3	25/8	1/16	7/8	false	false	false	G	1	5	80		""	""	false					false	BWV-827.ly:382:91	""	T002424:130	3.125	0.0625
-T002424	131	st1	upper	st1:2	ambiguous	3	3	25/8	1/8	7/8	false	false	false	D	0	5	74	continue	""	""	false					false	BWV-827.ly:383:91	""	T002424:131	3.125	0.125
-T002424	132	st2	lower	st2:2	ambiguous	3	3	25/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:476:32	""	T002424:132	3.125	0.125
-T002424	133	st1	upper	st1:1	ambiguous	3	3	51/16	1/32	15/16	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:382:96	""	T002424:133	3.1875	0.03125
-T002424	134	st1	upper	st1:1	ambiguous	3	3	103/32	1/32	31/32	false	false	false	B	0	5	83		""	""	false					false	BWV-827.ly:382:100	""	T002424:134	3.21875	0.03125
-T002424	135	st1	upper	st1:1	ambiguous	4	4	13/4	3/16	0/1	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:388:9	""	T002424:135	3.25	0.1875
-T002424	136	st1	upper	st1:2	ambiguous	4	4	13/4	1/32	0/1	false	false	false	D	0	5	74	stop	""	""	false					false	BWV-827.ly:389:9	""	T002424:136	3.25	0.03125
-T002424	137	st2	lower	st2:1	ambiguous	4	4	13/4	1/8	0/1	false	false	false	G	1	3	56	stop	""	""	false					false	BWV-827.ly:477:9	""	T002424:137	3.25	0.125
-T002424	138	st2	lower	st2:2	ambiguous	4	4	13/4	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:479:9	""	T002424:138	3.25	0.125
-T002424	139	st1	upper	st1:2	ambiguous	4	4	105/32	1/32	1/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:389:14	""	T002424:139	3.28125	0.03125
-T002424	140	st1	upper	st1:2	ambiguous	4	4	53/16	1/32	1/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:389:16	""	T002424:140	3.3125	0.03125
-T002424	141	st1	upper	st1:2	ambiguous	4	4	107/32	1/32	3/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:389:18	""	T002424:141	3.34375	0.03125
-T002424	142	st1	upper	st1:2	ambiguous	4	4	27/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:389:20	""	T002424:142	3.375	0.125
-T002424	143	st2	lower	st2:1	ambiguous	4	4	27/8	1/8	1/8	false	false	false	A	0	3	57	start	""	""	false					false	BWV-827.ly:477:14	""	T002424:143	3.375	0.125
-T002424	144	st2	lower	st2:2	ambiguous	4	4	27/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:479:14	""	T002424:144	3.375	0.125
-T002424	145	st1	upper	st1:1	ambiguous	4	4	55/16	1/16	3/16	false	false	false	A	0	5	81	start	""	""	false					false	BWV-827.ly:388:24	""	T002424:145	3.4375	0.0625
-T002424	146	st1	upper	st1:1	ambiguous	4	4	7/2	3/32	1/4	false	false	false	A	0	5	81	stop	""	""	false					false	BWV-827.ly:388:30	""	T002424:146	3.5	0.09375
-T002424	147	st1	upper	st1:2	ambiguous	4	4	7/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:389:30	""	T002424:147	3.5	0.25
-T002424	148	st2	lower	st2:1	ambiguous	4	4	7/2	1/8	1/4	false	false	false	A	0	3	57	stop	""	""	false					false	BWV-827.ly:477:20	""	T002424:148	3.5	0.125
-T002424	149	st2	lower	st2:2	ambiguous	4	4	7/2	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:479:20	""	T002424:149	3.5	0.125
-T002424	150	st2	lower	st2:3	ambiguous	4	4	7/2	1/8	1/4	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:481:18	""	T002424:150	3.5	0.125
-T002424	151	st1	upper	st1:1	ambiguous	4	4	115/32	1/32	11/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:388:36	""	T002424:151	3.59375	0.03125
-T002424	152	st1	upper	st1:1	ambiguous	4	4	29/8	3/32	3/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:388:40	""	T002424:152	3.625	0.09375
-T002424	153	st2	lower	st2:1	ambiguous	4	4	29/8	1/8	3/8	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:477:24	""	T002424:153	3.625	0.125
-T002424	154	st2	lower	st2:2	ambiguous	4	4	29/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:479:24	""	T002424:154	3.625	0.125
-T002424	155	st1	upper	st1:1	ambiguous	4	4	119/32	1/32	15/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:388:45	""	T002424:155	3.71875	0.03125
-T002424	156	st1	upper	st1:anon1	explicit	4	4	15/4	1/8	1/2	false	false	false	C	0	5	72		mordent_upper	""	false					false	BWV-827.ly:390:55	""	T002424:156	3.75	0.125
-T002424	157	st2	lower	st2:1	ambiguous	4	4	15/4	1/4	1/2	false	false	false	A	0	3	57	start	""	""	false					false	BWV-827.ly:478:8	""	T002424:157	3.75	0.25
-T002424	158	st2	lower	st2:2	ambiguous	4	4	15/4	3/32	1/2	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:479:29	""	T002424:158	3.75	0.09375
-T002424	159	st2	lower	st2:2	ambiguous	4	4	123/32	1/32	19/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:480:24	""	T002424:159	3.84375	0.03125
-T002424	160	st1	upper	st1:anon1	explicit	4	4	31/8	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:390:65	""	T002424:160	3.875	0.0625
-T002424	161	st2	lower	st2:2	ambiguous	4	4	31/8	1/32	5/8	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:480:38	""	T002424:161	3.875	0.03125
-T002424	162	st2	lower	st2:2	ambiguous	4	4	125/32	1/32	21/32	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:480:40	""	T002424:162	3.90625	0.03125
-T002424	163	st1	upper	st1:anon1	explicit	4	4	63/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:390:69	""	T002424:163	3.9375	0.0625
-T002424	164	st2	lower	st2:2	ambiguous	4	4	63/16	1/32	11/16	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:480:42	""	T002424:164	3.9375	0.03125
-T002424	165	st2	lower	st2:2	ambiguous	4	4	127/32	1/32	23/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:480:44	""	T002424:165	3.96875	0.03125
-T002424	166	st1	upper	st1:anon1	explicit	4	4	4/1	3/32	3/4	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:390:71	""	T002424:166	4.0	0.09375
-T002424	167	st2	lower	st2:1	ambiguous	4	4	4/1	3/32	3/4	false	false	false	A	0	3	57	stop	""	""	false					false	BWV-827.ly:478:48	""	T002424:167	4.0	0.09375
-T002424	168	st2	lower	st2:2	ambiguous	4	4	4/1	3/32	3/4	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:480:48	""	T002424:168	4.0	0.09375
-T002424	169	st1	upper	st1:anon1	explicit	4	4	131/32	1/32	27/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:390:88	""	T002424:169	4.09375	0.03125
-T002424	170	st2	lower	st2:2	ambiguous	4	4	131/32	1/32	27/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:480:55	""	T002424:170	4.09375	0.03125
-T002424	171	st1	upper	st1:anon1	explicit	4	4	33/8	1/32	7/8	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:390:102	""	T002424:171	4.125	0.03125
-T002424	172	st2	lower	st2:2	ambiguous	4	4	33/8	3/32	7/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:480:59	""	T002424:172	4.125	0.09375
-T002424	173	st1	upper	st1:anon1	explicit	4	4	133/32	1/32	29/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:390:104	""	T002424:173	4.15625	0.03125
-T002424	174	st1	upper	st1:anon1	explicit	4	4	67/16	1/32	15/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:390:106	""	T002424:174	4.1875	0.03125
-T002424	175	st1	upper	st1:anon1	explicit	4	4	135/32	1/32	31/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:390:108	""	T002424:175	4.21875	0.03125
-T002424	176	st2	lower	st2:2	ambiguous	4	4	135/32	1/32	31/32	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:480:64	""	T002424:176	4.21875	0.03125
-T002424	177	st1	upper	st1:anon1	explicit	5	5	17/4	3/32	0/1	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:393:4	""	T002424:177	4.25	0.09375
-T002424	178	st2	lower	st2:1	ambiguous	5	5	17/4	1/8	0/1	true	false	false						""	""	false					false	BWV-827.ly:482:9	""	T002424:178	4.25	0.125
-T002424	179	st2	lower	st2:2	ambiguous	5	5	17/4	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:483:9	""	T002424:179	4.25	0.25
-T002424	180	st1	upper	st1:anon1	explicit	5	5	139/32	1/32	3/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:393:20	""	T002424:180	4.34375	0.03125
-T002424	181	st1	upper	st1:anon1	explicit	5	5	35/8	1/32	1/8	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:393:34	""	T002424:181	4.375	0.03125
-T002424	182	st2	lower	st2:1	ambiguous	5	5	35/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:482:12	""	T002424:182	4.375	0.125
-T002424	183	st1	upper	st1:anon1	explicit	5	5	141/32	1/32	5/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:393:36	""	T002424:183	4.40625	0.03125
-T002424	184	st1	upper	st1:anon1	explicit	5	5	71/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:393:38	""	T002424:184	4.4375	0.03125
-T002424	185	st1	upper	st1:anon1	explicit	5	5	143/32	1/32	7/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:393:40	""	T002424:185	4.46875	0.03125
-T002424	186	st1	upper	st1:1	ambiguous	5	5	9/2	1/4	1/4	false	false	false	A	0	5	81	start	""	""	false					false	BWV-827.ly:393:48	""	T002424:186	4.5	0.25
-T002424	187	st1	upper	st1:2	ambiguous	5	5	9/2	1/16	1/4	true	false	false						""	""	false					false	BWV-827.ly:394:22	""	T002424:187	4.5	0.0625
-T002424	188	st2	lower	st2:1	ambiguous	5	5	9/2	1/8	1/4	true	false	false						""	""	false					false	BWV-827.ly:482:14	""	T002424:188	4.5	0.125
-T002424	189	st2	lower	st2:2	ambiguous	5	5	9/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:483:14	""	T002424:189	4.5	0.25
-T002424	190	st1	upper	st1:2	ambiguous	5	5	73/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:394:26	""	T002424:190	4.5625	0.0625
-T002424	191	st1	upper	st1:2	ambiguous	5	5	37/8	3/32	3/8	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:394:29	""	T002424:191	4.625	0.09375
-T002424	192	st2	lower	st2:1	ambiguous	5	5	37/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:482:16	""	T002424:192	4.625	0.125
-T002424	193	st1	upper	st1:2	ambiguous	5	5	151/32	1/32	15/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:394:34	""	T002424:193	4.71875	0.03125
-T002424	194	st1	upper	st1:1	ambiguous	5	5	19/4	1/32	1/2	false	false	false	A	0	5	81	stop	""	""	false					false	BWV-827.ly:393:64	""	T002424:194	4.75	0.03125
-T002424	195	st1	upper	st1:2	ambiguous	5	5	19/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:394:38	""	T002424:195	4.75	0.25
-T002424	196	st2	lower	st2:1	ambiguous	5	5	19/4	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:482:18	""	T002424:196	4.75	0.125
-T002424	197	st2	lower	st2:2	ambiguous	5	5	19/4	1/4	1/2	false	false	false	G	0	3	55	start	""	""	false					false	BWV-827.ly:483:18	""	T002424:197	4.75	0.25
-T002424	198	st1	upper	st1:1	ambiguous	5	5	153/32	1/32	17/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:393:69	""	T002424:198	4.78125	0.03125
-T002424	199	st1	upper	st1:1	ambiguous	5	5	77/16	1/32	9/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:393:72	""	T002424:199	4.8125	0.03125
-T002424	200	st1	upper	st1:1	ambiguous	5	5	155/32	1/32	19/32	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:393:74	""	T002424:200	4.84375	0.03125
-T002424	201	st1	upper	st1:1	ambiguous	5	5	39/8	3/32	5/8	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:393:77	""	T002424:201	4.875	0.09375
-T002424	202	st1	upper	st1:1	ambiguous	5	5	159/32	1/32	23/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:393:82	""	T002424:202	4.96875	0.03125
-T002424	203	st1	upper	st1:1	ambiguous	5	5	5/1	1/4	3/4	false	false	false	B	0	5	83	start	""	""	false					false	BWV-827.ly:393:87	""	T002424:203	5.0	0.25
-T002424	204	st2	lower	st2:2	ambiguous	5	5	5/1	1/32	3/4	false	false	false	G	0	3	55	stop	""	""	false					false	BWV-827.ly:483:23	""	T002424:204	5.0	0.03125
-T002424	205	st2	lower	st2:2	ambiguous	5	5	161/32	1/32	25/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:483:27	""	T002424:205	5.03125	0.03125
-T002424	206	st2	lower	st2:2	ambiguous	5	5	81/16	1/32	13/16	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:483:29	""	T002424:206	5.0625	0.03125
-T002424	207	st2	lower	st2:2	ambiguous	5	5	163/32	1/32	27/32	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:483:31	""	T002424:207	5.09375	0.03125
-T002424	208	st2	lower	st2:2	ambiguous	5	5	41/8	1/32	7/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:483:35	""	T002424:208	5.125	0.03125
-T002424	209	st2	lower	st2:2	ambiguous	5	5	165/32	1/32	29/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:483:37	""	T002424:209	5.15625	0.03125
-T002424	210	st2	lower	st2:2	ambiguous	5	5	83/16	1/32	15/16	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:483:39	""	T002424:210	5.1875	0.03125
-T002424	211	st2	lower	st2:2	ambiguous	5	5	167/32	1/32	31/32	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:483:41	""	T002424:211	5.21875	0.03125
-T002424	212	st1	upper	st1:1	ambiguous	6	6	21/4	1/32	0/1	false	false	false	B	0	5	83	stop	""	""	false					false	BWV-827.ly:401:9	""	T002424:212	5.25	0.03125
-T002424	213	st1	upper	st1:2	ambiguous	6	6	21/4	1/8	0/1	true	false	false						""	""	false					false	BWV-827.ly:402:9	""	T002424:213	5.25	0.125
-T002424	214	st2	lower	st2:anon2	explicit	6	6	21/4	1/4	0/1	false	false	false	C	0	4	60	start	""	""	false					false	BWV-827.ly:484:4	""	T002424:214	5.25	0.25
-T002424	215	st1	upper	st1:1	ambiguous	6	6	169/32	1/32	1/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:401:15	""	T002424:215	5.28125	0.03125
-T002424	216	st1	upper	st1:1	ambiguous	6	6	85/16	1/32	1/16	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:401:18	""	T002424:216	5.3125	0.03125
-T002424	217	st1	upper	st1:1	ambiguous	6	6	171/32	1/32	3/32	false	false	false	G	1	5	80		""	""	false					false	BWV-827.ly:401:21	""	T002424:217	5.34375	0.03125
-T002424	218	st1	upper	st1:1	ambiguous	6	6	43/8	3/32	1/8	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:401:24	""	T002424:218	5.375	0.09375
-T002424	219	st1	upper	st1:2	ambiguous	6	6	43/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:402:24	""	T002424:219	5.375	0.125
-T002424	220	st1	upper	st1:1	ambiguous	6	6	175/32	1/32	7/32	false	false	false	B	0	5	83		""	""	false					false	BWV-827.ly:401:29	""	T002424:220	5.46875	0.03125
-T002424	221	st1	upper	st1:1	ambiguous	6	6	11/2	3/32	1/4	false	false	false	C	0	6	84		""	""	false					false	BWV-827.ly:401:36	""	T002424:221	5.5	0.09375
-T002424	222	st1	upper	st1:2	ambiguous	6	6	11/2	3/16	1/4	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:402:36	""	T002424:222	5.5	0.1875
-T002424	223	st2	lower	st2:anon2	explicit	6	6	11/2	3/32	1/4	false	false	false	C	0	4	60	stop	""	""	false					false	BWV-827.ly:484:10	""	T002424:223	5.5	0.09375
-T002424	224	st1	upper	st1:1	ambiguous	6	6	179/32	1/32	11/32	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:401:42	""	T002424:224	5.59375	0.03125
-T002424	225	st2	lower	st2:anon2	explicit	6	6	179/32	1/32	11/32	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:484:17	""	T002424:225	5.59375	0.03125
-T002424	226	st1	upper	st1:1	ambiguous	6	6	45/8	3/32	3/8	false	false	false	G	0	5	79		ornament	""	false					false	BWV-827.ly:401:49	""	T002424:226	5.625	0.09375
-T002424	227	st2	lower	st2:anon2	explicit	6	6	45/8	3/32	3/8	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:484:22	""	T002424:227	5.625	0.09375
-T002424	228	st1	upper	st1:2	ambiguous	6	6	91/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:402:54	""	T002424:228	5.6875	0.0625
-T002424	229	st1	upper	st1:1	ambiguous	6	6	183/32	1/32	15/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:401:65	""	T002424:229	5.71875	0.03125
-T002424	230	st2	lower	st2:anon2	explicit	6	6	183/32	1/32	15/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:484:27	""	T002424:230	5.71875	0.03125
-T002424	231	st1	upper	st1:1	ambiguous	6	6	23/4	3/32	1/2	false	false	false	D	1	5	75		mordent_upper	""	false					false	BWV-827.ly:401:71	""	T002424:231	5.75	0.09375
-T002424	232	st1	upper	st1:2	ambiguous	6	6	23/4	3/32	1/2	false	false	false	F	1	4	66		""	""	false					false	BWV-827.ly:402:71	""	T002424:232	5.75	0.09375
-T002424	233	st2	lower	st2:anon2	explicit	6	6	23/4	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:484:32	""	T002424:233	5.75	0.25
-T002424	234	st1	upper	st1:1	ambiguous	6	6	187/32	1/32	19/32	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:401:89	""	T002424:234	5.84375	0.03125
-T002424	235	st1	upper	st1:2	ambiguous	6	6	187/32	1/32	19/32	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:402:89	""	T002424:235	5.84375	0.03125
-T002424	236	st1	upper	st1:1	ambiguous	6	6	47/8	1/8	5/8	false	false	false	B	0	4	71	start	""	""	false					false	BWV-827.ly:401:103	""	T002424:236	5.875	0.125
-T002424	237	st1	upper	st1:2	ambiguous	6	6	47/8	1/32	5/8	false	false	false	D	1	4	63		""	""	false					false	BWV-827.ly:402:103	""	T002424:237	5.875	0.03125
-T002424	238	st1	upper	st1:2	ambiguous	6	6	189/32	1/32	21/32	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:402:106	""	T002424:238	5.90625	0.03125
-T002424	239	st1	upper	st1:2	ambiguous	6	6	95/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	BWV-827.ly:402:108	""	T002424:239	5.9375	0.0625
-T002424	240	st1	upper	st1:1	ambiguous	6	6	6/1	1/32	3/4	false	false	false	B	0	4	71	stop	""	""	false					false	BWV-827.ly:401:114	""	T002424:240	6.0	0.03125
-T002424	241	st1	upper	st1:2	ambiguous	6	6	6/1	1/8	3/4	true	false	false						""	""	false					false	BWV-827.ly:402:114	""	T002424:241	6.0	0.125
-T002424	242	st2	lower	st2:anon2	explicit	6	6	6/1	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:484:35	""	T002424:242	6.0	0.25
-T002424	243	st1	upper	st1:1	ambiguous	6	6	193/32	1/32	25/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:401:119	""	T002424:243	6.03125	0.03125
-T002424	244	st1	upper	st1:1	ambiguous	6	6	97/16	1/32	13/16	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:401:121	""	T002424:244	6.0625	0.03125
-T002424	245	st1	upper	st1:1	ambiguous	6	6	195/32	1/32	27/32	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:401:125	""	T002424:245	6.09375	0.03125
-T002424	246	st1	upper	st1:1	ambiguous	6	6	49/8	3/32	7/8	false	false	false	C	1	5	73		mordent_upper	""	false					false	BWV-827.ly:401:129	""	T002424:246	6.125	0.09375
-T002424	247	st1	upper	st1:2	ambiguous	6	6	49/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	BWV-827.ly:402:129	""	T002424:247	6.125	0.125
-T002424	248	st1	upper	st1:1	ambiguous	6	6	199/32	1/32	31/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:401:142	""	T002424:248	6.21875	0.03125
-T002424	249	st1	upper	st1:1	ambiguous	7	7	25/4	1/32	0/1	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:405:9	""	T002424:249	6.25	0.03125
-T002424	250	st1	upper	st1:3	ambiguous	7	7	25/4	1/8	0/1	true	false	false						""	""	false					false	BWV-827.ly:408:20	""	T002424:250	6.25	0.125
-T002424	251	st2	lower	st2:anon2	explicit	7	7	25/4	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:485:4	""	T002424:251	6.25	0.25
-T002424	252	st1	upper	st1:1	ambiguous	7	7	201/32	1/32	1/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:405:15	""	T002424:252	6.28125	0.03125
-T002424	253	st1	upper	st1:1	ambiguous	7	7	101/16	1/32	1/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:405:17	""	T002424:253	6.3125	0.03125
-T002424	254	st1	upper	st1:1	ambiguous	7	7	203/32	1/32	3/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:405:20	""	T002424:254	6.34375	0.03125
-T002424	255	st1	upper	st1:1	ambiguous	7	7	51/8	3/32	1/8	false	false	false	C	0	5	72		mordent_upper	""	false					false	BWV-827.ly:405:23	""	T002424:255	6.375	0.09375
-T002424	256	st1	upper	st1:3	ambiguous	7	7	51/8	1/8	1/8	false	false	false	E	0	4	64	start	""	""	false					false	BWV-827.ly:408:24	""	T002424:256	6.375	0.125
-T002424	257	st1	upper	st1:1	ambiguous	7	7	207/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:405:35	""	T002424:257	6.46875	0.03125
-T002424	258	st1	upper	st1:1	ambiguous	7	7	13/2	1/4	1/4	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:405:41	""	T002424:258	6.5	0.25
-T002424	259	st1	upper	st1:2	ambiguous	7	7	13/2	1/32	1/4	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:407:22	""	T002424:259	6.5	0.03125
-T002424	260	st1	upper	st1:3	ambiguous	7	7	13/2	1/8	1/4	false	false	false	E	0	4	64	stop	""	""	false					false	BWV-827.ly:409:30	""	T002424:260	6.5	0.125
-T002424	261	st2	lower	st2:anon2	explicit	7	7	13/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:485:8	""	T002424:261	6.5	0.25
-T002424	262	st1	upper	st1:2	ambiguous	7	7	209/32	1/32	9/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:407:28	""	T002424:262	6.53125	0.03125
-T002424	263	st1	upper	st1:2	ambiguous	7	7	105/16	1/32	5/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:407:31	""	T002424:263	6.5625	0.03125
-T002424	264	st1	upper	st1:2	ambiguous	7	7	211/32	1/32	11/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:407:33	""	T002424:264	6.59375	0.03125
-T002424	265	st1	upper	st1:2	ambiguous	7	7	53/8	3/32	3/8	false	false	false	B	0	4	71		mordent_upper	""	false					false	BWV-827.ly:407:35	""	T002424:265	6.625	0.09375
-T002424	266	st1	upper	st1:3	ambiguous	7	7	53/8	1/8	3/8	false	false	false	D	1	4	63		""	""	false					false	BWV-827.ly:409:43	""	T002424:266	6.625	0.125
-T002424	267	st1	upper	st1:2	ambiguous	7	7	215/32	1/32	15/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:407:48	""	T002424:267	6.71875	0.03125
-T002424	268	st1	upper	st1:1	ambiguous	7	7	27/4	1/32	1/2	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:405:73	""	T002424:268	6.75	0.03125
-T002424	269	st1	upper	st1:2	ambiguous	7	7	27/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:407:54	""	T002424:269	6.75	0.25
-T002424	270	st2	lower	st2:anon2	explicit	7	7	27/4	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:485:12	""	T002424:270	6.75	0.125
-T002424	271	st1	upper	st1:1	ambiguous	7	7	217/32	1/32	17/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:405:79	""	T002424:271	6.78125	0.03125
-T002424	272	st1	upper	st1:1	ambiguous	7	7	109/16	1/32	9/16	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:405:82	""	T002424:272	6.8125	0.03125
-T002424	273	st1	upper	st1:1	ambiguous	7	7	219/32	1/32	19/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:405:86	""	T002424:273	6.84375	0.03125
-T002424	274	st1	upper	st1:1	ambiguous	7	7	55/8	3/32	5/8	false	false	false	F	1	5	78		mordent_upper	""	false					false	BWV-827.ly:405:88	""	T002424:274	6.875	0.09375
-T002424	275	st2	lower	st2:anon2	explicit	7	7	55/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:485:16	""	T002424:275	6.875	0.125
-T002424	276	st1	upper	st1:1	ambiguous	7	7	223/32	1/32	23/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:405:101	""	T002424:276	6.96875	0.03125
-T002424	277	st1	upper	st1:1	ambiguous	7	7	7/1	1/4	3/4	false	false	false	A	1	5	82		""	""	false					false	BWV-827.ly:405:107	""	T002424:277	7.0	0.25
-T002424	278	st1	upper	st1:2	ambiguous	7	7	7/1	1/32	3/4	false	false	false	A	1	5	82		""	""	false					false	BWV-827.ly:407:88	""	T002424:278	7.0	0.03125
-T002424	279	st2	lower	st2:anon2	explicit	7	7	7/1	3/32	3/4	false	false	false	C	1	3	49		""	""	false					false	BWV-827.ly:485:20	""	T002424:279	7.0	0.09375
-T002424	280	st1	upper	st1:2	ambiguous	7	7	225/32	1/32	25/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:407:95	""	T002424:280	7.03125	0.03125
-T002424	281	st1	upper	st1:2	ambiguous	7	7	113/16	1/32	13/16	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:407:97	""	T002424:281	7.0625	0.03125
-T002424	282	st1	upper	st1:2	ambiguous	7	7	227/32	1/32	27/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:407:100	""	T002424:282	7.09375	0.03125
-T002424	283	st2	lower	st2:anon2	explicit	7	7	227/32	1/32	27/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:485:27	""	T002424:283	7.09375	0.03125
-T002424	284	st1	upper	st1:2	ambiguous	7	7	57/8	3/32	7/8	false	false	false	F	1	5	78		mordent_upper	""	false					false	BWV-827.ly:407:102	""	T002424:284	7.125	0.09375
-T002424	285	st2	lower	st2:anon2	explicit	7	7	57/8	3/32	7/8	false	false	false	A	1	3	58		""	""	false					false	BWV-827.ly:485:31	""	T002424:285	7.125	0.09375
-T002424	286	st1	upper	st1:2	ambiguous	7	7	231/32	1/32	31/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:407:116	""	T002424:286	7.21875	0.03125
-T002424	287	st2	lower	st2:anon2	explicit	7	7	231/32	1/32	31/32	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:485:37	""	T002424:287	7.21875	0.03125
-T002424	288	st1	upper	st1:1	ambiguous	8	8	29/4	1/32	0/1	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:412:9	""	T002424:288	7.25	0.03125
-T002424	289	st1	upper	st1:2	ambiguous	8	8	29/4	1/4	0/1	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:413:9	""	T002424:289	7.25	0.25
-T002424	290	st2	lower	st2:anon2	explicit	8	8	29/4	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:486:4	""	T002424:290	7.25	0.125
-T002424	291	st1	upper	st1:1	ambiguous	8	8	233/32	1/32	1/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:412:16	""	T002424:291	7.28125	0.03125
-T002424	292	st1	upper	st1:1	ambiguous	8	8	117/16	1/32	1/16	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:412:20	""	T002424:292	7.3125	0.03125
-T002424	293	st1	upper	st1:1	ambiguous	8	8	235/32	1/32	3/32	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:412:22	""	T002424:293	7.34375	0.03125
-T002424	294	st1	upper	st1:1	ambiguous	8	8	59/8	3/32	1/8	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:412:25	""	T002424:294	7.375	0.09375
-T002424	295	st2	lower	st2:anon2	explicit	8	8	59/8	3/32	1/8	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:486:9	""	T002424:295	7.375	0.09375
-T002424	296	st1	upper	st1:1	ambiguous	8	8	239/32	1/32	7/32	false	false	false	E	0	5	76	start	""	""	false					false	BWV-827.ly:412:30	""	T002424:296	7.46875	0.03125
-T002424	297	st2	lower	st2:anon2	explicit	8	8	239/32	1/32	7/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:486:14	""	T002424:297	7.46875	0.03125
-T002424	298	st1	upper	st1:1	ambiguous	8	8	15/2	1/8	1/4	false	false	false	E	0	5	76	stop	""	""	false					false	BWV-827.ly:412:38	""	T002424:298	7.5	0.125
-T002424	299	st1	upper	st1:2	ambiguous	8	8	15/2	1/16	1/4	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:413:38	""	T002424:299	7.5	0.0625
-T002424	300	st2	lower	st2:anon2	explicit	8	8	15/2	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:486:18	""	T002424:300	7.5	0.125
-T002424	301	st1	upper	st1:2	ambiguous	8	8	121/16	1/32	5/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:413:43	""	T002424:301	7.5625	0.03125
-T002424	302	st1	upper	st1:2	ambiguous	8	8	243/32	1/32	11/32	false	false	false	A	0	4	69	start	""	""	false					false	BWV-827.ly:413:47	""	T002424:302	7.59375	0.03125
-T002424	303	st1	upper	st1:1	ambiguous	8	8	61/8	3/32	3/8	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:412:51	""	T002424:303	7.625	0.09375
-T002424	304	st1	upper	st1:2	ambiguous	8	8	61/8	1/8	3/8	false	false	false	A	0	4	69	stop	""	""	false					false	BWV-827.ly:413:51	""	T002424:304	7.625	0.125
-T002424	305	st2	lower	st2:anon2	explicit	8	8	61/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	BWV-827.ly:486:21	""	T002424:305	7.625	0.125
-T002424	306	st1	upper	st1:1	ambiguous	8	8	247/32	1/32	15/32	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:412:57	""	T002424:306	7.71875	0.03125
-T002424	307	st1	upper	st1:1	ambiguous	8	8	31/4	1/8	1/2	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:412:63	""	T002424:307	7.75	0.125
-T002424	308	st1	upper	st1:2	ambiguous	8	8	31/4	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:413:63	""	T002424:308	7.75	0.125
-T002424	309	st1	upper	st1:3	ambiguous	8	8	31/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:414:63	""	T002424:309	7.75	0.25
-T002424	310	st2	lower	st2:anon2	explicit	8	8	31/4	1/4	1/2	false	false	false	E	0	2	40		""	""	false					false	BWV-827.ly:486:24	""	T002424:310	7.75	0.25
-T002424	311	st1	upper	st1:1	ambiguous	8	8	63/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:412:69	""	T002424:311	7.875	0.125
-T002424	312	st1	upper	st1:2	ambiguous	8	8	63/8	1/8	5/8	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:413:69	""	T002424:312	7.875	0.125
-T002424	313	st1	upper	st1:anon1	explicit	8	8	8/1	1/16	3/4	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:419:14	""	T002424:313	8.0	0.0625
-T002424	314	st2	lower	st2:anon2	explicit	8	8	8/1	1/16	3/4	true	false	false						""	""	false					false	BWV-827.ly:492:4	""	T002424:314	8.0	0.0625
-T002424	315	st1	upper	st1:anon1	explicit	8	8	129/16	1/32	13/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:419:19	""	T002424:315	8.0625	0.03125
-T002424	316	st2	lower	st2:anon2	explicit	8	8	129/16	1/16	13/16	false	false	false	E	0	2	40		""	""	false					false	BWV-827.ly:492:8	""	T002424:316	8.0625	0.0625
-T002424	317	st1	upper	st1:anon1	explicit	8	8	259/32	1/32	27/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:419:24	""	T002424:317	8.09375	0.03125
-T002424	318	st1	upper	st1:anon1	explicit	8	8	65/8	1/32	7/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:419:26	""	T002424:318	8.125	0.03125
-T002424	319	st2	lower	st2:anon2	explicit	8	8	65/8	1/16	7/8	false	false	false	F	1	2	42		""	""	false					false	BWV-827.ly:492:13	""	T002424:319	8.125	0.0625
-T002424	320	st1	upper	st1:anon1	explicit	8	8	261/32	1/32	29/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:419:28	""	T002424:320	8.15625	0.03125
-T002424	321	st1	upper	st1:anon1	explicit	8	8	131/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:419:30	""	T002424:321	8.1875	0.0625
-T002424	322	st2	lower	st2:anon2	explicit	8	8	131/16	1/16	15/16	false	false	false	B	0	2	47		""	""	false					false	BWV-827.ly:492:17	""	T002424:322	8.1875	0.0625
-T002424	323	st1	upper	st1:2	ambiguous	9	9	33/4	1/16	0/1	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:423:9	""	T002424:323	8.25	0.0625
-T002424	324	st2	lower	st2:1	ambiguous	9	9	33/4	1/8	0/1	true	false	false						""	""	false					false	BWV-827.ly:495:9	""	T002424:324	8.25	0.125
-T002424	325	st2	lower	st2:2	ambiguous	9	9	33/4	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:496:9	""	T002424:325	8.25	0.25
-T002424	326	st1	upper	st1:2	ambiguous	9	9	133/16	1/32	1/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:423:15	""	T002424:326	8.3125	0.03125
-T002424	327	st1	upper	st1:2	ambiguous	9	9	267/32	1/32	3/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:423:19	""	T002424:327	8.34375	0.03125
-T002424	328	st1	upper	st1:2	ambiguous	9	9	67/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:423:21	""	T002424:328	8.375	0.0625
-T002424	329	st2	lower	st2:1	ambiguous	9	9	67/8	1/8	1/8	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:495:12	""	T002424:329	8.375	0.125
-T002424	330	st1	upper	st1:2	ambiguous	9	9	135/16	1/32	3/16	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:423:26	""	T002424:330	8.4375	0.03125
-T002424	331	st1	upper	st1:2	ambiguous	9	9	271/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:423:32	""	T002424:331	8.46875	0.03125
-T002424	332	st1	upper	st1:2	ambiguous	9	9	17/2	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:423:35	""	T002424:332	8.5	0.0625
-T002424	333	st2	lower	st2:1	ambiguous	9	9	17/2	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:495:16	""	T002424:333	8.5	0.25
-T002424	334	st2	lower	st2:2	ambiguous	9	9	17/2	1/8	1/4	true	false	false						""	""	false					false	BWV-827.ly:496:16	""	T002424:334	8.5	0.125
-T002424	335	st1	upper	st1:2	ambiguous	9	9	137/16	1/32	5/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:423:39	""	T002424:335	8.5625	0.03125
-T002424	336	st1	upper	st1:2	ambiguous	9	9	275/32	1/32	11/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:423:43	""	T002424:336	8.59375	0.03125
-T002424	337	st1	upper	st1:2	ambiguous	9	9	69/8	1/16	3/8	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:423:45	""	T002424:337	8.625	0.0625
-T002424	338	st2	lower	st2:2	ambiguous	9	9	69/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:496:19	""	T002424:338	8.625	0.125
-T002424	339	st2	lower	st2:3	ambiguous	9	9	69/8	1/8	3/8	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:497:19	""	T002424:339	8.625	0.125
-T002424	340	st1	upper	st1:2	ambiguous	9	9	139/16	1/32	7/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:423:50	""	T002424:340	8.6875	0.03125
-T002424	341	st1	upper	st1:2	ambiguous	9	9	279/32	1/32	15/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:423:54	""	T002424:341	8.71875	0.03125
-T002424	342	st1	upper	st1:1	ambiguous	9	9	35/4	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:422:57	""	T002424:342	8.75	0.0625
-T002424	343	st1	upper	st1:3	ambiguous	9	9	35/4	1/8	1/2	false	false	false	C	0	5	72	start	""	""	false					false	BWV-827.ly:424:57	""	T002424:343	8.75	0.125
-T002424	344	st2	lower	st2:1	ambiguous	9	9	35/4	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:495:24	""	T002424:344	8.75	0.25
-T002424	345	st2	lower	st2:2	ambiguous	9	9	35/4	1/8	1/2	false	false	false	A	0	3	57	start	""	""	false					false	BWV-827.ly:496:24	""	T002424:345	8.75	0.125
-T002424	346	st1	upper	st1:1	ambiguous	9	9	141/16	1/32	9/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:422:62	""	T002424:346	8.8125	0.03125
-T002424	347	st1	upper	st1:1	ambiguous	9	9	283/32	1/32	19/32	false	false	false	E	0	5	76	start	""	""	false					false	BWV-827.ly:422:66	""	T002424:347	8.84375	0.03125
-T002424	348	st1	upper	st1:1	ambiguous	9	9	71/8	1/8	5/8	false	false	false	E	0	5	76	stop	""	""	false					false	BWV-827.ly:422:79	""	T002424:348	8.875	0.125
-T002424	349	st1	upper	st1:2	ambiguous	9	9	71/8	1/8	5/8	false	false	false	A	0	4	69	start	""	""	false					false	BWV-827.ly:423:79	""	T002424:349	8.875	0.125
-T002424	350	st1	upper	st1:3	ambiguous	9	9	71/8	1/8	5/8	false	false	false	C	0	5	72	stop	""	""	false					false	BWV-827.ly:424:79	""	T002424:350	8.875	0.125
-T002424	351	st2	lower	st2:2	ambiguous	9	9	71/8	1/32	5/8	false	false	false	A	0	3	57	stop	""	""	false					false	BWV-827.ly:496:30	""	T002424:351	8.875	0.03125
-T002424	352	st2	lower	st2:2	ambiguous	9	9	285/32	1/32	21/32	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:496:34	""	T002424:352	8.90625	0.03125
-T002424	353	st2	lower	st2:2	ambiguous	9	9	143/16	1/32	11/16	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:496:36	""	T002424:353	8.9375	0.03125
-T002424	354	st2	lower	st2:2	ambiguous	9	9	287/32	1/32	23/32	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:496:38	""	T002424:354	8.96875	0.03125
-T002424	355	st1	upper	st1:2	ambiguous	9	9	9/1	1/32	3/4	false	false	false	A	0	4	69	stop	""	""	false					false	BWV-827.ly:423:84	""	T002424:355	9.0	0.03125
-T002424	356	st2	lower	st2:anon2	explicit	9	9	9/1	3/32	3/4	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:497:48	""	T002424:356	9.0	0.09375
-T002424	357	st1	upper	st1:2	ambiguous	9	9	289/32	1/32	25/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:423:89	""	T002424:357	9.03125	0.03125
-T002424	358	st1	upper	st1:2	ambiguous	9	9	145/16	1/32	13/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:423:91	""	T002424:358	9.0625	0.03125
-T002424	359	st1	upper	st1:2	ambiguous	9	9	291/32	1/32	27/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:423:93	""	T002424:359	9.09375	0.03125
-T002424	360	st2	lower	st2:anon2	explicit	9	9	291/32	1/32	27/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:497:54	""	T002424:360	9.09375	0.03125
-T002424	361	st1	upper	st1:2	ambiguous	9	9	73/8	1/16	7/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:423:95	""	T002424:361	9.125	0.0625
-T002424	362	st2	lower	st2:anon2	explicit	9	9	73/8	3/32	7/8	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:497:58	""	T002424:362	9.125	0.09375
-T002424	363	st1	upper	st1:2	ambiguous	9	9	147/16	1/32	15/16	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:423:99	""	T002424:363	9.1875	0.03125
-T002424	364	st1	upper	st1:2	ambiguous	9	9	295/32	1/32	31/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:423:103	""	T002424:364	9.21875	0.03125
-T002424	365	st2	lower	st2:anon2	explicit	9	9	295/32	1/32	31/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:497:63	""	T002424:365	9.21875	0.03125
-T002424	366	st1	upper	st1:2	ambiguous	10	10	37/4	1/16	0/1	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:429:9	""	T002424:366	9.25	0.0625
-T002424	367	st2	lower	st2:1	ambiguous	10	10	37/4	1/8	0/1	true	false	false						""	""	false					false	BWV-827.ly:500:9	""	T002424:367	9.25	0.125
-T002424	368	st2	lower	st2:2	ambiguous	10	10	37/4	3/8	0/1	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:501:9	""	T002424:368	9.25	0.375
-T002424	369	st1	upper	st1:2	ambiguous	10	10	149/16	1/32	1/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:429:15	""	T002424:369	9.3125	0.03125
-T002424	370	st1	upper	st1:2	ambiguous	10	10	299/32	1/32	3/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:429:19	""	T002424:370	9.34375	0.03125
-T002424	371	st1	upper	st1:2	ambiguous	10	10	75/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:429:21	""	T002424:371	9.375	0.0625
-T002424	372	st2	lower	st2:1	ambiguous	10	10	75/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	BWV-827.ly:500:14	""	T002424:372	9.375	0.125
-T002424	373	st1	upper	st1:2	ambiguous	10	10	151/16	1/32	3/16	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:429:26	""	T002424:373	9.4375	0.03125
-T002424	374	st1	upper	st1:2	ambiguous	10	10	303/32	1/32	7/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:429:32	""	T002424:374	9.46875	0.03125
-T002424	375	st1	upper	st1:2	ambiguous	10	10	19/2	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:429:35	""	T002424:375	9.5	0.0625
-T002424	376	st2	lower	st2:1	ambiguous	10	10	19/2	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:500:18	""	T002424:376	9.5	0.25
-T002424	377	st1	upper	st1:2	ambiguous	10	10	153/16	1/32	5/16	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:429:39	""	T002424:377	9.5625	0.03125
-T002424	378	st1	upper	st1:2	ambiguous	10	10	307/32	1/32	11/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:429:43	""	T002424:378	9.59375	0.03125
-T002424	379	st1	upper	st1:2	ambiguous	10	10	77/8	1/16	3/8	false	false	false	B	-1	5	82		""	""	false					false	BWV-827.ly:429:45	""	T002424:379	9.625	0.0625
-T002424	380	st2	lower	st2:2	ambiguous	10	10	77/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:501:21	""	T002424:380	9.625	0.125
-T002424	381	st2	lower	st2:3	ambiguous	10	10	77/8	1/8	3/8	false	false	false	C	1	3	49		""	""	false					false	BWV-827.ly:502:21	""	T002424:381	9.625	0.125
-T002424	382	st1	upper	st1:2	ambiguous	10	10	155/16	1/32	7/16	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:429:51	""	T002424:382	9.6875	0.03125
-T002424	383	st1	upper	st1:2	ambiguous	10	10	311/32	1/32	15/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:429:55	""	T002424:383	9.71875	0.03125
-T002424	384	st1	upper	st1:2	ambiguous	10	10	39/4	1/16	1/2	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:429:58	""	T002424:384	9.75	0.0625
-T002424	385	st2	lower	st2:1	ambiguous	10	10	39/4	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:500:28	""	T002424:385	9.75	0.125
-T002424	386	st2	lower	st2:2	ambiguous	10	10	39/4	1/8	1/2	false	false	false	D	0	3	50	start	""	""	false					false	BWV-827.ly:501:28	""	T002424:386	9.75	0.125
-T002424	387	st1	upper	st1:2	ambiguous	10	10	157/16	1/32	9/16	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:429:62	""	T002424:387	9.8125	0.03125
-T002424	388	st1	upper	st1:1	ambiguous	10	10	315/32	1/32	19/32	false	false	false	A	0	5	81	start	""	""	false					false	BWV-827.ly:428:74	""	T002424:388	9.84375	0.03125
-T002424	389	st1	upper	st1:2	ambiguous	10	10	315/32	1/32	19/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:429:74	""	T002424:389	9.84375	0.03125
-T002424	390	st1	upper	st1:1	ambiguous	10	10	79/8	1/8	5/8	false	false	false	A	0	5	81	stop	""	""	false					false	BWV-827.ly:428:94	""	T002424:390	9.875	0.125
-T002424	391	st1	upper	st1:2	ambiguous	10	10	79/8	1/8	5/8	false	false	false	D	0	5	74	start	""	""	false					false	BWV-827.ly:429:94	""	T002424:391	9.875	0.125
-T002424	392	st1	upper	st1:3	ambiguous	10	10	79/8	1/8	5/8	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:430:94	""	T002424:392	9.875	0.125
-T002424	393	st2	lower	st2:2	ambiguous	10	10	79/8	1/32	5/8	false	false	false	D	0	3	50	stop	""	""	false					false	BWV-827.ly:501:34	""	T002424:393	9.875	0.03125
-T002424	394	st2	lower	st2:2	ambiguous	10	10	317/32	1/32	21/32	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:501:38	""	T002424:394	9.90625	0.03125
-T002424	395	st2	lower	st2:2	ambiguous	10	10	159/16	1/32	11/16	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:501:40	""	T002424:395	9.9375	0.03125
-T002424	396	st2	lower	st2:2	ambiguous	10	10	319/32	1/32	23/32	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:501:42	""	T002424:396	9.96875	0.03125
-T002424	397	st1	upper	st1:2	ambiguous	10	10	10/1	1/32	3/4	false	false	false	D	0	5	74	stop	""	""	false					false	BWV-827.ly:429:101	""	T002424:397	10.0	0.03125
-T002424	398	st2	lower	st2:anon2	explicit	10	10	10/1	3/32	3/4	false	false	false	B	-1	3	58		""	""	false					false	BWV-827.ly:502:50	""	T002424:398	10.0	0.09375
-T002424	399	st1	upper	st1:2	ambiguous	10	10	321/32	1/32	25/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:429:106	""	T002424:399	10.03125	0.03125
-T002424	400	st1	upper	st1:2	ambiguous	10	10	161/16	1/32	13/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:429:108	""	T002424:400	10.0625	0.03125
-T002424	401	st1	upper	st1:2	ambiguous	10	10	323/32	1/32	27/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:429:110	""	T002424:401	10.09375	0.03125
-T002424	402	st2	lower	st2:anon2	explicit	10	10	323/32	1/32	27/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:502:57	""	T002424:402	10.09375	0.03125
-T002424	403	st1	upper	st1:2	ambiguous	10	10	81/8	1/16	7/8	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:429:112	""	T002424:403	10.125	0.0625
-T002424	404	st2	lower	st2:anon2	explicit	10	10	81/8	3/32	7/8	false	false	false	B	-1	3	58		""	""	false					false	BWV-827.ly:502:61	""	T002424:404	10.125	0.09375
-T002424	405	st1	upper	st1:2	ambiguous	10	10	163/16	1/32	15/16	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:429:116	""	T002424:405	10.1875	0.03125
-T002424	406	st1	upper	st1:1	ambiguous	10	10	327/32	1/32	31/32	false	false	false	B	-1	5	82	start	""	""	false					false	BWV-827.ly:428:128	""	T002424:406	10.21875	0.03125
-T002424	407	st1	upper	st1:2	ambiguous	10	10	327/32	1/32	31/32	false	false	false	B	-1	5	82		""	""	false					false	BWV-827.ly:429:128	""	T002424:407	10.21875	0.03125
-T002424	408	st2	lower	st2:anon2	explicit	10	10	327/32	1/32	31/32	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:502:67	""	T002424:408	10.21875	0.03125
-T002424	409	st1	upper	st1:1	ambiguous	11	11	41/4	1/4	0/1	false	false	false	B	-1	5	82	stop	""	""	false					false	BWV-827.ly:433:9	""	T002424:409	10.25	0.25
-T002424	410	st1	upper	st1:2	ambiguous	11	11	41/4	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:434:9	""	T002424:410	10.25	0.0625
-T002424	411	st2	lower	st2:anon2	explicit	11	11	41/4	1/8	0/1	false	false	false	C	0	4	60	start	""	""	false					false	BWV-827.ly:505:4	""	T002424:411	10.25	0.125
-T002424	412	st1	upper	st1:2	ambiguous	11	11	165/16	1/32	1/16	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:434:14	""	T002424:412	10.3125	0.03125
-T002424	413	st1	upper	st1:2	ambiguous	11	11	331/32	1/32	3/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:434:26	""	T002424:413	10.34375	0.03125
-T002424	414	st1	upper	st1:3	ambiguous	11	11	331/32	1/32	3/32	false	false	false	G	0	5	79	start	""	""	false					false	BWV-827.ly:435:26	""	T002424:414	10.34375	0.03125
-T002424	415	st1	upper	st1:2	ambiguous	11	11	83/8	1/8	1/8	false	false	false	C	0	5	72	start	""	""	false					false	BWV-827.ly:434:32	""	T002424:415	10.375	0.125
-T002424	416	st1	upper	st1:3	ambiguous	11	11	83/8	1/8	1/8	false	false	false	G	0	5	79	stop	""	""	false					false	BWV-827.ly:435:32	""	T002424:416	10.375	0.125
-T002424	417	st2	lower	st2:anon2	explicit	11	11	83/8	1/32	1/8	false	false	false	C	0	4	60	stop	""	""	false					false	BWV-827.ly:505:11	""	T002424:417	10.375	0.03125
-T002424	418	st2	lower	st2:anon2	explicit	11	11	333/32	1/32	5/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:505:16	""	T002424:418	10.40625	0.03125
-T002424	419	st2	lower	st2:anon2	explicit	11	11	167/16	1/32	3/16	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:505:18	""	T002424:419	10.4375	0.03125
-T002424	420	st2	lower	st2:anon2	explicit	11	11	335/32	1/32	7/32	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:505:20	""	T002424:420	10.46875	0.03125
-T002424	421	st1	upper	st1:2	ambiguous	11	11	21/2	1/32	1/4	false	false	false	C	0	5	72	stop	""	""	false					false	BWV-827.ly:434:39	""	T002424:421	10.5	0.03125
-T002424	422	st2	lower	st2:anon2	explicit	11	11	21/2	3/32	1/4	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:505:24	""	T002424:422	10.5	0.09375
-T002424	423	st1	upper	st1:2	ambiguous	11	11	337/32	1/32	9/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:434:43	""	T002424:423	10.53125	0.03125
-T002424	424	st1	upper	st1:2	ambiguous	11	11	169/16	1/32	5/16	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:434:45	""	T002424:424	10.5625	0.03125
-T002424	425	st1	upper	st1:2	ambiguous	11	11	339/32	1/32	11/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:434:47	""	T002424:425	10.59375	0.03125
-T002424	426	st2	lower	st2:anon2	explicit	11	11	339/32	1/32	11/32	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:505:30	""	T002424:426	10.59375	0.03125
-T002424	427	st1	upper	st1:2	ambiguous	11	11	85/8	1/16	3/8	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:434:49	""	T002424:427	10.625	0.0625
-T002424	428	st2	lower	st2:anon2	explicit	11	11	85/8	3/32	3/8	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:505:34	""	T002424:428	10.625	0.09375
-T002424	429	st1	upper	st1:2	ambiguous	11	11	171/16	1/32	7/16	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:434:53	""	T002424:429	10.6875	0.03125
-T002424	430	st1	upper	st1:1	ambiguous	11	11	343/32	1/32	15/32	false	false	false	A	0	5	81	start	""	""	false					false	BWV-827.ly:433:65	""	T002424:430	10.71875	0.03125
-T002424	431	st1	upper	st1:2	ambiguous	11	11	343/32	1/32	15/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:434:65	""	T002424:431	10.71875	0.03125
-T002424	432	st2	lower	st2:anon2	explicit	11	11	343/32	1/32	15/32	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:505:39	""	T002424:432	10.71875	0.03125
-T002424	433	st1	upper	st1:1	ambiguous	11	11	43/4	1/4	1/2	false	false	false	A	0	5	81	stop	""	""	false					false	BWV-827.ly:433:71	""	T002424:433	10.75	0.25
-T002424	434	st1	upper	st1:2	ambiguous	11	11	43/4	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:434:71	""	T002424:434	10.75	0.0625
-T002424	435	st2	lower	st2:anon2	explicit	11	11	43/4	1/8	1/2	false	false	false	B	-1	3	58	start	""	""	false					false	BWV-827.ly:505:45	""	T002424:435	10.75	0.125
-T002424	436	st1	upper	st1:2	ambiguous	11	11	173/16	1/32	9/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:434:77	""	T002424:436	10.8125	0.03125
-T002424	437	st1	upper	st1:2	ambiguous	11	11	347/32	1/32	19/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:434:89	""	T002424:437	10.84375	0.03125
-T002424	438	st1	upper	st1:3	ambiguous	11	11	347/32	1/32	19/32	false	false	false	F	0	5	77	start	""	""	false					false	BWV-827.ly:435:89	""	T002424:438	10.84375	0.03125
-T002424	439	st1	upper	st1:2	ambiguous	11	11	87/8	1/8	5/8	false	false	false	B	-1	4	70	start	""	""	false					false	BWV-827.ly:434:95	""	T002424:439	10.875	0.125
-T002424	440	st1	upper	st1:3	ambiguous	11	11	87/8	1/8	5/8	false	false	false	F	0	5	77	stop	""	""	false					false	BWV-827.ly:435:95	""	T002424:440	10.875	0.125
-T002424	441	st2	lower	st2:anon2	explicit	11	11	87/8	1/32	5/8	false	false	false	B	-1	3	58	stop	""	""	false					false	BWV-827.ly:505:52	""	T002424:441	10.875	0.03125
-T002424	442	st2	lower	st2:anon2	explicit	11	11	349/32	1/32	21/32	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:505:57	""	T002424:442	10.90625	0.03125
-T002424	443	st2	lower	st2:anon2	explicit	11	11	175/16	1/32	11/16	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:505:59	""	T002424:443	10.9375	0.03125
-T002424	444	st2	lower	st2:anon2	explicit	11	11	351/32	1/32	23/32	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:505:61	""	T002424:444	10.96875	0.03125
-T002424	445	st1	upper	st1:2	ambiguous	11	11	11/1	1/32	3/4	false	false	false	B	-1	4	70	stop	""	""	false					false	BWV-827.ly:434:104	""	T002424:445	11.0	0.03125
-T002424	446	st2	lower	st2:anon2	explicit	11	11	11/1	3/32	3/4	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:505:65	""	T002424:446	11.0	0.09375
-T002424	447	st1	upper	st1:2	ambiguous	11	11	353/32	1/32	25/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:434:109	""	T002424:447	11.03125	0.03125
-T002424	448	st1	upper	st1:2	ambiguous	11	11	177/16	1/32	13/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:434:111	""	T002424:448	11.0625	0.03125
-T002424	449	st1	upper	st1:2	ambiguous	11	11	355/32	1/32	27/32	false	false	false	B	-1	4	70		""	""	false					false	BWV-827.ly:434:113	""	T002424:449	11.09375	0.03125
-T002424	450	st2	lower	st2:anon2	explicit	11	11	355/32	1/32	27/32	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:505:71	""	T002424:450	11.09375	0.03125
-T002424	451	st1	upper	st1:2	ambiguous	11	11	89/8	1/16	7/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:434:116	""	T002424:451	11.125	0.0625
-T002424	452	st2	lower	st2:anon2	explicit	11	11	89/8	3/32	7/8	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:505:75	""	T002424:452	11.125	0.09375
-T002424	453	st1	upper	st1:2	ambiguous	11	11	179/16	1/32	15/16	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:434:120	""	T002424:453	11.1875	0.03125
-T002424	454	st1	upper	st1:2	ambiguous	11	11	359/32	1/32	31/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:434:124	""	T002424:454	11.21875	0.03125
-T002424	455	st2	lower	st2:anon2	explicit	11	11	359/32	1/32	31/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:505:80	""	T002424:455	11.21875	0.03125
-T002424	456	st1	upper	st1:1	ambiguous	12	12	45/4	1/32	0/1	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:438:9	""	T002424:456	11.25	0.03125
-T002424	457	st1	upper	st1:2	ambiguous	12	12	45/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:439:9	""	T002424:457	11.25	0.25
-T002424	458	st2	lower	st2:anon2	explicit	12	12	45/4	1/8	0/1	false	false	false	C	1	4	61		""	""	false					false	BWV-827.ly:508:4	""	T002424:458	11.25	0.125
-T002424	459	st1	upper	st1:1	ambiguous	12	12	361/32	1/32	1/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:438:15	""	T002424:459	11.28125	0.03125
-T002424	460	st1	upper	st1:1	ambiguous	12	12	181/16	1/32	1/16	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:438:18	""	T002424:460	11.3125	0.03125
-T002424	461	st1	upper	st1:1	ambiguous	12	12	363/32	1/32	3/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:438:20	""	T002424:461	11.34375	0.03125
-T002424	462	st1	upper	st1:1	ambiguous	12	12	91/8	1/16	1/8	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:438:22	""	T002424:462	11.375	0.0625
-T002424	463	st2	lower	st2:anon2	explicit	12	12	91/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:508:10	""	T002424:463	11.375	0.125
-T002424	464	st1	upper	st1:1	ambiguous	12	12	183/16	1/16	3/16	false	false	false	D	0	5	74	start	""	""	false					false	BWV-827.ly:438:26	""	T002424:464	11.4375	0.0625
-T002424	465	st1	upper	st1:1	ambiguous	12	12	23/2	1/16	1/4	false	false	false	D	0	5	74	stop	""	""	false					false	BWV-827.ly:438:32	""	T002424:465	11.5	0.0625
-T002424	466	st1	upper	st1:2	ambiguous	12	12	23/2	1/4	1/4	false	false	false	G	0	4	67	start	""	""	false					false	BWV-827.ly:439:32	""	T002424:466	11.5	0.25
-T002424	467	st2	lower	st2:anon2	explicit	12	12	23/2	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:508:14	""	T002424:467	11.5	0.125
-T002424	468	st1	upper	st1:1	ambiguous	12	12	185/16	1/32	5/16	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:438:35	""	T002424:468	11.5625	0.03125
-T002424	469	st1	upper	st1:1	ambiguous	12	12	371/32	1/32	11/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:438:40	""	T002424:469	11.59375	0.03125
-T002424	470	st1	upper	st1:1	ambiguous	12	12	93/8	1/32	3/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:438:42	""	T002424:470	11.625	0.03125
-T002424	471	st2	lower	st2:anon2	explicit	12	12	93/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:508:17	""	T002424:471	11.625	0.125
-T002424	472	st1	upper	st1:1	ambiguous	12	12	373/32	1/32	13/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:438:44	""	T002424:472	11.65625	0.03125
-T002424	473	st1	upper	st1:1	ambiguous	12	12	187/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	BWV-827.ly:438:46	""	T002424:473	11.6875	0.0625
-T002424	474	st1	upper	st1:1	ambiguous	12	12	47/4	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:438:53	""	T002424:474	11.75	0.25
-T002424	475	st1	upper	st1:2	ambiguous	12	12	47/4	1/32	1/2	false	false	false	G	0	4	67	stop	""	""	false					false	BWV-827.ly:439:53	""	T002424:475	11.75	0.03125
-T002424	476	st2	lower	st2:1	ambiguous	12	12	47/4	1/8	1/2	true	false	false						""	""	false					false	BWV-827.ly:508:26	""	T002424:476	11.75	0.125
-T002424	477	st2	lower	st2:2	ambiguous	12	12	47/4	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:509:12	""	T002424:477	11.75	0.25
-T002424	478	st1	upper	st1:2	ambiguous	12	12	377/32	1/32	17/32	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:439:58	""	T002424:478	11.78125	0.03125
-T002424	479	st1	upper	st1:2	ambiguous	12	12	189/16	1/32	9/16	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:439:60	""	T002424:479	11.8125	0.03125
-T002424	480	st1	upper	st1:2	ambiguous	12	12	379/32	1/32	19/32	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:439:62	""	T002424:480	11.84375	0.03125
-T002424	481	st1	upper	st1:2	ambiguous	12	12	95/8	1/32	5/8	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:439:64	""	T002424:481	11.875	0.03125
-T002424	482	st2	lower	st2:1	ambiguous	12	12	95/8	3/8	5/8	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:508:29	""	T002424:482	11.875	0.375
-T002424	483	st1	upper	st1:2	ambiguous	12	12	381/32	1/32	21/32	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:439:66	""	T002424:483	11.90625	0.03125
-T002424	484	st1	upper	st1:2	ambiguous	12	12	191/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:439:68	""	T002424:484	11.9375	0.0625
-T002424	485	st1	upper	st1:2	ambiguous	12	12	12/1	1/32	3/4	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:439:74	""	T002424:485	12.0	0.03125
-T002424	486	st2	lower	st2:2	ambiguous	12	12	12/1	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:509:19	""	T002424:486	12.0	0.125
-T002424	487	st1	upper	st1:2	ambiguous	12	12	385/32	1/32	25/32	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:439:80	""	T002424:487	12.03125	0.03125
-T002424	488	st1	upper	st1:2	ambiguous	12	12	193/16	1/32	13/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:439:82	""	T002424:488	12.0625	0.03125
-T002424	489	st1	upper	st1:2	ambiguous	12	12	387/32	1/32	27/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:439:84	""	T002424:489	12.09375	0.03125
-T002424	490	st1	upper	st1:2	ambiguous	12	12	97/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:439:86	""	T002424:490	12.125	0.0625
-T002424	491	st2	lower	st2:2	ambiguous	12	12	97/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:509:22	""	T002424:491	12.125	0.125
-T002424	492	st1	upper	st1:2	ambiguous	12	12	195/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:439:90	""	T002424:492	12.1875	0.0625
-T002424	493	st1	upper	st1:2	ambiguous	13	13	49/4	3/32	0/1	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:443:9	""	T002424:493	12.25	0.09375
-T002424	494	st2	lower	st2:anon2	explicit	13	13	49/4	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	BWV-827.ly:512:4	""	T002424:494	12.25	0.125
-T002424	495	st1	upper	st1:2	ambiguous	13	13	395/32	1/32	3/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:443:15	""	T002424:495	12.34375	0.03125
-T002424	496	st1	upper	st1:2	ambiguous	13	13	99/8	1/32	1/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:443:19	""	T002424:496	12.375	0.03125
-T002424	497	st2	lower	st2:anon2	explicit	13	13	99/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:512:8	""	T002424:497	12.375	0.125
-T002424	498	st1	upper	st1:2	ambiguous	13	13	397/32	1/32	5/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:443:21	""	T002424:498	12.40625	0.03125
-T002424	499	st1	upper	st1:2	ambiguous	13	13	199/16	1/32	3/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:443:23	""	T002424:499	12.4375	0.03125
-T002424	500	st1	upper	st1:2	ambiguous	13	13	399/32	1/32	7/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:443:25	""	T002424:500	12.46875	0.03125
-T002424	501	st1	upper	st1:1	ambiguous	13	13	25/2	1/4	1/4	false	false	false	F	0	5	77	start	""	""	false					false	BWV-827.ly:442:29	""	T002424:501	12.5	0.25
-T002424	502	st1	upper	st1:2	ambiguous	13	13	25/2	1/16	1/4	true	false	false						""	""	false					false	BWV-827.ly:443:29	""	T002424:502	12.5	0.0625
-T002424	503	st2	lower	st2:anon2	explicit	13	13	25/2	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	BWV-827.ly:512:12	""	T002424:503	12.5	0.125
-T002424	504	st1	upper	st1:2	ambiguous	13	13	201/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:443:33	""	T002424:504	12.5625	0.0625
-T002424	505	st1	upper	st1:2	ambiguous	13	13	101/8	3/32	3/8	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:443:37	""	T002424:505	12.625	0.09375
-T002424	506	st2	lower	st2:anon2	explicit	13	13	101/8	1/8	3/8	false	false	false	G	0	2	43		""	""	false					false	BWV-827.ly:512:16	""	T002424:506	12.625	0.125
-T002424	507	st1	upper	st1:2	ambiguous	13	13	407/32	1/32	15/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:443:42	""	T002424:507	12.71875	0.03125
-T002424	508	st1	upper	st1:1	ambiguous	13	13	51/4	1/32	1/2	false	false	false	F	0	5	77	stop	""	""	false					false	BWV-827.ly:442:47	""	T002424:508	12.75	0.03125
-T002424	509	st1	upper	st1:2	ambiguous	13	13	51/4	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:443:47	""	T002424:509	12.75	0.25
-T002424	510	st2	lower	st2:anon2	explicit	13	13	51/4	1/4	1/2	false	false	false	C	0	3	48	start	""	""	false					false	BWV-827.ly:512:21	""	T002424:510	12.75	0.25
-T002424	511	st1	upper	st1:1	ambiguous	13	13	409/32	1/32	17/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:442:52	""	T002424:511	12.78125	0.03125
-T002424	512	st1	upper	st1:1	ambiguous	13	13	205/16	1/32	9/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:442:54	""	T002424:512	12.8125	0.03125
-T002424	513	st1	upper	st1:1	ambiguous	13	13	411/32	1/32	19/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:442:56	""	T002424:513	12.84375	0.03125
-T002424	514	st1	upper	st1:1	ambiguous	13	13	103/8	3/32	5/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:442:58	""	T002424:514	12.875	0.09375
-T002424	515	st1	upper	st1:1	ambiguous	13	13	415/32	1/32	23/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:442:63	""	T002424:515	12.96875	0.03125
-T002424	516	st1	upper	st1:1	ambiguous	13	13	13/1	1/4	3/4	false	false	false	A	0	4	69	start	""	""	false					false	BWV-827.ly:442:69	""	T002424:516	13.0	0.25
-T002424	517	st1	upper	st1:2	ambiguous	13	13	13/1	1/32	3/4	true	false	false						""	""	false					false	BWV-827.ly:443:69	""	T002424:517	13.0	0.03125
-T002424	518	st2	lower	st2:anon2	explicit	13	13	13/1	3/32	3/4	false	false	false	C	0	3	48	stop	""	""	false					false	BWV-827.ly:512:27	""	T002424:518	13.0	0.09375
-T002424	519	st1	upper	st1:2	ambiguous	13	13	417/32	1/32	25/32	false	false	false	G	0	4	67		""	""	false					false	BWV-827.ly:443:73	""	T002424:519	13.03125	0.03125
-T002424	520	st1	upper	st1:2	ambiguous	13	13	209/16	1/32	13/16	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:443:78	""	T002424:520	13.0625	0.03125
-T002424	521	st1	upper	st1:2	ambiguous	13	13	419/32	1/32	27/32	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:443:80	""	T002424:521	13.09375	0.03125
-T002424	522	st2	lower	st2:anon2	explicit	13	13	419/32	1/32	27/32	false	false	false	C	1	3	49		""	""	false					false	BWV-827.ly:512:33	""	T002424:522	13.09375	0.03125
-T002424	523	st1	upper	st1:2	ambiguous	13	13	105/8	3/32	7/8	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:443:82	""	T002424:523	13.125	0.09375
-T002424	524	st2	lower	st2:anon2	explicit	13	13	105/8	3/32	7/8	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:512:38	""	T002424:524	13.125	0.09375
-T002424	525	st1	upper	st1:2	ambiguous	13	13	423/32	1/32	31/32	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:443:87	""	T002424:525	13.21875	0.03125
-T002424	526	st2	lower	st2:anon2	explicit	13	13	423/32	1/32	31/32	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:512:43	""	T002424:526	13.21875	0.03125
-T002424	527	st1	upper	st1:1	ambiguous	14	14	53/4	1/32	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	BWV-827.ly:446:9	""	T002424:527	13.25	0.03125
-T002424	528	st1	upper	st1:2	ambiguous	14	14	53/4	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:448:9	""	T002424:528	13.25	0.125
-T002424	529	st2	lower	st2:1	ambiguous	14	14	53/4	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	BWV-827.ly:515:9	""	T002424:529	13.25	0.125
-T002424	530	st1	upper	st1:1	ambiguous	14	14	425/32	1/32	1/32	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:446:15	""	T002424:530	13.28125	0.03125
-T002424	531	st1	upper	st1:1	ambiguous	14	14	213/16	1/32	1/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:446:18	""	T002424:531	13.3125	0.03125
-T002424	532	st1	upper	st1:1	ambiguous	14	14	427/32	1/32	3/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:446:20	""	T002424:532	13.34375	0.03125
-T002424	533	st1	upper	st1:1	ambiguous	14	14	107/8	1/32	1/8	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:446:22	""	T002424:533	13.375	0.03125
-T002424	534	st1	upper	st1:2	ambiguous	14	14	107/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:448:22	""	T002424:534	13.375	0.125
-T002424	535	st2	lower	st2:1	ambiguous	14	14	107/8	1/8	1/8	false	false	false	G	1	2	44		""	""	false					false	BWV-827.ly:515:13	""	T002424:535	13.375	0.125
-T002424	536	st1	upper	st1:1	ambiguous	14	14	429/32	1/32	5/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:446:25	""	T002424:536	13.40625	0.03125
-T002424	537	st1	upper	st1:1	ambiguous	14	14	215/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:446:28	""	T002424:537	13.4375	0.03125
-T002424	538	st1	upper	st1:1	ambiguous	14	14	431/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:446:30	""	T002424:538	13.46875	0.03125
-T002424	539	st1	upper	st1:1	ambiguous	14	14	27/2	1/8	1/4	false	false	false	C	0	5	72	start	""	""	false					false	BWV-827.ly:447:34	""	T002424:539	13.5	0.125
-T002424	540	st1	upper	st1:2	ambiguous	14	14	27/2	1/32	1/4	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:448:34	""	T002424:540	13.5	0.03125
-T002424	541	st2	lower	st2:1	ambiguous	14	14	27/2	1/8	1/4	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:515:19	""	T002424:541	13.5	0.125
-T002424	542	st1	upper	st1:2	ambiguous	14	14	433/32	1/32	9/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:448:40	""	T002424:542	13.53125	0.03125
-T002424	543	st1	upper	st1:2	ambiguous	14	14	217/16	1/32	5/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:448:42	""	T002424:543	13.5625	0.03125
-T002424	544	st1	upper	st1:2	ambiguous	14	14	435/32	1/32	11/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:448:44	""	T002424:544	13.59375	0.03125
-T002424	545	st1	upper	st1:1	ambiguous	14	14	109/8	1/32	3/8	false	false	false	C	0	5	72	stop	""	""	false					false	BWV-827.ly:447:46	""	T002424:545	13.625	0.03125
-T002424	546	st1	upper	st1:2	ambiguous	14	14	109/8	1/8	3/8	false	false	false	D	1	4	63		""	""	false					false	BWV-827.ly:448:46	""	T002424:546	13.625	0.125
-T002424	547	st2	lower	st2:1	ambiguous	14	14	109/8	1/8	3/8	false	false	false	F	1	2	42		""	""	false					false	BWV-827.ly:515:23	""	T002424:547	13.625	0.125
-T002424	548	st1	upper	st1:1	ambiguous	14	14	437/32	1/32	13/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:447:52	""	T002424:548	13.65625	0.03125
-T002424	549	st1	upper	st1:1	ambiguous	14	14	219/16	1/32	7/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:447:54	""	T002424:549	13.6875	0.03125
-T002424	550	st1	upper	st1:1	ambiguous	14	14	439/32	1/32	15/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:447:56	""	T002424:550	13.71875	0.03125
-T002424	551	st1	upper	st1:1	ambiguous	14	14	55/4	1/4	1/2	false	false	false	G	1	4	68		mordent_upper	""	false					false	BWV-827.ly:447:60	""	T002424:551	13.75	0.25
-T002424	552	st1	upper	st1:2	ambiguous	14	14	55/4	1/8	1/2	true	false	false						""	""	false					false	BWV-827.ly:448:60	""	T002424:552	13.75	0.125
-T002424	553	st2	lower	st2:1	ambiguous	14	14	55/4	1/32	1/2	false	false	false	E	0	2	40		""	""	false					false	BWV-827.ly:515:29	""	T002424:553	13.75	0.03125
-T002424	554	st2	lower	st2:1	ambiguous	14	14	441/32	1/32	17/32	false	false	false	B	0	2	47		""	""	false					false	BWV-827.ly:515:34	""	T002424:554	13.78125	0.03125
-T002424	555	st2	lower	st2:1	ambiguous	14	14	221/16	1/32	9/16	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:515:37	""	T002424:555	13.8125	0.03125
-T002424	556	st2	lower	st2:1	ambiguous	14	14	443/32	1/32	19/32	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:515:39	""	T002424:556	13.84375	0.03125
-T002424	557	st1	upper	st1:2	ambiguous	14	14	111/8	1/32	5/8	true	false	false						""	""	false					false	BWV-827.ly:448:72	""	T002424:557	13.875	0.03125
-T002424	558	st2	lower	st2:1	ambiguous	14	14	111/8	1/8	5/8	false	false	false	E	0	3	52	start	""	""	false					false	BWV-827.ly:515:41	""	T002424:558	13.875	0.125
-T002424	559	st2	lower	st2:2	ambiguous	14	14	111/8	1/8	5/8	false	false	false	E	0	3	52	start	""	""	false					false	BWV-827.ly:516:41	""	T002424:559	13.875	0.125
-T002424	560	st1	upper	st1:2	ambiguous	14	14	445/32	1/32	21/32	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:448:76	""	T002424:560	13.90625	0.03125
-T002424	561	st1	upper	st1:2	ambiguous	14	14	223/16	1/32	11/16	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:448:81	""	T002424:561	13.9375	0.03125
-T002424	562	st1	upper	st1:2	ambiguous	14	14	447/32	1/32	23/32	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:448:83	""	T002424:562	13.96875	0.03125
-T002424	563	st1	upper	st1:1	ambiguous	14	14	14/1	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:447:85	""	T002424:563	14.0	0.125
-T002424	564	st1	upper	st1:2	ambiguous	14	14	14/1	1/32	3/4	true	false	false						""	""	false					false	BWV-827.ly:448:85	""	T002424:564	14.0	0.03125
-T002424	565	st2	lower	st2:1	ambiguous	14	14	14/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:515:47	""	T002424:565	14.0	0.125
-T002424	566	st2	lower	st2:2	ambiguous	14	14	14/1	1/4	3/4	false	false	false	E	0	3	52	stop	""	""	false					false	BWV-827.ly:516:47	""	T002424:566	14.0	0.25
-T002424	567	st1	upper	st1:2	ambiguous	14	14	449/32	1/32	25/32	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:448:87	""	T002424:567	14.03125	0.03125
-T002424	568	st1	upper	st1:2	ambiguous	14	14	225/16	1/32	13/16	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:448:89	""	T002424:568	14.0625	0.03125
-T002424	569	st1	upper	st1:2	ambiguous	14	14	451/32	1/32	27/32	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:448:91	""	T002424:569	14.09375	0.03125
-T002424	570	st1	upper	st1:1	ambiguous	14	14	113/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:447:93	""	T002424:570	14.125	0.125
-T002424	571	st1	upper	st1:2	ambiguous	14	14	113/8	1/32	7/8	true	false	false						""	""	false					false	BWV-827.ly:448:93	""	T002424:571	14.125	0.03125
-T002424	572	st2	lower	st2:1	ambiguous	14	14	113/8	1/8	7/8	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:515:52	""	T002424:572	14.125	0.125
-T002424	573	st1	upper	st1:2	ambiguous	14	14	453/32	1/32	29/32	false	false	false	F	0	4	65		""	""	false					false	BWV-827.ly:448:95	""	T002424:573	14.15625	0.03125
-T002424	574	st1	upper	st1:2	ambiguous	14	14	227/16	1/32	15/16	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:448:97	""	T002424:574	14.1875	0.03125
-T002424	575	st1	upper	st1:2	ambiguous	14	14	455/32	1/32	31/32	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:448:99	""	T002424:575	14.21875	0.03125
-T002424	576	st1	upper	st1:1	ambiguous	15	15	57/4	1/32	0/1	true	false	false						""	""	false					false	BWV-827.ly:451:9	""	T002424:576	14.25	0.03125
-T002424	577	st1	upper	st1:2	ambiguous	15	15	57/4	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:452:9	""	T002424:577	14.25	0.25
-T002424	578	st2	lower	st2:anon2	explicit	15	15	57/4	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:519:4	""	T002424:578	14.25	0.125
-T002424	579	st1	upper	st1:1	ambiguous	15	15	457/32	1/32	1/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:451:13	""	T002424:579	14.28125	0.03125
-T002424	580	st1	upper	st1:1	ambiguous	15	15	229/16	1/32	1/16	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:451:17	""	T002424:580	14.3125	0.03125
-T002424	581	st1	upper	st1:1	ambiguous	15	15	459/32	1/32	3/32	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:451:19	""	T002424:581	14.34375	0.03125
-T002424	582	st1	upper	st1:1	ambiguous	15	15	115/8	3/32	1/8	false	false	false	B	0	4	71		mordent_upper	""	false					false	BWV-827.ly:451:21	""	T002424:582	14.375	0.09375
-T002424	583	st2	lower	st2:anon2	explicit	15	15	115/8	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:519:8	""	T002424:583	14.375	0.125
-T002424	584	st1	upper	st1:1	ambiguous	15	15	463/32	1/32	7/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:451:33	""	T002424:584	14.46875	0.03125
-T002424	585	st1	upper	st1:1	ambiguous	15	15	29/2	1/32	1/4	true	false	false						""	""	false					false	BWV-827.ly:451:39	""	T002424:585	14.5	0.03125
-T002424	586	st1	upper	st1:2	ambiguous	15	15	29/2	1/4	1/4	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:452:39	""	T002424:586	14.5	0.25
-T002424	587	st2	lower	st2:anon2	explicit	15	15	29/2	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	BWV-827.ly:519:12	""	T002424:587	14.5	0.125
-T002424	588	st1	upper	st1:1	ambiguous	15	15	465/32	1/32	9/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:451:43	""	T002424:588	14.53125	0.03125
-T002424	589	st1	upper	st1:1	ambiguous	15	15	233/16	1/32	5/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:451:46	""	T002424:589	14.5625	0.03125
-T002424	590	st1	upper	st1:1	ambiguous	15	15	467/32	1/32	11/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:451:48	""	T002424:590	14.59375	0.03125
-T002424	591	st1	upper	st1:1	ambiguous	15	15	117/8	3/32	3/8	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:451:50	""	T002424:591	14.625	0.09375
-T002424	592	st2	lower	st2:anon2	explicit	15	15	117/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:519:15	""	T002424:592	14.625	0.125
-T002424	593	st1	upper	st1:1	ambiguous	15	15	471/32	1/32	15/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:451:55	""	T002424:593	14.71875	0.03125
-T002424	594	st1	upper	st1:1	ambiguous	15	15	59/4	1/32	1/2	true	false	false						""	""	false					false	BWV-827.ly:451:61	""	T002424:594	14.75	0.03125
-T002424	595	st1	upper	st1:2	ambiguous	15	15	59/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:452:61	""	T002424:595	14.75	0.25
-T002424	596	st2	lower	st2:anon2	explicit	15	15	59/4	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:519:19	""	T002424:596	14.75	0.125
-T002424	597	st1	upper	st1:1	ambiguous	15	15	473/32	1/32	17/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:451:65	""	T002424:597	14.78125	0.03125
-T002424	598	st1	upper	st1:1	ambiguous	15	15	237/16	1/32	9/16	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:451:68	""	T002424:598	14.8125	0.03125
-T002424	599	st1	upper	st1:1	ambiguous	15	15	475/32	1/32	19/32	false	false	false	G	0	5	79		""	""	false					false	BWV-827.ly:451:71	""	T002424:599	14.84375	0.03125
-T002424	600	st1	upper	st1:1	ambiguous	15	15	119/8	3/32	5/8	false	false	false	F	1	5	78		""	""	false					false	BWV-827.ly:451:74	""	T002424:600	14.875	0.09375
-T002424	601	st2	lower	st2:anon2	explicit	15	15	119/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:519:23	""	T002424:601	14.875	0.125
-T002424	602	st1	upper	st1:1	ambiguous	15	15	479/32	1/32	23/32	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:451:80	""	T002424:602	14.96875	0.03125
-T002424	603	st1	upper	st1:1	ambiguous	15	15	15/1	1/32	3/4	true	false	false						""	""	false					false	BWV-827.ly:451:86	""	T002424:603	15.0	0.03125
-T002424	604	st1	upper	st1:2	ambiguous	15	15	15/1	1/4	3/4	false	false	false	D	1	5	75		""	""	false					false	BWV-827.ly:452:86	""	T002424:604	15.0	0.25
-T002424	605	st2	lower	st2:anon2	explicit	15	15	15/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	BWV-827.ly:519:27	""	T002424:605	15.0	0.125
-T002424	606	st1	upper	st1:1	ambiguous	15	15	481/32	1/32	25/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:451:90	""	T002424:606	15.03125	0.03125
-T002424	607	st1	upper	st1:1	ambiguous	15	15	241/16	1/32	13/16	false	false	false	B	0	5	83		""	""	false					false	BWV-827.ly:451:93	""	T002424:607	15.0625	0.03125
-T002424	608	st1	upper	st1:1	ambiguous	15	15	483/32	1/32	27/32	false	false	false	C	0	6	84		""	""	false					false	BWV-827.ly:451:95	""	T002424:608	15.09375	0.03125
-T002424	609	st1	upper	st1:1	ambiguous	15	15	121/8	1/32	7/8	false	false	false	B	0	5	83		""	""	false					false	BWV-827.ly:451:97	""	T002424:609	15.125	0.03125
-T002424	610	st2	lower	st2:anon2	explicit	15	15	121/8	1/16	7/8	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:519:31	""	T002424:610	15.125	0.0625
-T002424	611	st1	upper	st1:1	ambiguous	15	15	485/32	1/32	29/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:451:99	""	T002424:611	15.15625	0.03125
-T002424	612	st1	upper	st1:1	ambiguous	15	15	243/16	1/32	15/16	false	false	false	G	1	5	80		""	""	false					false	BWV-827.ly:451:101	""	T002424:612	15.1875	0.03125
-T002424	613	st2	lower	st2:anon2	explicit	15	15	243/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:519:36	""	T002424:613	15.1875	0.0625
-T002424	614	st1	upper	st1:1	ambiguous	15	15	487/32	1/32	31/32	false	false	false	A	0	5	81		""	""	false					false	BWV-827.ly:451:104	""	T002424:614	15.21875	0.03125
-T002424	615	st1	upper	st1:1	ambiguous	16	16	61/4	1/32	0/1	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:455:9	""	T002424:615	15.25	0.03125
-T002424	616	st2	lower	st2:1	ambiguous	16	16	61/4	1/8	0/1	false	false	false	G	1	3	56		""	""	false					false	BWV-827.ly:522:9	""	T002424:616	15.25	0.125
-T002424	617	st2	lower	st2:2	ambiguous	16	16	61/4	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	BWV-827.ly:523:9	""	T002424:617	15.25	0.125
-T002424	618	st1	upper	st1:1	ambiguous	16	16	489/32	1/32	1/32	false	false	false	F	0	5	77		""	""	false					false	BWV-827.ly:455:15	""	T002424:618	15.28125	0.03125
-T002424	619	st1	upper	st1:1	ambiguous	16	16	245/16	1/32	1/16	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:455:17	""	T002424:619	15.3125	0.03125
-T002424	620	st1	upper	st1:1	ambiguous	16	16	491/32	1/32	3/32	false	false	false	D	0	5	74		""	""	false					false	BWV-827.ly:455:19	""	T002424:620	15.34375	0.03125
-T002424	621	st1	upper	st1:1	ambiguous	16	16	123/8	1/32	1/8	false	false	false	E	0	5	76		""	""	false					false	BWV-827.ly:455:21	""	T002424:621	15.375	0.03125
-T002424	622	st2	lower	st2:1	ambiguous	16	16	123/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	BWV-827.ly:522:14	""	T002424:622	15.375	0.125
-T002424	623	st2	lower	st2:2	ambiguous	16	16	123/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	BWV-827.ly:523:14	""	T002424:623	15.375	0.0625
-T002424	624	st1	upper	st1:1	ambiguous	16	16	493/32	1/32	5/32	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:455:23	""	T002424:624	15.40625	0.03125
-T002424	625	st1	upper	st1:1	ambiguous	16	16	247/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false					false	BWV-827.ly:455:25	""	T002424:625	15.4375	0.03125
-T002424	626	st2	lower	st2:2	ambiguous	16	16	247/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	BWV-827.ly:523:18	""	T002424:626	15.4375	0.0625
-T002424	627	st1	upper	st1:1	ambiguous	16	16	495/32	1/32	7/32	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:455:27	""	T002424:627	15.46875	0.03125
-T002424	628	st1	upper	st1:1	ambiguous	16	16	31/2	1/16	1/4	true	false	false						""	""	false					false	BWV-827.ly:455:31	""	T002424:628	15.5	0.0625
-T002424	629	st1	upper	st1:2	ambiguous	16	16	31/2	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:456:31	""	T002424:629	15.5	0.125
-T002424	630	st1	upper	st1:3	ambiguous	16	16	31/2	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:457:31	""	T002424:630	15.5	0.25
-T002424	631	st2	lower	st2:anon2	explicit	16	16	31/2	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	BWV-827.ly:523:25	""	T002424:631	15.5	0.125
-T002424	632	st1	upper	st1:1	ambiguous	16	16	249/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:455:35	""	T002424:632	15.5625	0.0625
-T002424	633	st1	upper	st1:1	ambiguous	16	16	125/8	3/32	3/8	false	false	false	B	0	4	71		""	""	false					false	BWV-827.ly:455:37	""	T002424:633	15.625	0.09375
-T002424	634	st1	upper	st1:2	ambiguous	16	16	125/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:456:37	""	T002424:634	15.625	0.125
-T002424	635	st2	lower	st2:anon2	explicit	16	16	125/8	1/8	3/8	false	false	false	E	0	2	40		""	""	false					false	BWV-827.ly:523:29	""	T002424:635	15.625	0.125
-T002424	636	st1	upper	st1:1	ambiguous	16	16	503/32	1/32	15/32	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:455:42	""	T002424:636	15.71875	0.03125
-T002424	637	st1	upper	st1:1	ambiguous	16	16	63/4	1/8	1/2	false	false	false	G	1	4	68		""	""	false					false	BWV-827.ly:455:48	""	T002424:637	15.75	0.125
-T002424	638	st1	upper	st1:2	ambiguous	16	16	63/4	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	BWV-827.ly:456:48	""	T002424:638	15.75	0.125
-T002424	639	st1	upper	st1:3	ambiguous	16	16	63/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	BWV-827.ly:457:48	""	T002424:639	15.75	0.25
-T002424	640	st2	lower	st2:anon2	explicit	16	16	63/4	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	BWV-827.ly:523:34	""	T002424:640	15.75	0.25
-T002424	641	st1	upper	st1:1	ambiguous	16	16	127/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	BWV-827.ly:455:52	""	T002424:641	15.875	0.125
-T002424	642	st1	upper	st1:2	ambiguous	16	16	127/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	BWV-827.ly:456:52	""	T002424:642	15.875	0.125
+T002424	0	st1	upper	st1:anon1	ambiguous	1	1	0/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:4	""	T002424:0	0.0	0.125
+T002424	1	st2	lower	st2:anon2	ambiguous	1	1	0/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:48:4	""	T002424:1	0.0	0.5
+T002424	2	st2	lower	st2:anon3	ambiguous	1	1	0/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:65:4	""	T002424:2	0.0	0.5
+T002424	3	st1	upper	st1:anon1	ambiguous	1	1	1/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:7	""	T002424:3	0.125	0.125
+T002424	4	st1	upper	st1:anon1	ambiguous	1	1	1/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:9	""	T002424:4	0.25	0.125
+T002424	5	st1	upper	st1:anon1	ambiguous	1	1	3/8	1/8	3/8	false	false	false	B	0	5	83	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:12	""	T002424:5	0.375	0.125
+T002424	6	st1	upper	st1:anon1	ambiguous	1	1	1/2	1/8	1/2	false	false	false	B	0	5	83	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:16	""	T002424:6	0.5	0.125
+T002424	7	st2	lower	st2:anon2	ambiguous	1	1	1/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:48:7	""	T002424:7	0.5	0.25
+T002424	8	st2	lower	st2:anon3	ambiguous	1	1	1/2	1/4	1/2	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:65:7	""	T002424:8	0.5	0.25
+T002424	9	st1	upper	st1:anon1	ambiguous	1	1	5/8	1/8	5/8	false	false	false	A	1	5	82		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:18:18	""	T002424:9	0.625	0.125
+T002424	10	st1	upper	st1:anon1	ambiguous	2	2	3/4	1/8	0/1	false	false	false	B	0	5	83		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:4	""	T002424:10	0.75	0.125
+T002424	11	st2	lower	st2:anon2	ambiguous	2	2	3/4	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:49:4	""	T002424:11	0.75	0.5
+T002424	12	st2	lower	st2:anon3	ambiguous	2	2	3/4	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:66:4	""	T002424:12	0.75	0.5
+T002424	13	st1	upper	st1:anon1	ambiguous	2	2	7/8	1/8	1/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:7	""	T002424:13	0.875	0.125
+T002424	14	st1	upper	st1:anon1	ambiguous	2	2	1/1	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:10	""	T002424:14	1.0	0.0625
+T002424	15	st1	upper	st1:anon1	ambiguous	2	2	17/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:14	""	T002424:15	1.0625	0.0625
+T002424	16	st1	upper	st1:anon1	ambiguous	2	2	9/8	1/16	3/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:16	""	T002424:16	1.125	0.0625
+T002424	17	st1	upper	st1:anon1	ambiguous	2	2	19/16	1/16	7/16	false	false	false	B	0	4	71	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:19	""	T002424:17	1.1875	0.0625
+T002424	18	st1	upper	st1:anon1	ambiguous	2	2	5/4	1/8	1/2	false	false	false	B	0	4	71	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:23	""	T002424:18	1.25	0.125
+T002424	19	st2	lower	st2:anon2	ambiguous	2	2	5/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:49:8	""	T002424:19	1.25	0.25
+T002424	20	st2	lower	st2:anon3	ambiguous	2	2	5/4	1/4	1/2	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:66:7	""	T002424:20	1.25	0.25
+T002424	21	st1	upper	st1:anon1	ambiguous	2	2	11/8	1/8	5/8	false	false	false	A	1	4	70		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:19:26	""	T002424:21	1.375	0.125
+T002424	22	st1	upper	st1:anon1	ambiguous	3	3	3/2	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:4	""	T002424:22	1.5	0.125
+T002424	23	st2	lower	st2:anon2	ambiguous	3	3	3/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:50:4	""	T002424:23	1.5	0.25
+T002424	24	st2	lower	st2:anon3	ambiguous	3	3	3/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:67:4	""	T002424:24	1.5	0.25
+T002424	25	st1	upper	st1:anon1	ambiguous	3	3	13/8	1/8	1/8	false	false	false	G	0	5	79	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:7	""	T002424:25	1.625	0.125
+T002424	26	st1	upper	st1:anon1	ambiguous	3	3	7/4	1/16	1/4	false	false	false	G	0	5	79	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:12	""	T002424:26	1.75	0.0625
+T002424	27	st2	lower	st2:anon2	ambiguous	3	3	7/4	1/4	1/4	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:50:7	""	T002424:27	1.75	0.25
+T002424	28	st2	lower	st2:anon3	ambiguous	3	3	7/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:67:7	""	T002424:28	1.75	0.25
+T002424	29	st1	upper	st1:anon1	ambiguous	3	3	29/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:16	""	T002424:29	1.8125	0.0625
+T002424	30	st1	upper	st1:anon1	ambiguous	3	3	15/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:19	""	T002424:30	1.875	0.0625
+T002424	31	st1	upper	st1:anon1	ambiguous	3	3	31/16	1/16	7/16	false	false	false	F	1	5	78	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:21	""	T002424:31	1.9375	0.0625
+T002424	32	st1	upper	st1:anon1	ambiguous	3	3	2/1	1/16	1/2	false	false	false	F	1	5	78	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:26	""	T002424:32	2.0	0.0625
+T002424	33	st2	lower	st2:anon4	ambiguous	3	3	2/1	1/4	1/2	false	false	false	B	0	3	59	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:35:20	""	T002424:33	2.0	0.25
+T002424	34	st2	lower	st2:anon3	ambiguous	3	3	2/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:67:9	""	T002424:34	2.0	0.25
+T002424	35	st1	upper	st1:anon1	ambiguous	3	3	33/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:29	""	T002424:35	2.0625	0.0625
+T002424	36	st1	upper	st1:anon1	ambiguous	3	3	17/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:31	""	T002424:36	2.125	0.0625
+T002424	37	st1	upper	st1:anon1	ambiguous	3	3	35/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:20:33	""	T002424:37	2.1875	0.0625
+T002424	38	st1	upper	st1:anon1	ambiguous	4	4	9/4	3/4	0/1	false	false	false	E	0	5	76	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:22:4	""	T002424:38	2.25	0.75
+T002424	39	st2	lower	st2:anon4	ambiguous	4	4	9/4	1/8	0/1	false	false	false	B	0	3	59	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:4	""	T002424:39	2.25	0.125
+T002424	40	st2	lower	st2:anon3	ambiguous	4	4	9/4	1/2	0/1	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:68:4	""	T002424:40	2.25	0.5
+T002424	41	st2	lower	st2:anon4	ambiguous	4	4	19/8	1/8	1/8	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:7	""	T002424:41	2.375	0.125
+T002424	42	st1	upper	st1:anon4	ambiguous	4	4	5/2	1/8	1/4	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:19	""	T002424:42	2.5	0.125
+T002424	43	st1	upper	st1:anon4	ambiguous	4	4	21/8	1/8	3/8	false	false	false	F	1	4	66	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:22	""	T002424:43	2.625	0.125
+T002424	44	st1	upper	st1:anon4	ambiguous	4	4	11/4	1/8	1/2	false	false	false	F	1	4	66	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:27	""	T002424:44	2.75	0.125
+T002424	45	st2	lower	st2:anon3	ambiguous	4	4	11/4	1/4	1/2	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:68:8	""	T002424:45	2.75	0.25
+T002424	46	st1	upper	st1:anon4	ambiguous	4	4	23/8	1/8	5/8	false	false	false	F	1	4	66	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:36:30	""	T002424:46	2.875	0.125
+T002424	47	st1	upper	st1:anon1	ambiguous	5	5	3/1	1/16	0/1	false	false	false	E	0	5	76	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:4	""	T002424:47	3.0	0.0625
+T002424	48	st1	upper	st1:anon4	ambiguous	5	5	3/1	1/8	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:37:4	""	T002424:48	3.0	0.125
+T002424	49	st2	lower	st2:anon3	ambiguous	5	5	3/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:69:4	""	T002424:49	3.0	0.25
+T002424	50	st1	upper	st1:anon1	ambiguous	5	5	49/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:8	""	T002424:50	3.0625	0.0625
+T002424	51	st1	upper	st1:anon1	ambiguous	5	5	25/8	1/16	1/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:10	""	T002424:51	3.125	0.0625
+T002424	52	st1	upper	st1:anon4	ambiguous	5	5	25/8	1/4	1/8	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:37:8	""	T002424:52	3.125	0.25
+T002424	53	st1	upper	st1:anon1	ambiguous	5	5	51/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:13	""	T002424:53	3.1875	0.0625
+T002424	54	st1	upper	st1:anon1	ambiguous	5	5	13/4	1/16	1/4	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:15	""	T002424:54	3.25	0.0625
+T002424	55	st2	lower	st2:anon3	ambiguous	5	5	13/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:69:7	""	T002424:55	3.25	0.25
+T002424	56	st1	upper	st1:anon1	ambiguous	5	5	53/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:18	""	T002424:56	3.3125	0.0625
+T002424	57	st1	upper	st1:anon1	ambiguous	5	5	27/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:20	""	T002424:57	3.375	0.0625
+T002424	58	st1	upper	st1:anon4	ambiguous	5	5	27/8	1/4	3/8	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:37:11	""	T002424:58	3.375	0.25
+T002424	59	st1	upper	st1:anon1	ambiguous	5	5	55/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:22	""	T002424:59	3.4375	0.0625
+T002424	60	st1	upper	st1:anon1	ambiguous	5	5	7/2	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:24	""	T002424:60	3.5	0.0625
+T002424	61	st2	lower	st2:anon3	ambiguous	5	5	7/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:69:9	""	T002424:61	3.5	0.25
+T002424	62	st1	upper	st1:anon1	ambiguous	5	5	57/16	1/16	9/16	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:26	""	T002424:62	3.5625	0.0625
+T002424	63	st1	upper	st1:anon1	ambiguous	5	5	29/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:29	""	T002424:63	3.625	0.0625
+T002424	64	st1	upper	st1:anon4	ambiguous	5	5	29/8	1/8	5/8	false	false	false	E	0	4	64	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:37:14	""	T002424:64	3.625	0.125
+T002424	65	st1	upper	st1:anon1	ambiguous	5	5	59/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:23:31	""	T002424:65	3.6875	0.0625
+T002424	66	st1	upper	st1:anon1	ambiguous	6	6	15/4	1/16	0/1	false	false	false	A	1	4	70		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:4	""	T002424:66	3.75	0.0625
+T002424	67	st1	upper	st1:anon4	ambiguous	6	6	15/4	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:38:4	""	T002424:67	3.75	0.125
+T002424	68	st2	lower	st2:anon3	ambiguous	6	6	15/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:70:4	""	T002424:68	3.75	0.25
+T002424	69	st1	upper	st1:anon1	ambiguous	6	6	61/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:10	""	T002424:69	3.8125	0.0625
+T002424	70	st1	upper	st1:anon1	ambiguous	6	6	31/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:13	""	T002424:70	3.875	0.0625
+T002424	71	st1	upper	st1:anon4	ambiguous	6	6	31/8	1/4	1/8	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:38:7	""	T002424:71	3.875	0.25
+T002424	72	st1	upper	st1:anon1	ambiguous	6	6	63/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:15	""	T002424:72	3.9375	0.0625
+T002424	73	st1	upper	st1:anon1	ambiguous	6	6	4/1	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:18	""	T002424:73	4.0	0.0625
+T002424	74	st2	lower	st2:anon3	ambiguous	6	6	4/1	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:70:8	""	T002424:74	4.0	0.25
+T002424	75	st1	upper	st1:anon1	ambiguous	6	6	65/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:20	""	T002424:75	4.0625	0.0625
+T002424	76	st1	upper	st1:anon1	ambiguous	6	6	33/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:22	""	T002424:76	4.125	0.0625
+T002424	77	st1	upper	st1:anon4	ambiguous	6	6	33/8	1/4	3/8	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:38:10	""	T002424:77	4.125	0.25
+T002424	78	st1	upper	st1:anon1	ambiguous	6	6	67/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:24	""	T002424:78	4.1875	0.0625
+T002424	79	st1	upper	st1:anon1	ambiguous	6	6	17/4	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:27	""	T002424:79	4.25	0.0625
+T002424	80	st2	lower	st2:anon3	ambiguous	6	6	17/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:70:10	""	T002424:80	4.25	0.25
+T002424	81	st1	upper	st1:anon1	ambiguous	6	6	69/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:29	""	T002424:81	4.3125	0.0625
+T002424	82	st1	upper	st1:anon1	ambiguous	6	6	35/8	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:31	""	T002424:82	4.375	0.0625
+T002424	83	st1	upper	st1:anon4	ambiguous	6	6	35/8	1/8	5/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:38:13	""	T002424:83	4.375	0.125
+T002424	84	st1	upper	st1:anon1	ambiguous	6	6	71/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:24:34	""	T002424:84	4.4375	0.0625
+T002424	85	st1	upper	st1:anon1	ambiguous	7	7	9/2	1/16	0/1	false	false	false	A	0	5	81		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:4	""	T002424:85	4.5	0.0625
+T002424	86	st1	upper	st1:anon4	ambiguous	7	7	9/2	1/8	0/1	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:39:4	""	T002424:86	4.5	0.125
+T002424	87	st2	lower	st2:anon3	ambiguous	7	7	9/2	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:71:4	""	T002424:87	4.5	0.25
+T002424	88	st1	upper	st1:anon1	ambiguous	7	7	73/16	1/16	1/16	false	false	false	B	0	5	83		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:8	""	T002424:88	4.5625	0.0625
+T002424	89	st1	upper	st1:anon1	ambiguous	7	7	37/8	1/16	1/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:10	""	T002424:89	4.625	0.0625
+T002424	90	st1	upper	st1:anon4	ambiguous	7	7	37/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:39:7	""	T002424:90	4.625	0.125
+T002424	91	st1	upper	st1:anon1	ambiguous	7	7	75/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:14	""	T002424:91	4.6875	0.0625
+T002424	92	st1	upper	st1:anon1	ambiguous	7	7	19/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:16	""	T002424:92	4.75	0.0625
+T002424	93	st1	upper	st1:anon4	ambiguous	7	7	19/4	1/8	1/4	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:39:9	""	T002424:93	4.75	0.125
+T002424	94	st2	lower	st2:anon3	ambiguous	7	7	19/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:71:7	""	T002424:94	4.75	0.125
+T002424	95	st1	upper	st1:anon1	ambiguous	7	7	77/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:20	""	T002424:95	4.8125	0.0625
+T002424	96	st1	upper	st1:anon1	ambiguous	7	7	39/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:22	""	T002424:96	4.875	0.0625
+T002424	97	st1	upper	st1:anon4	ambiguous	7	7	39/8	1/4	3/8	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:39:12	""	T002424:97	4.875	0.25
+T002424	98	st2	lower	st2:anon3	ambiguous	7	7	39/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:71:10	""	T002424:98	4.875	0.125
+T002424	99	st1	upper	st1:anon1	ambiguous	7	7	79/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:25	""	T002424:99	4.9375	0.0625
+T002424	100	st1	upper	st1:anon1	ambiguous	7	7	5/1	1/16	1/2	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:28	""	T002424:100	5.0	0.0625
+T002424	101	st2	lower	st2:anon3	ambiguous	7	7	5/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:71:12	""	T002424:101	5.0	0.25
+T002424	102	st1	upper	st1:anon1	ambiguous	7	7	81/16	1/16	9/16	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:31	""	T002424:102	5.0625	0.0625
+T002424	103	st1	upper	st1:anon1	ambiguous	7	7	41/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:34	""	T002424:103	5.125	0.0625
+T002424	104	st1	upper	st1:anon4	ambiguous	7	7	41/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:39:15	""	T002424:104	5.125	0.125
+T002424	105	st1	upper	st1:anon1	ambiguous	7	7	83/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:25:36	""	T002424:105	5.1875	0.0625
+T002424	106	st1	upper	st1:anon1	ambiguous	8	8	21/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:29:4	""	T002424:106	5.25	0.25
+T002424	107	st1	upper	st1:anon4	ambiguous	8	8	21/4	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:43:4	""	T002424:107	5.25	0.125
+T002424	108	st2	lower	st2:1	ambiguous	8	8	21/4	1/16	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:6	""	T002424:108	5.25	0.0625
+T002424	109	st2	lower	st2:anon3	ambiguous	8	8	21/4	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:75:4	""	T002424:109	5.25	0.25
+T002424	110	st2	lower	st2:1	ambiguous	8	8	85/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:10	""	T002424:110	5.3125	0.0625
+T002424	111	st1	upper	st1:anon4	ambiguous	8	8	43/8	1/16	1/8	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:43:7	""	T002424:111	5.375	0.0625
+T002424	112	st2	lower	st2:1	ambiguous	8	8	43/8	1/8	1/8	false	false	false	F	1	3	54	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:13	""	T002424:112	5.375	0.125
+T002424	113	st1	upper	st1:anon4	ambiguous	8	8	87/16	1/16	3/16	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:43:11	""	T002424:113	5.4375	0.0625
+T002424	114	st1	upper	st1:anon4	ambiguous	8	8	11/2	1/2	1/4	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:43:14	""	T002424:114	5.5	0.5
+T002424	115	st2	lower	st2:1	ambiguous	8	8	11/2	3/16	1/4	false	false	false	F	1	3	54	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:29	""	T002424:115	5.5	0.1875
+T002424	116	st2	lower	st2:2	ambiguous	8	8	11/2	1/16	1/4	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:59:17	""	T002424:116	5.5	0.0625
+T002424	117	st2	lower	st2:2	ambiguous	8	8	89/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:59:21	""	T002424:117	5.5625	0.0625
+T002424	118	st2	lower	st2:2	ambiguous	8	8	45/8	1/16	3/8	false	false	false	F	1	3	54	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:59:25	""	T002424:118	5.625	0.0625
+T002424	119	st2	lower	st2:1	ambiguous	8	8	91/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:34	""	T002424:119	5.6875	0.0625
+T002424	120	st2	lower	st2:2	ambiguous	8	8	91/16	1/4	7/16	false	false	false	F	1	3	54	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:59:30	""	T002424:120	5.6875	0.25
+T002424	121	st2	lower	st2:1	ambiguous	8	8	23/4	1/16	1/2	false	false	false	A	0	2	45		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:38	""	T002424:121	5.75	0.0625
+T002424	122	st2	lower	st2:1	ambiguous	8	8	93/16	1/16	9/16	false	false	false	F	1	2	42		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:40	""	T002424:122	5.8125	0.0625
+T002424	123	st2	lower	st2:1	ambiguous	8	8	47/8	1/8	5/8	false	false	false	D	0	2	38		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:57:43	""	T002424:123	5.875	0.125
+T002424	124	st1	upper	st1:anon5	explicit	9	9	6/1	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:82:4	""	T002424:124	6.0	0.5
+T002424	125	st2	lower	st2:anon6	ambiguous	9	9	6/1	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:15	""	T002424:125	6.0	0.125
+T002424	126	st2	lower	st2:anon7	explicit	9	9	6/1	1/2	0/1	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:151:4	""	T002424:126	6.0	0.5
+T002424	127	st2	lower	st2:anon6	ambiguous	9	9	49/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:18	""	T002424:127	6.125	0.125
+T002424	128	st2	lower	st2:anon6	ambiguous	9	9	25/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:21	""	T002424:128	6.25	0.125
+T002424	129	st1	upper	st1:anon6	explicit	9	9	51/8	1/8	3/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:32	""	T002424:129	6.375	0.125
+T002424	130	st1	upper	st1:anon5	explicit	9	9	13/2	3/16	1/2	false	false	false	G	0	4	67		trill	""	false					false	parts/bach-french-suite-3-sarabande.ly:82:8	""	T002424:130	6.5	0.1875
+T002424	131	st1	upper	st1:anon6	explicit	9	9	13/2	1/8	1/2	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:36	""	T002424:131	6.5	0.125
+T002424	132	st2	lower	st2:anon7	explicit	9	9	13/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:151:7	""	T002424:132	6.5	0.25
+T002424	133	st1	upper	st1:anon6	explicit	9	9	53/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:108:38	""	T002424:133	6.625	0.125
+T002424	134	st1	upper	st1:anon5	explicit	9	9	107/16	1/32	11/16	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:82:19	""	T002424:134	6.6875	0.03125
+T002424	135	st1	upper	st1:anon5	explicit	9	9	215/32	1/32	23/32	false	false	false	G	0	4	67		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:82:24	""	T002424:135	6.71875	0.03125
+T002424	136	st1	upper	st1:anon5	explicit	10	10	27/4	1/4	0/1	false	false	false	A	0	4	69	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:4	""	T002424:136	6.75	0.25
+T002424	137	st1	upper	st1:anon6	explicit	10	10	27/4	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:109:4	""	T002424:137	6.75	0.125
+T002424	138	st2	lower	st2:anon7	explicit	10	10	27/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:152:4	""	T002424:138	6.75	0.25
+T002424	139	st1	upper	st1:anon6	explicit	10	10	55/8	3/8	1/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:109:7	""	T002424:139	6.875	0.375
+T002424	140	st1	upper	st1:anon5	explicit	10	10	7/1	1/8	1/4	false	false	false	A	0	4	69	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:9	""	T002424:140	7.0	0.125
+T002424	141	st2	lower	st2:anon7	explicit	10	10	7/1	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:152:8	""	T002424:141	7.0	0.125
+T002424	142	st1	upper	st1:anon5	explicit	10	10	57/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:12	""	T002424:142	7.125	0.0625
+T002424	143	st2	lower	st2:anon7	explicit	10	10	57/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:152:11	""	T002424:143	7.125	0.125
+T002424	144	st1	upper	st1:anon5	explicit	10	10	115/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:16	""	T002424:144	7.1875	0.0625
+T002424	145	st1	upper	st1:anon5	explicit	10	10	29/4	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:19	""	T002424:145	7.25	0.0625
+T002424	146	st1	upper	st1:anon6	explicit	10	10	29/4	1/8	1/2	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:109:13	""	T002424:146	7.25	0.125
+T002424	147	st2	lower	st2:anon7	explicit	10	10	29/4	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:152:14	""	T002424:147	7.25	0.25
+T002424	148	st1	upper	st1:anon5	explicit	10	10	117/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:21	""	T002424:148	7.3125	0.0625
+T002424	149	st1	upper	st1:anon5	explicit	10	10	59/8	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:23	""	T002424:149	7.375	0.0625
+T002424	150	st1	upper	st1:anon6	explicit	10	10	59/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:109:16	""	T002424:150	7.375	0.125
+T002424	151	st1	upper	st1:anon5	explicit	10	10	119/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:83:26	""	T002424:151	7.4375	0.0625
+T002424	152	st1	upper	st1:anon5	explicit	11	11	15/2	1/16	0/1	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:4	""	T002424:152	7.5	0.0625
+T002424	153	st2	lower	st2:anon7	explicit	11	11	15/2	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:4	""	T002424:153	7.5	0.125
+T002424	154	st1	upper	st1:anon5	explicit	11	11	121/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:9	""	T002424:154	7.5625	0.0625
+T002424	155	st1	upper	st1:anon5	explicit	11	11	61/8	1/16	1/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:11	""	T002424:155	7.625	0.0625
+T002424	156	st2	lower	st2:anon7	explicit	11	11	61/8	1/8	1/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:7	""	T002424:156	7.625	0.125
+T002424	157	st1	upper	st1:anon5	explicit	11	11	123/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:14	""	T002424:157	7.6875	0.0625
+T002424	158	st1	upper	st1:anon5	explicit	11	11	31/4	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:16	""	T002424:158	7.75	0.0625
+T002424	159	st2	lower	st2:anon7	explicit	11	11	31/4	1/16	1/4	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:12	""	T002424:159	7.75	0.0625
+T002424	160	st1	upper	st1:anon5	explicit	11	11	125/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:18	""	T002424:160	7.8125	0.0625
+T002424	161	st2	lower	st2:anon7	explicit	11	11	125/16	1/16	5/16	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:16	""	T002424:161	7.8125	0.0625
+T002424	162	st1	upper	st1:anon5	explicit	11	11	63/8	1/16	3/8	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:21	""	T002424:162	7.875	0.0625
+T002424	163	st2	lower	st2:anon7	explicit	11	11	63/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:19	""	T002424:163	7.875	0.0625
+T002424	164	st1	upper	st1:anon5	explicit	11	11	127/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:24	""	T002424:164	7.9375	0.0625
+T002424	165	st2	lower	st2:anon7	explicit	11	11	127/16	1/16	7/16	false	false	false	C	1	4	61	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:21	""	T002424:165	7.9375	0.0625
+T002424	166	st1	upper	st1:anon5	explicit	11	11	8/1	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:26	""	T002424:166	8.0	0.0625
+T002424	167	st2	lower	st2:anon7	explicit	11	11	8/1	1/16	1/2	false	false	false	C	1	4	61	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:26	""	T002424:167	8.0	0.0625
+T002424	168	st1	upper	st1:anon5	explicit	11	11	129/16	1/16	9/16	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:28	""	T002424:168	8.0625	0.0625
+T002424	169	st2	lower	st2:anon7	explicit	11	11	129/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:29	""	T002424:169	8.0625	0.0625
+T002424	170	st1	upper	st1:anon5	explicit	11	11	65/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:32	""	T002424:170	8.125	0.0625
+T002424	171	st2	lower	st2:anon7	explicit	11	11	65/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:31	""	T002424:171	8.125	0.0625
+T002424	172	st1	upper	st1:anon5	explicit	11	11	131/16	1/16	11/16	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:84:35	""	T002424:172	8.1875	0.0625
+T002424	173	st2	lower	st2:anon7	explicit	11	11	131/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:153:33	""	T002424:173	8.1875	0.0625
+T002424	174	st1	upper	st1:anon5	explicit	12	12	33/4	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:4	""	T002424:174	8.25	0.0625
+T002424	175	st1	upper	st1:anon6	explicit	12	12	33/4	1/4	0/1	false	false	false	E	0	4	64	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:111:4	""	T002424:175	8.25	0.25
+T002424	176	st2	lower	st2:anon7	explicit	12	12	33/4	1/4	0/1	false	false	false	A	0	3	57	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:4	""	T002424:176	8.25	0.25
+T002424	177	st1	upper	st1:anon5	explicit	12	12	133/16	1/16	1/16	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:8	""	T002424:177	8.3125	0.0625
+T002424	178	st1	upper	st1:anon5	explicit	12	12	67/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:11	""	T002424:178	8.375	0.0625
+T002424	179	st1	upper	st1:anon5	explicit	12	12	135/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:13	""	T002424:179	8.4375	0.0625
+T002424	180	st1	upper	st1:anon5	explicit	12	12	17/2	1/2	1/4	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:16	""	T002424:180	8.5	0.5
+T002424	181	st1	upper	st1:anon5	explicit	12	12	17/2	1/2	1/4	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:85:19	""	T002424:181	8.5	0.5
+T002424	182	st1	upper	st1:anon6	explicit	12	12	17/2	1/2	1/4	false	false	false	E	0	4	64	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:111:9	""	T002424:182	8.5	0.5
+T002424	183	st2	lower	st2:anon7	explicit	12	12	17/2	1/8	1/4	false	false	false	A	0	3	57	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:9	""	T002424:183	8.5	0.125
+T002424	184	st2	lower	st2:anon7	explicit	12	12	69/8	1/16	3/8	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:12	""	T002424:184	8.625	0.0625
+T002424	185	st2	lower	st2:anon7	explicit	12	12	139/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:17	""	T002424:185	8.6875	0.0625
+T002424	186	st2	lower	st2:anon7	explicit	12	12	35/4	1/16	1/2	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:19	""	T002424:186	8.75	0.0625
+T002424	187	st2	lower	st2:anon7	explicit	12	12	141/16	1/16	9/16	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:21	""	T002424:187	8.8125	0.0625
+T002424	188	st2	lower	st2:anon7	explicit	12	12	71/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:24	""	T002424:188	8.875	0.0625
+T002424	189	st2	lower	st2:anon7	explicit	12	12	143/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:154:26	""	T002424:189	8.9375	0.0625
+T002424	190	st1	upper	st1:anon5	explicit	13	13	9/1	1/4	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:86:4	""	T002424:190	9.0	0.25
+T002424	191	st1	upper	st1:anon6	explicit	13	13	9/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:112:4	""	T002424:191	9.0	0.5
+T002424	192	st2	lower	st2:anon7	explicit	13	13	9/1	1/16	0/1	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:4	""	T002424:192	9.0	0.0625
+T002424	193	st2	lower	st2:anon7	explicit	13	13	145/16	1/16	1/16	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:9	""	T002424:193	9.0625	0.0625
+T002424	194	st2	lower	st2:anon7	explicit	13	13	73/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:12	""	T002424:194	9.125	0.0625
+T002424	195	st2	lower	st2:anon7	explicit	13	13	147/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:14	""	T002424:195	9.1875	0.0625
+T002424	196	st1	upper	st1:anon5	explicit	13	13	37/4	1/4	1/4	false	false	false	B	0	5	83		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:86:7	""	T002424:196	9.25	0.25
+T002424	197	st2	lower	st2:anon7	explicit	13	13	37/4	1/16	1/4	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:16	""	T002424:197	9.25	0.0625
+T002424	198	st2	lower	st2:anon7	explicit	13	13	149/16	1/16	5/16	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:18	""	T002424:198	9.3125	0.0625
+T002424	199	st2	lower	st2:anon7	explicit	13	13	75/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:21	""	T002424:199	9.375	0.0625
+T002424	200	st2	lower	st2:anon7	explicit	13	13	151/16	1/16	7/16	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:24	""	T002424:200	9.4375	0.0625
+T002424	201	st1	upper	st1:anon5	explicit	13	13	19/2	1/4	1/2	false	false	false	A	0	5	81	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:86:10	""	T002424:201	9.5	0.25
+T002424	202	st1	upper	st1:anon6	explicit	13	13	19/2	1/4	1/2	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:112:8	""	T002424:202	9.5	0.25
+T002424	203	st2	lower	st2:anon7	explicit	13	13	19/2	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:27	""	T002424:203	9.5	0.0625
+T002424	204	st2	lower	st2:anon7	explicit	13	13	153/16	1/16	9/16	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:30	""	T002424:204	9.5625	0.0625
+T002424	205	st2	lower	st2:anon7	explicit	13	13	77/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:33	""	T002424:205	9.625	0.0625
+T002424	206	st2	lower	st2:anon7	explicit	13	13	155/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:155:35	""	T002424:206	9.6875	0.0625
+T002424	207	st1	upper	st1:anon5	explicit	14	14	39/4	1/4	0/1	false	false	false	A	0	5	81	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:87:4	""	T002424:207	9.75	0.25
+T002424	208	st1	upper	st1:anon6	explicit	14	14	39/4	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:113:4	""	T002424:208	9.75	0.5
+T002424	209	st2	lower	st2:anon7	explicit	14	14	39/4	1/16	0/1	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:4	""	T002424:209	9.75	0.0625
+T002424	210	st2	lower	st2:anon7	explicit	14	14	157/16	1/16	1/16	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:9	""	T002424:210	9.8125	0.0625
+T002424	211	st2	lower	st2:anon7	explicit	14	14	79/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:12	""	T002424:211	9.875	0.0625
+T002424	212	st2	lower	st2:anon7	explicit	14	14	159/16	1/16	3/16	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:15	""	T002424:212	9.9375	0.0625
+T002424	213	st1	upper	st1:anon5	explicit	14	14	10/1	1/4	1/4	false	false	false	G	1	5	80		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:87:7	""	T002424:213	10.0	0.25
+T002424	214	st2	lower	st2:anon7	explicit	14	14	10/1	1/16	1/4	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:18	""	T002424:214	10.0	0.0625
+T002424	215	st2	lower	st2:anon7	explicit	14	14	161/16	1/16	5/16	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:21	""	T002424:215	10.0625	0.0625
+T002424	216	st2	lower	st2:anon7	explicit	14	14	81/8	1/16	3/8	false	false	false	D	1	3	51		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:24	""	T002424:216	10.125	0.0625
+T002424	217	st2	lower	st2:anon7	explicit	14	14	163/16	1/16	7/16	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:27	""	T002424:217	10.1875	0.0625
+T002424	218	st1	upper	st1:anon5	explicit	14	14	41/4	1/4	1/2	false	false	false	F	1	5	78	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:87:10	""	T002424:218	10.25	0.25
+T002424	219	st1	upper	st1:anon6	explicit	14	14	41/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:113:7	""	T002424:219	10.25	0.25
+T002424	220	st2	lower	st2:anon7	explicit	14	14	41/4	1/16	1/2	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:30	""	T002424:220	10.25	0.0625
+T002424	221	st2	lower	st2:anon7	explicit	14	14	165/16	1/16	9/16	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:32	""	T002424:221	10.3125	0.0625
+T002424	222	st2	lower	st2:anon7	explicit	14	14	83/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:34	""	T002424:222	10.375	0.0625
+T002424	223	st2	lower	st2:anon7	explicit	14	14	167/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:156:37	""	T002424:223	10.4375	0.0625
+T002424	224	st1	upper	st1:anon5	explicit	15	15	21/2	1/4	0/1	false	false	false	F	1	5	78	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:88:4	""	T002424:224	10.5	0.25
+T002424	225	st1	upper	st1:anon6	explicit	15	15	21/2	3/4	0/1	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:114:4	""	T002424:225	10.5	0.75
+T002424	226	st2	lower	st2:anon7	explicit	15	15	21/2	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:4	""	T002424:226	10.5	0.125
+T002424	227	st2	lower	st2:anon7	explicit	15	15	85/8	1/16	1/8	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:7	""	T002424:227	10.625	0.0625
+T002424	228	st2	lower	st2:anon7	explicit	15	15	171/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:12	""	T002424:228	10.6875	0.0625
+T002424	229	st1	upper	st1:anon5	explicit	15	15	43/4	1/4	1/4	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:88:8	""	T002424:229	10.75	0.25
+T002424	230	st2	lower	st2:anon7	explicit	15	15	43/4	1/16	1/4	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:14	""	T002424:230	10.75	0.0625
+T002424	231	st2	lower	st2:anon7	explicit	15	15	173/16	1/16	5/16	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:17	""	T002424:231	10.8125	0.0625
+T002424	232	st2	lower	st2:anon7	explicit	15	15	87/8	1/16	3/8	false	false	false	A	0	2	45		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:19	""	T002424:232	10.875	0.0625
+T002424	233	st2	lower	st2:anon7	explicit	15	15	175/16	1/16	7/16	false	false	false	G	1	2	44		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:21	""	T002424:233	10.9375	0.0625
+T002424	234	st1	upper	st1:anon5	explicit	15	15	11/1	1/4	1/2	false	false	false	E	1	5	77		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:88:11	""	T002424:234	11.0	0.25
+T002424	235	st2	lower	st2:anon7	explicit	15	15	11/1	1/8	1/2	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:24	""	T002424:235	11.0	0.125
+T002424	236	st2	lower	st2:anon7	explicit	15	15	89/8	1/8	5/8	false	false	false	C	1	2	37		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:157:28	""	T002424:236	11.125	0.125
+T002424	237	st1	upper	st1:anon5	explicit	16	16	45/4	3/4	0/1	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:92:4	""	T002424:237	11.25	0.75
+T002424	238	st2	lower	st2:anon8	ambiguous	16	16	45/4	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:4	""	T002424:238	11.25	0.125
+T002424	239	st2	lower	st2:anon7	explicit	16	16	45/4	1/2	0/1	false	false	false	F	1	2	42		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:161:4	""	T002424:239	11.25	0.5
+T002424	240	st2	lower	st2:anon8	ambiguous	16	16	91/8	1/8	1/8	false	false	false	A	0	2	45		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:7	""	T002424:240	11.375	0.125
+T002424	241	st2	lower	st2:anon8	ambiguous	16	16	23/2	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:9	""	T002424:241	11.5	0.125
+T002424	242	st2	lower	st2:anon8	ambiguous	16	16	93/8	1/8	3/8	false	false	false	F	1	3	54	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:12	""	T002424:242	11.625	0.125
+T002424	243	st2	lower	st2:anon8	ambiguous	16	16	47/4	1/8	1/2	false	false	false	F	1	3	54	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:17	""	T002424:243	11.75	0.125
+T002424	244	st2	lower	st2:anon7	explicit	16	16	47/4	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:161:8	""	T002424:244	11.75	0.25
+T002424	245	st2	lower	st2:anon8	ambiguous	16	16	95/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:135:20	""	T002424:245	11.875	0.125
+T002424	246	st1	upper	st1:anon5	explicit	17	17	12/1	1/16	0/1	false	false	false	C	0	5	72		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:4	""	T002424:246	12.0	0.0625
+T002424	247	st2	lower	st2:anon8	ambiguous	17	17	12/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:136:4	""	T002424:247	12.0	0.25
+T002424	248	st2	lower	st2:anon7	explicit	17	17	12/1	3/4	0/1	false	false	false	D	1	3	51		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:162:4	""	T002424:248	12.0	0.75
+T002424	249	st1	upper	st1:anon5	explicit	17	17	193/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:8	""	T002424:249	12.0625	0.0625
+T002424	250	st1	upper	st1:anon5	explicit	17	17	97/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:10	""	T002424:250	12.125	0.0625
+T002424	251	st1	upper	st1:anon5	explicit	17	17	195/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:12	""	T002424:251	12.1875	0.0625
+T002424	252	st1	upper	st1:anon5	explicit	17	17	49/4	1/16	1/4	false	false	false	A	0	5	81		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:15	""	T002424:252	12.25	0.0625
+T002424	253	st2	lower	st2:anon8	ambiguous	17	17	49/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:136:7	""	T002424:253	12.25	0.25
+T002424	254	st1	upper	st1:anon5	explicit	17	17	197/16	1/16	5/16	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:17	""	T002424:254	12.3125	0.0625
+T002424	255	st1	upper	st1:anon5	explicit	17	17	99/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:19	""	T002424:255	12.375	0.0625
+T002424	256	st1	upper	st1:anon5	explicit	17	17	199/16	1/16	7/16	false	false	false	C	0	6	84		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:21	""	T002424:256	12.4375	0.0625
+T002424	257	st1	upper	st1:anon5	explicit	17	17	25/2	1/16	1/2	false	false	false	B	0	5	83		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:23	""	T002424:257	12.5	0.0625
+T002424	258	st2	lower	st2:anon8	ambiguous	17	17	25/2	1/4	1/2	false	false	false	C	0	4	60	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:136:9	""	T002424:258	12.5	0.25
+T002424	259	st1	upper	st1:anon5	explicit	17	17	201/16	1/16	9/16	false	false	false	A	0	5	81		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:25	""	T002424:259	12.5625	0.0625
+T002424	260	st1	upper	st1:anon5	explicit	17	17	101/8	1/16	5/8	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:27	""	T002424:260	12.625	0.0625
+T002424	261	st1	upper	st1:anon5	explicit	17	17	203/16	1/16	11/16	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:93:29	""	T002424:261	12.6875	0.0625
+T002424	262	st1	upper	st1:anon5	explicit	18	18	51/4	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:94:4	""	T002424:262	12.75	0.0625
+T002424	263	st2	lower	st2:anon8	ambiguous	18	18	51/4	1/4	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:4	""	T002424:263	12.75	0.25
+T002424	264	st2	lower	st2:anon7	explicit	18	18	51/4	3/4	0/1	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:163:4	""	T002424:264	12.75	0.75
+T002424	265	st1	upper	st1:anon5	explicit	18	18	205/16	1/16	1/16	false	false	false	D	1	5	75		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:94:6	""	T002424:265	12.8125	0.0625
+T002424	266	st1	upper	st1:anon5	explicit	18	18	103/8	1/16	1/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:94:9	""	T002424:266	12.875	0.0625
+T002424	267	st1	upper	st1:anon5	explicit	18	18	207/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:94:12	""	T002424:267	12.9375	0.0625
+T002424	268	st1	upper	st1:anon5	explicit	18	18	13/1	1/2	1/4	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:94:14	""	T002424:268	13.0	0.5
+T002424	269	st1	upper	st1:anon6	explicit	18	18	13/1	1/2	1/4	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:119:7	""	T002424:269	13.0	0.5
+T002424	270	st2	lower	st2:anon8	ambiguous	18	18	13/1	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:7	""	T002424:270	13.0	0.125
+T002424	271	st2	lower	st2:anon8	ambiguous	18	18	105/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:10	""	T002424:271	13.125	0.0625
+T002424	272	st2	lower	st2:anon8	ambiguous	18	18	211/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:14	""	T002424:272	13.1875	0.0625
+T002424	273	st2	lower	st2:anon8	ambiguous	18	18	53/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:16	""	T002424:273	13.25	0.0625
+T002424	274	st2	lower	st2:anon8	ambiguous	18	18	213/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:18	""	T002424:274	13.3125	0.0625
+T002424	275	st2	lower	st2:anon8	ambiguous	18	18	107/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:20	""	T002424:275	13.375	0.0625
+T002424	276	st2	lower	st2:anon8	ambiguous	18	18	215/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:137:23	""	T002424:276	13.4375	0.0625
+T002424	277	st1	upper	st1:anon5	explicit	19	19	27/2	1/4	0/1	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:95:4	""	T002424:277	13.5	0.25
+T002424	278	st1	upper	st1:anon6	explicit	19	19	27/2	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:120:4	""	T002424:278	13.5	0.25
+T002424	279	st2	lower	st2:anon8	ambiguous	19	19	27/2	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:14	""	T002424:279	13.5	0.0625
+T002424	280	st2	lower	st2:anon8	ambiguous	19	19	217/16	1/16	1/16	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:18	""	T002424:280	13.5625	0.0625
+T002424	281	st2	lower	st2:anon8	ambiguous	19	19	109/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:21	""	T002424:281	13.625	0.0625
+T002424	282	st2	lower	st2:anon8	ambiguous	19	19	219/16	1/16	3/16	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:23	""	T002424:282	13.6875	0.0625
+T002424	283	st1	upper	st1:anon5	explicit	19	19	55/4	1/4	1/4	false	false	false	E	1	5	77		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:95:8	""	T002424:283	13.75	0.25
+T002424	284	st1	upper	st1:anon6	explicit	19	19	55/4	1/4	1/4	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:120:7	""	T002424:284	13.75	0.25
+T002424	285	st2	lower	st2:anon8	ambiguous	19	19	55/4	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:26	""	T002424:285	13.75	0.0625
+T002424	286	st2	lower	st2:anon8	ambiguous	19	19	221/16	1/16	5/16	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:28	""	T002424:286	13.8125	0.0625
+T002424	287	st2	lower	st2:anon8	ambiguous	19	19	111/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:31	""	T002424:287	13.875	0.0625
+T002424	288	st2	lower	st2:anon8	ambiguous	19	19	223/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:33	""	T002424:288	13.9375	0.0625
+T002424	289	st1	upper	st1:anon5	explicit	19	19	14/1	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:95:11	""	T002424:289	14.0	0.25
+T002424	290	st1	upper	st1:anon6	explicit	19	19	14/1	1/4	1/2	false	false	false	D	0	5	74	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:120:10	""	T002424:290	14.0	0.25
+T002424	291	st2	lower	st2:anon8	ambiguous	19	19	14/1	1/16	1/2	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:35	""	T002424:291	14.0	0.0625
+T002424	292	st2	lower	st2:anon8	ambiguous	19	19	225/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:38	""	T002424:292	14.0625	0.0625
+T002424	293	st2	lower	st2:anon8	ambiguous	19	19	113/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:40	""	T002424:293	14.125	0.0625
+T002424	294	st2	lower	st2:anon8	ambiguous	19	19	227/16	1/16	11/16	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:138:42	""	T002424:294	14.1875	0.0625
+T002424	295	st1	upper	st1:anon5	explicit	20	20	57/4	1/4	0/1	false	false	false	G	1	5	80	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:4	""	T002424:295	14.25	0.25
+T002424	296	st1	upper	st1:anon6	explicit	20	20	57/4	1/4	0/1	false	false	false	D	0	5	74	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:121:4	""	T002424:296	14.25	0.25
+T002424	297	st2	lower	st2:anon8	ambiguous	20	20	57/4	1/16	0/1	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:4	""	T002424:297	14.25	0.0625
+T002424	298	st2	lower	st2:anon8	ambiguous	20	20	229/16	1/16	1/16	false	false	false	E	1	3	53		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:9	""	T002424:298	14.3125	0.0625
+T002424	299	st2	lower	st2:anon8	ambiguous	20	20	115/8	1/16	1/8	false	false	false	G	1	3	56		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:12	""	T002424:299	14.375	0.0625
+T002424	300	st2	lower	st2:anon8	ambiguous	20	20	231/16	1/16	3/16	false	false	false	B	0	3	59	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:15	""	T002424:300	14.4375	0.0625
+T002424	301	st1	upper	st1:anon5	explicit	20	20	29/2	1/16	1/4	false	false	false	G	1	5	80	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:10	""	T002424:301	14.5	0.0625
+T002424	302	st1	upper	st1:anon6	explicit	20	20	29/2	1/2	1/4	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:121:7	""	T002424:302	14.5	0.5
+T002424	303	st2	lower	st2:anon8	ambiguous	20	20	29/2	1/8	1/4	false	false	false	B	0	3	59	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:27	""	T002424:303	14.5	0.125
+T002424	304	st2	lower	st2:anon7	explicit	20	20	29/2	1/2	1/4	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:165:7	""	T002424:304	14.5	0.5
+T002424	305	st1	upper	st1:anon5	explicit	20	20	233/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:15	""	T002424:305	14.5625	0.0625
+T002424	306	st1	upper	st1:anon5	explicit	20	20	117/8	1/16	3/8	false	false	false	E	1	5	77		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:18	""	T002424:306	14.625	0.0625
+T002424	307	st2	lower	st2:anon8	ambiguous	20	20	117/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:30	""	T002424:307	14.625	0.125
+T002424	308	st1	upper	st1:anon5	explicit	20	20	235/16	1/16	7/16	false	false	false	G	1	5	80		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:21	""	T002424:308	14.6875	0.0625
+T002424	309	st1	upper	st1:anon5	explicit	20	20	59/4	1/16	1/2	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:24	""	T002424:309	14.75	0.0625
+T002424	310	st2	lower	st2:anon8	ambiguous	20	20	59/4	1/4	1/2	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:139:32	""	T002424:310	14.75	0.25
+T002424	311	st1	upper	st1:anon5	explicit	20	20	237/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:27	""	T002424:311	14.8125	0.0625
+T002424	312	st1	upper	st1:anon5	explicit	20	20	119/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:29	""	T002424:312	14.875	0.0625
+T002424	313	st1	upper	st1:anon5	explicit	20	20	239/16	1/16	11/16	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:96:31	""	T002424:313	14.9375	0.0625
+T002424	314	st1	upper	st1:anon5	explicit	21	21	15/1	1/16	0/1	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:4	""	T002424:314	15.0	0.0625
+T002424	315	st2	lower	st2:anon8	ambiguous	21	21	15/1	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:4	""	T002424:315	15.0	0.125
+T002424	316	st2	lower	st2:anon7	explicit	21	21	15/1	1/2	0/1	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:166:4	""	T002424:316	15.0	0.5
+T002424	317	st1	upper	st1:anon5	explicit	21	21	241/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:8	""	T002424:317	15.0625	0.0625
+T002424	318	st1	upper	st1:anon5	explicit	21	21	121/8	1/16	1/8	false	false	false	A	1	4	70		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:10	""	T002424:318	15.125	0.0625
+T002424	319	st2	lower	st2:anon8	ambiguous	21	21	121/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:7	""	T002424:319	15.125	0.125
+T002424	320	st1	upper	st1:anon5	explicit	21	21	243/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:13	""	T002424:320	15.1875	0.0625
+T002424	321	st1	upper	st1:anon5	explicit	21	21	61/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:15	""	T002424:321	15.25	0.0625
+T002424	322	st2	lower	st2:anon8	ambiguous	21	21	61/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:10	""	T002424:322	15.25	0.125
+T002424	323	st1	upper	st1:anon5	explicit	21	21	245/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:18	""	T002424:323	15.3125	0.0625
+T002424	324	st1	upper	st1:anon5	explicit	21	21	123/8	1/16	3/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:20	""	T002424:324	15.375	0.0625
+T002424	325	st2	lower	st2:anon8	ambiguous	21	21	123/8	1/8	3/8	false	false	false	B	0	3	59	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:13	""	T002424:325	15.375	0.125
+T002424	326	st1	upper	st1:anon5	explicit	21	21	247/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:23	""	T002424:326	15.4375	0.0625
+T002424	327	st1	upper	st1:anon5	explicit	21	21	31/2	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:25	""	T002424:327	15.5	0.0625
+T002424	328	st2	lower	st2:anon8	ambiguous	21	21	31/2	1/8	1/2	false	false	false	B	0	3	59	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:17	""	T002424:328	15.5	0.125
+T002424	329	st2	lower	st2:anon7	explicit	21	21	31/2	1/4	1/2	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:166:8	""	T002424:329	15.5	0.25
+T002424	330	st1	upper	st1:anon5	explicit	21	21	249/16	1/16	9/16	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:28	""	T002424:330	15.5625	0.0625
+T002424	331	st1	upper	st1:anon5	explicit	21	21	125/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:32	""	T002424:331	15.625	0.0625
+T002424	332	st2	lower	st2:anon8	ambiguous	21	21	125/8	1/8	5/8	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:140:19	""	T002424:332	15.625	0.125
+T002424	333	st1	upper	st1:anon5	explicit	21	21	251/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:97:34	""	T002424:333	15.6875	0.0625
+T002424	334	st1	upper	st1:anon5	explicit	22	22	63/4	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:4	""	T002424:334	15.75	0.0625
+T002424	335	st2	lower	st2:anon8	ambiguous	22	22	63/4	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:141:4	""	T002424:335	15.75	0.125
+T002424	336	st2	lower	st2:anon7	explicit	22	22	63/4	1/4	0/1	false	false	false	D	0	3	50	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:167:4	""	T002424:336	15.75	0.25
+T002424	337	st1	upper	st1:anon5	explicit	22	22	253/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:10	""	T002424:337	15.8125	0.0625
+T002424	338	st1	upper	st1:anon5	explicit	22	22	127/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:13	""	T002424:338	15.875	0.0625
+T002424	339	st2	lower	st2:anon8	ambiguous	22	22	127/8	1/8	1/8	false	false	false	F	1	3	54	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:141:7	""	T002424:339	15.875	0.125
+T002424	340	st1	upper	st1:anon5	explicit	22	22	255/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:15	""	T002424:340	15.9375	0.0625
+T002424	341	st1	upper	st1:anon5	explicit	22	22	16/1	1/16	1/4	false	false	false	G	1	4	68		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:18	""	T002424:341	16.0	0.0625
+T002424	342	st2	lower	st2:anon8	ambiguous	22	22	16/1	1/4	1/4	false	false	false	F	1	3	54	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:141:12	""	T002424:342	16.0	0.25
+T002424	343	st2	lower	st2:anon7	explicit	22	22	16/1	1/8	1/4	false	false	false	D	0	3	50	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:167:9	""	T002424:343	16.0	0.125
+T002424	344	st1	upper	st1:anon5	explicit	22	22	257/16	1/16	5/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:22	""	T002424:344	16.0625	0.0625
+T002424	345	st1	upper	st1:anon5	explicit	22	22	129/8	1/16	3/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:25	""	T002424:345	16.125	0.0625
+T002424	346	st2	lower	st2:anon7	explicit	22	22	129/8	1/4	3/8	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:167:12	""	T002424:346	16.125	0.25
+T002424	347	st1	upper	st1:anon5	explicit	22	22	259/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:28	""	T002424:347	16.1875	0.0625
+T002424	348	st1	upper	st1:anon5	explicit	22	22	65/4	1/16	1/2	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:30	""	T002424:348	16.25	0.0625
+T002424	349	st2	lower	st2:anon8	ambiguous	22	22	65/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:141:16	""	T002424:349	16.25	0.25
+T002424	350	st1	upper	st1:anon5	explicit	22	22	261/16	1/16	9/16	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:34	""	T002424:350	16.3125	0.0625
+T002424	351	st1	upper	st1:anon5	explicit	22	22	131/8	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:37	""	T002424:351	16.375	0.0625
+T002424	352	st2	lower	st2:anon7	explicit	22	22	131/8	1/8	5/8	false	false	false	A	1	2	46		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:167:15	""	T002424:352	16.375	0.125
+T002424	353	st1	upper	st1:anon5	explicit	22	22	263/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:98:40	""	T002424:353	16.4375	0.0625
+T002424	354	st1	upper	st1:anon5	explicit	23	23	33/2	1/16	0/1	false	false	false	D	0	5	74		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:4	""	T002424:354	16.5	0.0625
+T002424	355	st2	lower	st2:anon8	ambiguous	23	23	33/2	1/8	0/1	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:4	""	T002424:355	16.5	0.125
+T002424	356	st2	lower	st2:anon7	explicit	23	23	33/2	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:168:4	""	T002424:356	16.5	0.125
+T002424	357	st1	upper	st1:anon5	explicit	23	23	265/16	1/16	1/16	false	false	false	B	0	5	83		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:8	""	T002424:357	16.5625	0.0625
+T002424	358	st1	upper	st1:anon5	explicit	23	23	133/8	1/16	1/8	false	false	false	G	0	5	79		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:11	""	T002424:358	16.625	0.0625
+T002424	359	st2	lower	st2:anon8	ambiguous	23	23	133/8	1/8	1/8	false	false	false	A	1	3	58		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:8	""	T002424:359	16.625	0.125
+T002424	360	st2	lower	st2:anon7	explicit	23	23	133/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:168:7	""	T002424:360	16.625	0.125
+T002424	361	st1	upper	st1:anon5	explicit	23	23	267/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:13	""	T002424:361	16.6875	0.0625
+T002424	362	st1	upper	st1:anon5	explicit	23	23	67/4	1/16	1/4	false	false	false	F	1	5	78		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:15	""	T002424:362	16.75	0.0625
+T002424	363	st2	lower	st2:anon8	ambiguous	23	23	67/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:11	""	T002424:363	16.75	0.125
+T002424	364	st2	lower	st2:anon7	explicit	23	23	67/4	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:168:10	""	T002424:364	16.75	0.125
+T002424	365	st1	upper	st1:anon5	explicit	23	23	269/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:18	""	T002424:365	16.8125	0.0625
+T002424	366	st1	upper	st1:anon5	explicit	23	23	135/8	1/16	3/8	false	false	false	A	1	4	70		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:21	""	T002424:366	16.875	0.0625
+T002424	367	st2	lower	st2:anon8	ambiguous	23	23	135/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:13	""	T002424:367	16.875	0.125
+T002424	368	st2	lower	st2:anon7	explicit	23	23	135/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:168:12	""	T002424:368	16.875	0.125
+T002424	369	st1	upper	st1:anon5	explicit	23	23	271/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:24	""	T002424:369	16.9375	0.0625
+T002424	370	st1	upper	st1:anon5	explicit	23	23	17/1	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:26	""	T002424:370	17.0	0.0625
+T002424	371	st2	lower	st2:anon8	ambiguous	23	23	17/1	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:16	""	T002424:371	17.0	0.125
+T002424	372	st2	lower	st2:anon7	explicit	23	23	17/1	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:168:14	""	T002424:372	17.0	0.25
+T002424	373	st1	upper	st1:anon5	explicit	23	23	273/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:29	""	T002424:373	17.0625	0.0625
+T002424	374	st1	upper	st1:anon5	explicit	23	23	137/8	1/16	5/8	false	false	false	C	1	5	73		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:31	""	T002424:374	17.125	0.0625
+T002424	375	st2	lower	st2:anon8	ambiguous	23	23	137/8	1/8	5/8	false	false	false	E	0	4	64	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:142:18	""	T002424:375	17.125	0.125
+T002424	376	st1	upper	st1:anon5	explicit	23	23	275/16	1/16	11/16	false	false	false	A	1	4	70		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:99:34	""	T002424:376	17.1875	0.0625
+T002424	377	st1	upper	st1:anon5	explicit	24	24	69/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:103:4	""	T002424:377	17.25	0.25
+T002424	378	st1	upper	st1:anon6	explicit	24	24	69/4	1/8	0/1	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:4	""	T002424:378	17.25	0.125
+T002424	379	st2	lower	st2:anon8	ambiguous	24	24	69/4	1/16	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:146:4	""	T002424:379	17.25	0.0625
+T002424	380	st2	lower	st2:anon7	explicit	24	24	69/4	3/8	0/1	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:4	""	T002424:380	17.25	0.375
+T002424	381	st2	lower	st2:anon8	ambiguous	24	24	277/16	1/16	1/16	false	false	false	C	1	4	61		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:146:8	""	T002424:381	17.3125	0.0625
+T002424	382	st1	upper	st1:anon6	explicit	24	24	139/8	1/16	1/8	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:7	""	T002424:382	17.375	0.0625
+T002424	383	st2	lower	st2:anon8	ambiguous	24	24	139/8	1/8	1/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:146:11	""	T002424:383	17.375	0.125
+T002424	384	st1	upper	st1:anon6	explicit	24	24	279/16	1/16	3/16	false	false	false	F	1	4	66	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:11	""	T002424:384	17.4375	0.0625
+T002424	385	st1	upper	st1:anon5	explicit	24	24	35/2	1/2	1/4	false	false	false	B	0	4	71		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:103:7	""	T002424:385	17.5	0.5
+T002424	386	st1	upper	st1:anon6	explicit	24	24	35/2	1/16	1/4	false	false	false	F	1	4	66	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:19	""	T002424:386	17.5	0.0625
+T002424	387	st2	lower	st2:anon8	ambiguous	24	24	35/2	1/8	1/4	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:146:16	""	T002424:387	17.5	0.125
+T002424	388	st1	upper	st1:anon6	explicit	24	24	281/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:30	""	T002424:388	17.5625	0.0625
+T002424	389	st1	upper	st1:anon6	explicit	24	24	141/8	1/8	3/8	false	false	false	D	0	4	62	start	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:35	""	T002424:389	17.625	0.125
+T002424	390	st2	lower	st2:anon7	explicit	24	24	141/8	1/16	3/8	true	false	false						""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:8	""	T002424:390	17.625	0.0625
+T002424	391	st2	lower	st2:anon7	explicit	24	24	283/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:12	""	T002424:391	17.6875	0.0625
+T002424	392	st1	upper	st1:anon6	explicit	24	24	71/4	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:41	""	T002424:392	17.75	0.25
+T002424	393	st1	upper	st1:anon6	explicit	24	24	71/4	1/4	1/2	false	false	false	D	0	4	62	stop	""	""	false					false	parts/bach-french-suite-3-sarabande.ly:126:44	""	T002424:393	17.75	0.25
+T002424	394	st2	lower	st2:anon7	explicit	24	24	71/4	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:14	""	T002424:394	17.75	0.0625
+T002424	395	st2	lower	st2:anon7	explicit	24	24	285/16	1/16	9/16	false	false	false	D	0	3	50		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:17	""	T002424:395	17.8125	0.0625
+T002424	396	st2	lower	st2:anon7	explicit	24	24	143/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	parts/bach-french-suite-3-sarabande.ly:172:19	""	T002424:396	17.875	0.125

@@ -1,200 +1,721 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002544	0	st1	#1	st1:anon1	explicit	1	1	0/1	1/4	0/1	false	false	false	B	-1	5	82		""	""	false					false	anna-magdalena-114-115-116.ly:110:4	""	T002544:0	0.0	0.25
-T002544	1	st2	#2	st2:anon2	explicit	1	1	0/1	3/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:154:4	""	T002544:1	0.0	0.75
-T002544	2	st1	#1	st1:anon1	explicit	1	1	1/4	1/4	1/4	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:110:9	""	T002544:2	0.25	0.25
-T002544	3	st1	#1	st1:anon1	explicit	1	1	1/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:110:11	""	T002544:3	0.5	0.25
-T002544	4	st1	#1	st1:anon1	explicit	2	2	3/4	1/4	0/1	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:111:4	""	T002544:4	0.75	0.25
-T002544	5	st2	#2	st2:anon2	explicit	2	2	3/4	3/4	0/1	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:155:4	""	T002544:5	0.75	0.75
-T002544	6	st1	#1	st1:anon1	explicit	2	2	1/1	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:111:6	""	T002544:6	1.0	0.25
-T002544	7	st1	#1	st1:anon1	explicit	2	2	5/4	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:111:9	""	T002544:7	1.25	0.25
-T002544	8	st1	#1	st1:anon1	explicit	3	3	3/2	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:112:4	""	T002544:8	1.5	0.25
-T002544	9	st2	#2	st2:anon2	explicit	3	3	3/2	3/4	0/1	false	false	false	E	-1	4	63		""	""	false					false	anna-magdalena-114-115-116.ly:156:4	""	T002544:9	1.5	0.75
-T002544	10	st1	#1	st1:anon1	explicit	3	3	7/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:112:6	""	T002544:10	1.75	0.125
-T002544	11	st1	#1	st1:anon1	explicit	3	3	15/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:112:11	""	T002544:11	1.875	0.125
-T002544	12	st1	#1	st1:anon1	explicit	3	3	2/1	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:112:13	""	T002544:12	2.0	0.125
-T002544	13	st1	#1	st1:anon1	explicit	3	3	17/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:112:17	""	T002544:13	2.125	0.125
-T002544	14	st1	#1	st1:anon1	explicit	4	4	9/4	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:113:4	""	T002544:14	2.25	0.75
-T002544	15	st2	#2	st2:anon2	explicit	4	4	9/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:157:4	""	T002544:15	2.25	0.25
-T002544	16	st2	#2	st2:anon2	explicit	4	4	5/2	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:157:7	""	T002544:16	2.5	0.125
-T002544	17	st2	#2	st2:anon2	explicit	4	4	21/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:157:12	""	T002544:17	2.625	0.125
-T002544	18	st2	#2	st2:anon2	explicit	4	4	11/4	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:157:14	""	T002544:18	2.75	0.125
-T002544	19	st2	#2	st2:anon2	explicit	4	4	23/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:157:18	""	T002544:19	2.875	0.125
-T002544	20	st1	#1	st1:anon1	explicit	5	5	3/1	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:114:4	""	T002544:20	3.0	0.25
-T002544	21	st2	#2	st2:anon2	explicit	5	5	3/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:158:4	""	T002544:21	3.0	0.5
-T002544	22	st1	#1	st1:anon1	explicit	5	5	13/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:114:9	""	T002544:22	3.25	0.125
-T002544	23	st1	#1	st1:anon1	explicit	5	5	27/8	1/8	3/8	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:114:13	""	T002544:23	3.375	0.125
-T002544	24	st1	#1	st1:anon1	explicit	5	5	7/2	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:114:17	""	T002544:24	3.5	0.125
-T002544	25	st2	#2	st2:anon2	explicit	5	5	7/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:158:7	""	T002544:25	3.5	0.25
-T002544	26	st1	#1	st1:anon1	explicit	5	5	29/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:114:19	""	T002544:26	3.625	0.125
-T002544	27	st1	#1	st1:anon1	explicit	6	6	15/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:115:4	""	T002544:27	3.75	0.25
-T002544	28	st2	#2	st2:anon2	explicit	6	6	15/4	1/2	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:159:4	""	T002544:28	3.75	0.5
-T002544	29	st1	#1	st1:anon1	explicit	6	6	4/1	1/8	1/4	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:115:7	""	T002544:29	4.0	0.125
-T002544	30	st1	#1	st1:anon1	explicit	6	6	33/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:115:13	""	T002544:30	4.125	0.125
-T002544	31	st1	#1	st1:anon1	explicit	6	6	17/4	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:115:15	""	T002544:31	4.25	0.125
-T002544	32	st2	#2	st2:anon2	explicit	6	6	17/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:159:9	""	T002544:32	4.25	0.25
-T002544	33	st1	#1	st1:anon1	explicit	6	6	35/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:115:17	""	T002544:33	4.375	0.125
-T002544	34	st1	#1	st1:anon1	explicit	7	7	9/2	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:116:4	""	T002544:34	4.5	0.25
-T002544	35	st2	#2	st2:anon2	explicit	7	7	9/2	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:160:4	""	T002544:35	4.5	0.25
-T002544	36	st1	#1	st1:anon1	explicit	7	7	19/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:116:7	""	T002544:36	4.75	0.125
-T002544	37	st2	#2	st2:anon2	explicit	7	7	19/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	anna-magdalena-114-115-116.ly:160:6	""	T002544:37	4.75	0.25
-T002544	38	st1	#1	st1:anon1	explicit	7	7	39/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:116:11	""	T002544:38	4.875	0.125
-T002544	39	st1	#1	st1:anon1	explicit	7	7	5/1	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:116:13	""	T002544:39	5.0	0.125
-T002544	40	st2	#2	st2:anon2	explicit	7	7	5/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:160:10	""	T002544:40	5.0	0.25
-T002544	41	st1	#1	st1:anon1	explicit	7	7	41/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:116:17	""	T002544:41	5.125	0.125
-T002544	42	st1	#1	st1:anon1	explicit	8	8	21/4	3/4	0/1	false	false	false	A	0	4	69		mordent_upper	""	false					false	anna-magdalena-114-115-116.ly:117:4	""	T002544:42	5.25	0.75
-T002544	43	st2	#2	st2:anon2	explicit	8	8	21/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:161:4	""	T002544:43	5.25	0.25
-T002544	44	st2	#2	st2:anon2	explicit	8	8	11/2	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:161:6	""	T002544:44	5.5	0.125
-T002544	45	st2	#2	st2:anon2	explicit	8	8	45/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:161:11	""	T002544:45	5.625	0.125
-T002544	46	st2	#2	st2:anon2	explicit	8	8	23/4	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:161:13	""	T002544:46	5.75	0.125
-T002544	47	st2	#2	st2:anon2	explicit	8	8	47/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:161:17	""	T002544:47	5.875	0.125
-T002544	48	st1	#1	st1:anon1	explicit	9	9	6/1	1/4	0/1	false	false	false	B	-1	5	82		""	""	false					false	anna-magdalena-114-115-116.ly:118:4	""	T002544:48	6.0	0.25
-T002544	49	st2	#2	st2:anon2	explicit	9	9	6/1	3/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:162:4	""	T002544:49	6.0	0.75
-T002544	50	st1	#1	st1:anon1	explicit	9	9	25/4	1/4	1/4	false	false	false	A	0	5	81		mordent_upper	""	false					false	anna-magdalena-114-115-116.ly:118:10	""	T002544:50	6.25	0.25
-T002544	51	st1	#1	st1:anon1	explicit	9	9	13/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:118:18	""	T002544:51	6.5	0.25
-T002544	52	st1	#1	st1:anon1	explicit	10	10	27/4	1/4	0/1	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:119:4	""	T002544:52	6.75	0.25
-T002544	53	st2	#2	st2:anon2	explicit	10	10	27/4	3/4	0/1	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:163:4	""	T002544:53	6.75	0.75
-T002544	54	st1	#1	st1:anon1	explicit	10	10	7/1	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:119:6	""	T002544:54	7.0	0.25
-T002544	55	st1	#1	st1:anon1	explicit	10	10	29/4	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:119:9	""	T002544:55	7.25	0.25
-T002544	56	st1	#1	st1:anon1	explicit	11	11	15/2	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:120:4	""	T002544:56	7.5	0.25
-T002544	57	st2	#2	st2:anon2	explicit	11	11	15/2	3/4	0/1	false	false	false	E	-1	4	63		""	""	false					false	anna-magdalena-114-115-116.ly:164:4	""	T002544:57	7.5	0.75
-T002544	58	st1	#1	st1:anon1	explicit	11	11	31/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:120:6	""	T002544:58	7.75	0.125
-T002544	59	st1	#1	st1:anon1	explicit	11	11	63/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:120:11	""	T002544:59	7.875	0.125
-T002544	60	st1	#1	st1:anon1	explicit	11	11	8/1	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:120:13	""	T002544:60	8.0	0.125
-T002544	61	st1	#1	st1:anon1	explicit	11	11	65/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:120:17	""	T002544:61	8.125	0.125
-T002544	62	st1	#1	st1:anon1	explicit	12	12	33/4	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:121:4	""	T002544:62	8.25	0.75
-T002544	63	st2	#2	st2:anon2	explicit	12	12	33/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:165:4	""	T002544:63	8.25	0.25
-T002544	64	st2	#2	st2:anon2	explicit	12	12	17/2	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:165:7	""	T002544:64	8.5	0.125
-T002544	65	st2	#2	st2:anon2	explicit	12	12	69/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:165:12	""	T002544:65	8.625	0.125
-T002544	66	st2	#2	st2:anon2	explicit	12	12	35/4	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	anna-magdalena-114-115-116.ly:165:14	""	T002544:66	8.75	0.125
-T002544	67	st2	#2	st2:anon2	explicit	12	12	71/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:165:16	""	T002544:67	8.875	0.125
-T002544	68	st1	#1	st1:anon1	explicit	13	13	9/1	1/4	0/1	false	false	false	F	0	5	77		mordent	""	false					false	anna-magdalena-114-115-116.ly:122:4	""	T002544:68	9.0	0.25
-T002544	69	st2	#2	st2:anon2	explicit	13	13	9/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:166:5	""	T002544:69	9.0	0.5
-T002544	70	st2	#2	st2:anon2	explicit	13	13	9/1	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	anna-magdalena-114-115-116.ly:166:7	""	T002544:70	9.0	0.5
-T002544	71	st1	#1	st1:anon1	explicit	13	13	37/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:122:15	""	T002544:71	9.25	0.125
-T002544	72	st1	#1	st1:anon1	explicit	13	13	75/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:122:19	""	T002544:72	9.375	0.125
-T002544	73	st1	#1	st1:anon1	explicit	13	13	19/2	1/8	1/2	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:122:21	""	T002544:73	9.5	0.125
-T002544	74	st2	#2	st2:anon2	explicit	13	13	19/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:166:11	""	T002544:74	9.5	0.25
-T002544	75	st1	#1	st1:anon1	explicit	13	13	77/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:122:25	""	T002544:75	9.625	0.125
-T002544	76	st1	#1	st1:anon1	explicit	14	14	39/4	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:123:4	""	T002544:76	9.75	0.25
-T002544	77	st2	#2	st2:anon2	explicit	14	14	39/4	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:167:4	""	T002544:77	9.75	0.25
-T002544	78	st1	#1	st1:anon1	explicit	14	14	10/1	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:123:9	""	T002544:78	10.0	0.125
-T002544	79	st2	#2	st2:anon2	explicit	14	14	10/1	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:167:6	""	T002544:79	10.0	0.25
-T002544	80	st1	#1	st1:anon1	explicit	14	14	81/8	1/8	3/8	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:123:13	""	T002544:80	10.125	0.125
-T002544	81	st1	#1	st1:anon1	explicit	14	14	41/4	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:123:17	""	T002544:81	10.25	0.125
-T002544	82	st2	#2	st2:anon2	explicit	14	14	41/4	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:167:8	""	T002544:82	10.25	0.25
-T002544	83	st1	#1	st1:anon1	explicit	14	14	83/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:123:19	""	T002544:83	10.375	0.125
-T002544	84	st1	#1	st1:anon1	explicit	15	15	21/2	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:124:4	""	T002544:84	10.5	0.25
-T002544	85	st2	#2	st2:anon2	explicit	15	15	21/2	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:168:4	""	T002544:85	10.5	0.25
-T002544	86	st1	#1	st1:anon1	explicit	15	15	43/4	1/4	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:124:7	""	T002544:86	10.75	0.25
-T002544	87	st2	#2	st2:anon2	explicit	15	15	43/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	anna-magdalena-114-115-116.ly:168:8	""	T002544:87	10.75	0.25
-T002544	88	st1	#1	st1:anon1	explicit	15	15	11/1	1/4	1/2	false	false	false	C	0	5	72		mordent_upper	""	false					false	anna-magdalena-114-115-116.ly:124:9	""	T002544:88	11.0	0.25
-T002544	89	st2	#2	st2:anon2	explicit	15	15	11/1	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:168:14	""	T002544:89	11.0	0.25
-T002544	90	st2	#2	st2:anon2	explicit	15	15	11/1	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:168:16	""	T002544:90	11.0	0.25
-T002544	91	st1	#1	st1:anon1	explicit	16	16	45/4	3/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:125:6	""	T002544:91	11.25	0.75
-T002544	92	st1	#1	st1:anon1	explicit	16	16	45/4	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:125:10	""	T002544:92	11.25	0.75
-T002544	93	st2	#2	st2:anon2	explicit	16	16	45/4	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:169:4	""	T002544:93	11.25	0.25
-T002544	94	st2	#2	st2:anon2	explicit	16	16	23/2	1/2	1/4	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:169:8	""	T002544:94	11.5	0.5
-T002544	95	st1	#1	st1:anon1	explicit	17	17	12/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:128:4	""	T002544:95	12.0	0.25
-T002544	96	st2	#2	st2:anon2	explicit	17	17	12/1	3/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:172:4	""	T002544:96	12.0	0.75
-T002544	97	st1	#1	st1:anon1	explicit	17	17	49/4	1/8	1/4	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:128:7	""	T002544:97	12.25	0.125
-T002544	98	st1	#1	st1:anon1	explicit	17	17	99/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:128:13	""	T002544:98	12.375	0.125
-T002544	99	st1	#1	st1:anon1	explicit	17	17	25/2	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:128:15	""	T002544:99	12.5	0.125
-T002544	100	st1	#1	st1:anon1	explicit	17	17	101/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	anna-magdalena-114-115-116.ly:128:17	""	T002544:100	12.625	0.125
-T002544	101	st1	#1	st1:anon1	explicit	18	18	51/4	1/4	0/1	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:129:4	""	T002544:101	12.75	0.25
-T002544	102	st2	#2	st2:anon2	explicit	18	18	51/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:173:4	""	T002544:102	12.75	0.25
-T002544	103	st1	#1	st1:anon1	explicit	18	18	13/1	1/4	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:129:7	""	T002544:103	13.0	0.25
-T002544	104	st2	#2	st2:anon2	explicit	18	18	13/1	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:173:7	""	T002544:104	13.0	0.25
-T002544	105	st1	#1	st1:anon1	explicit	18	18	53/4	1/4	1/2	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:129:9	""	T002544:105	13.25	0.25
-T002544	106	st2	#2	st2:anon2	explicit	18	18	53/4	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:173:9	""	T002544:106	13.25	0.25
-T002544	107	st1	#1	st1:anon1	explicit	19	19	27/2	1/4	0/1	false	false	false	B	-1	5	82		""	""	false					false	anna-magdalena-114-115-116.ly:130:4	""	T002544:107	13.5	0.25
-T002544	108	st2	#2	st2:anon2	explicit	19	19	27/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:174:4	""	T002544:108	13.5	0.25
-T002544	109	st1	#1	st1:anon1	explicit	19	19	55/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:130:8	""	T002544:109	13.75	0.125
-T002544	110	st2	#2	st2:anon2	explicit	19	19	55/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	anna-magdalena-114-115-116.ly:174:6	""	T002544:110	13.75	0.25
-T002544	111	st1	#1	st1:anon1	explicit	19	19	111/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:130:12	""	T002544:111	13.875	0.125
-T002544	112	st1	#1	st1:anon1	explicit	19	19	14/1	1/8	1/2	false	false	false	B	-1	5	82		""	""	false					false	anna-magdalena-114-115-116.ly:130:14	""	T002544:112	14.0	0.125
-T002544	113	st2	#2	st2:anon2	explicit	19	19	14/1	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	anna-magdalena-114-115-116.ly:174:8	""	T002544:113	14.0	0.25
-T002544	114	st1	#1	st1:anon1	explicit	19	19	113/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:130:18	""	T002544:114	14.125	0.125
-T002544	115	st1	#1	st1:anon1	explicit	20	20	57/4	1/4	0/1	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:131:4	""	T002544:115	14.25	0.25
-T002544	116	st2	#2	st2:anon2	explicit	20	20	57/4	1/2	0/1	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:175:4	""	T002544:116	14.25	0.5
-T002544	117	st1	#1	st1:anon1	explicit	20	20	29/2	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:131:7	""	T002544:117	14.5	0.125
-T002544	118	st1	#1	st1:anon1	explicit	20	20	117/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	anna-magdalena-114-115-116.ly:131:11	""	T002544:118	14.625	0.125
-T002544	119	st1	#1	st1:anon1	explicit	20	20	59/4	1/4	1/2	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:131:14	""	T002544:119	14.75	0.25
-T002544	120	st2	#2	st2:anon2	explicit	20	20	59/4	1/4	1/2	true	false	false						""	""	false					false	anna-magdalena-114-115-116.ly:175:7	""	T002544:120	14.75	0.25
-T002544	121	st1	#1	st1:anon1	explicit	21	21	15/1	1/8	0/1	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:132:4	""	T002544:121	15.0	0.125
-T002544	122	st2	#2	st2:anon2	explicit	21	21	15/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:176:4	""	T002544:122	15.0	0.25
-T002544	123	st1	#1	st1:anon1	explicit	21	21	121/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:132:9	""	T002544:123	15.125	0.125
-T002544	124	st1	#1	st1:anon1	explicit	21	21	61/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:132:11	""	T002544:124	15.25	0.125
-T002544	125	st2	#2	st2:anon2	explicit	21	21	61/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:176:6	""	T002544:125	15.25	0.25
-T002544	126	st1	#1	st1:anon1	explicit	21	21	123/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:132:13	""	T002544:126	15.375	0.125
-T002544	127	st1	#1	st1:anon1	explicit	21	21	31/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:132:17	""	T002544:127	15.5	0.125
-T002544	128	st2	#2	st2:anon2	explicit	21	21	31/2	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:176:8	""	T002544:128	15.5	0.25
-T002544	129	st1	#1	st1:anon1	explicit	21	21	125/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:132:19	""	T002544:129	15.625	0.125
-T002544	130	st1	#1	st1:anon1	explicit	22	22	63/4	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:133:4	""	T002544:130	15.75	0.25
-T002544	131	st2	#2	st2:anon2	explicit	22	22	63/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:177:4	""	T002544:131	15.75	0.25
-T002544	132	st1	#1	st1:anon1	explicit	22	22	16/1	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:133:9	""	T002544:132	16.0	0.25
-T002544	133	st2	#2	st2:anon2	explicit	22	22	16/1	1/4	1/4	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:177:6	""	T002544:133	16.0	0.25
-T002544	134	st1	#1	st1:anon1	explicit	22	22	65/4	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:133:11	""	T002544:134	16.25	0.25
-T002544	135	st2	#2	st2:anon2	explicit	22	22	65/4	1/4	1/2	false	false	false	E	-1	4	63		""	""	false					false	anna-magdalena-114-115-116.ly:177:8	""	T002544:135	16.25	0.25
-T002544	136	st1	#1	st1:anon1	explicit	23	23	33/2	1/4	0/1	false	false	false	F	0	5	77		""	""	false					false	anna-magdalena-114-115-116.ly:134:4	""	T002544:136	16.5	0.25
-T002544	137	st2	#2	st2:anon2	explicit	23	23	33/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:178:4	""	T002544:137	16.5	0.25
-T002544	138	st1	#1	st1:anon1	explicit	23	23	67/4	1/4	1/4	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:134:6	""	T002544:138	16.75	0.25
-T002544	139	st2	#2	st2:anon2	explicit	23	23	67/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	anna-magdalena-114-115-116.ly:178:6	""	T002544:139	16.75	0.25
-T002544	140	st1	#1	st1:anon1	explicit	23	23	17/1	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:134:11	""	T002544:140	17.0	0.25
-T002544	141	st2	#2	st2:anon2	explicit	23	23	17/1	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	anna-magdalena-114-115-116.ly:178:10	""	T002544:141	17.0	0.25
-T002544	142	st1	#1	st1:anon1	explicit	24	24	69/4	3/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:135:4	""	T002544:142	17.25	0.75
-T002544	143	st2	#2	st2:anon2	explicit	24	24	69/4	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:179:4	""	T002544:143	17.25	0.25
-T002544	144	st2	#2	st2:anon2	explicit	24	24	35/2	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:179:8	""	T002544:144	17.5	0.25
-T002544	145	st2	#2	st2:anon2	explicit	24	24	71/4	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:179:10	""	T002544:145	17.75	0.25
-T002544	146	st1	#1	st1:anon1	explicit	25	25	18/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:136:4	""	T002544:146	18.0	0.25
-T002544	147	st2	#2	st2:anon2	explicit	25	25	18/1	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:180:5	""	T002544:147	18.0	0.75
-T002544	148	st2	#2	st2:anon2	explicit	25	25	18/1	3/4	0/1	false	false	false	B	0	4	71		""	""	false					false	anna-magdalena-114-115-116.ly:180:7	""	T002544:148	18.0	0.75
-T002544	149	st1	#1	st1:anon1	explicit	25	25	73/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:136:7	""	T002544:149	18.25	0.125
-T002544	150	st1	#1	st1:anon1	explicit	25	25	147/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:136:12	""	T002544:150	18.375	0.125
-T002544	151	st1	#1	st1:anon1	explicit	25	25	37/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:136:15	""	T002544:151	18.5	0.25
-T002544	152	st1	#1	st1:anon1	explicit	26	26	75/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:137:4	""	T002544:152	18.75	0.25
-T002544	153	st2	#2	st2:anon2	explicit	26	26	75/4	3/4	0/1	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:181:4	""	T002544:153	18.75	0.75
-T002544	154	st1	#1	st1:anon1	explicit	26	26	19/1	1/8	1/4	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:137:7	""	T002544:154	19.0	0.125
-T002544	155	st1	#1	st1:anon1	explicit	26	26	153/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:137:14	""	T002544:155	19.125	0.125
-T002544	156	st1	#1	st1:anon1	explicit	26	26	77/4	1/4	1/2	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:137:17	""	T002544:156	19.25	0.25
-T002544	157	st1	#1	st1:anon1	explicit	27	27	39/2	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:138:4	""	T002544:157	19.5	0.125
-T002544	158	st2	#2	st2:anon2	explicit	27	27	39/2	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:182:4	""	T002544:158	19.5	0.25
-T002544	159	st1	#1	st1:anon1	explicit	27	27	157/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:138:9	""	T002544:159	19.625	0.125
-T002544	160	st1	#1	st1:anon1	explicit	27	27	79/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	anna-magdalena-114-115-116.ly:138:12	""	T002544:160	19.75	0.125
-T002544	161	st2	#2	st2:anon2	explicit	27	27	79/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:182:9	""	T002544:161	19.75	0.25
-T002544	162	st1	#1	st1:anon1	explicit	27	27	159/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:138:17	""	T002544:162	19.875	0.125
-T002544	163	st1	#1	st1:anon1	explicit	27	27	20/1	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:138:20	""	T002544:163	20.0	0.125
-T002544	164	st2	#2	st2:anon2	explicit	27	27	20/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:182:11	""	T002544:164	20.0	0.25
-T002544	165	st1	#1	st1:anon1	explicit	27	27	161/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:138:22	""	T002544:165	20.125	0.125
-T002544	166	st1	#1	st1:anon1	explicit	28	28	81/4	1/2	0/1	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:139:4	""	T002544:166	20.25	0.5
-T002544	167	st2	#2	st2:anon2	explicit	28	28	81/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:183:4	""	T002544:167	20.25	0.25
-T002544	168	st2	#2	st2:anon2	explicit	28	28	41/2	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:183:7	""	T002544:168	20.5	0.125
-T002544	169	st2	#2	st2:anon2	explicit	28	28	165/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:183:11	""	T002544:169	20.625	0.125
-T002544	170	st1	#1	st1:anon1	explicit	28	28	83/4	1/4	1/2	true	false	false						""	""	false					false	anna-magdalena-114-115-116.ly:139:7	""	T002544:170	20.75	0.25
-T002544	171	st2	#2	st2:anon2	explicit	28	28	83/4	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	anna-magdalena-114-115-116.ly:183:13	""	T002544:171	20.75	0.125
-T002544	172	st2	#2	st2:anon2	explicit	28	28	167/8	1/8	5/8	false	false	false	E	0	4	64		""	""	false					false	anna-magdalena-114-115-116.ly:183:17	""	T002544:172	20.875	0.125
-T002544	173	st1	#1	st1:anon1	explicit	29	29	21/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:140:4	""	T002544:173	21.0	0.125
-T002544	174	st2	#2	st2:anon2	explicit	29	29	21/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:184:4	""	T002544:174	21.0	0.5
-T002544	175	st1	#1	st1:anon1	explicit	29	29	169/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	anna-magdalena-114-115-116.ly:140:9	""	T002544:175	21.125	0.125
-T002544	176	st1	#1	st1:anon1	explicit	29	29	85/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	anna-magdalena-114-115-116.ly:140:11	""	T002544:176	21.25	0.125
-T002544	177	st1	#1	st1:anon1	explicit	29	29	171/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:140:15	""	T002544:177	21.375	0.125
-T002544	178	st1	#1	st1:anon1	explicit	29	29	43/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:140:17	""	T002544:178	21.5	0.125
-T002544	179	st2	#2	st2:anon2	explicit	29	29	43/2	1/4	1/2	true	false	false						""	""	false					false	anna-magdalena-114-115-116.ly:184:7	""	T002544:179	21.5	0.25
-T002544	180	st1	#1	st1:anon1	explicit	29	29	173/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:140:19	""	T002544:180	21.625	0.125
-T002544	181	st1	#1	st1:anon1	explicit	30	30	87/4	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:141:4	""	T002544:181	21.75	0.25
-T002544	182	st2	#2	st2:anon2	explicit	30	30	87/4	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	anna-magdalena-114-115-116.ly:185:4	""	T002544:182	21.75	0.25
-T002544	183	st1	#1	st1:anon1	explicit	30	30	22/1	1/4	1/4	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:141:7	""	T002544:183	22.0	0.25
-T002544	184	st2	#2	st2:anon2	explicit	30	30	22/1	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:185:9	""	T002544:184	22.0	0.25
-T002544	185	st1	#1	st1:anon1	explicit	30	30	89/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	anna-magdalena-114-115-116.ly:141:11	""	T002544:185	22.25	0.25
-T002544	186	st2	#2	st2:anon2	explicit	30	30	89/4	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:185:11	""	T002544:186	22.25	0.25
-T002544	187	st1	#1	st1:anon1	explicit	31	31	45/2	1/8	0/1	false	false	false	B	-1	4	70		mordent_upper	""	false					false	anna-magdalena-114-115-116.ly:142:4	""	T002544:187	22.5	0.125
-T002544	188	st2	#2	st2:anon2	explicit	31	31	45/2	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	anna-magdalena-114-115-116.ly:186:4	""	T002544:188	22.5	0.25
-T002544	189	st1	#1	st1:anon1	explicit	31	31	181/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:142:16	""	T002544:189	22.625	0.0625
-T002544	190	st1	#1	st1:anon1	explicit	31	31	363/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:142:20	""	T002544:190	22.6875	0.0625
-T002544	191	st1	#1	st1:anon1	explicit	31	31	91/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:142:23	""	T002544:191	22.75	0.25
-T002544	192	st2	#2	st2:anon2	explicit	31	31	91/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	anna-magdalena-114-115-116.ly:186:8	""	T002544:192	22.75	0.25
-T002544	193	st1	#1	st1:anon1	explicit	31	31	23/1	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	anna-magdalena-114-115-116.ly:142:27	""	T002544:193	23.0	0.25
-T002544	194	st2	#2	st2:anon2	explicit	31	31	23/1	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	anna-magdalena-114-115-116.ly:186:10	""	T002544:194	23.0	0.25
-T002544	195	st1	#1	st1:anon1	explicit	32	32	93/4	3/4	0/1	false	false	false	G	0	4	67		""	""	false					false	anna-magdalena-114-115-116.ly:143:6	""	T002544:195	23.25	0.75
-T002544	196	st1	#1	st1:anon1	explicit	32	32	93/4	3/4	0/1	false	false	false	D	0	4	62		""	""	false					false	anna-magdalena-114-115-116.ly:143:8	""	T002544:196	23.25	0.75
-T002544	197	st2	#2	st2:anon2	explicit	32	32	93/4	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:187:4	""	T002544:197	23.25	0.25
-T002544	198	st2	#2	st2:anon2	explicit	32	32	47/2	1/2	1/4	false	false	false	G	0	5	79		""	""	false					false	anna-magdalena-114-115-116.ly:187:6	""	T002544:198	23.5	0.5
+T002544	0	st1	upper	st1:anon1	explicit	1	1	0/1	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:68:8	""	T002544:0	0.0	0.125
+T002544	1	st2	lower	st2:2	explicit	1	1	0/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:157:8	""	T002544:1	0.0	0.25
+T002544	2	st1	upper	st1:anon1	explicit	1	1	1/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:68:19	""	T002544:2	0.125	0.0625
+T002544	3	st1	upper	st1:anon1	explicit	1	1	3/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:68:25	""	T002544:3	0.1875	0.0625
+T002544	4	st1	upper	st1:anon1	explicit	1	1	1/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:68:43	""	T002544:4	0.25	0.125
+T002544	5	st2	lower	st2:2	explicit	1	1	1/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:157:19	""	T002544:5	0.25	0.25
+T002544	6	st1	upper	st1:anon1	explicit	1	1	3/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:68:48	""	T002544:6	0.375	0.0625
+T002544	7	st1	upper	st1:anon1	explicit	1	1	7/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:68:52	""	T002544:7	0.4375	0.0625
+T002544	8	st1	upper	st1:anon1	explicit	1	1	1/2	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:68:68	""	T002544:8	0.5	0.0625
+T002544	9	st2	lower	st2:2	explicit	1	1	1/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:157:21	""	T002544:9	0.5	0.25
+T002544	10	st1	upper	st1:anon1	explicit	1	1	9/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:68:74	""	T002544:10	0.5625	0.0625
+T002544	11	st1	upper	st1:anon1	explicit	1	1	5/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:68:76	""	T002544:11	0.625	0.0625
+T002544	12	st1	upper	st1:anon1	explicit	1	1	11/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:68:78	""	T002544:12	0.6875	0.0625
+T002544	13	st1	upper	st1:anon1	explicit	2	2	3/4	1/16	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:69:8	""	T002544:13	0.75	0.0625
+T002544	14	st2	lower	st2:1	explicit	2	2	3/4	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:115:8	""	T002544:14	0.75	0.125
+T002544	15	st2	lower	st2:2	explicit	2	2	3/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:158:8	""	T002544:15	0.75	0.25
+T002544	16	st1	upper	st1:anon1	explicit	2	2	13/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:69:15	""	T002544:16	0.8125	0.0625
+T002544	17	st1	upper	st1:anon1	explicit	2	2	7/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:69:25	""	T002544:17	0.875	0.0625
+T002544	18	st2	lower	st2:1	explicit	2	2	7/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:115:11	""	T002544:18	0.875	0.0625
+T002544	19	st1	upper	st1:anon1	explicit	2	2	15/16	1/16	3/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:69:27	""	T002544:19	0.9375	0.0625
+T002544	20	st2	lower	st2:1	explicit	2	2	15/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:115:17	""	T002544:20	0.9375	0.0625
+T002544	21	st1	upper	st1:anon1	explicit	2	2	1/1	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:69:45	""	T002544:21	1.0	0.0625
+T002544	22	st2	lower	st2:1	explicit	2	2	1/1	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:115:21	""	T002544:22	1.0	0.125
+T002544	23	st2	lower	st2:2	explicit	2	2	1/1	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:158:12	""	T002544:23	1.0	0.25
+T002544	24	st1	upper	st1:anon1	explicit	2	2	17/16	1/16	5/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:69:49	""	T002544:24	1.0625	0.0625
+T002544	25	st1	upper	st1:anon1	explicit	2	2	9/8	1/16	3/8	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:69:51	""	T002544:25	1.125	0.0625
+T002544	26	st2	lower	st2:1	explicit	2	2	9/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:115:26	""	T002544:26	1.125	0.0625
+T002544	27	st1	upper	st1:anon1	explicit	2	2	19/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:69:55	""	T002544:27	1.1875	0.0625
+T002544	28	st2	lower	st2:1	explicit	2	2	19/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:115:31	""	T002544:28	1.1875	0.0625
+T002544	29	st1	upper	st1:anon1	explicit	2	2	5/4	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v12.ly:69:59	""	T002544:29	1.25	0.125
+T002544	30	st2	lower	st2:1	explicit	2	2	5/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:115:35	""	T002544:30	1.25	0.0625
+T002544	31	st2	lower	st2:2	explicit	2	2	5/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:158:16	""	T002544:31	1.25	0.25
+T002544	32	st2	lower	st2:1	explicit	2	2	21/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:115:39	""	T002544:32	1.3125	0.0625
+T002544	33	st1	upper	st1:anon1	explicit	2	2	11/8	1/8	5/8	true	false	false						""	""	false					false	bwv-988-v12.ly:69:62	""	T002544:33	1.375	0.125
+T002544	34	st2	lower	st2:1	explicit	2	2	11/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:115:41	""	T002544:34	1.375	0.0625
+T002544	35	st2	lower	st2:1	explicit	2	2	23/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:115:43	""	T002544:35	1.4375	0.0625
+T002544	36	st1	upper	st1:anon1	explicit	3	3	3/2	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:70:8	""	T002544:36	1.5	0.125
+T002544	37	st2	lower	st2:1	explicit	3	3	3/2	1/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:116:8	""	T002544:37	1.5	0.0625
+T002544	38	st2	lower	st2:2	explicit	3	3	3/2	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:159:8	""	T002544:38	1.5	0.25
+T002544	39	st2	lower	st2:1	explicit	3	3	25/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:116:15	""	T002544:39	1.5625	0.0625
+T002544	40	st1	upper	st1:anon1	explicit	3	3	13/8	1/16	1/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:70:11	""	T002544:40	1.625	0.0625
+T002544	41	st2	lower	st2:1	explicit	3	3	13/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:116:17	""	T002544:41	1.625	0.0625
+T002544	42	st1	upper	st1:anon1	explicit	3	3	27/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:70:17	""	T002544:42	1.6875	0.0625
+T002544	43	st2	lower	st2:1	explicit	3	3	27/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:116:19	""	T002544:43	1.6875	0.0625
+T002544	44	st1	upper	st1:anon1	explicit	3	3	7/4	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:70:35	""	T002544:44	1.75	0.0625
+T002544	45	st2	lower	st2:1	explicit	3	3	7/4	1/16	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:116:23	""	T002544:45	1.75	0.0625
+T002544	46	st2	lower	st2:2	explicit	3	3	7/4	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:159:10	""	T002544:46	1.75	0.25
+T002544	47	st1	upper	st1:anon1	explicit	3	3	29/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:70:41	""	T002544:47	1.8125	0.0625
+T002544	48	st2	lower	st2:1	explicit	3	3	29/16	1/16	5/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:116:27	""	T002544:48	1.8125	0.0625
+T002544	49	st1	upper	st1:anon1	explicit	3	3	15/8	1/16	3/8	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:70:43	""	T002544:49	1.875	0.0625
+T002544	50	st2	lower	st2:1	explicit	3	3	15/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:116:31	""	T002544:50	1.875	0.0625
+T002544	51	st1	upper	st1:anon1	explicit	3	3	31/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:70:47	""	T002544:51	1.9375	0.0625
+T002544	52	st2	lower	st2:1	explicit	3	3	31/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:116:33	""	T002544:52	1.9375	0.0625
+T002544	53	st1	upper	st1:anon1	explicit	3	3	2/1	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:70:63	""	T002544:53	2.0	0.0625
+T002544	54	st2	lower	st2:1	explicit	3	3	2/1	1/8	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:116:37	""	T002544:54	2.0	0.125
+T002544	55	st2	lower	st2:2	explicit	3	3	2/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:159:12	""	T002544:55	2.0	0.25
+T002544	56	st1	upper	st1:anon1	explicit	3	3	33/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:70:69	""	T002544:56	2.0625	0.0625
+T002544	57	st1	upper	st1:anon1	explicit	3	3	17/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:70:71	""	T002544:57	2.125	0.0625
+T002544	58	st2	lower	st2:1	explicit	3	3	17/8	1/8	5/8	true	false	false						""	""	false					false	bwv-988-v12.ly:116:42	""	T002544:58	2.125	0.125
+T002544	59	st1	upper	st1:anon1	explicit	3	3	35/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:70:75	""	T002544:59	2.1875	0.0625
+T002544	60	st1	upper	st1:anon1	explicit	4	4	9/4	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:71:8	""	T002544:60	2.25	0.125
+T002544	61	st2	lower	st2:1	explicit	4	4	9/4	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:117:8	""	T002544:61	2.25	0.125
+T002544	62	st2	lower	st2:2	explicit	4	4	9/4	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:160:8	""	T002544:62	2.25	0.0625
+T002544	63	st2	lower	st2:2	explicit	4	4	37/16	1/16	1/16	false	false	false	D	0	2	38		""	""	false					false	bwv-988-v12.ly:160:14	""	T002544:63	2.3125	0.0625
+T002544	64	st1	upper	st1:anon1	explicit	4	4	19/8	1/16	1/8	false	false	false	F	1	4	66		mordent_upper	""	false					false	bwv-988-v12.ly:71:20	""	T002544:64	2.375	0.0625
+T002544	65	st2	lower	st2:1	explicit	4	4	19/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:117:11	""	T002544:65	2.375	0.0625
+T002544	66	st2	lower	st2:2	explicit	4	4	19/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:160:17	""	T002544:66	2.375	0.125
+T002544	67	st1	upper	st1:anon1	explicit	4	4	39/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:71:33	""	T002544:67	2.4375	0.0625
+T002544	68	st2	lower	st2:1	explicit	4	4	39/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:117:17	""	T002544:68	2.4375	0.0625
+T002544	69	st1	upper	st1:anon1	explicit	4	4	5/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:71:37	""	T002544:69	2.5	0.125
+T002544	70	st2	lower	st2:1	explicit	4	4	5/2	1/16	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:117:21	""	T002544:70	2.5	0.0625
+T002544	71	st2	lower	st2:2	explicit	4	4	5/2	1/8	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:160:23	""	T002544:71	2.5	0.125
+T002544	72	st2	lower	st2:1	explicit	4	4	41/16	1/16	5/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:117:27	""	T002544:72	2.5625	0.0625
+T002544	73	st1	upper	st1:anon1	explicit	4	4	21/8	1/8	3/8	true	false	false						""	""	false					false	bwv-988-v12.ly:71:40	""	T002544:73	2.625	0.125
+T002544	74	st2	lower	st2:1	explicit	4	4	21/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:117:29	""	T002544:74	2.625	0.0625
+T002544	75	st2	lower	st2:2	explicit	4	4	21/8	1/16	3/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:160:26	""	T002544:75	2.625	0.0625
+T002544	76	st2	lower	st2:1	explicit	4	4	43/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:117:31	""	T002544:76	2.6875	0.0625
+T002544	77	st2	lower	st2:2	explicit	4	4	43/16	1/16	7/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:160:32	""	T002544:77	2.6875	0.0625
+T002544	78	st1	upper	st1:anon1	explicit	4	4	11/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:71:43	""	T002544:78	2.75	0.25
+T002544	79	st1	upper	st1:1	explicit	4	4	11/4	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:117:54	""	T002544:79	2.75	0.0625
+T002544	80	st2	lower	st2:2	explicit	4	4	11/4	1/8	1/2	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:160:34	""	T002544:80	2.75	0.125
+T002544	81	st1	upper	st1:1	explicit	4	4	45/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:117:58	""	T002544:81	2.8125	0.0625
+T002544	82	st1	upper	st1:1	explicit	4	4	23/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:117:60	""	T002544:82	2.875	0.0625
+T002544	83	st2	lower	st2:2	explicit	4	4	23/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:160:37	""	T002544:83	2.875	0.125
+T002544	84	st1	upper	st1:1	explicit	4	4	47/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:117:62	""	T002544:84	2.9375	0.0625
+T002544	85	st1	upper	st1:anon1	explicit	5	5	3/1	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:72:8	""	T002544:85	3.0	0.0625
+T002544	86	st1	upper	st1:1	explicit	5	5	3/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:118:8	""	T002544:86	3.0	0.125
+T002544	87	st2	lower	st2:2	explicit	5	5	3/1	1/4	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:161:8	""	T002544:87	3.0	0.25
+T002544	88	st1	upper	st1:anon1	explicit	5	5	49/16	3/16	1/16	false	false	false	D	0	5	74	start	""	""	false					false	bwv-988-v12.ly:72:26	""	T002544:88	3.0625	0.1875
+T002544	89	st1	upper	st1:1	explicit	5	5	25/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:118:13	""	T002544:89	3.125	0.0625
+T002544	90	st1	upper	st1:1	explicit	5	5	51/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:118:17	""	T002544:90	3.1875	0.0625
+T002544	91	st1	upper	st1:anon1	explicit	5	5	13/4	1/16	1/4	false	false	false	D	0	5	74	stop	""	""	false					false	bwv-988-v12.ly:72:32	""	T002544:91	3.25	0.0625
+T002544	92	st1	upper	st1:1	explicit	5	5	13/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:118:23	""	T002544:92	3.25	0.125
+T002544	93	st2	lower	st2:2	explicit	5	5	13/4	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:161:11	""	T002544:93	3.25	0.25
+T002544	94	st1	upper	st1:anon1	explicit	5	5	53/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:72:39	""	T002544:94	3.3125	0.0625
+T002544	95	st1	upper	st1:anon1	explicit	5	5	27/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:72:49	""	T002544:95	3.375	0.0625
+T002544	96	st1	upper	st1:1	explicit	5	5	27/8	1/8	3/8	true	false	false						""	""	false					false	bwv-988-v12.ly:118:26	""	T002544:96	3.375	0.125
+T002544	97	st1	upper	st1:anon1	explicit	5	5	55/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:72:51	""	T002544:97	3.4375	0.0625
+T002544	98	st1	upper	st1:anon1	explicit	5	5	7/2	1/16	1/2	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v12.ly:72:55	""	T002544:98	3.5	0.0625
+T002544	99	st1	upper	st1:1	explicit	5	5	7/2	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:118:35	""	T002544:99	3.5	0.25
+T002544	100	st2	lower	st2:2	explicit	5	5	7/2	1/4	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:161:13	""	T002544:100	3.5	0.25
+T002544	101	st1	upper	st1:anon1	explicit	5	5	57/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:72:61	""	T002544:101	3.5625	0.0625
+T002544	102	st1	upper	st1:anon1	explicit	5	5	29/8	1/16	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:72:63	""	T002544:102	3.625	0.0625
+T002544	103	st1	upper	st1:anon1	explicit	5	5	59/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v12.ly:72:65	""	T002544:103	3.6875	0.0625
+T002544	104	st1	upper	st1:anon1	explicit	6	6	15/4	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:73:8	""	T002544:104	3.75	0.0625
+T002544	105	st2	lower	st2:1	explicit	6	6	15/4	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:119:27	""	T002544:105	3.75	0.0625
+T002544	106	st2	lower	st2:2	explicit	6	6	15/4	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:162:8	""	T002544:106	3.75	0.25
+T002544	107	st1	upper	st1:anon1	explicit	6	6	61/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:73:14	""	T002544:107	3.8125	0.0625
+T002544	108	st2	lower	st2:1	explicit	6	6	61/16	3/16	1/16	false	false	false	G	0	3	55	start	""	""	false					false	bwv-988-v12.ly:119:37	""	T002544:108	3.8125	0.1875
+T002544	109	st1	upper	st1:anon1	explicit	6	6	31/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:73:18	""	T002544:109	3.875	0.0625
+T002544	110	st1	upper	st1:anon1	explicit	6	6	63/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:73:22	""	T002544:110	3.9375	0.0625
+T002544	111	st1	upper	st1:anon1	explicit	6	6	4/1	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:73:28	""	T002544:111	4.0	0.125
+T002544	112	st2	lower	st2:1	explicit	6	6	4/1	1/16	1/4	false	false	false	G	0	3	55	stop	""	""	false					false	bwv-988-v12.ly:119:55	""	T002544:112	4.0	0.0625
+T002544	113	st2	lower	st2:2	explicit	6	6	4/1	1/4	1/4	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:162:10	""	T002544:113	4.0	0.25
+T002544	114	st2	lower	st2:1	explicit	6	6	65/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:119:61	""	T002544:114	4.0625	0.0625
+T002544	115	st1	upper	st1:anon1	explicit	6	6	33/8	1/4	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:73:31	""	T002544:115	4.125	0.25
+T002544	116	st1	upper	st1:1	explicit	6	6	33/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:119:82	""	T002544:116	4.125	0.0625
+T002544	117	st1	upper	st1:1	explicit	6	6	67/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:119:84	""	T002544:117	4.1875	0.0625
+T002544	118	st1	upper	st1:1	explicit	6	6	17/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:119:88	""	T002544:118	4.25	0.0625
+T002544	119	st2	lower	st2:2	explicit	6	6	17/4	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:162:12	""	T002544:119	4.25	0.25
+T002544	120	st1	upper	st1:1	explicit	6	6	69/16	1/16	9/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:119:92	""	T002544:120	4.3125	0.0625
+T002544	121	st1	upper	st1:anon1	explicit	6	6	35/8	1/8	5/8	false	false	false	A	0	4	69	start	""	""	false					false	bwv-988-v12.ly:73:43	""	T002544:121	4.375	0.125
+T002544	122	st1	upper	st1:1	explicit	6	6	35/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:119:96	""	T002544:122	4.375	0.0625
+T002544	123	st1	upper	st1:1	explicit	6	6	71/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:119:98	""	T002544:123	4.4375	0.0625
+T002544	124	st1	upper	st1:anon1	explicit	7	7	9/2	1/16	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	bwv-988-v12.ly:74:8	""	T002544:124	4.5	0.0625
+T002544	125	st1	upper	st1:1	explicit	7	7	9/2	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:120:20	""	T002544:125	4.5	0.0625
+T002544	126	st2	lower	st2:2	explicit	7	7	9/2	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:163:8	""	T002544:126	4.5	0.25
+T002544	127	st1	upper	st1:anon1	explicit	7	7	73/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:74:14	""	T002544:127	4.5625	0.0625
+T002544	128	st1	upper	st1:1	explicit	7	7	73/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:120:28	""	T002544:128	4.5625	0.0625
+T002544	129	st1	upper	st1:anon1	explicit	7	7	37/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:74:16	""	T002544:129	4.625	0.0625
+T002544	130	st2	lower	st2:1	explicit	7	7	37/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:120:49	""	T002544:130	4.625	0.0625
+T002544	131	st1	upper	st1:anon1	explicit	7	7	75/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:74:20	""	T002544:131	4.6875	0.0625
+T002544	132	st2	lower	st2:1	explicit	7	7	75/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:120:51	""	T002544:132	4.6875	0.0625
+T002544	133	st1	upper	st1:anon1	explicit	7	7	19/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:74:24	""	T002544:133	4.75	0.0625
+T002544	134	st2	lower	st2:1	explicit	7	7	19/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:120:55	""	T002544:134	4.75	0.125
+T002544	135	st2	lower	st2:2	explicit	7	7	19/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:163:10	""	T002544:135	4.75	0.25
+T002544	136	st1	upper	st1:anon1	explicit	7	7	77/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:74:28	""	T002544:136	4.8125	0.0625
+T002544	137	st1	upper	st1:anon1	explicit	7	7	39/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:74:30	""	T002544:137	4.875	0.0625
+T002544	138	st2	lower	st2:1	explicit	7	7	39/8	1/4	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:120:60	""	T002544:138	4.875	0.25
+T002544	139	st1	upper	st1:anon1	explicit	7	7	79/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:74:34	""	T002544:139	4.9375	0.0625
+T002544	140	st1	upper	st1:anon1	explicit	7	7	5/1	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:74:39	""	T002544:140	5.0	0.0625
+T002544	141	st2	lower	st2:2	explicit	7	7	5/1	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:163:12	""	T002544:141	5.0	0.25
+T002544	142	st1	upper	st1:anon1	explicit	7	7	81/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:74:43	""	T002544:142	5.0625	0.0625
+T002544	143	st1	upper	st1:anon1	explicit	7	7	41/8	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:74:45	""	T002544:143	5.125	0.0625
+T002544	144	st2	lower	st2:1	explicit	7	7	41/8	1/8	5/8	false	false	false	C	0	4	60	start	""	""	false					false	bwv-988-v12.ly:120:65	""	T002544:144	5.125	0.125
+T002544	145	st1	upper	st1:anon1	explicit	7	7	83/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:74:47	""	T002544:145	5.1875	0.0625
+T002544	146	st1	upper	st1:anon1	explicit	8	8	21/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:75:8	""	T002544:146	5.25	0.25
+T002544	147	st2	lower	st2:1	explicit	8	8	21/4	1/16	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	bwv-988-v12.ly:121:20	""	T002544:147	5.25	0.0625
+T002544	148	st2	lower	st2:2	explicit	8	8	21/4	3/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:164:8	""	T002544:148	5.25	0.1875
+T002544	149	st2	lower	st2:1	explicit	8	8	85/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:121:26	""	T002544:149	5.3125	0.0625
+T002544	150	st1	upper	st1:1	explicit	8	8	43/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:121:47	""	T002544:150	5.375	0.0625
+T002544	151	st1	upper	st1:1	explicit	8	8	87/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:121:49	""	T002544:151	5.4375	0.0625
+T002544	152	st2	lower	st2:2	explicit	8	8	87/16	1/16	3/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:164:14	""	T002544:152	5.4375	0.0625
+T002544	153	st1	upper	st1:anon1	explicit	8	8	11/2	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:75:11	""	T002544:153	5.5	0.25
+T002544	154	st1	upper	st1:1	explicit	8	8	11/2	1/16	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:121:65	""	T002544:154	5.5	0.0625
+T002544	155	st2	lower	st2:2	explicit	8	8	11/2	1/16	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:164:21	""	T002544:155	5.5	0.0625
+T002544	156	st1	upper	st1:1	explicit	8	8	89/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:121:69	""	T002544:156	5.5625	0.0625
+T002544	157	st2	lower	st2:2	explicit	8	8	89/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:164:25	""	T002544:157	5.5625	0.0625
+T002544	158	st1	upper	st1:1	explicit	8	8	45/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:121:71	""	T002544:158	5.625	0.0625
+T002544	159	st2	lower	st2:2	explicit	8	8	45/8	1/16	3/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:164:27	""	T002544:159	5.625	0.0625
+T002544	160	st2	lower	st2:1	explicit	8	8	91/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:121:92	""	T002544:160	5.6875	0.0625
+T002544	161	st2	lower	st2:2	explicit	8	8	91/16	1/16	7/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:164:29	""	T002544:161	5.6875	0.0625
+T002544	162	st1	upper	st1:anon1	explicit	8	8	23/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:75:14	""	T002544:162	5.75	0.25
+T002544	163	st2	lower	st2:1	explicit	8	8	23/4	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:121:99	""	T002544:163	5.75	0.0625
+T002544	164	st2	lower	st2:2	explicit	8	8	23/4	1/16	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:164:33	""	T002544:164	5.75	0.0625
+T002544	165	st2	lower	st2:1	explicit	8	8	93/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:121:103	""	T002544:165	5.8125	0.0625
+T002544	166	st2	lower	st2:2	explicit	8	8	93/16	1/16	9/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:164:37	""	T002544:166	5.8125	0.0625
+T002544	167	st2	lower	st2:1	explicit	8	8	47/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:121:105	""	T002544:167	5.875	0.0625
+T002544	168	st2	lower	st2:2	explicit	8	8	47/8	1/16	5/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:164:39	""	T002544:168	5.875	0.0625
+T002544	169	st2	lower	st2:1	explicit	8	8	95/16	1/16	11/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:121:107	""	T002544:169	5.9375	0.0625
+T002544	170	st2	lower	st2:2	explicit	8	8	95/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:164:41	""	T002544:170	5.9375	0.0625
+T002544	171	st1	upper	st1:anon1	explicit	9	9	6/1	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:76:8	""	T002544:171	6.0	0.0625
+T002544	172	st2	lower	st2:1	explicit	9	9	6/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:122:8	""	T002544:172	6.0	0.25
+T002544	173	st2	lower	st2:2	explicit	9	9	6/1	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:165:8	""	T002544:173	6.0	0.125
+T002544	174	st1	upper	st1:anon1	explicit	9	9	97/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:76:20	""	T002544:174	6.0625	0.0625
+T002544	175	st1	upper	st1:anon1	explicit	9	9	49/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:76:28	""	T002544:175	6.125	0.0625
+T002544	176	st2	lower	st2:2	explicit	9	9	49/8	1/8	1/8	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:165:13	""	T002544:176	6.125	0.125
+T002544	177	st1	upper	st1:anon1	explicit	9	9	99/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:76:30	""	T002544:177	6.1875	0.0625
+T002544	178	st1	upper	st1:anon1	explicit	9	9	25/4	1/16	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:76:34	""	T002544:178	6.25	0.0625
+T002544	179	st1	upper	st1:1	explicit	9	9	25/4	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:122:30	""	T002544:179	6.25	0.25
+T002544	180	st2	lower	st2:2	explicit	9	9	25/4	1/8	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:165:17	""	T002544:180	6.25	0.125
+T002544	181	st1	upper	st1:anon1	explicit	9	9	101/16	1/16	5/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:76:38	""	T002544:181	6.3125	0.0625
+T002544	182	st1	upper	st1:anon1	explicit	9	9	51/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:76:42	""	T002544:182	6.375	0.0625
+T002544	183	st2	lower	st2:2	explicit	9	9	51/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:165:26	""	T002544:183	6.375	0.0625
+T002544	184	st1	upper	st1:anon1	explicit	9	9	103/16	1/16	7/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:76:44	""	T002544:184	6.4375	0.0625
+T002544	185	st2	lower	st2:2	explicit	9	9	103/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:165:32	""	T002544:185	6.4375	0.0625
+T002544	186	st1	upper	st1:anon1	explicit	9	9	13/2	1/16	1/2	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:76:50	""	T002544:186	6.5	0.0625
+T002544	187	st1	upper	st1:1	explicit	9	9	13/2	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:122:38	""	T002544:187	6.5	0.25
+T002544	188	st2	lower	st2:2	explicit	9	9	13/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:165:36	""	T002544:188	6.5	0.125
+T002544	189	st1	upper	st1:anon1	explicit	9	9	105/16	1/16	9/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:76:54	""	T002544:189	6.5625	0.0625
+T002544	190	st1	upper	st1:anon1	explicit	9	9	53/8	1/16	5/8	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:76:56	""	T002544:190	6.625	0.0625
+T002544	191	st2	lower	st2:2	explicit	9	9	53/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:165:39	""	T002544:191	6.625	0.125
+T002544	192	st1	upper	st1:anon1	explicit	9	9	107/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:76:60	""	T002544:192	6.6875	0.0625
+T002544	193	st1	upper	st1:anon1	explicit	10	10	27/4	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:77:8	""	T002544:193	6.75	0.0625
+T002544	194	st1	upper	st1:1	explicit	10	10	27/4	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:123:8	""	T002544:194	6.75	0.0625
+T002544	195	st2	lower	st2:2	explicit	10	10	27/4	1/8	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:166:8	""	T002544:195	6.75	0.125
+T002544	196	st1	upper	st1:anon1	explicit	10	10	109/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:77:14	""	T002544:196	6.8125	0.0625
+T002544	197	st1	upper	st1:1	explicit	10	10	109/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:123:17	""	T002544:197	6.8125	0.0625
+T002544	198	st1	upper	st1:anon1	explicit	10	10	55/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:77:16	""	T002544:198	6.875	0.0625
+T002544	199	st1	upper	st1:1	explicit	10	10	55/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:123:23	""	T002544:199	6.875	0.0625
+T002544	200	st2	lower	st2:2	explicit	10	10	55/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:166:15	""	T002544:200	6.875	0.125
+T002544	201	st1	upper	st1:anon1	explicit	10	10	111/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:77:20	""	T002544:201	6.9375	0.0625
+T002544	202	st1	upper	st1:1	explicit	10	10	111/16	1/16	3/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:123:25	""	T002544:202	6.9375	0.0625
+T002544	203	st1	upper	st1:anon1	explicit	10	10	7/1	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:77:24	""	T002544:203	7.0	0.125
+T002544	204	st2	lower	st2:1	explicit	10	10	7/1	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:123:50	""	T002544:204	7.0	0.0625
+T002544	205	st2	lower	st2:2	explicit	10	10	7/1	1/8	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:166:19	""	T002544:205	7.0	0.125
+T002544	206	st2	lower	st2:1	explicit	10	10	113/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:123:54	""	T002544:206	7.0625	0.0625
+T002544	207	st1	upper	st1:anon1	explicit	10	10	57/8	1/8	3/8	true	false	false						""	""	false					false	bwv-988-v12.ly:77:27	""	T002544:207	7.125	0.125
+T002544	208	st2	lower	st2:1	explicit	10	10	57/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:123:56	""	T002544:208	7.125	0.0625
+T002544	209	st2	lower	st2:2	explicit	10	10	57/8	1/16	3/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:166:28	""	T002544:209	7.125	0.0625
+T002544	210	st2	lower	st2:1	explicit	10	10	115/16	1/16	7/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:123:58	""	T002544:210	7.1875	0.0625
+T002544	211	st2	lower	st2:2	explicit	10	10	115/16	1/16	7/16	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:166:34	""	T002544:211	7.1875	0.0625
+T002544	212	st1	upper	st1:anon1	explicit	10	10	29/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:77:30	""	T002544:212	7.25	0.25
+T002544	213	st2	lower	st2:1	explicit	10	10	29/4	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:123:62	""	T002544:213	7.25	0.0625
+T002544	214	st2	lower	st2:2	explicit	10	10	29/4	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:166:38	""	T002544:214	7.25	0.125
+T002544	215	st2	lower	st2:1	explicit	10	10	117/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:123:68	""	T002544:215	7.3125	0.0625
+T002544	216	st2	lower	st2:1	explicit	10	10	59/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:123:70	""	T002544:216	7.375	0.0625
+T002544	217	st2	lower	st2:2	explicit	10	10	59/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:166:41	""	T002544:217	7.375	0.125
+T002544	218	st2	lower	st2:1	explicit	10	10	119/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:123:72	""	T002544:218	7.4375	0.0625
+T002544	219	st1	upper	st1:anon1	explicit	11	11	15/2	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:78:8	""	T002544:219	7.5	0.125
+T002544	220	st1	upper	st1:1	explicit	11	11	15/2	1/16	0/1	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:124:27	""	T002544:220	7.5	0.0625
+T002544	221	st2	lower	st2:2	explicit	11	11	15/2	1/16	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:167:8	""	T002544:221	7.5	0.0625
+T002544	222	st1	upper	st1:1	explicit	11	11	121/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:124:35	""	T002544:222	7.5625	0.0625
+T002544	223	st2	lower	st2:2	explicit	11	11	121/16	1/16	1/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:167:14	""	T002544:223	7.5625	0.0625
+T002544	224	st1	upper	st1:anon1	explicit	11	11	61/8	1/8	1/8	false	false	false	C	1	5	73	start	""	""	false					false	bwv-988-v12.ly:78:11	""	T002544:224	7.625	0.125
+T002544	225	st1	upper	st1:1	explicit	11	11	61/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:124:37	""	T002544:225	7.625	0.0625
+T002544	226	st2	lower	st2:2	explicit	11	11	61/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:167:18	""	T002544:226	7.625	0.0625
+T002544	227	st1	upper	st1:1	explicit	11	11	123/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:124:39	""	T002544:227	7.6875	0.0625
+T002544	228	st2	lower	st2:2	explicit	11	11	123/16	1/16	3/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:167:20	""	T002544:228	7.6875	0.0625
+T002544	229	st1	upper	st1:anon1	explicit	11	11	31/4	1/16	1/4	false	false	false	C	1	5	73	stop	""	""	false					false	bwv-988-v12.ly:78:19	""	T002544:229	7.75	0.0625
+T002544	230	st1	upper	st1:1	explicit	11	11	31/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:124:45	""	T002544:230	7.75	0.125
+T002544	231	st2	lower	st2:2	explicit	11	11	31/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:167:26	""	T002544:231	7.75	0.125
+T002544	232	st1	upper	st1:anon1	explicit	11	11	125/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:78:27	""	T002544:232	7.8125	0.0625
+T002544	233	st1	upper	st1:anon1	explicit	11	11	63/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:78:37	""	T002544:233	7.875	0.0625
+T002544	234	st1	upper	st1:1	explicit	11	11	63/8	1/8	3/8	true	false	false						""	""	false					false	bwv-988-v12.ly:124:48	""	T002544:234	7.875	0.125
+T002544	235	st2	lower	st2:2	explicit	11	11	63/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:167:31	""	T002544:235	7.875	0.125
+T002544	236	st1	upper	st1:anon1	explicit	11	11	127/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:78:39	""	T002544:236	7.9375	0.0625
+T002544	237	st1	upper	st1:anon1	explicit	11	11	8/1	1/16	1/2	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:78:43	""	T002544:237	8.0	0.0625
+T002544	238	st1	upper	st1:1	explicit	11	11	8/1	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:124:57	""	T002544:238	8.0	0.25
+T002544	239	st2	lower	st2:2	explicit	11	11	8/1	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:167:36	""	T002544:239	8.0	0.125
+T002544	240	st1	upper	st1:anon1	explicit	11	11	129/16	1/16	9/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:78:49	""	T002544:240	8.0625	0.0625
+T002544	241	st1	upper	st1:anon1	explicit	11	11	65/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:78:51	""	T002544:241	8.125	0.0625
+T002544	242	st2	lower	st2:2	explicit	11	11	65/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:167:39	""	T002544:242	8.125	0.125
+T002544	243	st1	upper	st1:anon1	explicit	11	11	131/16	1/16	11/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:78:53	""	T002544:243	8.1875	0.0625
+T002544	244	st1	upper	st1:anon1	explicit	12	12	33/4	1/8	0/1	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:79:8	""	T002544:244	8.25	0.125
+T002544	245	st2	lower	st2:1	explicit	12	12	33/4	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:125:27	""	T002544:245	8.25	0.125
+T002544	246	st2	lower	st2:2	explicit	12	12	33/4	1/16	0/1	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:168:8	""	T002544:246	8.25	0.0625
+T002544	247	st2	lower	st2:2	explicit	12	12	133/16	1/16	1/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:168:16	""	T002544:247	8.3125	0.0625
+T002544	248	st1	upper	st1:anon1	explicit	12	12	67/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:79:13	""	T002544:248	8.375	0.0625
+T002544	249	st2	lower	st2:1	explicit	12	12	67/8	1/8	1/8	false	false	false	A	0	3	57	start	""	""	false					false	bwv-988-v12.ly:125:35	""	T002544:249	8.375	0.125
+T002544	250	st2	lower	st2:2	explicit	12	12	67/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:168:18	""	T002544:250	8.375	0.0625
+T002544	251	st1	upper	st1:anon1	explicit	12	12	135/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:79:18	""	T002544:251	8.4375	0.0625
+T002544	252	st2	lower	st2:2	explicit	12	12	135/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:168:20	""	T002544:252	8.4375	0.0625
+T002544	253	st1	upper	st1:anon1	explicit	12	12	17/2	1/4	1/4	false	false	false	G	0	4	67	start	""	""	false					false	bwv-988-v12.ly:79:35	""	T002544:253	8.5	0.25
+T002544	254	st2	lower	st2:1	explicit	12	12	17/2	1/16	1/4	false	false	false	A	0	3	57	stop	""	""	false					false	bwv-988-v12.ly:125:40	""	T002544:254	8.5	0.0625
+T002544	255	st2	lower	st2:2	explicit	12	12	17/2	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:168:24	""	T002544:255	8.5	0.125
+T002544	256	st2	lower	st2:1	explicit	12	12	137/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:125:46	""	T002544:256	8.5625	0.0625
+T002544	257	st2	lower	st2:1	explicit	12	12	69/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:125:48	""	T002544:257	8.625	0.0625
+T002544	258	st2	lower	st2:2	explicit	12	12	69/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:168:31	""	T002544:258	8.625	0.125
+T002544	259	st2	lower	st2:1	explicit	12	12	139/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:125:52	""	T002544:259	8.6875	0.0625
+T002544	260	st1	upper	st1:anon1	explicit	12	12	35/4	1/16	1/2	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v12.ly:79:40	""	T002544:260	8.75	0.0625
+T002544	261	st2	lower	st2:1	explicit	12	12	35/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:125:56	""	T002544:261	8.75	0.0625
+T002544	262	st2	lower	st2:2	explicit	12	12	35/4	1/8	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:168:35	""	T002544:262	8.75	0.125
+T002544	263	st1	upper	st1:anon1	explicit	12	12	141/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:79:46	""	T002544:263	8.8125	0.0625
+T002544	264	st2	lower	st2:1	explicit	12	12	141/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:125:60	""	T002544:264	8.8125	0.0625
+T002544	265	st1	upper	st1:anon1	explicit	12	12	71/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:79:56	""	T002544:265	8.875	0.0625
+T002544	266	st2	lower	st2:1	explicit	12	12	71/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:125:62	""	T002544:266	8.875	0.0625
+T002544	267	st2	lower	st2:2	explicit	12	12	71/8	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:168:41	""	T002544:267	8.875	0.125
+T002544	268	st1	upper	st1:anon1	explicit	12	12	143/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:79:58	""	T002544:268	8.9375	0.0625
+T002544	269	st2	lower	st2:1	explicit	12	12	143/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:125:66	""	T002544:269	8.9375	0.0625
+T002544	270	st1	upper	st1:anon1	explicit	13	13	9/1	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:80:8	""	T002544:270	9.0	0.0625
+T002544	271	st2	lower	st2:1	explicit	13	13	9/1	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:126:8	""	T002544:271	9.0	0.125
+T002544	272	st2	lower	st2:2	explicit	13	13	9/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:169:8	""	T002544:272	9.0	0.25
+T002544	273	st1	upper	st1:anon1	explicit	13	13	145/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:80:16	""	T002544:273	9.0625	0.0625
+T002544	274	st1	upper	st1:anon1	explicit	13	13	73/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:80:18	""	T002544:274	9.125	0.0625
+T002544	275	st1	upper	st1:1	explicit	13	13	73/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:126:32	""	T002544:275	9.125	0.0625
+T002544	276	st1	upper	st1:anon1	explicit	13	13	147/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:80:22	""	T002544:276	9.1875	0.0625
+T002544	277	st1	upper	st1:1	explicit	13	13	147/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:126:37	""	T002544:277	9.1875	0.0625
+T002544	278	st1	upper	st1:anon1	explicit	13	13	37/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:80:26	""	T002544:278	9.25	0.0625
+T002544	279	st1	upper	st1:1	explicit	13	13	37/4	1/4	1/4	false	false	false	D	0	4	62	start	""	""	false					false	bwv-988-v12.ly:126:52	""	T002544:279	9.25	0.25
+T002544	280	st2	lower	st2:2	explicit	13	13	37/4	1/16	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:169:11	""	T002544:280	9.25	0.0625
+T002544	281	st1	upper	st1:anon1	explicit	13	13	149/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:80:32	""	T002544:281	9.3125	0.0625
+T002544	282	st2	lower	st2:2	explicit	13	13	149/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:169:20	""	T002544:282	9.3125	0.0625
+T002544	283	st1	upper	st1:anon1	explicit	13	13	75/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:80:34	""	T002544:283	9.375	0.0625
+T002544	284	st2	lower	st2:2	explicit	13	13	75/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:169:26	""	T002544:284	9.375	0.0625
+T002544	285	st1	upper	st1:anon1	explicit	13	13	151/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:80:36	""	T002544:285	9.4375	0.0625
+T002544	286	st2	lower	st2:2	explicit	13	13	151/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:169:28	""	T002544:286	9.4375	0.0625
+T002544	287	st1	upper	st1:anon1	explicit	13	13	19/2	1/4	1/2	false	false	false	E	0	4	64	start	""	""	false					false	bwv-988-v12.ly:80:42	""	T002544:287	9.5	0.25
+T002544	288	st1	upper	st1:1	explicit	13	13	19/2	1/16	1/2	false	false	false	D	0	4	62	stop	""	""	false					false	bwv-988-v12.ly:126:57	""	T002544:288	9.5	0.0625
+T002544	289	st2	lower	st2:2	explicit	13	13	19/2	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:169:34	""	T002544:289	9.5	0.0625
+T002544	290	st1	upper	st1:1	explicit	13	13	153/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:126:63	""	T002544:290	9.5625	0.0625
+T002544	291	st2	lower	st2:2	explicit	13	13	153/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:169:38	""	T002544:291	9.5625	0.0625
+T002544	292	st1	upper	st1:1	explicit	13	13	77/8	1/16	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:126:65	""	T002544:292	9.625	0.0625
+T002544	293	st2	lower	st2:2	explicit	13	13	77/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:169:40	""	T002544:293	9.625	0.0625
+T002544	294	st1	upper	st1:1	explicit	13	13	155/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:126:69	""	T002544:294	9.6875	0.0625
+T002544	295	st2	lower	st2:2	explicit	13	13	155/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:169:42	""	T002544:295	9.6875	0.0625
+T002544	296	st1	upper	st1:anon1	explicit	14	14	39/4	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	bwv-988-v12.ly:81:8	""	T002544:296	9.75	0.125
+T002544	297	st1	upper	st1:1	explicit	14	14	39/4	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:127:8	""	T002544:297	9.75	0.0625
+T002544	298	st2	lower	st2:2	explicit	14	14	39/4	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:170:8	""	T002544:298	9.75	0.125
+T002544	299	st1	upper	st1:1	explicit	14	14	157/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:127:14	""	T002544:299	9.8125	0.0625
+T002544	300	st1	upper	st1:anon1	explicit	14	14	79/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:81:13	""	T002544:300	9.875	0.125
+T002544	301	st1	upper	st1:1	explicit	14	14	79/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:127:18	""	T002544:301	9.875	0.0625
+T002544	302	st2	lower	st2:2	explicit	14	14	79/8	1/8	1/8	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:170:13	""	T002544:302	9.875	0.125
+T002544	303	st1	upper	st1:1	explicit	14	14	159/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:127:20	""	T002544:303	9.9375	0.0625
+T002544	304	st1	upper	st1:anon1	explicit	14	14	10/1	1/8	1/4	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:81:24	""	T002544:304	10.0	0.125
+T002544	305	st1	upper	st1:1	explicit	14	14	10/1	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:127:24	""	T002544:305	10.0	0.0625
+T002544	306	st2	lower	st2:2	explicit	14	14	10/1	1/16	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:170:18	""	T002544:306	10.0	0.0625
+T002544	307	st1	upper	st1:1	explicit	14	14	161/16	1/16	5/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:127:28	""	T002544:307	10.0625	0.0625
+T002544	308	st2	lower	st2:2	explicit	14	14	161/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:170:28	""	T002544:308	10.0625	0.0625
+T002544	309	st1	upper	st1:anon1	explicit	14	14	81/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:81:28	""	T002544:309	10.125	0.125
+T002544	310	st1	upper	st1:1	explicit	14	14	81/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:127:32	""	T002544:310	10.125	0.0625
+T002544	311	st2	lower	st2:2	explicit	14	14	81/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:170:34	""	T002544:311	10.125	0.0625
+T002544	312	st1	upper	st1:1	explicit	14	14	163/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:127:34	""	T002544:312	10.1875	0.0625
+T002544	313	st2	lower	st2:2	explicit	14	14	163/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:170:38	""	T002544:313	10.1875	0.0625
+T002544	314	st1	upper	st1:anon1	explicit	14	14	41/4	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:81:32	""	T002544:314	10.25	0.125
+T002544	315	st1	upper	st1:1	explicit	14	14	41/4	1/4	1/2	false	false	false	F	1	4	66	start	""	""	false					false	bwv-988-v12.ly:127:49	""	T002544:315	10.25	0.25
+T002544	316	st2	lower	st2:2	explicit	14	14	41/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:170:42	""	T002544:316	10.25	0.0625
+T002544	317	st2	lower	st2:2	explicit	14	14	165/16	1/16	9/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:170:46	""	T002544:317	10.3125	0.0625
+T002544	318	st1	upper	st1:anon1	explicit	14	14	83/8	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:81:36	""	T002544:318	10.375	0.125
+T002544	319	st2	lower	st2:2	explicit	14	14	83/8	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:170:50	""	T002544:319	10.375	0.0625
+T002544	320	st2	lower	st2:2	explicit	14	14	167/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:170:52	""	T002544:320	10.4375	0.0625
+T002544	321	st1	upper	st1:anon1	explicit	15	15	21/2	3/8	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:82:8	""	T002544:321	10.5	0.375
+T002544	322	st1	upper	st1:1	explicit	15	15	21/2	1/8	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	bwv-988-v12.ly:128:8	""	T002544:322	10.5	0.125
+T002544	323	st2	lower	st2:2	explicit	15	15	21/2	1/16	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:171:8	""	T002544:323	10.5	0.0625
+T002544	324	st2	lower	st2:2	explicit	15	15	169/16	1/16	1/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:171:15	""	T002544:324	10.5625	0.0625
+T002544	325	st2	lower	st2:1	explicit	15	15	85/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:128:34	""	T002544:325	10.625	0.125
+T002544	326	st2	lower	st2:2	explicit	15	15	85/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:171:18	""	T002544:326	10.625	0.0625
+T002544	327	st2	lower	st2:2	explicit	15	15	171/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:171:20	""	T002544:327	10.6875	0.0625
+T002544	328	st2	lower	st2:1	explicit	15	15	43/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:128:37	""	T002544:328	10.75	0.125
+T002544	329	st2	lower	st2:2	explicit	15	15	43/4	1/16	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:171:24	""	T002544:329	10.75	0.0625
+T002544	330	st2	lower	st2:2	explicit	15	15	173/16	1/16	5/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:171:30	""	T002544:330	10.8125	0.0625
+T002544	331	st1	upper	st1:anon1	explicit	15	15	87/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:82:13	""	T002544:331	10.875	0.125
+T002544	332	st2	lower	st2:1	explicit	15	15	87/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:128:39	""	T002544:332	10.875	0.125
+T002544	333	st2	lower	st2:2	explicit	15	15	87/8	1/16	3/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:171:32	""	T002544:333	10.875	0.0625
+T002544	334	st2	lower	st2:2	explicit	15	15	175/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:171:34	""	T002544:334	10.9375	0.0625
+T002544	335	st1	upper	st1:anon1	explicit	15	15	11/1	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:82:18	""	T002544:335	11.0	0.0625
+T002544	336	st1	upper	st1:1	explicit	15	15	11/1	1/8	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:128:62	""	T002544:336	11.0	0.125
+T002544	337	st2	lower	st2:2	explicit	15	15	11/1	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:171:38	""	T002544:337	11.0	0.0625
+T002544	338	st1	upper	st1:anon1	explicit	15	15	177/16	1/16	9/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:82:24	""	T002544:338	11.0625	0.0625
+T002544	339	st2	lower	st2:2	explicit	15	15	177/16	1/16	9/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:171:42	""	T002544:339	11.0625	0.0625
+T002544	340	st1	upper	st1:anon1	explicit	15	15	89/8	1/8	5/8	false	false	false	G	0	4	67	start	""	""	false					false	bwv-988-v12.ly:82:26	""	T002544:340	11.125	0.125
+T002544	341	st2	lower	st2:1	explicit	15	15	89/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:128:87	""	T002544:341	11.125	0.125
+T002544	342	st2	lower	st2:2	explicit	15	15	89/8	1/16	5/8	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:171:44	""	T002544:342	11.125	0.0625
+T002544	343	st2	lower	st2:2	explicit	15	15	179/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:171:48	""	T002544:343	11.1875	0.0625
+T002544	344	st1	upper	st1:anon1	explicit	16	16	45/4	1/8	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v12.ly:83:8	""	T002544:344	11.25	0.125
+T002544	345	st1	upper	st1:1	explicit	16	16	45/4	3/8	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:129:27	""	T002544:345	11.25	0.375
+T002544	346	st2	lower	st2:2	explicit	16	16	45/4	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:172:8	""	T002544:346	11.25	0.0625
+T002544	347	st2	lower	st2:2	explicit	16	16	181/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:172:14	""	T002544:347	11.3125	0.0625
+T002544	348	st1	upper	st1:anon1	explicit	16	16	91/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:83:13	""	T002544:348	11.375	0.0625
+T002544	349	st2	lower	st2:2	explicit	16	16	91/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:172:16	""	T002544:349	11.375	0.0625
+T002544	350	st1	upper	st1:anon1	explicit	16	16	183/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:83:19	""	T002544:350	11.4375	0.0625
+T002544	351	st2	lower	st2:2	explicit	16	16	183/16	1/16	3/16	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:172:18	""	T002544:351	11.4375	0.0625
+T002544	352	st1	upper	st1:anon1	explicit	16	16	23/2	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:83:23	""	T002544:352	11.5	0.0625
+T002544	353	st2	lower	st2:2	explicit	16	16	23/2	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:172:32	""	T002544:353	11.5	0.125
+T002544	354	st1	upper	st1:anon1	explicit	16	16	185/16	1/8	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:83:29	""	T002544:354	11.5625	0.125
+T002544	355	st1	upper	st1:1	explicit	16	16	93/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:129:32	""	T002544:355	11.625	0.125
+T002544	356	st2	lower	st2:2	explicit	16	16	93/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:172:37	""	T002544:356	11.625	0.125
+T002544	357	st1	upper	st1:anon1	explicit	16	16	187/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v12.ly:83:33	""	T002544:357	11.6875	0.0625
+T002544	358	st1	upper	st1:anon1	explicit	16	16	47/4	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:83:41	""	T002544:358	11.75	0.125
+T002544	359	st1	upper	st1:1	explicit	16	16	47/4	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:129:35	""	T002544:359	11.75	0.0625
+T002544	360	st2	lower	st2:2	explicit	16	16	47/4	1/8	1/2	false	false	false	D	0	2	38		""	""	false					false	bwv-988-v12.ly:172:41	""	T002544:360	11.75	0.125
+T002544	361	st1	upper	st1:1	explicit	16	16	189/16	1/16	9/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:129:43	""	T002544:361	11.8125	0.0625
+T002544	362	st1	upper	st1:anon1	explicit	16	16	95/8	1/8	5/8	true	false	false						""	""	false					false	bwv-988-v12.ly:83:44	""	T002544:362	11.875	0.125
+T002544	363	st1	upper	st1:1	explicit	16	16	95/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:129:47	""	T002544:363	11.875	0.125
+T002544	364	st2	lower	st2:2	explicit	16	16	95/8	1/8	5/8	true	false	false						""	""	false					false	bwv-988-v12.ly:172:44	""	T002544:364	11.875	0.125
+T002544	365	st2	lower	st2:1	explicit	17	17	12/1	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:135:5	""	T002544:365	12.0	0.125
+T002544	366	st2	lower	st2:2	explicit	17	17	12/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:177:18	""	T002544:366	12.0	0.25
+T002544	367	st2	lower	st2:1	explicit	17	17	97/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:135:8	""	T002544:367	12.125	0.0625
+T002544	368	st2	lower	st2:1	explicit	17	17	195/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:135:14	""	T002544:368	12.1875	0.0625
+T002544	369	st2	lower	st2:1	explicit	17	17	49/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:135:18	""	T002544:369	12.25	0.125
+T002544	370	st2	lower	st2:2	explicit	17	17	49/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:177:21	""	T002544:370	12.25	0.25
+T002544	371	st2	lower	st2:1	explicit	17	17	99/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:135:23	""	T002544:371	12.375	0.0625
+T002544	372	st2	lower	st2:1	explicit	17	17	199/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:135:28	""	T002544:372	12.4375	0.0625
+T002544	373	st2	lower	st2:1	explicit	17	17	25/2	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:135:32	""	T002544:373	12.5	0.0625
+T002544	374	st2	lower	st2:2	explicit	17	17	25/2	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:177:23	""	T002544:374	12.5	0.25
+T002544	375	st2	lower	st2:1	explicit	17	17	201/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:135:36	""	T002544:375	12.5625	0.0625
+T002544	376	st2	lower	st2:1	explicit	17	17	101/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:135:38	""	T002544:376	12.625	0.0625
+T002544	377	st2	lower	st2:1	explicit	17	17	203/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:135:40	""	T002544:377	12.6875	0.0625
+T002544	378	st1	upper	st1:anon1	explicit	18	18	51/4	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:88:30	""	T002544:378	12.75	0.125
+T002544	379	st2	lower	st2:1	explicit	18	18	51/4	1/4	0/1	false	false	false	D	0	3	50	start	""	""	false					false	bwv-988-v12.ly:136:19	""	T002544:379	12.75	0.25
+T002544	380	st2	lower	st2:2	explicit	18	18	51/4	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:178:8	""	T002544:380	12.75	0.125
+T002544	381	st1	upper	st1:anon1	explicit	18	18	103/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:88:33	""	T002544:381	12.875	0.0625
+T002544	382	st2	lower	st2:2	explicit	18	18	103/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:178:13	""	T002544:382	12.875	0.125
+T002544	383	st1	upper	st1:anon1	explicit	18	18	207/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:88:40	""	T002544:383	12.9375	0.0625
+T002544	384	st1	upper	st1:anon1	explicit	18	18	13/1	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:88:46	""	T002544:384	13.0	0.125
+T002544	385	st2	lower	st2:1	explicit	18	18	13/1	1/16	1/4	false	false	false	D	0	3	50	stop	""	""	false					false	bwv-988-v12.ly:136:25	""	T002544:385	13.0	0.0625
+T002544	386	st2	lower	st2:2	explicit	18	18	13/1	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:178:15	""	T002544:386	13.0	0.125
+T002544	387	st2	lower	st2:1	explicit	18	18	209/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:136:31	""	T002544:387	13.0625	0.0625
+T002544	388	st1	upper	st1:anon1	explicit	18	18	105/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:88:51	""	T002544:388	13.125	0.0625
+T002544	389	st2	lower	st2:1	explicit	18	18	105/8	1/16	3/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:136:33	""	T002544:389	13.125	0.0625
+T002544	390	st2	lower	st2:2	explicit	18	18	105/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:178:17	""	T002544:390	13.125	0.125
+T002544	391	st1	upper	st1:anon1	explicit	18	18	211/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:88:63	""	T002544:391	13.1875	0.0625
+T002544	392	st2	lower	st2:1	explicit	18	18	211/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:136:35	""	T002544:392	13.1875	0.0625
+T002544	393	st1	upper	st1:anon1	explicit	18	18	53/4	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:88:67	""	T002544:393	13.25	0.0625
+T002544	394	st2	lower	st2:1	explicit	18	18	53/4	1/16	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:136:39	""	T002544:394	13.25	0.0625
+T002544	395	st2	lower	st2:2	explicit	18	18	53/4	1/8	1/2	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:178:21	""	T002544:395	13.25	0.125
+T002544	396	st1	upper	st1:anon1	explicit	18	18	213/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:88:71	""	T002544:396	13.3125	0.0625
+T002544	397	st2	lower	st2:1	explicit	18	18	213/16	1/16	9/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:136:43	""	T002544:397	13.3125	0.0625
+T002544	398	st1	upper	st1:anon1	explicit	18	18	107/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:88:73	""	T002544:398	13.375	0.0625
+T002544	399	st2	lower	st2:1	explicit	18	18	107/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	bwv-988-v12.ly:136:45	""	T002544:399	13.375	0.125
+T002544	400	st2	lower	st2:2	explicit	18	18	107/8	1/16	5/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:178:25	""	T002544:400	13.375	0.0625
+T002544	401	st1	upper	st1:anon1	explicit	18	18	215/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:88:75	""	T002544:401	13.4375	0.0625
+T002544	402	st2	lower	st2:2	explicit	18	18	215/16	1/16	11/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:178:29	""	T002544:402	13.4375	0.0625
+T002544	403	st2	lower	st2:1	explicit	19	19	27/2	0/1	0/1	false	true	false	F	0	3	53		""	""	false					false	bwv-988-v12.ly:137:15	""	T002544:403	13.5	0.0
+T002544	404	st1	upper	st1:anon1	explicit	19	19	27/2	1/4	0/1	false	false	false	G	0	5	79	start	""	""	false					false	bwv-988-v12.ly:89:19	""	T002544:404	13.5	0.25
+T002544	405	st2	lower	st2:1	explicit	19	19	27/2	1/8	0/1	false	false	false	E	0	3	52	start	""	""	false					false	bwv-988-v12.ly:137:19	""	T002544:405	13.5	0.125
+T002544	406	st2	lower	st2:2	explicit	19	19	27/2	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:179:8	""	T002544:406	13.5	0.125
+T002544	407	st2	lower	st2:1	explicit	19	19	109/8	1/32	1/8	false	false	false	E	0	3	52	stop	""	""	false					false	bwv-988-v12.ly:137:26	""	T002544:407	13.625	0.03125
+T002544	408	st2	lower	st2:2	explicit	19	19	109/8	1/8	1/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:179:13	""	T002544:408	13.625	0.125
+T002544	409	st2	lower	st2:1	explicit	19	19	437/32	1/32	5/32	false	false	false	F	0	3	53		""	""	false					false	bwv-988-v12.ly:137:30	""	T002544:409	13.65625	0.03125
+T002544	410	st2	lower	st2:1	explicit	19	19	219/16	1/32	3/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:137:33	""	T002544:410	13.6875	0.03125
+T002544	411	st2	lower	st2:1	explicit	19	19	439/32	1/32	7/32	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:137:35	""	T002544:411	13.71875	0.03125
+T002544	412	st1	upper	st1:anon1	explicit	19	19	55/4	1/16	1/4	false	false	false	G	0	5	79	stop	""	""	false					false	bwv-988-v12.ly:89:32	""	T002544:412	13.75	0.0625
+T002544	413	st2	lower	st2:1	explicit	19	19	55/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:137:41	""	T002544:413	13.75	0.125
+T002544	414	st2	lower	st2:2	explicit	19	19	55/4	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:179:17	""	T002544:414	13.75	0.125
+T002544	415	st1	upper	st1:anon1	explicit	19	19	221/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:89:38	""	T002544:415	13.8125	0.0625
+T002544	416	st1	upper	st1:anon1	explicit	19	19	111/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v12.ly:89:43	""	T002544:416	13.875	0.0625
+T002544	417	st2	lower	st2:1	explicit	19	19	111/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:137:46	""	T002544:417	13.875	0.125
+T002544	418	st2	lower	st2:2	explicit	19	19	111/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:179:21	""	T002544:418	13.875	0.125
+T002544	419	st1	upper	st1:anon1	explicit	19	19	223/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:89:45	""	T002544:419	13.9375	0.0625
+T002544	420	st1	upper	st1:anon1	explicit	19	19	14/1	1/16	1/2	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:89:49	""	T002544:420	14.0	0.0625
+T002544	421	st2	lower	st2:1	explicit	19	19	14/1	1/8	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:137:51	""	T002544:421	14.0	0.125
+T002544	422	st2	lower	st2:2	explicit	19	19	14/1	1/8	1/2	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:179:25	""	T002544:422	14.0	0.125
+T002544	423	st1	upper	st1:anon1	explicit	19	19	225/16	1/16	9/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:89:55	""	T002544:423	14.0625	0.0625
+T002544	424	st1	upper	st1:anon1	explicit	19	19	113/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:89:57	""	T002544:424	14.125	0.125
+T002544	425	st2	lower	st2:1	explicit	19	19	113/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:137:60	""	T002544:425	14.125	0.125
+T002544	426	st2	lower	st2:2	explicit	19	19	113/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:179:30	""	T002544:426	14.125	0.125
+T002544	427	st1	upper	st1:anon1	explicit	20	20	57/4	0/1	0/1	false	true	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:90:15	""	T002544:427	14.25	0.0
+T002544	428	st1	upper	st1:anon1	explicit	20	20	57/4	1/8	0/1	false	false	false	F	1	5	78	start	""	""	false					false	bwv-988-v12.ly:90:30	""	T002544:428	14.25	0.125
+T002544	429	st2	lower	st2:1	explicit	20	20	57/4	1/16	0/1	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:138:8	""	T002544:429	14.25	0.0625
+T002544	430	st2	lower	st2:2	explicit	20	20	57/4	1/4	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:180:8	""	T002544:430	14.25	0.25
+T002544	431	st2	lower	st2:1	explicit	20	20	229/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:138:16	""	T002544:431	14.3125	0.0625
+T002544	432	st1	upper	st1:anon1	explicit	20	20	115/8	1/32	1/8	false	false	false	F	1	5	78	stop	""	""	false					false	bwv-988-v12.ly:90:39	""	T002544:432	14.375	0.03125
+T002544	433	st2	lower	st2:1	explicit	20	20	115/8	1/16	1/8	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:138:18	""	T002544:433	14.375	0.0625
+T002544	434	st1	upper	st1:anon1	explicit	20	20	461/32	1/32	5/32	false	false	false	E	1	5	77		""	""	false					false	bwv-988-v12.ly:90:45	""	T002544:434	14.40625	0.03125
+T002544	435	st1	upper	st1:anon1	explicit	20	20	231/16	1/32	3/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:90:51	""	T002544:435	14.4375	0.03125
+T002544	436	st2	lower	st2:1	explicit	20	20	231/16	1/16	3/16	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:138:22	""	T002544:436	14.4375	0.0625
+T002544	437	st1	upper	st1:anon1	explicit	20	20	463/32	1/32	7/32	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:90:55	""	T002544:437	14.46875	0.03125
+T002544	438	st1	upper	st1:anon1	explicit	20	20	29/2	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:90:60	""	T002544:438	14.5	0.125
+T002544	439	st2	lower	st2:1	explicit	20	20	29/2	1/16	1/4	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:138:28	""	T002544:439	14.5	0.0625
+T002544	440	st2	lower	st2:2	explicit	20	20	29/2	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:180:11	""	T002544:440	14.5	0.25
+T002544	441	st2	lower	st2:1	explicit	20	20	233/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:138:34	""	T002544:441	14.5625	0.0625
+T002544	442	st1	upper	st1:anon1	explicit	20	20	117/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:90:67	""	T002544:442	14.625	0.125
+T002544	443	st2	lower	st2:1	explicit	20	20	117/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:138:36	""	T002544:443	14.625	0.0625
+T002544	444	st2	lower	st2:1	explicit	20	20	235/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:138:40	""	T002544:444	14.6875	0.0625
+T002544	445	st1	upper	st1:anon1	explicit	20	20	59/4	1/8	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:90:72	""	T002544:445	14.75	0.125
+T002544	446	st2	lower	st2:1	explicit	20	20	59/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:138:44	""	T002544:446	14.75	0.0625
+T002544	447	st2	lower	st2:2	explicit	20	20	59/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:180:14	""	T002544:447	14.75	0.25
+T002544	448	st2	lower	st2:1	explicit	20	20	237/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:138:48	""	T002544:448	14.8125	0.0625
+T002544	449	st1	upper	st1:anon1	explicit	20	20	119/8	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:90:75	""	T002544:449	14.875	0.125
+T002544	450	st2	lower	st2:1	explicit	20	20	119/8	1/16	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:138:50	""	T002544:450	14.875	0.0625
+T002544	451	st2	lower	st2:1	explicit	20	20	239/16	1/16	11/16	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v12.ly:138:54	""	T002544:451	14.9375	0.0625
+T002544	452	st1	upper	st1:anon1	explicit	21	21	15/1	1/16	0/1	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:91:8	""	T002544:452	15.0	0.0625
+T002544	453	st1	upper	st1:1	explicit	21	21	15/1	3/4	0/1	false	false	false	E	0	4	64	start	""	""	false					false	bwv-988-v12.ly:139:38	""	T002544:453	15.0	0.75
+T002544	454	st2	lower	st2:2	explicit	21	21	15/1	1/8	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:181:8	""	T002544:454	15.0	0.125
+T002544	455	st1	upper	st1:anon1	explicit	21	21	241/16	1/16	1/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:91:22	""	T002544:455	15.0625	0.0625
+T002544	456	st1	upper	st1:anon1	explicit	21	21	121/8	1/16	1/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:91:26	""	T002544:456	15.125	0.0625
+T002544	457	st2	lower	st2:2	explicit	21	21	121/8	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:181:11	""	T002544:457	15.125	0.125
+T002544	458	st1	upper	st1:anon1	explicit	21	21	243/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v12.ly:91:28	""	T002544:458	15.1875	0.0625
+T002544	459	st1	upper	st1:anon1	explicit	21	21	61/4	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:91:32	""	T002544:459	15.25	0.0625
+T002544	460	st2	lower	st2:2	explicit	21	21	61/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:181:16	""	T002544:460	15.25	0.125
+T002544	461	st1	upper	st1:anon1	explicit	21	21	245/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:91:36	""	T002544:461	15.3125	0.0625
+T002544	462	st1	upper	st1:anon1	explicit	21	21	123/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:91:40	""	T002544:462	15.375	0.0625
+T002544	463	st2	lower	st2:2	explicit	21	21	123/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:181:20	""	T002544:463	15.375	0.125
+T002544	464	st1	upper	st1:anon1	explicit	21	21	247/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:91:42	""	T002544:464	15.4375	0.0625
+T002544	465	st1	upper	st1:anon1	explicit	21	21	31/2	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:91:46	""	T002544:465	15.5	0.0625
+T002544	466	st2	lower	st2:2	explicit	21	21	31/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:181:22	""	T002544:466	15.5	0.125
+T002544	467	st1	upper	st1:anon1	explicit	21	21	249/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:91:50	""	T002544:467	15.5625	0.0625
+T002544	468	st1	upper	st1:anon1	explicit	21	21	125/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:91:52	""	T002544:468	15.625	0.0625
+T002544	469	st2	lower	st2:2	explicit	21	21	125/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:181:24	""	T002544:469	15.625	0.125
+T002544	470	st1	upper	st1:anon1	explicit	21	21	251/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:91:54	""	T002544:470	15.6875	0.0625
+T002544	471	st1	upper	st1:anon1	explicit	22	22	63/4	3/4	0/1	false	false	false	F	1	4	66	start	""	""	false					false	bwv-988-v12.ly:92:19	""	T002544:471	15.75	0.75
+T002544	472	st1	upper	st1:1	explicit	22	22	63/4	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	bwv-988-v12.ly:140:1	""	T002544:472	15.75	0.125
+T002544	473	st2	lower	st2:2	explicit	22	22	63/4	1/16	0/1	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:182:2	""	T002544:473	15.75	0.0625
+T002544	474	st2	lower	st2:2	explicit	22	22	253/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:182:8	""	T002544:474	15.8125	0.0625
+T002544	475	st1	upper	st1:1	explicit	22	22	127/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:140:6	""	T002544:475	15.875	0.0625
+T002544	476	st2	lower	st2:2	explicit	22	22	127/8	1/16	1/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:182:10	""	T002544:476	15.875	0.0625
+T002544	477	st1	upper	st1:1	explicit	22	22	255/16	1/16	3/16	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v12.ly:140:10	""	T002544:477	15.9375	0.0625
+T002544	478	st2	lower	st2:2	explicit	22	22	255/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:182:12	""	T002544:478	15.9375	0.0625
+T002544	479	st1	upper	st1:1	explicit	22	22	16/1	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:140:16	""	T002544:479	16.0	0.125
+T002544	480	st2	lower	st2:2	explicit	22	22	16/1	1/16	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:182:16	""	T002544:480	16.0	0.0625
+T002544	481	st2	lower	st2:2	explicit	22	22	257/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:182:20	""	T002544:481	16.0625	0.0625
+T002544	482	st1	upper	st1:1	explicit	22	22	129/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:140:21	""	T002544:482	16.125	0.125
+T002544	483	st2	lower	st2:2	explicit	22	22	129/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:182:22	""	T002544:483	16.125	0.0625
+T002544	484	st2	lower	st2:2	explicit	22	22	259/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:182:24	""	T002544:484	16.1875	0.0625
+T002544	485	st1	upper	st1:1	explicit	22	22	65/4	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:140:25	""	T002544:485	16.25	0.125
+T002544	486	st2	lower	st2:2	explicit	22	22	65/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:182:28	""	T002544:486	16.25	0.0625
+T002544	487	st2	lower	st2:2	explicit	22	22	261/16	1/16	9/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:182:32	""	T002544:487	16.3125	0.0625
+T002544	488	st1	upper	st1:1	explicit	22	22	131/8	1/16	5/8	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v12.ly:140:29	""	T002544:488	16.375	0.0625
+T002544	489	st2	lower	st2:2	explicit	22	22	131/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:182:36	""	T002544:489	16.375	0.0625
+T002544	490	st1	upper	st1:1	explicit	22	22	263/16	1/16	11/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:140:35	""	T002544:490	16.4375	0.0625
+T002544	491	st2	lower	st2:2	explicit	22	22	263/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:182:38	""	T002544:491	16.4375	0.0625
+T002544	492	st1	upper	st1:anon1	explicit	23	23	33/2	1/8	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	bwv-988-v12.ly:93:8	""	T002544:492	16.5	0.125
+T002544	493	st1	upper	st1:1	explicit	23	23	33/2	1/4	0/1	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v12.ly:141:1	""	T002544:493	16.5	0.25
+T002544	494	st2	lower	st2:2	explicit	23	23	33/2	1/16	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:183:8	""	T002544:494	16.5	0.0625
+T002544	495	st2	lower	st2:2	explicit	23	23	265/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:183:14	""	T002544:495	16.5625	0.0625
+T002544	496	st1	upper	st1:anon1	explicit	23	23	133/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:93:15	""	T002544:496	16.625	0.0625
+T002544	497	st2	lower	st2:2	explicit	23	23	133/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:183:16	""	T002544:497	16.625	0.0625
+T002544	498	st1	upper	st1:anon1	explicit	23	23	267/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:93:21	""	T002544:498	16.6875	0.0625
+T002544	499	st2	lower	st2:2	explicit	23	23	267/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:183:18	""	T002544:499	16.6875	0.0625
+T002544	500	st1	upper	st1:anon1	explicit	23	23	67/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:93:27	""	T002544:500	16.75	0.125
+T002544	501	st1	upper	st1:1	explicit	23	23	67/4	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:141:6	""	T002544:501	16.75	0.25
+T002544	502	st2	lower	st2:2	explicit	23	23	67/4	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:183:22	""	T002544:502	16.75	0.0625
+T002544	503	st2	lower	st2:2	explicit	23	23	269/16	1/16	5/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:183:26	""	T002544:503	16.8125	0.0625
+T002544	504	st1	upper	st1:anon1	explicit	23	23	135/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:93:34	""	T002544:504	16.875	0.125
+T002544	505	st2	lower	st2:2	explicit	23	23	135/8	1/16	3/8	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:183:30	""	T002544:505	16.875	0.0625
+T002544	506	st2	lower	st2:2	explicit	23	23	271/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:183:34	""	T002544:506	16.9375	0.0625
+T002544	507	st1	upper	st1:anon1	explicit	23	23	17/1	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:93:52	""	T002544:507	17.0	0.125
+T002544	508	st1	upper	st1:1	explicit	23	23	17/1	1/4	1/2	false	false	false	F	1	4	66	start	""	""	false					false	bwv-988-v12.ly:141:25	""	T002544:508	17.0	0.25
+T002544	509	st2	lower	st2:2	explicit	23	23	17/1	1/16	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:183:40	""	T002544:509	17.0	0.0625
+T002544	510	st2	lower	st2:2	explicit	23	23	273/16	1/16	9/16	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:183:47	""	T002544:510	17.0625	0.0625
+T002544	511	st1	upper	st1:anon1	explicit	23	23	137/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:93:59	""	T002544:511	17.125	0.0625
+T002544	512	st2	lower	st2:2	explicit	23	23	137/8	1/16	5/8	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:183:51	""	T002544:512	17.125	0.0625
+T002544	513	st1	upper	st1:anon1	explicit	23	23	275/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:93:63	""	T002544:513	17.1875	0.0625
+T002544	514	st2	lower	st2:2	explicit	23	23	275/16	1/16	11/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:183:56	""	T002544:514	17.1875	0.0625
+T002544	515	st1	upper	st1:anon1	explicit	24	24	69/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:94:8	""	T002544:515	17.25	0.25
+T002544	516	st1	upper	st1:1	explicit	24	24	69/4	1/16	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	bwv-988-v12.ly:142:1	""	T002544:516	17.25	0.0625
+T002544	517	st2	lower	st2:2	explicit	24	24	69/4	1/16	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:184:2	""	T002544:517	17.25	0.0625
+T002544	518	st1	upper	st1:1	explicit	24	24	277/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:142:9	""	T002544:518	17.3125	0.0625
+T002544	519	st2	lower	st2:2	explicit	24	24	277/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:184:8	""	T002544:519	17.3125	0.0625
+T002544	520	st1	upper	st1:1	explicit	24	24	139/8	1/16	1/8	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v12.ly:142:11	""	T002544:520	17.375	0.0625
+T002544	521	st2	lower	st2:2	explicit	24	24	139/8	1/16	1/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:184:10	""	T002544:521	17.375	0.0625
+T002544	522	st1	upper	st1:1	explicit	24	24	279/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:142:15	""	T002544:522	17.4375	0.0625
+T002544	523	st2	lower	st2:2	explicit	24	24	279/16	1/16	3/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:184:12	""	T002544:523	17.4375	0.0625
+T002544	524	st1	upper	st1:anon1	explicit	24	24	35/2	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:94:11	""	T002544:524	17.5	0.25
+T002544	525	st1	upper	st1:1	explicit	24	24	35/2	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:142:21	""	T002544:525	17.5	0.0625
+T002544	526	st2	lower	st2:2	explicit	24	24	35/2	1/16	1/4	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:184:16	""	T002544:526	17.5	0.0625
+T002544	527	st1	upper	st1:1	explicit	24	24	281/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:142:25	""	T002544:527	17.5625	0.0625
+T002544	528	st2	lower	st2:2	explicit	24	24	281/16	1/16	5/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:184:20	""	T002544:528	17.5625	0.0625
+T002544	529	st1	upper	st1:1	explicit	24	24	141/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v12.ly:142:28	""	T002544:529	17.625	0.0625
+T002544	530	st2	lower	st2:2	explicit	24	24	141/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:184:22	""	T002544:530	17.625	0.0625
+T002544	531	st1	upper	st1:1	explicit	24	24	283/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:142:32	""	T002544:531	17.6875	0.0625
+T002544	532	st2	lower	st2:2	explicit	24	24	283/16	1/16	7/16	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:184:24	""	T002544:532	17.6875	0.0625
+T002544	533	st1	upper	st1:anon1	explicit	24	24	71/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:94:21	""	T002544:533	17.75	0.25
+T002544	534	st2	lower	st2:1	explicit	24	24	71/4	1/16	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:142:55	""	T002544:534	17.75	0.0625
+T002544	535	st2	lower	st2:2	explicit	24	24	71/4	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:184:30	""	T002544:535	17.75	0.125
+T002544	536	st2	lower	st2:1	explicit	24	24	285/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:142:59	""	T002544:536	17.8125	0.0625
+T002544	537	st2	lower	st2:1	explicit	24	24	143/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:142:62	""	T002544:537	17.875	0.0625
+T002544	538	st2	lower	st2:2	explicit	24	24	143/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:184:35	""	T002544:538	17.875	0.125
+T002544	539	st2	lower	st2:1	explicit	24	24	287/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:142:64	""	T002544:539	17.9375	0.0625
+T002544	540	st1	upper	st1:anon1	explicit	25	25	18/1	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:95:8	""	T002544:540	18.0	0.0625
+T002544	541	st2	lower	st2:1	explicit	25	25	18/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:143:8	""	T002544:541	18.0	0.125
+T002544	542	st2	lower	st2:2	explicit	25	25	18/1	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:185:2	""	T002544:542	18.0	0.125
+T002544	543	st1	upper	st1:anon1	explicit	25	25	289/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:95:16	""	T002544:543	18.0625	0.0625
+T002544	544	st1	upper	st1:anon1	explicit	25	25	145/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:95:30	""	T002544:544	18.125	0.0625
+T002544	545	st2	lower	st2:1	explicit	25	25	145/8	1/8	1/8	true	false	false						""	""	false					false	bwv-988-v12.ly:143:11	""	T002544:545	18.125	0.125
+T002544	546	st2	lower	st2:2	explicit	25	25	145/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:185:7	""	T002544:546	18.125	0.125
+T002544	547	st1	upper	st1:anon1	explicit	25	25	291/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:95:34	""	T002544:547	18.1875	0.0625
+T002544	548	st1	upper	st1:anon1	explicit	25	25	73/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:95:40	""	T002544:548	18.25	0.0625
+T002544	549	st2	lower	st2:1	explicit	25	25	73/4	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:143:14	""	T002544:549	18.25	0.25
+T002544	550	st2	lower	st2:2	explicit	25	25	73/4	1/16	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:185:12	""	T002544:550	18.25	0.0625
+T002544	551	st1	upper	st1:anon1	explicit	25	25	293/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:95:48	""	T002544:551	18.3125	0.0625
+T002544	552	st2	lower	st2:2	explicit	25	25	293/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:185:22	""	T002544:552	18.3125	0.0625
+T002544	553	st1	upper	st1:anon1	explicit	25	25	147/8	1/16	3/8	false	false	false	G	1	4	68		""	""	false					false	bwv-988-v12.ly:95:52	""	T002544:553	18.375	0.0625
+T002544	554	st2	lower	st2:2	explicit	25	25	147/8	1/16	3/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:185:28	""	T002544:554	18.375	0.0625
+T002544	555	st1	upper	st1:anon1	explicit	25	25	295/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:95:58	""	T002544:555	18.4375	0.0625
+T002544	556	st2	lower	st2:2	explicit	25	25	295/16	1/16	7/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:185:30	""	T002544:556	18.4375	0.0625
+T002544	557	st1	upper	st1:anon1	explicit	25	25	37/2	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:95:64	""	T002544:557	18.5	0.0625
+T002544	558	st2	lower	st2:1	explicit	25	25	37/2	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:143:22	""	T002544:558	18.5	0.25
+T002544	559	st2	lower	st2:2	explicit	25	25	37/2	1/16	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:185:34	""	T002544:559	18.5	0.0625
+T002544	560	st1	upper	st1:anon1	explicit	25	25	297/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:95:70	""	T002544:560	18.5625	0.0625
+T002544	561	st2	lower	st2:2	explicit	25	25	297/16	1/16	9/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:185:38	""	T002544:561	18.5625	0.0625
+T002544	562	st1	upper	st1:anon1	explicit	25	25	149/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:95:74	""	T002544:562	18.625	0.0625
+T002544	563	st2	lower	st2:2	explicit	25	25	149/8	1/16	5/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:185:40	""	T002544:563	18.625	0.0625
+T002544	564	st1	upper	st1:anon1	explicit	25	25	299/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:95:78	""	T002544:564	18.6875	0.0625
+T002544	565	st2	lower	st2:2	explicit	25	25	299/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:185:42	""	T002544:565	18.6875	0.0625
+T002544	566	st1	upper	st1:anon1	explicit	26	26	75/4	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:96:16	""	T002544:566	18.75	0.125
+T002544	567	st1	upper	st1:1	explicit	26	26	75/4	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:144:20	""	T002544:567	18.75	0.0625
+T002544	568	st2	lower	st2:2	explicit	26	26	75/4	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:186:2	""	T002544:568	18.75	0.125
+T002544	569	st1	upper	st1:1	explicit	26	26	301/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:144:29	""	T002544:569	18.8125	0.0625
+T002544	570	st1	upper	st1:anon1	explicit	26	26	151/8	1/8	1/8	true	false	false						""	""	false					false	bwv-988-v12.ly:96:19	""	T002544:570	18.875	0.125
+T002544	571	st1	upper	st1:1	explicit	26	26	151/8	1/16	1/8	false	false	false	G	1	4	68		""	""	false					false	bwv-988-v12.ly:144:35	""	T002544:571	18.875	0.0625
+T002544	572	st2	lower	st2:2	explicit	26	26	151/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:186:7	""	T002544:572	18.875	0.125
+T002544	573	st1	upper	st1:1	explicit	26	26	303/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:144:39	""	T002544:573	18.9375	0.0625
+T002544	574	st1	upper	st1:anon1	explicit	26	26	19/1	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:96:27	""	T002544:574	19.0	0.25
+T002544	575	st1	upper	st1:1	explicit	26	26	19/1	1/16	1/4	false	false	false	G	1	4	68		""	""	false					false	bwv-988-v12.ly:144:45	""	T002544:575	19.0	0.0625
+T002544	576	st2	lower	st2:2	explicit	26	26	19/1	1/16	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:186:12	""	T002544:576	19.0	0.0625
+T002544	577	st1	upper	st1:1	explicit	26	26	305/16	1/16	5/16	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v12.ly:144:51	""	T002544:577	19.0625	0.0625
+T002544	578	st2	lower	st2:2	explicit	26	26	305/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:186:22	""	T002544:578	19.0625	0.0625
+T002544	579	st1	upper	st1:1	explicit	26	26	153/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:144:53	""	T002544:579	19.125	0.0625
+T002544	580	st2	lower	st2:2	explicit	26	26	153/8	1/16	3/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:186:28	""	T002544:580	19.125	0.0625
+T002544	581	st1	upper	st1:1	explicit	26	26	307/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:144:55	""	T002544:581	19.1875	0.0625
+T002544	582	st2	lower	st2:2	explicit	26	26	307/16	1/16	7/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:186:30	""	T002544:582	19.1875	0.0625
+T002544	583	st1	upper	st1:anon1	explicit	26	26	77/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:96:35	""	T002544:583	19.25	0.25
+T002544	584	st1	upper	st1:1	explicit	26	26	77/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:144:59	""	T002544:584	19.25	0.0625
+T002544	585	st2	lower	st2:2	explicit	26	26	77/4	1/16	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:186:34	""	T002544:585	19.25	0.0625
+T002544	586	st1	upper	st1:1	explicit	26	26	309/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:144:63	""	T002544:586	19.3125	0.0625
+T002544	587	st2	lower	st2:2	explicit	26	26	309/16	1/16	9/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:186:38	""	T002544:587	19.3125	0.0625
+T002544	588	st1	upper	st1:1	explicit	26	26	155/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:144:65	""	T002544:588	19.375	0.0625
+T002544	589	st2	lower	st2:2	explicit	26	26	155/8	1/16	5/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:186:40	""	T002544:589	19.375	0.0625
+T002544	590	st1	upper	st1:1	explicit	26	26	311/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:144:67	""	T002544:590	19.4375	0.0625
+T002544	591	st2	lower	st2:2	explicit	26	26	311/16	1/16	11/16	false	false	false	G	1	2	44		""	""	false					false	bwv-988-v12.ly:186:42	""	T002544:591	19.4375	0.0625
+T002544	592	st1	upper	st1:anon1	explicit	27	27	39/2	1/16	0/1	true	false	false						""	""	false					false	bwv-988-v12.ly:97:8	""	T002544:592	19.5	0.0625
+T002544	593	st1	upper	st1:1	explicit	27	27	39/2	3/4	0/1	false	false	false	C	0	4	60	start	""	""	false					false	bwv-988-v12.ly:145:19	""	T002544:593	19.5	0.75
+T002544	594	st2	lower	st2:2	explicit	27	27	39/2	1/8	0/1	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:187:8	""	T002544:594	19.5	0.125
+T002544	595	st1	upper	st1:anon1	explicit	27	27	313/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:97:19	""	T002544:595	19.5625	0.0625
+T002544	596	st1	upper	st1:anon1	explicit	27	27	157/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:97:26	""	T002544:596	19.625	0.0625
+T002544	597	st2	lower	st2:2	explicit	27	27	157/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:187:13	""	T002544:597	19.625	0.125
+T002544	598	st1	upper	st1:anon1	explicit	27	27	315/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:97:30	""	T002544:598	19.6875	0.0625
+T002544	599	st1	upper	st1:anon1	explicit	27	27	79/4	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:97:36	""	T002544:599	19.75	0.0625
+T002544	600	st2	lower	st2:2	explicit	27	27	79/4	1/16	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:187:18	""	T002544:600	19.75	0.0625
+T002544	601	st1	upper	st1:anon1	explicit	27	27	317/16	1/16	5/16	false	false	false	E	-1	4	63		""	""	false					false	bwv-988-v12.ly:97:42	""	T002544:601	19.8125	0.0625
+T002544	602	st2	lower	st2:2	explicit	27	27	317/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:187:28	""	T002544:602	19.8125	0.0625
+T002544	603	st1	upper	st1:anon1	explicit	27	27	159/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:97:47	""	T002544:603	19.875	0.0625
+T002544	604	st2	lower	st2:2	explicit	27	27	159/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:187:35	""	T002544:604	19.875	0.0625
+T002544	605	st1	upper	st1:anon1	explicit	27	27	319/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:97:54	""	T002544:605	19.9375	0.0625
+T002544	606	st2	lower	st2:2	explicit	27	27	319/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:187:37	""	T002544:606	19.9375	0.0625
+T002544	607	st1	upper	st1:anon1	explicit	27	27	20/1	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:97:60	""	T002544:607	20.0	0.0625
+T002544	608	st2	lower	st2:2	explicit	27	27	20/1	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:187:41	""	T002544:608	20.0	0.0625
+T002544	609	st1	upper	st1:anon1	explicit	27	27	321/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:97:68	""	T002544:609	20.0625	0.0625
+T002544	610	st2	lower	st2:2	explicit	27	27	321/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:187:45	""	T002544:610	20.0625	0.0625
+T002544	611	st1	upper	st1:anon1	explicit	27	27	161/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:97:72	""	T002544:611	20.125	0.0625
+T002544	612	st2	lower	st2:2	explicit	27	27	161/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:187:47	""	T002544:612	20.125	0.0625
+T002544	613	st1	upper	st1:anon1	explicit	27	27	323/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:97:77	""	T002544:613	20.1875	0.0625
+T002544	614	st2	lower	st2:2	explicit	27	27	323/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:187:51	""	T002544:614	20.1875	0.0625
+T002544	615	st1	upper	st1:anon1	explicit	28	28	81/4	3/4	0/1	false	false	false	A	0	4	69	start	""	""	false					false	bwv-988-v12.ly:98:19	""	T002544:615	20.25	0.75
+T002544	616	st1	upper	st1:1	explicit	28	28	81/4	1/8	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	bwv-988-v12.ly:146:8	""	T002544:616	20.25	0.125
+T002544	617	st2	lower	st2:2	explicit	28	28	81/4	1/16	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:188:8	""	T002544:617	20.25	0.0625
+T002544	618	st2	lower	st2:2	explicit	28	28	325/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:188:16	""	T002544:618	20.3125	0.0625
+T002544	619	st1	upper	st1:1	explicit	28	28	163/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:146:13	""	T002544:619	20.375	0.125
+T002544	620	st2	lower	st2:2	explicit	28	28	163/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:188:18	""	T002544:620	20.375	0.0625
+T002544	621	st2	lower	st2:2	explicit	28	28	327/16	1/16	3/16	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v12.ly:188:20	""	T002544:621	20.4375	0.0625
+T002544	622	st1	upper	st1:1	explicit	28	28	41/2	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:146:16	""	T002544:622	20.5	0.125
+T002544	623	st2	lower	st2:2	explicit	28	28	41/2	1/16	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:188:26	""	T002544:623	20.5	0.0625
+T002544	624	st2	lower	st2:2	explicit	28	28	329/16	1/16	5/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:188:30	""	T002544:624	20.5625	0.0625
+T002544	625	st1	upper	st1:1	explicit	28	28	165/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:146:20	""	T002544:625	20.625	0.125
+T002544	626	st2	lower	st2:2	explicit	28	28	165/8	1/16	3/8	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:188:32	""	T002544:626	20.625	0.0625
+T002544	627	st2	lower	st2:2	explicit	28	28	331/16	1/16	7/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:188:34	""	T002544:627	20.6875	0.0625
+T002544	628	st1	upper	st1:1	explicit	28	28	83/4	1/16	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:146:36	""	T002544:628	20.75	0.0625
+T002544	629	st2	lower	st2:2	explicit	28	28	83/4	1/16	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:188:38	""	T002544:629	20.75	0.0625
+T002544	630	st2	lower	st2:1	explicit	28	28	333/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:146:61	""	T002544:630	20.8125	0.0625
+T002544	631	st2	lower	st2:2	explicit	28	28	333/16	1/16	9/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:188:42	""	T002544:631	20.8125	0.0625
+T002544	632	st2	lower	st2:1	explicit	28	28	167/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:146:63	""	T002544:632	20.875	0.0625
+T002544	633	st2	lower	st2:2	explicit	28	28	167/8	1/16	5/8	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:188:44	""	T002544:633	20.875	0.0625
+T002544	634	st2	lower	st2:1	explicit	28	28	335/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:146:65	""	T002544:634	20.9375	0.0625
+T002544	635	st2	lower	st2:2	explicit	28	28	335/16	1/16	11/16	false	false	false	F	1	2	42		""	""	false					false	bwv-988-v12.ly:188:46	""	T002544:635	20.9375	0.0625
+T002544	636	st1	upper	st1:anon1	explicit	29	29	21/1	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	bwv-988-v12.ly:99:8	""	T002544:636	21.0	0.125
+T002544	637	st2	lower	st2:1	explicit	29	29	21/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:147:8	""	T002544:637	21.0	0.125
+T002544	638	st2	lower	st2:2	explicit	29	29	21/1	1/16	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v12.ly:189:2	""	T002544:638	21.0	0.0625
+T002544	639	st2	lower	st2:2	explicit	29	29	337/16	1/16	1/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:189:8	""	T002544:639	21.0625	0.0625
+T002544	640	st1	upper	st1:anon1	explicit	29	29	169/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:99:13	""	T002544:640	21.125	0.125
+T002544	641	st2	lower	st2:1	explicit	29	29	169/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v12.ly:147:13	""	T002544:641	21.125	0.125
+T002544	642	st2	lower	st2:2	explicit	29	29	169/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:189:11	""	T002544:642	21.125	0.0625
+T002544	643	st2	lower	st2:2	explicit	29	29	339/16	1/16	3/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:189:13	""	T002544:643	21.1875	0.0625
+T002544	644	st1	upper	st1:anon1	explicit	29	29	85/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v12.ly:99:17	""	T002544:644	21.25	0.125
+T002544	645	st2	lower	st2:1	explicit	29	29	85/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:147:15	""	T002544:645	21.25	0.125
+T002544	646	st2	lower	st2:2	explicit	29	29	85/4	1/16	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:189:19	""	T002544:646	21.25	0.0625
+T002544	647	st2	lower	st2:2	explicit	29	29	341/16	1/16	5/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:189:23	""	T002544:647	21.3125	0.0625
+T002544	648	st1	upper	st1:anon1	explicit	29	29	171/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v12.ly:99:20	""	T002544:648	21.375	0.125
+T002544	649	st2	lower	st2:1	explicit	29	29	171/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:147:17	""	T002544:649	21.375	0.125
+T002544	650	st2	lower	st2:2	explicit	29	29	171/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:189:27	""	T002544:650	21.375	0.0625
+T002544	651	st2	lower	st2:2	explicit	29	29	343/16	1/16	7/16	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v12.ly:189:29	""	T002544:651	21.4375	0.0625
+T002544	652	st1	upper	st1:anon1	explicit	29	29	43/2	1/16	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:99:26	""	T002544:652	21.5	0.0625
+T002544	653	st2	lower	st2:1	explicit	29	29	43/2	3/16	1/2	false	false	false	G	0	3	55		trill_short	""	false					false	bwv-988-v12.ly:147:21	""	T002544:653	21.5	0.1875
+T002544	654	st2	lower	st2:2	explicit	29	29	43/2	1/4	1/2	false	false	false	E	0	3	52	start	""	""	false					false	bwv-988-v12.ly:189:35	""	T002544:654	21.5	0.25
+T002544	655	st1	upper	st1:anon1	explicit	29	29	345/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:99:32	""	T002544:655	21.5625	0.0625
+T002544	656	st1	upper	st1:anon1	explicit	29	29	173/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:99:34	""	T002544:656	21.625	0.0625
+T002544	657	st1	upper	st1:anon1	explicit	29	29	347/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:99:36	""	T002544:657	21.6875	0.0625
+T002544	658	st2	lower	st2:1	explicit	29	29	347/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:147:40	""	T002544:658	21.6875	0.0625
+T002544	659	st1	upper	st1:anon1	explicit	30	30	87/4	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:100:8	""	T002544:659	21.75	0.125
+T002544	660	st2	lower	st2:1	explicit	30	30	87/4	1/4	0/1	false	false	false	G	0	3	55	start	""	""	false					false	bwv-988-v12.ly:148:19	""	T002544:660	21.75	0.25
+T002544	661	st2	lower	st2:2	explicit	30	30	87/4	1/16	0/1	false	false	false	E	0	3	52	stop	""	""	false					false	bwv-988-v12.ly:190:8	""	T002544:661	21.75	0.0625
+T002544	662	st2	lower	st2:2	explicit	30	30	349/16	1/16	1/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:190:14	""	T002544:662	21.8125	0.0625
+T002544	663	st1	upper	st1:anon1	explicit	30	30	175/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v12.ly:100:13	""	T002544:663	21.875	0.125
+T002544	664	st2	lower	st2:2	explicit	30	30	175/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:190:16	""	T002544:664	21.875	0.0625
+T002544	665	st2	lower	st2:2	explicit	30	30	351/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:190:18	""	T002544:665	21.9375	0.0625
+T002544	666	st1	upper	st1:anon1	explicit	30	30	22/1	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:100:15	""	T002544:666	22.0	0.125
+T002544	667	st2	lower	st2:1	explicit	30	30	22/1	1/16	1/4	false	false	false	G	0	3	55	stop	""	""	false					false	bwv-988-v12.ly:148:24	""	T002544:667	22.0	0.0625
+T002544	668	st2	lower	st2:2	explicit	30	30	22/1	3/8	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:190:22	""	T002544:668	22.0	0.375
+T002544	669	st2	lower	st2:1	explicit	30	30	353/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:148:30	""	T002544:669	22.0625	0.0625
+T002544	670	st1	upper	st1:anon1	explicit	30	30	177/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:100:17	""	T002544:670	22.125	0.125
+T002544	671	st2	lower	st2:1	explicit	30	30	177/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:148:32	""	T002544:671	22.125	0.0625
+T002544	672	st2	lower	st2:1	explicit	30	30	355/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:148:34	""	T002544:672	22.1875	0.0625
+T002544	673	st1	upper	st1:anon1	explicit	30	30	89/4	3/16	1/2	false	false	false	D	0	5	74		ornament	""	false					false	bwv-988-v12.ly:100:34	""	T002544:673	22.25	0.1875
+T002544	674	st2	lower	st2:1	explicit	30	30	89/4	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:148:38	""	T002544:674	22.25	0.0625
+T002544	675	st2	lower	st2:1	explicit	30	30	357/16	1/16	9/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:148:44	""	T002544:675	22.3125	0.0625
+T002544	676	st2	lower	st2:1	explicit	30	30	179/8	1/16	5/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:148:46	""	T002544:676	22.375	0.0625
+T002544	677	st2	lower	st2:2	explicit	30	30	179/8	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v12.ly:190:26	""	T002544:677	22.375	0.125
+T002544	678	st1	upper	st1:anon1	explicit	30	30	359/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:100:55	""	T002544:678	22.4375	0.0625
+T002544	679	st2	lower	st2:1	explicit	30	30	359/16	1/16	11/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:148:48	""	T002544:679	22.4375	0.0625
+T002544	680	st1	upper	st1:anon1	explicit	31	31	45/2	1/4	0/1	false	false	false	D	0	5	74	start	""	""	false					false	bwv-988-v12.ly:101:19	""	T002544:680	22.5	0.25
+T002544	681	st2	lower	st2:1	explicit	31	31	45/2	1/16	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:149:8	""	T002544:681	22.5	0.0625
+T002544	682	st2	lower	st2:2	explicit	31	31	45/2	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:191:8	""	T002544:682	22.5	0.125
+T002544	683	st2	lower	st2:1	explicit	31	31	361/16	1/16	1/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:149:14	""	T002544:683	22.5625	0.0625
+T002544	684	st2	lower	st2:1	explicit	31	31	181/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:149:16	""	T002544:684	22.625	0.0625
+T002544	685	st2	lower	st2:2	explicit	31	31	181/8	1/8	1/8	true	false	false						""	""	false					false	bwv-988-v12.ly:191:11	""	T002544:685	22.625	0.125
+T002544	686	st2	lower	st2:1	explicit	31	31	363/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v12.ly:149:18	""	T002544:686	22.6875	0.0625
+T002544	687	st1	upper	st1:anon1	explicit	31	31	91/4	1/16	1/4	false	false	false	D	0	5	74	stop	""	""	false					false	bwv-988-v12.ly:101:24	""	T002544:687	22.75	0.0625
+T002544	688	st2	lower	st2:1	explicit	31	31	91/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v12.ly:149:22	""	T002544:688	22.75	0.125
+T002544	689	st2	lower	st2:2	explicit	31	31	91/4	1/8	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:191:14	""	T002544:689	22.75	0.125
+T002544	690	st1	upper	st1:anon1	explicit	31	31	365/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:101:30	""	T002544:690	22.8125	0.0625
+T002544	691	st1	upper	st1:anon1	explicit	31	31	183/8	1/16	3/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v12.ly:101:32	""	T002544:691	22.875	0.0625
+T002544	692	st2	lower	st2:1	explicit	31	31	183/8	1/8	3/8	false	false	false	G	0	3	55	start	""	""	false					false	bwv-988-v12.ly:149:38	""	T002544:692	22.875	0.125
+T002544	693	st2	lower	st2:2	explicit	31	31	183/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v12.ly:191:17	""	T002544:693	22.875	0.125
+T002544	694	st1	upper	st1:anon1	explicit	31	31	367/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:101:34	""	T002544:694	22.9375	0.0625
+T002544	695	st1	upper	st1:anon1	explicit	31	31	23/1	1/16	1/2	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v12.ly:101:38	""	T002544:695	23.0	0.0625
+T002544	696	st2	lower	st2:1	explicit	31	31	23/1	1/16	1/2	false	false	false	G	0	3	55	stop	""	""	false					false	bwv-988-v12.ly:149:45	""	T002544:696	23.0	0.0625
+T002544	697	st2	lower	st2:2	explicit	31	31	23/1	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v12.ly:191:22	""	T002544:697	23.0	0.125
+T002544	698	st1	upper	st1:anon1	explicit	31	31	369/16	1/16	9/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v12.ly:101:42	""	T002544:698	23.0625	0.0625
+T002544	699	st2	lower	st2:1	explicit	31	31	369/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v12.ly:149:51	""	T002544:699	23.0625	0.0625
+T002544	700	st1	upper	st1:anon1	explicit	31	31	185/8	1/16	5/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:101:46	""	T002544:700	23.125	0.0625
+T002544	701	st2	lower	st2:1	explicit	31	31	185/8	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:149:53	""	T002544:701	23.125	0.125
+T002544	702	st2	lower	st2:2	explicit	31	31	185/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:191:24	""	T002544:702	23.125	0.125
+T002544	703	st1	upper	st1:anon1	explicit	31	31	371/16	1/16	11/16	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v12.ly:101:48	""	T002544:703	23.1875	0.0625
+T002544	704	st1	upper	st1:anon1	explicit	32	32	93/4	1/16	0/1	false	false	false	B	0	5	83		""	""	false					false	bwv-988-v12.ly:102:8	""	T002544:704	23.25	0.0625
+T002544	705	st2	lower	st2:1	explicit	32	32	93/4	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v12.ly:150:8	""	T002544:705	23.25	0.25
+T002544	706	st2	lower	st2:2	explicit	32	32	93/4	1/4	0/1	false	false	false	G	0	2	43	start	""	""	false					false	bwv-988-v12.ly:192:19	""	T002544:706	23.25	0.25
+T002544	707	st1	upper	st1:anon1	explicit	32	32	373/16	1/16	1/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v12.ly:102:14	""	T002544:707	23.3125	0.0625
+T002544	708	st1	upper	st1:anon1	explicit	32	32	187/8	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v12.ly:102:16	""	T002544:708	23.375	0.0625
+T002544	709	st1	upper	st1:anon1	explicit	32	32	375/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v12.ly:102:18	""	T002544:709	23.4375	0.0625
+T002544	710	st1	upper	st1:anon1	explicit	32	32	47/2	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v12.ly:102:22	""	T002544:710	23.5	0.125
+T002544	711	st2	lower	st2:1	explicit	32	32	47/2	1/4	1/4	true	false	false						""	""	false					false	bwv-988-v12.ly:150:11	""	T002544:711	23.5	0.25
+T002544	712	st2	lower	st2:2	explicit	32	32	47/2	1/16	1/4	false	false	false	G	0	2	43	stop	""	""	false					false	bwv-988-v12.ly:192:25	""	T002544:712	23.5	0.0625
+T002544	713	st2	lower	st2:2	explicit	32	32	377/16	1/16	5/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v12.ly:192:31	""	T002544:713	23.5625	0.0625
+T002544	714	st1	upper	st1:anon1	explicit	32	32	189/8	1/8	3/8	true	false	false						""	""	false					false	bwv-988-v12.ly:102:25	""	T002544:714	23.625	0.125
+T002544	715	st2	lower	st2:2	explicit	32	32	189/8	1/16	3/8	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v12.ly:192:33	""	T002544:715	23.625	0.0625
+T002544	716	st2	lower	st2:2	explicit	32	32	379/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v12.ly:192:35	""	T002544:716	23.6875	0.0625
+T002544	717	st1	upper	st1:anon1	explicit	32	32	95/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:102:37	""	T002544:717	23.75	0.25
+T002544	718	st2	lower	st2:1	explicit	32	32	95/4	1/4	1/2	true	false	false						""	""	false					false	bwv-988-v12.ly:150:20	""	T002544:718	23.75	0.25
+T002544	719	st2	lower	st2:2	explicit	32	32	95/4	1/4	1/2	false	false	false	G	0	3	55		""	""	true					false	bwv-988-v12.ly:192:50	""	T002544:719	23.75	0.25

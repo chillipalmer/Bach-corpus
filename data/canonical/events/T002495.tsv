@@ -1,200 +1,998 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002495	0	st1	upper	st1:1	explicit	1	1	0/1	1/8	0/1	true	false	false						""	""	false					false	bwv-939.ly:36:3	""	T002495:0	0.0	0.125
-T002495	1	st2	lower	st2:anon1	explicit	1	1	0/1	1/1	0/1	false	false	false	C	0	2	36	start	""	""	false					false	bwv-939.ly:73:4	""	T002495:1	0.0	1.0
-T002495	2	st2	lower	st2:anon1	explicit	1	1	0/1	1/1	0/1	false	false	false	C	0	3	48	start	""	""	false					false	bwv-939.ly:73:6	""	T002495:2	0.0	1.0
-T002495	3	st1	upper	st1:1	explicit	1	1	1/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:36:6	""	T002495:3	0.125	0.125
-T002495	4	st1	upper	st1:1	explicit	1	1	1/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-939.ly:36:11	""	T002495:4	0.25	0.125
-T002495	5	st1	upper	st1:1	explicit	1	1	3/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:36:13	""	T002495:5	0.375	0.125
-T002495	6	st1	upper	st1:1	explicit	1	1	1/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-939.ly:36:17	""	T002495:6	0.5	0.125
-T002495	7	st1	upper	st1:1	explicit	1	1	5/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:36:21	""	T002495:7	0.625	0.125
-T002495	8	st1	upper	st1:1	explicit	1	1	3/4	1/8	3/4	false	false	false	B	-1	4	70		""	""	false					false	bwv-939.ly:36:23	""	T002495:8	0.75	0.125
-T002495	9	st1	upper	st1:1	explicit	1	1	7/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:36:28	""	T002495:9	0.875	0.125
-T002495	10	st1	upper	st1:1	explicit	2	2	1/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:37:3	""	T002495:10	1.0	0.125
-T002495	11	st2	lower	st2:anon1	explicit	2	2	1/1	1/1	0/1	false	false	false	C	0	2	36	continue	""	""	false					false	bwv-939.ly:74:4	""	T002495:11	1.0	1.0
-T002495	12	st2	lower	st2:anon1	explicit	2	2	1/1	1/1	0/1	false	false	false	C	0	3	48	continue	""	""	false					false	bwv-939.ly:74:6	""	T002495:12	1.0	1.0
-T002495	13	st1	upper	st1:1	explicit	2	2	9/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:37:8	""	T002495:13	1.125	0.125
-T002495	14	st1	upper	st1:1	explicit	2	2	5/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	bwv-939.ly:37:11	""	T002495:14	1.25	0.125
-T002495	15	st1	upper	st1:1	explicit	2	2	11/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:37:13	""	T002495:15	1.375	0.125
-T002495	16	st1	upper	st1:1	explicit	2	2	3/2	1/8	1/2	false	false	false	F	0	4	65		""	""	false					false	bwv-939.ly:37:17	""	T002495:16	1.5	0.125
-T002495	17	st1	upper	st1:1	explicit	2	2	13/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:37:21	""	T002495:17	1.625	0.125
-T002495	18	st1	upper	st1:1	explicit	2	2	7/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:37:23	""	T002495:18	1.75	0.125
-T002495	19	st1	upper	st1:1	explicit	2	2	15/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:37:26	""	T002495:19	1.875	0.125
-T002495	20	st1	upper	st1:1	explicit	3	3	2/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:38:3	""	T002495:20	2.0	0.125
-T002495	21	st2	lower	st2:anon1	explicit	3	3	2/1	1/1	0/1	false	false	false	C	0	2	36	stop	""	""	false					false	bwv-939.ly:75:4	""	T002495:21	2.0	1.0
-T002495	22	st2	lower	st2:anon1	explicit	3	3	2/1	1/1	0/1	false	false	false	C	0	3	48	stop	""	""	false					false	bwv-939.ly:75:6	""	T002495:22	2.0	1.0
-T002495	23	st1	upper	st1:1	explicit	3	3	17/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:38:8	""	T002495:23	2.125	0.125
-T002495	24	st1	upper	st1:1	explicit	3	3	9/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:38:10	""	T002495:24	2.25	0.125
-T002495	25	st1	upper	st1:1	explicit	3	3	19/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:38:12	""	T002495:25	2.375	0.125
-T002495	26	st1	upper	st1:1	explicit	3	3	5/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:38:16	""	T002495:26	2.5	0.125
-T002495	27	st1	upper	st1:1	explicit	3	3	21/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:38:20	""	T002495:27	2.625	0.125
-T002495	28	st1	upper	st1:1	explicit	3	3	11/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	bwv-939.ly:38:22	""	T002495:28	2.75	0.125
-T002495	29	st1	upper	st1:1	explicit	3	3	23/8	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:38:25	""	T002495:29	2.875	0.125
-T002495	30	st1	upper	st1:1	explicit	4	4	3/1	1/2	0/1	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:39:3	""	T002495:30	3.0	0.5
-T002495	31	st1	upper	st1:2	explicit	4	4	3/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:55:5	""	T002495:31	3.0	0.5
-T002495	32	st1	upper	st1:2	explicit	4	4	3/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:55:7	""	T002495:32	3.0	0.5
-T002495	33	st2	lower	st2:anon1	explicit	4	4	3/1	1/8	0/1	true	false	false						""	""	false					false	bwv-939.ly:76:3	""	T002495:33	3.0	0.125
-T002495	34	st2	lower	st2:anon1	explicit	4	4	25/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:76:6	""	T002495:34	3.125	0.125
-T002495	35	st2	lower	st2:anon1	explicit	4	4	13/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:76:12	""	T002495:35	3.25	0.125
-T002495	36	st2	lower	st2:anon1	explicit	4	4	27/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:76:14	""	T002495:36	3.375	0.125
-T002495	37	st1	upper	st1:1	explicit	4	4	7/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:39:6	""	T002495:37	3.5	0.25
-T002495	38	st1	upper	st1:2	explicit	4	4	7/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:55:11	""	T002495:38	3.5	0.25
-T002495	39	st2	lower	st2:anon1	explicit	4	4	7/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:76:18	""	T002495:39	3.5	0.125
-T002495	40	st2	lower	st2:anon1	explicit	4	4	29/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:76:22	""	T002495:40	3.625	0.125
-T002495	41	st1	upper	st1:1	explicit	4	4	15/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:39:9	""	T002495:41	3.75	0.25
-T002495	42	st1	upper	st1:2	explicit	4	4	15/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:55:15	""	T002495:42	3.75	0.25
-T002495	43	st1	upper	st1:2	explicit	4	4	15/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:55:17	""	T002495:43	3.75	0.25
-T002495	44	st2	lower	st2:anon1	explicit	4	4	15/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:76:24	""	T002495:44	3.75	0.125
-T002495	45	st2	lower	st2:anon1	explicit	4	4	31/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:76:27	""	T002495:45	3.875	0.125
-T002495	46	st1	upper	st1:1	explicit	5	5	4/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:40:3	""	T002495:46	4.0	0.5
-T002495	47	st1	upper	st1:2	explicit	5	5	4/1	1/2	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:56:4	""	T002495:47	4.0	0.5
-T002495	48	st1	upper	st1:2	explicit	5	5	4/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:56:6	""	T002495:48	4.0	0.5
-T002495	49	st2	lower	st2:anon1	explicit	5	5	4/1	1/8	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-939.ly:77:3	""	T002495:49	4.0	0.125
-T002495	50	st2	lower	st2:anon1	explicit	5	5	33/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:77:10	""	T002495:50	4.125	0.125
-T002495	51	st2	lower	st2:anon1	explicit	5	5	17/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-939.ly:77:12	""	T002495:51	4.25	0.125
-T002495	52	st2	lower	st2:anon1	explicit	5	5	35/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-939.ly:77:16	""	T002495:52	4.375	0.125
-T002495	53	st1	upper	st1:1	explicit	5	5	9/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:40:6	""	T002495:53	4.5	0.25
-T002495	54	st1	upper	st1:2	explicit	5	5	9/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:56:10	""	T002495:54	4.5	0.25
-T002495	55	st2	lower	st2:anon1	explicit	5	5	9/2	1/8	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-939.ly:77:20	""	T002495:55	4.5	0.125
-T002495	56	st2	lower	st2:anon1	explicit	5	5	37/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:77:26	""	T002495:56	4.625	0.125
-T002495	57	st1	upper	st1:1	explicit	5	5	19/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:40:9	""	T002495:57	4.75	0.25
-T002495	58	st1	upper	st1:2	explicit	5	5	19/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:56:14	""	T002495:58	4.75	0.25
-T002495	59	st1	upper	st1:2	explicit	5	5	19/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:56:16	""	T002495:59	4.75	0.25
-T002495	60	st2	lower	st2:anon1	explicit	5	5	19/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv-939.ly:77:28	""	T002495:60	4.75	0.125
-T002495	61	st2	lower	st2:anon1	explicit	5	5	39/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	bwv-939.ly:77:31	""	T002495:61	4.875	0.125
-T002495	62	st1	upper	st1:1	explicit	6	6	5/1	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:41:3	""	T002495:62	5.0	0.125
-T002495	63	st1	upper	st1:2	explicit	6	6	5/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:57:4	""	T002495:63	5.0	0.125
-T002495	64	st1	upper	st1:2	explicit	6	6	5/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:57:6	""	T002495:64	5.0	0.125
-T002495	65	st2	lower	st2:anon1	explicit	6	6	5/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:78:3	""	T002495:65	5.0	0.5
-T002495	66	st1	upper	st1:1	explicit	6	6	41/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:41:6	""	T002495:66	5.125	0.125
-T002495	67	st1	upper	st1:1	explicit	6	6	21/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:41:12	""	T002495:67	5.25	0.125
-T002495	68	st1	upper	st1:1	explicit	6	6	43/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:41:14	""	T002495:68	5.375	0.125
-T002495	69	st1	upper	st1:1	explicit	6	6	11/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:41:18	""	T002495:69	5.5	0.25
-T002495	70	st1	upper	st1:2	explicit	6	6	11/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:57:15	""	T002495:70	5.5	0.25
-T002495	71	st2	lower	st2:anon1	explicit	6	6	11/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:78:6	""	T002495:71	5.5	0.25
-T002495	72	st1	upper	st1:1	explicit	6	6	23/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:41:21	""	T002495:72	5.75	0.25
-T002495	73	st1	upper	st1:2	explicit	6	6	23/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:57:18	""	T002495:73	5.75	0.25
-T002495	74	st2	lower	st2:anon1	explicit	6	6	23/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:78:9	""	T002495:74	5.75	0.25
-T002495	75	st1	upper	st1:1	explicit	7	7	6/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:42:3	""	T002495:75	6.0	0.5
-T002495	76	st1	upper	st1:2	explicit	7	7	6/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:58:3	""	T002495:76	6.0	0.5
-T002495	77	st2	lower	st2:anon1	explicit	7	7	6/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv-939.ly:79:3	""	T002495:77	6.0	0.125
-T002495	78	st2	lower	st2:anon1	explicit	7	7	49/8	1/8	1/8	false	false	false	A	0	2	45		""	""	false					false	bwv-939.ly:79:8	""	T002495:78	6.125	0.125
-T002495	79	st2	lower	st2:anon1	explicit	7	7	25/4	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:79:11	""	T002495:79	6.25	0.125
-T002495	80	st2	lower	st2:anon1	explicit	7	7	51/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:79:13	""	T002495:80	6.375	0.125
-T002495	81	st1	upper	st1:1	explicit	7	7	13/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:42:6	""	T002495:81	6.5	0.25
-T002495	82	st1	upper	st1:2	explicit	7	7	13/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:58:6	""	T002495:82	6.5	0.25
-T002495	83	st2	lower	st2:anon1	explicit	7	7	13/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:79:17	""	T002495:83	6.5	0.125
-T002495	84	st2	lower	st2:anon1	explicit	7	7	53/8	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	bwv-939.ly:79:21	""	T002495:84	6.625	0.125
-T002495	85	st1	upper	st1:1	explicit	7	7	27/4	1/4	3/4	false	false	false	A	0	4	69	start	""	""	false					false	bwv-939.ly:42:10	""	T002495:85	6.75	0.25
-T002495	86	st1	upper	st1:1	explicit	7	7	27/4	1/4	3/4	false	false	false	C	0	5	72	start	""	""	false					false	bwv-939.ly:42:12	""	T002495:86	6.75	0.25
-T002495	87	st1	upper	st1:2	explicit	7	7	27/4	1/4	3/4	false	false	false	E	0	4	64	start	""	""	false					false	bwv-939.ly:58:9	""	T002495:87	6.75	0.25
-T002495	88	st2	lower	st2:anon1	explicit	7	7	27/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:79:23	""	T002495:88	6.75	0.125
-T002495	89	st2	lower	st2:anon1	explicit	7	7	55/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:79:26	""	T002495:89	6.875	0.125
-T002495	90	st1	upper	st1:1	explicit	8	8	7/1	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	bwv-939.ly:43:4	""	T002495:90	7.0	0.125
-T002495	91	st1	upper	st1:1	explicit	8	8	7/1	1/8	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	bwv-939.ly:43:6	""	T002495:91	7.0	0.125
-T002495	92	st1	upper	st1:2	explicit	8	8	7/1	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	bwv-939.ly:59:3	""	T002495:92	7.0	0.125
-T002495	93	st2	lower	st2:anon1	explicit	8	8	7/1	1/2	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-939.ly:80:3	""	T002495:93	7.0	0.5
-T002495	94	st1	upper	st1:1	explicit	8	8	57/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-939.ly:43:10	""	T002495:94	7.125	0.125
-T002495	95	st1	upper	st1:1	explicit	8	8	29/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-939.ly:43:16	""	T002495:95	7.25	0.125
-T002495	96	st1	upper	st1:1	explicit	8	8	59/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:43:20	""	T002495:96	7.375	0.125
-T002495	97	st1	upper	st1:1	explicit	8	8	15/2	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-939.ly:43:24	""	T002495:97	7.5	0.125
-T002495	98	st2	lower	st2:anon1	explicit	8	8	15/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:80:7	""	T002495:98	7.5	0.25
-T002495	99	st1	upper	st1:1	explicit	8	8	61/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv-939.ly:43:30	""	T002495:99	7.625	0.125
-T002495	100	st1	upper	st1:1	explicit	8	8	31/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:43:32	""	T002495:100	7.75	0.125
-T002495	101	st2	lower	st2:anon1	explicit	8	8	31/4	1/4	3/4	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:80:10	""	T002495:101	7.75	0.25
-T002495	102	st1	upper	st1:1	explicit	8	8	63/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:43:35	""	T002495:102	7.875	0.125
-T002495	103	st1	upper	st1:1	explicit	9	9	8/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:44:3	""	T002495:103	8.0	0.125
-T002495	104	st2	lower	st2:anon1	explicit	9	9	8/1	1/4	0/1	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:81:3	""	T002495:104	8.0	0.25
-T002495	105	st1	upper	st1:1	explicit	9	9	65/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:44:8	""	T002495:105	8.125	0.125
-T002495	106	st1	upper	st1:1	explicit	9	9	33/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:44:10	""	T002495:106	8.25	0.125
-T002495	107	st2	lower	st2:anon1	explicit	9	9	33/4	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:81:15	""	T002495:107	8.25	0.25
-T002495	108	st1	upper	st1:1	explicit	9	9	67/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:44:12	""	T002495:108	8.375	0.125
-T002495	109	st1	upper	st1:1	explicit	9	9	17/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:44:16	""	T002495:109	8.5	0.125
-T002495	110	st2	lower	st2:anon1	explicit	9	9	17/2	1/4	1/2	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:81:18	""	T002495:110	8.5	0.25
-T002495	111	st1	upper	st1:1	explicit	9	9	69/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:44:20	""	T002495:111	8.625	0.125
-T002495	112	st1	upper	st1:1	explicit	9	9	35/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	bwv-939.ly:44:22	""	T002495:112	8.75	0.125
-T002495	113	st2	lower	st2:anon1	explicit	9	9	35/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:81:30	""	T002495:113	8.75	0.25
-T002495	114	st1	upper	st1:1	explicit	9	9	71/8	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:44:25	""	T002495:114	8.875	0.125
-T002495	115	st1	upper	st1:1	explicit	10	10	9/1	1/8	0/1	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:45:3	""	T002495:115	9.0	0.125
-T002495	116	st2	lower	st2:anon1	explicit	10	10	9/1	1/4	0/1	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:82:3	""	T002495:116	9.0	0.25
-T002495	117	st1	upper	st1:1	explicit	10	10	73/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:45:8	""	T002495:117	9.125	0.125
-T002495	118	st1	upper	st1:1	explicit	10	10	37/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:45:11	""	T002495:118	9.25	0.125
-T002495	119	st2	lower	st2:anon1	explicit	10	10	37/4	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:82:16	""	T002495:119	9.25	0.25
-T002495	120	st1	upper	st1:1	explicit	10	10	75/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:45:13	""	T002495:120	9.375	0.125
-T002495	121	st1	upper	st1:1	explicit	10	10	19/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:45:17	""	T002495:121	9.5	0.125
-T002495	122	st2	lower	st2:anon1	explicit	10	10	19/2	1/4	1/2	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:82:19	""	T002495:122	9.5	0.25
-T002495	123	st1	upper	st1:1	explicit	10	10	77/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:45:21	""	T002495:123	9.625	0.125
-T002495	124	st1	upper	st1:1	explicit	10	10	39/4	1/8	3/4	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:45:23	""	T002495:124	9.75	0.125
-T002495	125	st2	lower	st2:anon1	explicit	10	10	39/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:82:31	""	T002495:125	9.75	0.25
-T002495	126	st1	upper	st1:1	explicit	10	10	79/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:45:26	""	T002495:126	9.875	0.125
-T002495	127	st1	upper	st1:1	explicit	11	11	10/1	1/8	0/1	false	false	false	F	1	5	78		""	""	false					false	bwv-939.ly:46:3	""	T002495:127	10.0	0.125
-T002495	128	st2	lower	st2:anon1	explicit	11	11	10/1	1/4	0/1	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:83:3	""	T002495:128	10.0	0.25
-T002495	129	st1	upper	st1:1	explicit	11	11	81/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:46:10	""	T002495:129	10.125	0.125
-T002495	130	st1	upper	st1:1	explicit	11	11	41/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:46:13	""	T002495:130	10.25	0.125
-T002495	131	st2	lower	st2:anon1	explicit	11	11	41/4	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:83:16	""	T002495:131	10.25	0.25
-T002495	132	st1	upper	st1:1	explicit	11	11	83/8	1/8	3/8	false	false	false	F	1	5	78		""	""	false					false	bwv-939.ly:46:15	""	T002495:132	10.375	0.125
-T002495	133	st1	upper	st1:1	explicit	11	11	21/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:46:21	""	T002495:133	10.5	0.125
-T002495	134	st2	lower	st2:anon1	explicit	11	11	21/2	1/4	1/2	false	false	false	G	0	3	55		mordent	""	false					false	bwv-939.ly:83:19	""	T002495:134	10.5	0.25
-T002495	135	st1	upper	st1:1	explicit	11	11	85/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:46:25	""	T002495:135	10.625	0.125
-T002495	136	st1	upper	st1:1	explicit	11	11	43/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	bwv-939.ly:46:27	""	T002495:136	10.75	0.125
-T002495	137	st2	lower	st2:anon1	explicit	11	11	43/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:83:31	""	T002495:137	10.75	0.25
-T002495	138	st1	upper	st1:1	explicit	11	11	87/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	bwv-939.ly:46:30	""	T002495:138	10.875	0.125
-T002495	139	st1	upper	st1:1	explicit	12	12	11/1	1/2	0/1	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:47:3	""	T002495:139	11.0	0.5
-T002495	140	st1	upper	st1:2	explicit	12	12	11/1	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:61:4	""	T002495:140	11.0	0.5
-T002495	141	st1	upper	st1:2	explicit	12	12	11/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:61:7	""	T002495:141	11.0	0.5
-T002495	142	st2	lower	st2:anon1	explicit	12	12	11/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:84:3	""	T002495:142	11.0	0.125
-T002495	143	st2	lower	st2:anon1	explicit	12	12	89/8	1/8	1/8	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:84:9	""	T002495:143	11.125	0.125
-T002495	144	st2	lower	st2:anon1	explicit	12	12	45/4	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv-939.ly:84:12	""	T002495:144	11.25	0.125
-T002495	145	st2	lower	st2:anon1	explicit	12	12	91/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:84:14	""	T002495:145	11.375	0.125
-T002495	146	st1	upper	st1:1	explicit	12	12	23/2	1/4	1/2	true	false	false						""	""	false					false	bwv-939.ly:47:6	""	T002495:146	11.5	0.25
-T002495	147	st2	lower	st2:anon1	explicit	12	12	23/2	1/8	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv-939.ly:84:18	""	T002495:147	11.5	0.125
-T002495	148	st2	lower	st2:anon1	explicit	12	12	93/8	1/8	5/8	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:84:22	""	T002495:148	11.625	0.125
-T002495	149	st1	upper	st1:2	explicit	12	12	47/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:61:14	""	T002495:149	11.75	0.25
-T002495	150	st2	lower	st2:anon1	explicit	12	12	47/4	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	bwv-939.ly:84:24	""	T002495:150	11.75	0.125
-T002495	151	st2	lower	st2:anon1	explicit	12	12	95/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:84:27	""	T002495:151	11.875	0.125
-T002495	152	st1	upper	st1:1	explicit	13	13	12/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:48:3	""	T002495:152	12.0	0.125
-T002495	153	st2	lower	st2:anon1	explicit	13	13	12/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:85:3	""	T002495:153	12.0	0.125
-T002495	154	st1	upper	st1:1	explicit	13	13	97/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:48:9	""	T002495:154	12.125	0.125
-T002495	155	st2	lower	st2:anon1	explicit	13	13	97/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:85:8	""	T002495:155	12.125	0.125
-T002495	156	st1	upper	st1:1	explicit	13	13	49/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:48:11	""	T002495:156	12.25	0.125
-T002495	157	st2	lower	st2:anon1	explicit	13	13	49/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:85:10	""	T002495:157	12.25	0.125
-T002495	158	st1	upper	st1:1	explicit	13	13	99/8	1/8	3/8	false	false	false	C	0	6	84		""	""	false					false	bwv-939.ly:48:13	""	T002495:158	12.375	0.125
-T002495	159	st2	lower	st2:anon1	explicit	13	13	99/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:85:12	""	T002495:159	12.375	0.125
-T002495	160	st1	upper	st1:1	explicit	13	13	25/2	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:48:17	""	T002495:160	12.5	0.125
-T002495	161	st2	lower	st2:anon1	explicit	13	13	25/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:85:16	""	T002495:161	12.5	0.125
-T002495	162	st1	upper	st1:1	explicit	13	13	101/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:48:21	""	T002495:162	12.625	0.125
-T002495	163	st2	lower	st2:anon1	explicit	13	13	101/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:85:20	""	T002495:163	12.625	0.125
-T002495	164	st1	upper	st1:1	explicit	13	13	51/4	1/8	3/4	false	false	false	B	-1	5	82		""	""	false					false	bwv-939.ly:48:23	""	T002495:164	12.75	0.125
-T002495	165	st2	lower	st2:anon1	explicit	13	13	51/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv-939.ly:85:22	""	T002495:165	12.75	0.125
-T002495	166	st1	upper	st1:1	explicit	13	13	103/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:48:28	""	T002495:166	12.875	0.125
-T002495	167	st2	lower	st2:anon1	explicit	13	13	103/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:85:25	""	T002495:167	12.875	0.125
-T002495	168	st1	upper	st1:1	explicit	14	14	13/1	1/16	0/1	false	false	false	A	0	5	81		""	""	false					false	bwv-939.ly:49:3	""	T002495:168	13.0	0.0625
-T002495	169	st2	lower	st2:anon1	explicit	14	14	13/1	1/1	0/1	false	false	false	F	0	3	53	start	""	""	false					false	bwv-939.ly:86:3	""	T002495:169	13.0	1.0
-T002495	170	st1	upper	st1:1	explicit	14	14	209/16	1/16	1/16	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:49:9	""	T002495:170	13.0625	0.0625
-T002495	171	st1	upper	st1:1	explicit	14	14	105/8	1/16	1/8	false	false	false	F	0	5	77		""	""	false					false	bwv-939.ly:49:11	""	T002495:171	13.125	0.0625
-T002495	172	st1	upper	st1:1	explicit	14	14	211/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:49:13	""	T002495:172	13.1875	0.0625
-T002495	173	st1	upper	st1:1	explicit	14	14	53/4	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:49:17	""	T002495:173	13.25	0.0625
-T002495	174	st1	upper	st1:1	explicit	14	14	213/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:49:21	""	T002495:174	13.3125	0.0625
-T002495	175	st1	upper	st1:1	explicit	14	14	107/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:49:23	""	T002495:175	13.375	0.0625
-T002495	176	st1	upper	st1:1	explicit	14	14	215/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:49:25	""	T002495:176	13.4375	0.0625
-T002495	177	st1	upper	st1:1	explicit	14	14	27/2	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:49:29	""	T002495:177	13.5	0.0625
-T002495	178	st1	upper	st1:1	explicit	14	14	217/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:49:33	""	T002495:178	13.5625	0.0625
-T002495	179	st1	upper	st1:1	explicit	14	14	109/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-939.ly:49:35	""	T002495:179	13.625	0.0625
-T002495	180	st1	upper	st1:1	explicit	14	14	219/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:49:37	""	T002495:180	13.6875	0.0625
-T002495	181	st1	upper	st1:1	explicit	14	14	55/4	1/16	3/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:49:41	""	T002495:181	13.75	0.0625
-T002495	182	st1	upper	st1:1	explicit	14	14	221/16	1/16	13/16	false	false	false	D	0	5	74		""	""	false					false	bwv-939.ly:49:45	""	T002495:182	13.8125	0.0625
-T002495	183	st1	upper	st1:1	explicit	14	14	111/8	1/16	7/8	false	false	false	E	0	5	76		""	""	false					false	bwv-939.ly:49:47	""	T002495:183	13.875	0.0625
-T002495	184	st1	upper	st1:1	explicit	14	14	223/16	1/16	15/16	false	false	false	F	0	5	77		""	""	false					false	bwv-939.ly:49:49	""	T002495:184	13.9375	0.0625
-T002495	185	st1	upper	st1:1	explicit	15	15	14/1	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	bwv-939.ly:50:3	""	T002495:185	14.0	0.25
-T002495	186	st2	lower	st2:anon1	explicit	15	15	14/1	1/8	0/1	false	false	false	F	0	3	53	stop	""	""	false					false	bwv-939.ly:87:3	""	T002495:186	14.0	0.125
-T002495	187	st2	lower	st2:anon1	explicit	15	15	113/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv-939.ly:87:8	""	T002495:187	14.125	0.125
-T002495	188	st1	upper	st1:1	explicit	15	15	57/4	1/2	1/4	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:50:6	""	T002495:188	14.25	0.5
-T002495	189	st1	upper	st1:2	explicit	15	15	57/4	1/2	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-939.ly:63:6	""	T002495:189	14.25	0.5
-T002495	190	st2	lower	st2:anon1	explicit	15	15	57/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-939.ly:87:10	""	T002495:190	14.25	0.125
-T002495	191	st2	lower	st2:anon1	explicit	15	15	115/8	1/8	3/8	false	false	false	C	0	3	48		""	""	false					false	bwv-939.ly:87:12	""	T002495:191	14.375	0.125
-T002495	192	st2	lower	st2:anon1	explicit	15	15	29/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-939.ly:87:16	""	T002495:192	14.5	0.25
-T002495	193	st1	upper	st1:1	explicit	15	15	59/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv-939.ly:50:10	""	T002495:193	14.75	0.25
-T002495	194	st1	upper	st1:2	explicit	15	15	59/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv-939.ly:63:9	""	T002495:194	14.75	0.25
-T002495	195	st2	lower	st2:anon1	explicit	15	15	59/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bwv-939.ly:87:20	""	T002495:195	14.75	0.25
-T002495	196	st1	upper	st1:1	explicit	16	16	15/1	1/1	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-939.ly:51:3	""	T002495:196	15.0	1.0
-T002495	197	st1	upper	st1:2	explicit	16	16	15/1	1/1	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-939.ly:64:3	""	T002495:197	15.0	1.0
-T002495	198	st2	lower	st2:anon1	explicit	16	16	15/1	1/1	0/1	false	false	false	C	0	2	36		""	""	false					false	bwv-939.ly:88:3	""	T002495:198	15.0	1.0
+T002495	0	st1	LH	st1:anon1	explicit	1	1	0/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:106:1	""	T002495:0	0.0	0.25
+T002495	1	st1	LH	st1:anon1	explicit	1	1	1/4	1/8	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:106:4	""	T002495:1	0.25	0.125
+T002495	2	st1	LH	st1:anon1	explicit	1	1	3/8	1/8	3/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:106:9	""	T002495:2	0.375	0.125
+T002495	3	st1	LH	st1:anon1	explicit	1	1	1/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:106:13	""	T002495:3	0.5	0.125
+T002495	4	st1	LH	st1:anon1	explicit	1	1	5/8	1/8	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:106:15	""	T002495:4	0.625	0.125
+T002495	5	st2	RH	st2:anon1	explicit	1	1	3/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:106:47	""	T002495:5	0.75	0.125
+T002495	6	st2	RH	st2:anon1	explicit	1	1	7/8	1/8	7/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:106:50	""	T002495:6	0.875	0.125
+T002495	7	st2	RH	st2:anon1	explicit	2	2	1/1	1/4	0/1	false	false	false	E	-1	4	63	start	""	""	false					false	bach-fugue17.ly:107:1	""	T002495:7	1.0	0.25
+T002495	8	st1	LH	st1:anon2	explicit	2	2	1/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:149:1	""	T002495:8	1.0	0.25
+T002495	9	st2	RH	st2:anon1	explicit	2	2	5/4	1/16	1/4	false	false	false	E	-1	4	63	stop	""	""	false					false	bach-fugue17.ly:107:6	""	T002495:9	1.25	0.0625
+T002495	10	st1	LH	st1:anon2	explicit	2	2	5/4	1/8	1/4	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:149:4	""	T002495:10	1.25	0.125
+T002495	11	st2	RH	st2:anon1	explicit	2	2	21/16	1/16	5/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:107:11	""	T002495:11	1.3125	0.0625
+T002495	12	st2	RH	st2:anon1	explicit	2	2	11/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:107:14	""	T002495:12	1.375	0.0625
+T002495	13	st1	LH	st1:anon2	explicit	2	2	11/8	1/8	3/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:149:8	""	T002495:13	1.375	0.125
+T002495	14	st2	RH	st2:anon1	explicit	2	2	23/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:107:16	""	T002495:14	1.4375	0.0625
+T002495	15	st2	RH	st2:anon1	explicit	2	2	3/2	1/16	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:107:19	""	T002495:15	1.5	0.0625
+T002495	16	st1	LH	st1:anon2	explicit	2	2	3/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:149:11	""	T002495:16	1.5	0.125
+T002495	17	st2	RH	st2:anon1	explicit	2	2	25/16	1/16	9/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:107:22	""	T002495:17	1.5625	0.0625
+T002495	18	st2	RH	st2:anon1	explicit	2	2	13/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:107:24	""	T002495:18	1.625	0.0625
+T002495	19	st1	LH	st1:anon2	explicit	2	2	13/8	1/8	5/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:149:13	""	T002495:19	1.625	0.125
+T002495	20	st2	RH	st2:anon1	explicit	2	2	27/16	1/16	11/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:107:26	""	T002495:20	1.6875	0.0625
+T002495	21	st2	RH	st2:anon1	explicit	2	2	7/4	1/16	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:107:29	""	T002495:21	1.75	0.0625
+T002495	22	st1	LH	st1:anon2	explicit	2	2	7/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:149:16	""	T002495:22	1.75	0.125
+T002495	23	st2	RH	st2:anon1	explicit	2	2	29/16	1/16	13/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:107:32	""	T002495:23	1.8125	0.0625
+T002495	24	st2	RH	st2:anon1	explicit	2	2	15/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:107:35	""	T002495:24	1.875	0.0625
+T002495	25	st1	LH	st1:anon2	explicit	2	2	15/8	1/8	7/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:149:19	""	T002495:25	1.875	0.125
+T002495	26	st2	RH	st2:anon1	explicit	2	2	31/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:107:37	""	T002495:26	1.9375	0.0625
+T002495	27	st2	RH	st2:anon1	explicit	3	3	2/1	1/16	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:108:1	""	T002495:27	2.0	0.0625
+T002495	28	st1	LH	st1:anon2	explicit	3	3	2/1	1/8	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:150:1	""	T002495:28	2.0	0.125
+T002495	29	st2	RH	st2:anon1	explicit	3	3	33/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:108:4	""	T002495:29	2.0625	0.0625
+T002495	30	st2	RH	st2:anon1	explicit	3	3	17/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:108:6	""	T002495:30	2.125	0.0625
+T002495	31	st1	LH	st1:anon2	explicit	3	3	17/8	1/8	1/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:150:4	""	T002495:31	2.125	0.125
+T002495	32	st2	RH	st2:anon1	explicit	3	3	35/16	1/16	3/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:108:8	""	T002495:32	2.1875	0.0625
+T002495	33	st2	RH	st2:anon1	explicit	3	3	9/4	1/2	1/4	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:108:11	""	T002495:33	2.25	0.5
+T002495	34	st1	LH	st1:anon2	explicit	3	3	9/4	1/8	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:150:8	""	T002495:34	2.25	0.125
+T002495	35	st1	LH	st1:anon2	explicit	3	3	19/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:150:12	""	T002495:35	2.375	0.125
+T002495	36	st1	LH	st1:anon2	explicit	3	3	5/2	1/8	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:150:14	""	T002495:36	2.5	0.125
+T002495	37	st1	LH	st1:anon2	explicit	3	3	21/8	1/8	5/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:150:17	""	T002495:37	2.625	0.125
+T002495	38	st2	RH	st2:anon1	explicit	3	3	11/4	1/4	3/4	false	false	false	F	0	4	65	start	""	""	false					false	bach-fugue17.ly:108:14	""	T002495:38	2.75	0.25
+T002495	39	st1	LH	st1:anon2	explicit	3	3	11/4	1/8	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:150:20	""	T002495:39	2.75	0.125
+T002495	40	st1	LH	st1:anon2	explicit	3	3	23/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:150:23	""	T002495:40	2.875	0.125
+T002495	41	st2	RH	st2:anon1	explicit	4	4	3/1	1/16	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	bach-fugue17.ly:109:1	""	T002495:41	3.0	0.0625
+T002495	42	st1	LH	st1:anon2	explicit	4	4	3/1	1/4	0/1	false	false	false	G	0	3	55	start	""	""	false					false	bach-fugue17.ly:151:1	""	T002495:42	3.0	0.25
+T002495	43	st2	RH	st2:anon1	explicit	4	4	49/16	1/16	1/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:109:5	""	T002495:43	3.0625	0.0625
+T002495	44	st2	RH	st2:anon1	explicit	4	4	25/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bach-fugue17.ly:109:8	""	T002495:44	3.125	0.0625
+T002495	45	st2	RH	st2:anon1	explicit	4	4	51/16	1/16	3/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:109:10	""	T002495:45	3.1875	0.0625
+T002495	46	st2	RH	st2:anon1	explicit	4	4	13/4	1/4	1/4	false	false	false	E	-1	4	63	start	""	""	false					false	bach-fugue17.ly:109:12	""	T002495:46	3.25	0.25
+T002495	47	st1	LH	st1:anon2	explicit	4	4	13/4	1/16	1/4	false	false	false	G	0	3	55	stop	""	""	false					false	bach-fugue17.ly:151:5	""	T002495:47	3.25	0.0625
+T002495	48	st1	LH	st1:anon2	explicit	4	4	53/16	1/16	5/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:151:9	""	T002495:48	3.3125	0.0625
+T002495	49	st1	LH	st1:anon2	explicit	4	4	27/8	1/16	3/8	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:151:12	""	T002495:49	3.375	0.0625
+T002495	50	st1	LH	st1:anon2	explicit	4	4	55/16	1/16	7/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:151:15	""	T002495:50	3.4375	0.0625
+T002495	51	st2	RH	st2:anon1	explicit	4	4	7/2	1/8	1/2	false	false	false	E	-1	4	63	stop	""	""	false					false	bach-fugue17.ly:109:17	""	T002495:51	3.5	0.125
+T002495	52	st1	LH	st1:anon2	explicit	4	4	7/2	1/16	1/2	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:151:18	""	T002495:52	3.5	0.0625
+T002495	53	st1	LH	st1:anon2	explicit	4	4	57/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:151:20	""	T002495:53	3.5625	0.0625
+T002495	54	st2	RH	st2:anon1	explicit	4	4	29/8	1/16	5/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:109:21	""	T002495:54	3.625	0.0625
+T002495	55	st1	LH	st1:anon2	explicit	4	4	29/8	1/16	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:151:22	""	T002495:55	3.625	0.0625
+T002495	56	st2	RH	st2:anon1	explicit	4	4	59/16	1/16	11/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:109:26	""	T002495:56	3.6875	0.0625
+T002495	57	st1	LH	st1:anon2	explicit	4	4	59/16	1/16	11/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:151:25	""	T002495:57	3.6875	0.0625
+T002495	58	st2	RH	st2:anon1	explicit	4	4	15/4	1/16	3/4	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:109:28	""	T002495:58	3.75	0.0625
+T002495	59	st1	LH	st1:anon2	explicit	4	4	15/4	1/16	3/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:151:27	""	T002495:59	3.75	0.0625
+T002495	60	st2	RH	st2:anon1	explicit	4	4	61/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:109:31	""	T002495:60	3.8125	0.0625
+T002495	61	st1	LH	st1:anon2	explicit	4	4	61/16	1/16	13/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:151:30	""	T002495:61	3.8125	0.0625
+T002495	62	st2	RH	st2:anon1	explicit	4	4	31/8	1/16	7/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:109:33	""	T002495:62	3.875	0.0625
+T002495	63	st1	LH	st1:anon2	explicit	4	4	31/8	1/16	7/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:151:32	""	T002495:63	3.875	0.0625
+T002495	64	st2	RH	st2:anon1	explicit	4	4	63/16	1/16	15/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:109:36	""	T002495:64	3.9375	0.0625
+T002495	65	st1	LH	st1:anon2	explicit	4	4	63/16	1/16	15/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:151:35	""	T002495:65	3.9375	0.0625
+T002495	66	st2	RH	st2:anon3	explicit	5	5	4/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:34:11	""	T002495:66	4.0	0.25
+T002495	67	st2	RH	st2:anon1	explicit	5	5	4/1	1/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:110:1	""	T002495:67	4.0	0.0625
+T002495	68	st1	LH	st1:anon2	explicit	5	5	4/1	1/16	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:152:11	""	T002495:68	4.0	0.0625
+T002495	69	st2	RH	st2:anon1	explicit	5	5	65/16	1/16	1/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:110:3	""	T002495:69	4.0625	0.0625
+T002495	70	st1	LH	st1:anon2	explicit	5	5	65/16	1/16	1/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:152:14	""	T002495:70	4.0625	0.0625
+T002495	71	st2	RH	st2:anon1	explicit	5	5	33/8	1/16	1/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:110:5	""	T002495:71	4.125	0.0625
+T002495	72	st1	LH	st1:anon2	explicit	5	5	33/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:152:17	""	T002495:72	4.125	0.0625
+T002495	73	st2	RH	st2:anon1	explicit	5	5	67/16	1/16	3/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:110:8	""	T002495:73	4.1875	0.0625
+T002495	74	st1	LH	st1:anon2	explicit	5	5	67/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:152:19	""	T002495:74	4.1875	0.0625
+T002495	75	st2	RH	st2:anon3	explicit	5	5	17/4	1/8	1/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:34:14	""	T002495:75	4.25	0.125
+T002495	76	st1	LH	st1:anon1	explicit	5	5	17/4	1/16	1/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:110:40	""	T002495:76	4.25	0.0625
+T002495	77	st1	LH	st1:anon2	explicit	5	5	17/4	1/4	1/4	false	false	false	A	-1	3	56	start	""	""	false					false	bach-fugue17.ly:152:22	""	T002495:77	4.25	0.25
+T002495	78	st1	LH	st1:anon1	explicit	5	5	69/16	1/16	5/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:110:42	""	T002495:78	4.3125	0.0625
+T002495	79	st2	RH	st2:anon3	explicit	5	5	35/8	1/8	3/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:34:19	""	T002495:79	4.375	0.125
+T002495	80	st1	LH	st1:anon1	explicit	5	5	35/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:110:45	""	T002495:80	4.375	0.0625
+T002495	81	st1	LH	st1:anon1	explicit	5	5	71/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:110:47	""	T002495:81	4.4375	0.0625
+T002495	82	st2	RH	st2:anon3	explicit	5	5	9/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:34:23	""	T002495:82	4.5	0.125
+T002495	83	st1	LH	st1:anon1	explicit	5	5	9/2	1/4	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:110:50	""	T002495:83	4.5	0.25
+T002495	84	st1	LH	st1:anon2	explicit	5	5	9/2	1/16	1/2	false	false	false	A	-1	3	56	stop	""	""	false					false	bach-fugue17.ly:152:27	""	T002495:84	4.5	0.0625
+T002495	85	st1	LH	st1:anon2	explicit	5	5	73/16	1/16	9/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:152:32	""	T002495:85	4.5625	0.0625
+T002495	86	st2	RH	st2:anon3	explicit	5	5	37/8	1/8	5/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:34:25	""	T002495:86	4.625	0.125
+T002495	87	st1	LH	st1:anon2	explicit	5	5	37/8	1/16	5/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:152:36	""	T002495:87	4.625	0.0625
+T002495	88	st1	LH	st1:anon2	explicit	5	5	75/16	1/16	11/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:152:39	""	T002495:88	4.6875	0.0625
+T002495	89	st2	RH	st2:anon3	explicit	5	5	19/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:34:28	""	T002495:89	4.75	0.125
+T002495	90	st1	LH	st1:anon1	explicit	5	5	19/4	1/4	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:110:54	""	T002495:90	4.75	0.25
+T002495	91	st1	LH	st1:anon2	explicit	5	5	19/4	1/16	3/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:152:41	""	T002495:91	4.75	0.0625
+T002495	92	st1	LH	st1:anon2	explicit	5	5	77/16	1/16	13/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:152:44	""	T002495:92	4.8125	0.0625
+T002495	93	st2	RH	st2:anon3	explicit	5	5	39/8	1/8	7/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:34:31	""	T002495:93	4.875	0.125
+T002495	94	st1	LH	st1:anon2	explicit	5	5	39/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:152:47	""	T002495:94	4.875	0.0625
+T002495	95	st1	LH	st1:anon2	explicit	5	5	79/16	1/16	15/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:152:49	""	T002495:95	4.9375	0.0625
+T002495	96	st2	RH	st2:anon3	explicit	6	6	5/1	3/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:35:1	""	T002495:96	5.0	0.75
+T002495	97	st2	RH	st2:anon4	explicit	6	6	5/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:70:1	""	T002495:97	5.0	0.25
+T002495	98	st1	LH	st1:anon1	explicit	6	6	5/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:111:1	""	T002495:98	5.0	0.25
+T002495	99	st1	LH	st1:anon2	explicit	6	6	5/1	1/16	0/1	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:153:1	""	T002495:99	5.0	0.0625
+T002495	100	st1	LH	st1:anon2	explicit	6	6	81/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:153:4	""	T002495:100	5.0625	0.0625
+T002495	101	st1	LH	st1:anon2	explicit	6	6	41/8	1/16	1/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:153:6	""	T002495:101	5.125	0.0625
+T002495	102	st1	LH	st1:anon2	explicit	6	6	83/16	1/16	3/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:153:9	""	T002495:102	5.1875	0.0625
+T002495	103	st2	RH	st2:anon4	explicit	6	6	21/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:70:4	""	T002495:103	5.25	0.125
+T002495	104	st1	LH	st1:anon1	explicit	6	6	21/4	1/16	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:111:3	""	T002495:104	5.25	0.0625
+T002495	105	st1	LH	st1:anon2	explicit	6	6	21/4	3/16	1/4	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:153:12	""	T002495:105	5.25	0.1875
+T002495	106	st1	LH	st1:anon1	explicit	6	6	85/16	1/16	5/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:111:8	""	T002495:106	5.3125	0.0625
+T002495	107	st2	RH	st2:anon4	explicit	6	6	43/8	1/8	3/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:70:8	""	T002495:107	5.375	0.125
+T002495	108	st1	LH	st1:anon1	explicit	6	6	43/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:111:11	""	T002495:108	5.375	0.125
+T002495	109	st1	LH	st1:anon2	explicit	6	6	87/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:153:16	""	T002495:109	5.4375	0.0625
+T002495	110	st2	RH	st2:anon4	explicit	6	6	11/2	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:70:11	""	T002495:110	5.5	0.125
+T002495	111	st1	LH	st1:anon1	explicit	6	6	11/2	3/16	1/2	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:111:14	""	T002495:111	5.5	0.1875
+T002495	112	st1	LH	st1:anon2	explicit	6	6	11/2	1/16	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:153:20	""	T002495:112	5.5	0.0625
+T002495	113	st1	LH	st1:anon2	explicit	6	6	89/16	1/16	9/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:153:23	""	T002495:113	5.5625	0.0625
+T002495	114	st2	RH	st2:anon4	explicit	6	6	45/8	1/8	5/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:70:13	""	T002495:114	5.625	0.125
+T002495	115	st1	LH	st1:anon2	explicit	6	6	45/8	1/8	5/8	false	false	false	G	0	3	55	start	""	""	false					false	bach-fugue17.ly:153:25	""	T002495:115	5.625	0.125
+T002495	116	st1	LH	st1:anon1	explicit	6	6	91/16	1/16	11/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:111:19	""	T002495:116	5.6875	0.0625
+T002495	117	st2	RH	st2:anon3	explicit	6	6	23/4	1/4	3/4	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:35:6	""	T002495:117	5.75	0.25
+T002495	118	st2	RH	st2:anon4	explicit	6	6	23/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:70:16	""	T002495:118	5.75	0.125
+T002495	119	st1	LH	st1:anon1	explicit	6	6	23/4	1/8	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:111:24	""	T002495:119	5.75	0.125
+T002495	120	st1	LH	st1:anon2	explicit	6	6	23/4	1/16	3/4	false	false	false	G	0	3	55	stop	""	""	false					false	bach-fugue17.ly:153:29	""	T002495:120	5.75	0.0625
+T002495	121	st1	LH	st1:anon2	explicit	6	6	93/16	1/16	13/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:153:33	""	T002495:121	5.8125	0.0625
+T002495	122	st2	RH	st2:anon4	explicit	6	6	47/8	1/8	7/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:70:19	""	T002495:122	5.875	0.125
+T002495	123	st1	LH	st1:anon1	explicit	6	6	47/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:111:28	""	T002495:123	5.875	0.125
+T002495	124	st1	LH	st1:anon2	explicit	6	6	47/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:153:35	""	T002495:124	5.875	0.0625
+T002495	125	st1	LH	st1:anon2	explicit	6	6	95/16	1/16	15/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:153:37	""	T002495:125	5.9375	0.0625
+T002495	126	st2	RH	st2:anon3	explicit	7	7	6/1	1/4	0/1	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:36:1	""	T002495:126	6.0	0.25
+T002495	127	st2	RH	st2:anon4	explicit	7	7	6/1	1/4	0/1	false	false	false	B	-1	4	70	start	""	""	false					false	bach-fugue17.ly:71:1	""	T002495:127	6.0	0.25
+T002495	128	st1	LH	st1:anon1	explicit	7	7	6/1	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:112:1	""	T002495:128	6.0	0.125
+T002495	129	st1	LH	st1:anon2	explicit	7	7	6/1	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:154:1	""	T002495:129	6.0	0.0625
+T002495	130	st1	LH	st1:anon2	explicit	7	7	97/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:154:3	""	T002495:130	6.0625	0.0625
+T002495	131	st1	LH	st1:anon1	explicit	7	7	49/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:112:4	""	T002495:131	6.125	0.125
+T002495	132	st1	LH	st1:anon2	explicit	7	7	49/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:154:6	""	T002495:132	6.125	0.0625
+T002495	133	st1	LH	st1:anon2	explicit	7	7	99/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:154:8	""	T002495:133	6.1875	0.0625
+T002495	134	st2	RH	st2:anon3	explicit	7	7	25/4	1/4	1/4	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:36:4	""	T002495:134	6.25	0.25
+T002495	135	st2	RH	st2:anon4	explicit	7	7	25/4	1/16	1/4	false	false	false	B	-1	4	70	stop	""	""	false					false	bach-fugue17.ly:71:6	""	T002495:135	6.25	0.0625
+T002495	136	st1	LH	st1:anon1	explicit	7	7	25/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:112:7	""	T002495:136	6.25	0.25
+T002495	137	st1	LH	st1:anon2	explicit	7	7	25/4	1/4	1/4	false	false	false	E	-1	3	51	start	""	""	false					false	bach-fugue17.ly:154:10	""	T002495:137	6.25	0.25
+T002495	138	st2	RH	st2:anon4	explicit	7	7	101/16	1/16	5/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:71:11	""	T002495:138	6.3125	0.0625
+T002495	139	st2	RH	st2:anon4	explicit	7	7	51/8	1/16	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:71:15	""	T002495:139	6.375	0.0625
+T002495	140	st2	RH	st2:anon4	explicit	7	7	103/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:71:17	""	T002495:140	6.4375	0.0625
+T002495	141	st2	RH	st2:anon3	explicit	7	7	13/2	1/2	1/2	false	false	false	F	0	5	77	start	""	""	false					false	bach-fugue17.ly:36:6	""	T002495:141	6.5	0.5
+T002495	142	st2	RH	st2:anon4	explicit	7	7	13/2	1/16	1/2	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:71:19	""	T002495:142	6.5	0.0625
+T002495	143	st1	LH	st1:anon1	explicit	7	7	13/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:112:10	""	T002495:143	6.5	0.5
+T002495	144	st1	LH	st1:anon2	explicit	7	7	13/2	1/8	1/2	false	false	false	E	-1	3	51	stop	""	""	false					false	bach-fugue17.ly:154:15	""	T002495:144	6.5	0.125
+T002495	145	st2	RH	st2:anon4	explicit	7	7	105/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:71:22	""	T002495:145	6.5625	0.0625
+T002495	146	st2	RH	st2:anon4	explicit	7	7	53/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:71:25	""	T002495:146	6.625	0.0625
+T002495	147	st1	LH	st1:anon2	explicit	7	7	53/8	1/8	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:154:19	""	T002495:147	6.625	0.125
+T002495	148	st2	RH	st2:anon4	explicit	7	7	107/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:71:27	""	T002495:148	6.6875	0.0625
+T002495	149	st2	RH	st2:anon4	explicit	7	7	27/4	1/16	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:71:30	""	T002495:149	6.75	0.0625
+T002495	150	st1	LH	st1:anon2	explicit	7	7	27/4	1/8	3/4	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:154:22	""	T002495:150	6.75	0.125
+T002495	151	st2	RH	st2:anon4	explicit	7	7	109/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:71:33	""	T002495:151	6.8125	0.0625
+T002495	152	st2	RH	st2:anon4	explicit	7	7	55/8	1/16	7/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:71:35	""	T002495:152	6.875	0.0625
+T002495	153	st1	LH	st1:anon2	explicit	7	7	55/8	1/8	7/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:154:25	""	T002495:153	6.875	0.125
+T002495	154	st2	RH	st2:anon4	explicit	7	7	111/16	1/16	15/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:71:37	""	T002495:154	6.9375	0.0625
+T002495	155	st2	RH	st2:anon3	explicit	8	8	7/1	1/16	0/1	false	false	false	F	0	5	77	stop	""	""	false					false	bach-fugue17.ly:37:1	""	T002495:155	7.0	0.0625
+T002495	156	st2	RH	st2:anon4	explicit	8	8	7/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:72:1	""	T002495:156	7.0	0.5
+T002495	157	st1	LH	st1:anon2	explicit	8	8	7/1	1/4	0/1	false	false	false	E	-1	3	51	start	""	""	false					false	bach-fugue17.ly:155:11	""	T002495:157	7.0	0.25
+T002495	158	st2	RH	st2:anon3	explicit	8	8	113/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:37:5	""	T002495:158	7.0625	0.0625
+T002495	159	st2	RH	st2:anon3	explicit	8	8	57/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:37:9	""	T002495:159	7.125	0.0625
+T002495	160	st2	RH	st2:anon3	explicit	8	8	115/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:37:11	""	T002495:160	7.1875	0.0625
+T002495	161	st2	RH	st2:anon3	explicit	8	8	29/4	1/4	1/4	false	false	false	E	-1	5	75	start	""	""	false					false	bach-fugue17.ly:37:13	""	T002495:161	7.25	0.25
+T002495	162	st1	LH	st1:anon2	explicit	8	8	29/4	1/16	1/4	false	false	false	E	-1	3	51	stop	""	""	false					false	bach-fugue17.ly:155:17	""	T002495:162	7.25	0.0625
+T002495	163	st1	LH	st1:anon2	explicit	8	8	117/16	1/16	5/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:155:22	""	T002495:163	7.3125	0.0625
+T002495	164	st1	LH	st1:anon2	explicit	8	8	59/8	1/16	3/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:155:25	""	T002495:164	7.375	0.0625
+T002495	165	st1	LH	st1:anon2	explicit	8	8	119/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:155:27	""	T002495:165	7.4375	0.0625
+T002495	166	st2	RH	st2:anon3	explicit	8	8	15/2	1/8	1/2	false	false	false	E	-1	5	75	stop	""	""	false					false	bach-fugue17.ly:37:18	""	T002495:166	7.5	0.125
+T002495	167	st2	RH	st2:anon4	explicit	8	8	15/2	1/2	1/2	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:72:4	""	T002495:167	7.5	0.5
+T002495	168	st1	LH	st1:anon2	explicit	8	8	15/2	1/16	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:155:29	""	T002495:168	7.5	0.0625
+T002495	169	st1	LH	st1:anon2	explicit	8	8	121/16	1/16	9/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:155:32	""	T002495:169	7.5625	0.0625
+T002495	170	st2	RH	st2:anon3	explicit	8	8	61/8	1/8	5/8	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:37:22	""	T002495:170	7.625	0.125
+T002495	171	st1	LH	st1:anon2	explicit	8	8	61/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:155:35	""	T002495:171	7.625	0.0625
+T002495	172	st1	LH	st1:anon2	explicit	8	8	123/16	1/16	11/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:155:37	""	T002495:172	7.6875	0.0625
+T002495	173	st2	RH	st2:anon3	explicit	8	8	31/4	1/8	3/4	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:37:25	""	T002495:173	7.75	0.125
+T002495	174	st1	LH	st1:anon2	explicit	8	8	31/4	1/16	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:155:40	""	T002495:174	7.75	0.0625
+T002495	175	st1	LH	st1:anon2	explicit	8	8	125/16	1/16	13/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:155:43	""	T002495:175	7.8125	0.0625
+T002495	176	st2	RH	st2:anon3	explicit	8	8	63/8	1/8	7/8	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:37:29	""	T002495:176	7.875	0.125
+T002495	177	st1	LH	st1:anon2	explicit	8	8	63/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:155:45	""	T002495:177	7.875	0.0625
+T002495	178	st1	LH	st1:anon2	explicit	8	8	127/16	1/16	15/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:155:47	""	T002495:178	7.9375	0.0625
+T002495	179	st2	RH	st2:anon3	explicit	9	9	8/1	1/4	0/1	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:38:1	""	T002495:179	8.0	0.25
+T002495	180	st2	RH	st2:anon4	explicit	9	9	8/1	1/16	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:73:1	""	T002495:180	8.0	0.0625
+T002495	181	st1	LH	st1:anon2	explicit	9	9	8/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:156:1	""	T002495:181	8.0	0.125
+T002495	182	st2	RH	st2:anon4	explicit	9	9	129/16	1/16	1/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:73:5	""	T002495:182	8.0625	0.0625
+T002495	183	st2	RH	st2:anon4	explicit	9	9	65/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:73:8	""	T002495:183	8.125	0.0625
+T002495	184	st1	LH	st1:anon2	explicit	9	9	65/8	1/8	1/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:156:4	""	T002495:184	8.125	0.125
+T002495	185	st2	RH	st2:anon4	explicit	9	9	131/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:73:10	""	T002495:185	8.1875	0.0625
+T002495	186	st2	RH	st2:anon3	explicit	9	9	33/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:38:6	""	T002495:186	8.25	0.25
+T002495	187	st2	RH	st2:anon4	explicit	9	9	33/4	1/2	1/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:73:12	""	T002495:187	8.25	0.5
+T002495	188	st1	LH	st1:anon2	explicit	9	9	33/4	1/16	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:156:7	""	T002495:188	8.25	0.0625
+T002495	189	st1	LH	st1:anon2	explicit	9	9	133/16	1/16	5/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:156:11	""	T002495:189	8.3125	0.0625
+T002495	190	st1	LH	st1:anon2	explicit	9	9	67/8	1/16	3/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:156:15	""	T002495:190	8.375	0.0625
+T002495	191	st1	LH	st1:anon2	explicit	9	9	135/16	1/16	7/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:156:18	""	T002495:191	8.4375	0.0625
+T002495	192	st2	RH	st2:anon3	explicit	9	9	17/2	1/2	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:38:8	""	T002495:192	8.5	0.5
+T002495	193	st1	LH	st1:anon2	explicit	9	9	17/2	1/16	1/2	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:156:20	""	T002495:193	8.5	0.0625
+T002495	194	st1	LH	st1:anon2	explicit	9	9	137/16	1/16	9/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:156:23	""	T002495:194	8.5625	0.0625
+T002495	195	st1	LH	st1:anon2	explicit	9	9	69/8	1/16	5/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:156:26	""	T002495:195	8.625	0.0625
+T002495	196	st1	LH	st1:anon2	explicit	9	9	139/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:156:28	""	T002495:196	8.6875	0.0625
+T002495	197	st2	RH	st2:anon4	explicit	9	9	35/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:73:16	""	T002495:197	8.75	0.25
+T002495	198	st1	LH	st1:anon2	explicit	9	9	35/4	1/16	3/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:156:31	""	T002495:198	8.75	0.0625
+T002495	199	st1	LH	st1:anon2	explicit	9	9	141/16	1/16	13/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:156:34	""	T002495:199	8.8125	0.0625
+T002495	200	st1	LH	st1:anon2	explicit	9	9	71/8	1/16	7/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:156:36	""	T002495:200	8.875	0.0625
+T002495	201	st1	LH	st1:anon2	explicit	9	9	143/16	1/16	15/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:156:39	""	T002495:201	8.9375	0.0625
+T002495	202	st2	RH	st2:anon3	explicit	10	10	9/1	1/2	0/1	false	false	false	A	-1	4	68	start	""	""	false					false	bach-fugue17.ly:39:1	""	T002495:202	9.0	0.5
+T002495	203	st2	RH	st2:anon4	explicit	10	10	9/1	1/8	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:74:1	""	T002495:203	9.0	0.125
+T002495	204	st1	LH	st1:anon1	explicit	10	10	9/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:114:1	""	T002495:204	9.0	0.25
+T002495	205	st1	LH	st1:anon2	explicit	10	10	9/1	1/4	0/1	false	false	false	C	0	3	48	start	""	""	false					false	bach-fugue17.ly:157:11	""	T002495:205	9.0	0.25
+T002495	206	st2	RH	st2:anon4	explicit	10	10	73/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:74:5	""	T002495:206	9.125	0.0625
+T002495	207	st2	RH	st2:anon4	explicit	10	10	147/16	1/16	3/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:74:9	""	T002495:207	9.1875	0.0625
+T002495	208	st2	RH	st2:anon4	explicit	10	10	37/4	1/16	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:74:11	""	T002495:208	9.25	0.0625
+T002495	209	st1	LH	st1:anon1	explicit	10	10	37/4	1/8	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:114:4	""	T002495:209	9.25	0.125
+T002495	210	st1	LH	st1:anon2	explicit	10	10	37/4	1/16	1/4	false	false	false	C	0	3	48	stop	""	""	false					false	bach-fugue17.ly:157:15	""	T002495:210	9.25	0.0625
+T002495	211	st2	RH	st2:anon4	explicit	10	10	149/16	1/16	5/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:74:14	""	T002495:211	9.3125	0.0625
+T002495	212	st1	LH	st1:anon2	explicit	10	10	149/16	1/16	5/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:157:19	""	T002495:212	9.3125	0.0625
+T002495	213	st2	RH	st2:anon4	explicit	10	10	75/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:74:17	""	T002495:213	9.375	0.0625
+T002495	214	st1	LH	st1:anon1	explicit	10	10	75/8	1/8	3/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:114:8	""	T002495:214	9.375	0.125
+T002495	215	st1	LH	st1:anon2	explicit	10	10	75/8	1/16	3/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:157:22	""	T002495:215	9.375	0.0625
+T002495	216	st2	RH	st2:anon4	explicit	10	10	151/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:74:19	""	T002495:216	9.4375	0.0625
+T002495	217	st1	LH	st1:anon2	explicit	10	10	151/16	1/16	7/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:157:25	""	T002495:217	9.4375	0.0625
+T002495	218	st2	RH	st2:anon3	explicit	10	10	19/2	1/16	1/2	false	false	false	A	-1	4	68	stop	""	""	false					false	bach-fugue17.ly:39:6	""	T002495:218	9.5	0.0625
+T002495	219	st2	RH	st2:anon4	explicit	10	10	19/2	1/8	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:74:22	""	T002495:219	9.5	0.125
+T002495	220	st1	LH	st1:anon1	explicit	10	10	19/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:114:12	""	T002495:220	9.5	0.125
+T002495	221	st1	LH	st1:anon2	explicit	10	10	19/2	1/4	1/2	false	false	false	F	0	3	53	start	""	""	false					false	bach-fugue17.ly:157:27	""	T002495:221	9.5	0.25
+T002495	222	st2	RH	st2:anon3	explicit	10	10	153/16	1/16	9/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:39:11	""	T002495:222	9.5625	0.0625
+T002495	223	st2	RH	st2:anon3	explicit	10	10	77/8	1/16	5/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:39:14	""	T002495:223	9.625	0.0625
+T002495	224	st2	RH	st2:anon4	explicit	10	10	77/8	1/8	5/8	true	false	false						""	""	false					false	bach-fugue17.ly:74:26	""	T002495:224	9.625	0.125
+T002495	225	st1	LH	st1:anon1	explicit	10	10	77/8	1/8	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:114:14	""	T002495:225	9.625	0.125
+T002495	226	st2	RH	st2:anon3	explicit	10	10	155/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:39:17	""	T002495:226	9.6875	0.0625
+T002495	227	st2	RH	st2:anon3	explicit	10	10	39/4	1/4	3/4	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:39:19	""	T002495:227	9.75	0.25
+T002495	228	st2	RH	st2:anon4	explicit	10	10	39/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:74:29	""	T002495:228	9.75	0.125
+T002495	229	st1	LH	st1:anon1	explicit	10	10	39/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:114:17	""	T002495:229	9.75	0.125
+T002495	230	st1	LH	st1:anon2	explicit	10	10	39/4	1/16	3/4	false	false	false	F	0	3	53	stop	""	""	false					false	bach-fugue17.ly:157:31	""	T002495:230	9.75	0.0625
+T002495	231	st1	LH	st1:anon2	explicit	10	10	157/16	1/16	13/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:157:35	""	T002495:231	9.8125	0.0625
+T002495	232	st1	LH	st1:anon4	ambiguous	10	10	79/8	1/8	7/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:75:32	""	T002495:232	9.875	0.125
+T002495	233	st1	LH	st1:anon1	explicit	10	10	79/8	1/8	7/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:114:20	""	T002495:233	9.875	0.125
+T002495	234	st1	LH	st1:anon2	explicit	10	10	79/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:157:38	""	T002495:234	9.875	0.0625
+T002495	235	st1	LH	st1:anon2	explicit	10	10	159/16	1/16	15/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:157:40	""	T002495:235	9.9375	0.0625
+T002495	236	st2	RH	st2:anon3	explicit	11	11	10/1	1/16	0/1	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:40:1	""	T002495:236	10.0	0.0625
+T002495	237	st2	RH	st2:anon4	explicit	11	11	10/1	1/8	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:76:1	""	T002495:237	10.0	0.125
+T002495	238	st1	LH	st1:anon1	explicit	11	11	10/1	1/4	0/1	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:115:1	""	T002495:238	10.0	0.25
+T002495	239	st1	LH	st1:anon2	explicit	11	11	10/1	1/16	0/1	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:158:1	""	T002495:239	10.0	0.0625
+T002495	240	st2	RH	st2:anon3	explicit	11	11	161/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:40:6	""	T002495:240	10.0625	0.0625
+T002495	241	st1	LH	st1:anon2	explicit	11	11	161/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:158:5	""	T002495:241	10.0625	0.0625
+T002495	242	st2	RH	st2:anon3	explicit	11	11	81/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:40:9	""	T002495:242	10.125	0.0625
+T002495	243	st2	RH	st2:anon4	explicit	11	11	81/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:76:6	""	T002495:243	10.125	0.125
+T002495	244	st1	LH	st1:anon2	explicit	11	11	81/8	1/16	1/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:158:7	""	T002495:244	10.125	0.0625
+T002495	245	st2	RH	st2:anon3	explicit	11	11	163/16	1/16	3/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:40:11	""	T002495:245	10.1875	0.0625
+T002495	246	st1	LH	st1:anon2	explicit	11	11	163/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:158:10	""	T002495:246	10.1875	0.0625
+T002495	247	st2	RH	st2:anon3	explicit	11	11	41/4	1/16	1/4	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:40:14	""	T002495:247	10.25	0.0625
+T002495	248	st2	RH	st2:anon4	explicit	11	11	41/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:76:9	""	T002495:248	10.25	0.25
+T002495	249	st1	LH	st1:anon1	explicit	11	11	41/4	1/2	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:115:5	""	T002495:249	10.25	0.5
+T002495	250	st1	LH	st1:anon2	explicit	11	11	41/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:158:13	""	T002495:250	10.25	0.125
+T002495	251	st2	RH	st2:anon3	explicit	11	11	165/16	1/16	5/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:40:17	""	T002495:251	10.3125	0.0625
+T002495	252	st2	RH	st2:anon3	explicit	11	11	83/8	1/16	3/8	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:40:19	""	T002495:252	10.375	0.0625
+T002495	253	st1	LH	st1:anon2	explicit	11	11	83/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:158:16	""	T002495:253	10.375	0.125
+T002495	254	st2	RH	st2:anon3	explicit	11	11	167/16	1/16	7/16	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:40:22	""	T002495:254	10.4375	0.0625
+T002495	255	st2	RH	st2:anon3	explicit	11	11	21/2	1/16	1/2	false	false	false	C	0	6	84		""	""	false					false	bach-fugue17.ly:40:25	""	T002495:255	10.5	0.0625
+T002495	256	st2	RH	st2:anon4	explicit	11	11	21/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:76:12	""	T002495:256	10.5	0.5
+T002495	257	st1	LH	st1:anon2	explicit	11	11	21/2	1/8	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:158:18	""	T002495:257	10.5	0.125
+T002495	258	st2	RH	st2:anon3	explicit	11	11	169/16	1/16	9/16	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:40:27	""	T002495:258	10.5625	0.0625
+T002495	259	st2	RH	st2:anon3	explicit	11	11	85/8	1/16	5/8	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:40:30	""	T002495:259	10.625	0.0625
+T002495	260	st1	LH	st1:anon2	explicit	11	11	85/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:158:21	""	T002495:260	10.625	0.125
+T002495	261	st2	RH	st2:anon3	explicit	11	11	171/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:40:33	""	T002495:261	10.6875	0.0625
+T002495	262	st2	RH	st2:anon3	explicit	11	11	43/4	1/16	3/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:40:35	""	T002495:262	10.75	0.0625
+T002495	263	st1	LH	st1:anon1	explicit	11	11	43/4	1/4	3/4	false	false	false	D	-1	4	61	start	""	""	false					false	bach-fugue17.ly:115:9	""	T002495:263	10.75	0.25
+T002495	264	st1	LH	st1:anon2	explicit	11	11	43/4	1/8	3/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:158:23	""	T002495:264	10.75	0.125
+T002495	265	st2	RH	st2:anon3	explicit	11	11	173/16	1/16	13/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:40:37	""	T002495:265	10.8125	0.0625
+T002495	266	st2	RH	st2:anon3	explicit	11	11	87/8	1/16	7/8	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:40:39	""	T002495:266	10.875	0.0625
+T002495	267	st1	LH	st1:anon2	explicit	11	11	87/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:158:26	""	T002495:267	10.875	0.125
+T002495	268	st2	RH	st2:anon3	explicit	11	11	175/16	1/16	15/16	false	false	false	C	0	6	84		""	""	false					false	bach-fugue17.ly:40:42	""	T002495:268	10.9375	0.0625
+T002495	269	st2	RH	st2:anon3	explicit	12	12	11/1	1/16	0/1	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:41:1	""	T002495:269	11.0	0.0625
+T002495	270	st1	LH	st1:anon1	explicit	12	12	11/1	1/4	0/1	false	false	false	D	-1	4	61	stop	""	""	false					false	bach-fugue17.ly:116:1	""	T002495:270	11.0	0.25
+T002495	271	st1	LH	st1:anon2	explicit	12	12	11/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:159:1	""	T002495:271	11.0	0.125
+T002495	272	st2	RH	st2:anon3	explicit	12	12	177/16	1/16	1/16	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:41:4	""	T002495:272	11.0625	0.0625
+T002495	273	st2	RH	st2:anon3	explicit	12	12	89/8	1/16	1/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:41:7	""	T002495:273	11.125	0.0625
+T002495	274	st1	LH	st1:anon2	explicit	12	12	89/8	1/8	1/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:159:3	""	T002495:274	11.125	0.125
+T002495	275	st2	RH	st2:anon3	explicit	12	12	179/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:41:9	""	T002495:275	11.1875	0.0625
+T002495	276	st2	RH	st2:anon3	explicit	12	12	45/4	1/16	1/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:41:11	""	T002495:276	11.25	0.0625
+T002495	277	st1	LH	st1:anon1	explicit	12	12	45/4	1/2	1/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:116:5	""	T002495:277	11.25	0.5
+T002495	278	st1	LH	st1:anon2	explicit	12	12	45/4	1/8	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:159:6	""	T002495:278	11.25	0.125
+T002495	279	st2	RH	st2:anon3	explicit	12	12	181/16	1/16	5/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:41:14	""	T002495:279	11.3125	0.0625
+T002495	280	st2	RH	st2:anon3	explicit	12	12	91/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:41:16	""	T002495:280	11.375	0.0625
+T002495	281	st1	LH	st1:anon2	explicit	12	12	91/8	1/8	3/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:159:9	""	T002495:281	11.375	0.125
+T002495	282	st2	RH	st2:anon3	explicit	12	12	183/16	1/16	7/16	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:41:18	""	T002495:282	11.4375	0.0625
+T002495	283	st2	RH	st2:anon3	explicit	12	12	23/2	1/16	1/2	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:41:21	""	T002495:283	11.5	0.0625
+T002495	284	st1	LH	st1:anon2	explicit	12	12	23/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:159:12	""	T002495:284	11.5	0.125
+T002495	285	st2	RH	st2:anon3	explicit	12	12	185/16	1/16	9/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:41:24	""	T002495:285	11.5625	0.0625
+T002495	286	st2	RH	st2:anon3	explicit	12	12	93/8	1/16	5/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:41:26	""	T002495:286	11.625	0.0625
+T002495	287	st1	LH	st1:anon2	explicit	12	12	93/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:159:14	""	T002495:287	11.625	0.125
+T002495	288	st2	RH	st2:anon3	explicit	12	12	187/16	1/16	11/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:41:28	""	T002495:288	11.6875	0.0625
+T002495	289	st2	RH	st2:anon3	explicit	12	12	47/4	1/16	3/4	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:41:31	""	T002495:289	11.75	0.0625
+T002495	290	st1	LH	st1:anon1	explicit	12	12	47/4	1/4	3/4	false	false	false	B	-1	3	58	start	""	""	false					false	bach-fugue17.ly:116:8	""	T002495:290	11.75	0.25
+T002495	291	st1	LH	st1:anon2	explicit	12	12	47/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:159:16	""	T002495:291	11.75	0.125
+T002495	292	st2	RH	st2:anon3	explicit	12	12	189/16	1/16	13/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:41:33	""	T002495:292	11.8125	0.0625
+T002495	293	st2	RH	st2:anon3	explicit	12	12	95/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:41:36	""	T002495:293	11.875	0.0625
+T002495	294	st1	LH	st1:anon2	explicit	12	12	95/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:159:18	""	T002495:294	11.875	0.125
+T002495	295	st2	RH	st2:anon3	explicit	12	12	191/16	1/16	15/16	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:41:38	""	T002495:295	11.9375	0.0625
+T002495	296	st2	RH	st2:anon3	explicit	13	13	12/1	1/16	0/1	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:42:1	""	T002495:296	12.0	0.0625
+T002495	297	st2	RH	st2:anon4	explicit	13	13	12/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:78:1	""	T002495:297	12.0	0.25
+T002495	298	st1	LH	st1:anon1	explicit	13	13	12/1	1/4	0/1	false	false	false	B	-1	3	58	stop	""	""	false					false	bach-fugue17.ly:117:1	""	T002495:298	12.0	0.25
+T002495	299	st1	LH	st1:anon2	explicit	13	13	12/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:160:1	""	T002495:299	12.0	0.125
+T002495	300	st2	RH	st2:anon3	explicit	13	13	193/16	1/16	1/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:42:3	""	T002495:300	12.0625	0.0625
+T002495	301	st2	RH	st2:anon3	explicit	13	13	97/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:42:5	""	T002495:301	12.125	0.0625
+T002495	302	st1	LH	st1:anon2	explicit	13	13	97/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:160:3	""	T002495:302	12.125	0.125
+T002495	303	st2	RH	st2:anon3	explicit	13	13	195/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:42:7	""	T002495:303	12.1875	0.0625
+T002495	304	st2	RH	st2:anon3	explicit	13	13	49/4	1/16	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:42:9	""	T002495:304	12.25	0.0625
+T002495	305	st2	RH	st2:anon4	explicit	13	13	49/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:78:4	""	T002495:305	12.25	0.125
+T002495	306	st1	LH	st1:anon1	explicit	13	13	49/4	1/8	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:117:5	""	T002495:306	12.25	0.125
+T002495	307	st1	LH	st1:anon2	explicit	13	13	49/4	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:160:5	""	T002495:307	12.25	0.125
+T002495	308	st2	RH	st2:anon3	explicit	13	13	197/16	1/16	5/16	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:42:11	""	T002495:308	12.3125	0.0625
+T002495	309	st2	RH	st2:anon3	explicit	13	13	99/8	1/16	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:42:13	""	T002495:309	12.375	0.0625
+T002495	310	st2	RH	st2:anon4	explicit	13	13	99/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:78:7	""	T002495:310	12.375	0.125
+T002495	311	st1	LH	st1:anon1	explicit	13	13	99/8	1/8	3/8	false	false	false	G	0	3	55	start	""	""	false					false	bach-fugue17.ly:117:9	""	T002495:311	12.375	0.125
+T002495	312	st1	LH	st1:anon2	explicit	13	13	99/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:160:7	""	T002495:312	12.375	0.125
+T002495	313	st2	RH	st2:anon3	explicit	13	13	199/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:42:15	""	T002495:313	12.4375	0.0625
+T002495	314	st2	RH	st2:anon3	explicit	13	13	25/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:42:17	""	T002495:314	12.5	0.125
+T002495	315	st2	RH	st2:anon4	explicit	13	13	25/2	1/8	1/2	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:78:10	""	T002495:315	12.5	0.125
+T002495	316	st1	LH	st1:anon1	explicit	13	13	25/2	1/16	1/2	false	false	false	G	0	3	55	stop	""	""	false					false	bach-fugue17.ly:117:12	""	T002495:316	12.5	0.0625
+T002495	317	st1	LH	st1:anon2	explicit	13	13	25/2	1/4	1/2	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:160:9	""	T002495:317	12.5	0.25
+T002495	318	st1	LH	st1:anon1	explicit	13	13	201/16	1/16	9/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:117:16	""	T002495:318	12.5625	0.0625
+T002495	319	st2	RH	st2:anon3	explicit	13	13	101/8	1/8	5/8	false	false	false	F	0	5	77	start	""	""	false					false	bach-fugue17.ly:42:21	""	T002495:319	12.625	0.125
+T002495	320	st2	RH	st2:anon4	explicit	13	13	101/8	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:78:13	""	T002495:320	12.625	0.125
+T002495	321	st1	LH	st1:anon1	explicit	13	13	101/8	1/16	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:117:19	""	T002495:321	12.625	0.0625
+T002495	322	st1	LH	st1:anon1	explicit	13	13	203/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:117:22	""	T002495:322	12.6875	0.0625
+T002495	323	st2	RH	st2:anon3	explicit	13	13	51/4	1/8	3/4	false	false	false	F	0	5	77	stop	""	""	false					false	bach-fugue17.ly:42:24	""	T002495:323	12.75	0.125
+T002495	324	st2	RH	st2:anon4	explicit	13	13	51/4	1/8	3/4	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:78:15	""	T002495:324	12.75	0.125
+T002495	325	st1	LH	st1:anon1	explicit	13	13	51/4	1/16	3/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:117:24	""	T002495:325	12.75	0.0625
+T002495	326	st1	LH	st1:anon2	explicit	13	13	51/4	1/4	3/4	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:160:12	""	T002495:326	12.75	0.25
+T002495	327	st1	LH	st1:anon1	explicit	13	13	205/16	1/16	13/16	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:117:26	""	T002495:327	12.8125	0.0625
+T002495	328	st2	RH	st2:anon3	explicit	13	13	103/8	1/16	7/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:42:26	""	T002495:328	12.875	0.0625
+T002495	329	st2	RH	st2:anon4	explicit	13	13	103/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:78:19	""	T002495:329	12.875	0.125
+T002495	330	st1	LH	st1:anon1	explicit	13	13	103/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:117:28	""	T002495:330	12.875	0.0625
+T002495	331	st2	RH	st2:anon3	explicit	13	13	207/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:42:30	""	T002495:331	12.9375	0.0625
+T002495	332	st1	LH	st1:anon1	explicit	13	13	207/16	1/16	15/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:117:30	""	T002495:332	12.9375	0.0625
+T002495	333	st2	RH	st2:anon3	explicit	14	14	13/1	1/16	0/1	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:43:1	""	T002495:333	13.0	0.0625
+T002495	334	st2	RH	st2:anon4	explicit	14	14	13/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:79:1	""	T002495:334	13.0	0.125
+T002495	335	st1	LH	st1:anon1	explicit	14	14	13/1	1/16	0/1	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:118:1	""	T002495:335	13.0	0.0625
+T002495	336	st1	LH	st1:anon2	explicit	14	14	13/1	1/4	0/1	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:161:1	""	T002495:336	13.0	0.25
+T002495	337	st2	RH	st2:anon3	explicit	14	14	209/16	1/16	1/16	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:43:3	""	T002495:337	13.0625	0.0625
+T002495	338	st1	LH	st1:anon1	explicit	14	14	209/16	1/16	1/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:118:4	""	T002495:338	13.0625	0.0625
+T002495	339	st2	RH	st2:anon3	explicit	14	14	105/8	1/16	1/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:43:5	""	T002495:339	13.125	0.0625
+T002495	340	st2	RH	st2:anon4	explicit	14	14	105/8	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:79:3	""	T002495:340	13.125	0.0625
+T002495	341	st1	LH	st1:anon1	explicit	14	14	105/8	1/16	1/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:118:7	""	T002495:341	13.125	0.0625
+T002495	342	st2	RH	st2:anon3	explicit	14	14	211/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:43:7	""	T002495:342	13.1875	0.0625
+T002495	343	st2	RH	st2:anon4	explicit	14	14	211/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:79:7	""	T002495:343	13.1875	0.0625
+T002495	344	st1	LH	st1:anon1	explicit	14	14	211/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:118:10	""	T002495:344	13.1875	0.0625
+T002495	345	st2	RH	st2:anon3	explicit	14	14	53/4	1/2	1/4	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:43:9	""	T002495:345	13.25	0.5
+T002495	346	st2	RH	st2:anon4	explicit	14	14	53/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:79:9	""	T002495:346	13.25	0.125
+T002495	347	st1	LH	st1:anon1	explicit	14	14	53/4	1/8	1/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:118:12	""	T002495:347	13.25	0.125
+T002495	348	st1	LH	st1:anon2	explicit	14	14	53/4	1/16	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:161:4	""	T002495:348	13.25	0.0625
+T002495	349	st1	LH	st1:anon2	explicit	14	14	213/16	1/16	5/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:161:8	""	T002495:349	13.3125	0.0625
+T002495	350	st2	RH	st2:anon4	explicit	14	14	107/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:79:12	""	T002495:350	13.375	0.125
+T002495	351	st1	LH	st1:anon1	explicit	14	14	107/8	1/8	3/8	true	false	false						""	""	false					false	bach-fugue17.ly:118:15	""	T002495:351	13.375	0.125
+T002495	352	st1	LH	st1:anon2	explicit	14	14	107/8	1/16	3/8	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:161:11	""	T002495:352	13.375	0.0625
+T002495	353	st1	LH	st1:anon2	explicit	14	14	215/16	1/16	7/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:161:13	""	T002495:353	13.4375	0.0625
+T002495	354	st2	RH	st2:anon4	explicit	14	14	27/2	1/8	1/2	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:79:14	""	T002495:354	13.5	0.125
+T002495	355	st1	LH	st1:anon1	explicit	14	14	27/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:118:18	""	T002495:355	13.5	0.5
+T002495	356	st1	LH	st1:anon2	explicit	14	14	27/2	1/16	1/2	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:161:16	""	T002495:356	13.5	0.0625
+T002495	357	st1	LH	st1:anon2	explicit	14	14	217/16	1/16	9/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:161:19	""	T002495:357	13.5625	0.0625
+T002495	358	st2	RH	st2:anon4	explicit	14	14	109/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:79:17	""	T002495:358	13.625	0.125
+T002495	359	st1	LH	st1:anon2	explicit	14	14	109/8	1/16	5/8	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:161:22	""	T002495:359	13.625	0.0625
+T002495	360	st1	LH	st1:anon2	explicit	14	14	219/16	1/16	11/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:161:24	""	T002495:360	13.6875	0.0625
+T002495	361	st2	RH	st2:anon3	explicit	14	14	55/4	1/4	3/4	false	false	false	G	0	5	79	start	""	""	false					false	bach-fugue17.ly:43:13	""	T002495:361	13.75	0.25
+T002495	362	st2	RH	st2:anon4	explicit	14	14	55/4	1/8	3/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:79:20	""	T002495:362	13.75	0.125
+T002495	363	st1	LH	st1:anon2	explicit	14	14	55/4	1/16	3/4	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:161:26	""	T002495:363	13.75	0.0625
+T002495	364	st1	LH	st1:anon2	explicit	14	14	221/16	1/16	13/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:161:29	""	T002495:364	13.8125	0.0625
+T002495	365	st2	RH	st2:anon4	explicit	14	14	111/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:79:23	""	T002495:365	13.875	0.125
+T002495	366	st1	LH	st1:anon2	explicit	14	14	111/8	1/16	7/8	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:161:31	""	T002495:366	13.875	0.0625
+T002495	367	st1	LH	st1:anon2	explicit	14	14	223/16	1/16	15/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:161:33	""	T002495:367	13.9375	0.0625
+T002495	368	st2	RH	st2:anon3	explicit	15	15	14/1	1/4	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	bach-fugue17.ly:44:1	""	T002495:368	14.0	0.25
+T002495	369	st2	RH	st2:anon4	explicit	15	15	14/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:80:1	""	T002495:369	14.0	0.125
+T002495	370	st1	LH	st1:anon2	explicit	15	15	14/1	1/16	0/1	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:162:11	""	T002495:370	14.0	0.0625
+T002495	371	st1	LH	st1:anon2	explicit	15	15	225/16	1/16	1/16	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:162:14	""	T002495:371	14.0625	0.0625
+T002495	372	st2	RH	st2:anon4	explicit	15	15	113/8	1/8	1/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:80:3	""	T002495:372	14.125	0.125
+T002495	373	st1	LH	st1:anon2	explicit	15	15	113/8	1/16	1/8	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:162:16	""	T002495:373	14.125	0.0625
+T002495	374	st1	LH	st1:anon2	explicit	15	15	227/16	1/16	3/16	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:162:18	""	T002495:374	14.1875	0.0625
+T002495	375	st2	RH	st2:anon3	explicit	15	15	57/4	1/2	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:44:3	""	T002495:375	14.25	0.5
+T002495	376	st2	RH	st2:anon4	explicit	15	15	57/4	1/8	1/4	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:80:6	""	T002495:376	14.25	0.125
+T002495	377	st1	LH	st1:anon2	explicit	15	15	57/4	1/16	1/4	false	false	false	D	-1	2	37		""	""	false					false	bach-fugue17.ly:162:21	""	T002495:377	14.25	0.0625
+T002495	378	st1	LH	st1:anon2	explicit	15	15	229/16	1/16	5/16	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:162:24	""	T002495:378	14.3125	0.0625
+T002495	379	st2	RH	st2:anon4	explicit	15	15	115/8	1/8	3/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:80:9	""	T002495:379	14.375	0.125
+T002495	380	st1	LH	st1:anon2	explicit	15	15	115/8	1/16	3/8	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:162:27	""	T002495:380	14.375	0.0625
+T002495	381	st1	LH	st1:anon2	explicit	15	15	231/16	1/16	7/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:162:29	""	T002495:381	14.4375	0.0625
+T002495	382	st2	RH	st2:anon4	explicit	15	15	29/2	1/16	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:80:12	""	T002495:382	14.5	0.0625
+T002495	383	st1	LH	st1:anon2	explicit	15	15	29/2	1/8	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:162:32	""	T002495:383	14.5	0.125
+T002495	384	st2	RH	st2:anon4	explicit	15	15	233/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:80:17	""	T002495:384	14.5625	0.0625
+T002495	385	st2	RH	st2:anon4	explicit	15	15	117/8	1/16	5/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:80:19	""	T002495:385	14.625	0.0625
+T002495	386	st1	LH	st1:anon2	explicit	15	15	117/8	1/8	5/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:162:35	""	T002495:386	14.625	0.125
+T002495	387	st2	RH	st2:anon4	explicit	15	15	235/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:80:22	""	T002495:387	14.6875	0.0625
+T002495	388	st2	RH	st2:anon3	explicit	15	15	59/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:44:6	""	T002495:388	14.75	0.25
+T002495	389	st2	RH	st2:anon4	explicit	15	15	59/4	1/16	3/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:80:24	""	T002495:389	14.75	0.0625
+T002495	390	st1	LH	st1:anon2	explicit	15	15	59/4	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:162:38	""	T002495:390	14.75	0.125
+T002495	391	st2	RH	st2:anon4	explicit	15	15	237/16	1/16	13/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:80:27	""	T002495:391	14.8125	0.0625
+T002495	392	st2	RH	st2:anon4	explicit	15	15	119/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:80:30	""	T002495:392	14.875	0.0625
+T002495	393	st1	LH	st1:anon2	explicit	15	15	119/8	1/8	7/8	false	false	false	C	0	2	36		""	""	false					false	bach-fugue17.ly:162:40	""	T002495:393	14.875	0.125
+T002495	394	st2	RH	st2:anon4	explicit	15	15	239/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:80:32	""	T002495:394	14.9375	0.0625
+T002495	395	st2	RH	st2:anon3	explicit	16	16	15/1	1/4	0/1	false	false	false	F	0	5	77	start	""	""	false					false	bach-fugue17.ly:45:1	""	T002495:395	15.0	0.25
+T002495	396	st2	RH	st2:anon4	explicit	16	16	15/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:81:1	""	T002495:396	15.0	0.25
+T002495	397	st1	LH	st1:anon2	explicit	16	16	15/1	1/16	0/1	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:163:1	""	T002495:397	15.0	0.0625
+T002495	398	st1	LH	st1:anon2	explicit	16	16	241/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:163:5	""	T002495:398	15.0625	0.0625
+T002495	399	st1	LH	st1:anon2	explicit	16	16	121/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:163:8	""	T002495:399	15.125	0.0625
+T002495	400	st1	LH	st1:anon2	explicit	16	16	243/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:163:10	""	T002495:400	15.1875	0.0625
+T002495	401	st2	RH	st2:anon3	explicit	16	16	61/4	1/16	1/4	false	false	false	F	0	5	77	stop	""	""	false					false	bach-fugue17.ly:45:5	""	T002495:401	15.25	0.0625
+T002495	402	st2	RH	st2:anon4	explicit	16	16	61/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:81:5	""	T002495:402	15.25	0.25
+T002495	403	st1	LH	st1:anon2	explicit	16	16	61/4	1/4	1/4	false	false	false	F	0	3	53	start	""	""	false					false	bach-fugue17.ly:163:12	""	T002495:403	15.25	0.25
+T002495	404	st2	RH	st2:anon3	explicit	16	16	245/16	1/16	5/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:45:9	""	T002495:404	15.3125	0.0625
+T002495	405	st2	RH	st2:anon3	explicit	16	16	123/8	1/16	3/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:45:12	""	T002495:405	15.375	0.0625
+T002495	406	st2	RH	st2:anon3	explicit	16	16	247/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:45:15	""	T002495:406	15.4375	0.0625
+T002495	407	st2	RH	st2:anon3	explicit	16	16	31/2	1/16	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:45:17	""	T002495:407	15.5	0.0625
+T002495	408	st2	RH	st2:anon4	explicit	16	16	31/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:81:8	""	T002495:408	15.5	0.5
+T002495	409	st1	LH	st1:anon2	explicit	16	16	31/2	1/8	1/2	false	false	false	F	0	3	53	stop	""	""	false					false	bach-fugue17.ly:163:16	""	T002495:409	15.5	0.125
+T002495	410	st2	RH	st2:anon3	explicit	16	16	249/16	1/16	9/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:45:20	""	T002495:410	15.5625	0.0625
+T002495	411	st2	RH	st2:anon3	explicit	16	16	125/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:45:23	""	T002495:411	15.625	0.0625
+T002495	412	st1	LH	st1:anon2	explicit	16	16	125/8	1/8	5/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:163:19	""	T002495:412	15.625	0.125
+T002495	413	st2	RH	st2:anon3	explicit	16	16	251/16	1/16	11/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:45:25	""	T002495:413	15.6875	0.0625
+T002495	414	st2	RH	st2:anon3	explicit	16	16	63/4	1/16	3/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:45:28	""	T002495:414	15.75	0.0625
+T002495	415	st1	LH	st1:anon2	explicit	16	16	63/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:163:22	""	T002495:415	15.75	0.125
+T002495	416	st2	RH	st2:anon3	explicit	16	16	253/16	1/16	13/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:45:31	""	T002495:416	15.8125	0.0625
+T002495	417	st2	RH	st2:anon3	explicit	16	16	127/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:45:34	""	T002495:417	15.875	0.0625
+T002495	418	st1	LH	st1:anon2	explicit	16	16	127/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:163:25	""	T002495:418	15.875	0.125
+T002495	419	st2	RH	st2:anon3	explicit	16	16	255/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:45:36	""	T002495:419	15.9375	0.0625
+T002495	420	st2	RH	st2:anon3	explicit	17	17	16/1	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	bach-fugue17.ly:46:1	""	T002495:420	16.0	0.0625
+T002495	421	st1	LH	st1:anon1	explicit	17	17	16/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:120:1	""	T002495:421	16.0	0.25
+T002495	422	st1	LH	st1:anon2	explicit	17	17	16/1	1/8	0/1	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:164:11	""	T002495:422	16.0	0.125
+T002495	423	st2	RH	st2:anon3	explicit	17	17	257/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:46:3	""	T002495:423	16.0625	0.0625
+T002495	424	st2	RH	st2:anon3	explicit	17	17	129/8	1/16	1/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:46:5	""	T002495:424	16.125	0.0625
+T002495	425	st1	LH	st1:anon2	explicit	17	17	129/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	bach-fugue17.ly:164:15	""	T002495:425	16.125	0.125
+T002495	426	st2	RH	st2:anon3	explicit	17	17	259/16	1/16	3/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:46:8	""	T002495:426	16.1875	0.0625
+T002495	427	st2	RH	st2:anon3	explicit	17	17	65/4	1/16	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:46:11	""	T002495:427	16.25	0.0625
+T002495	428	st1	LH	st1:anon1	explicit	17	17	65/4	1/8	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:120:4	""	T002495:428	16.25	0.125
+T002495	429	st1	LH	st1:anon2	explicit	17	17	65/4	1/4	1/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:164:17	""	T002495:429	16.25	0.25
+T002495	430	st2	RH	st2:anon3	explicit	17	17	261/16	1/16	5/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:46:13	""	T002495:430	16.3125	0.0625
+T002495	431	st2	RH	st2:anon3	explicit	17	17	131/8	1/16	3/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:46:16	""	T002495:431	16.375	0.0625
+T002495	432	st1	LH	st1:anon1	explicit	17	17	131/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:120:8	""	T002495:432	16.375	0.125
+T002495	433	st2	RH	st2:anon3	explicit	17	17	263/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:46:19	""	T002495:433	16.4375	0.0625
+T002495	434	st2	RH	st2:anon3	explicit	17	17	33/2	1/16	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:46:21	""	T002495:434	16.5	0.0625
+T002495	435	st1	LH	st1:anon1	explicit	17	17	33/2	1/8	1/2	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:120:11	""	T002495:435	16.5	0.125
+T002495	436	st1	LH	st1:anon2	explicit	17	17	33/2	1/4	1/2	false	false	false	G	-1	3	54		""	""	false					false	bach-fugue17.ly:164:22	""	T002495:436	16.5	0.25
+T002495	437	st2	RH	st2:anon3	explicit	17	17	265/16	1/16	9/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:46:24	""	T002495:437	16.5625	0.0625
+T002495	438	st2	RH	st2:anon3	explicit	17	17	133/8	1/16	5/8	false	false	false	G	-1	5	78		""	""	false					false	bach-fugue17.ly:46:27	""	T002495:438	16.625	0.0625
+T002495	439	st1	LH	st1:anon1	explicit	17	17	133/8	1/8	5/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:120:14	""	T002495:439	16.625	0.125
+T002495	440	st2	RH	st2:anon3	explicit	17	17	267/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:46:30	""	T002495:440	16.6875	0.0625
+T002495	441	st2	RH	st2:anon3	explicit	17	17	67/4	1/16	3/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:46:32	""	T002495:441	16.75	0.0625
+T002495	442	st1	LH	st1:anon1	explicit	17	17	67/4	1/8	3/4	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:120:17	""	T002495:442	16.75	0.125
+T002495	443	st1	LH	st1:anon2	explicit	17	17	67/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:164:25	""	T002495:443	16.75	0.125
+T002495	444	st2	RH	st2:anon3	explicit	17	17	269/16	1/16	13/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:46:35	""	T002495:444	16.8125	0.0625
+T002495	445	st2	RH	st2:anon3	explicit	17	17	135/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:46:38	""	T002495:445	16.875	0.0625
+T002495	446	st1	LH	st1:anon1	explicit	17	17	135/8	1/8	7/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:120:21	""	T002495:446	16.875	0.125
+T002495	447	st1	LH	st1:anon2	explicit	17	17	135/8	1/16	7/8	false	false	false	G	-1	3	54		""	""	false					false	bach-fugue17.ly:164:28	""	T002495:447	16.875	0.0625
+T002495	448	st2	RH	st2:anon3	explicit	17	17	271/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:46:40	""	T002495:448	16.9375	0.0625
+T002495	449	st1	LH	st1:anon2	explicit	17	17	271/16	1/16	15/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:164:33	""	T002495:449	16.9375	0.0625
+T002495	450	st2	RH	st2:anon3	explicit	18	18	17/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	bach-fugue17.ly:47:1	""	T002495:450	17.0	0.25
+T002495	451	st2	RH	st2:anon4	explicit	18	18	17/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:83:1	""	T002495:451	17.0	0.25
+T002495	452	st1	LH	st1:anon1	explicit	18	18	17/1	1/4	0/1	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:121:1	""	T002495:452	17.0	0.25
+T002495	453	st1	LH	st1:anon2	explicit	18	18	17/1	1/16	0/1	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:165:1	""	T002495:453	17.0	0.0625
+T002495	454	st1	LH	st1:anon2	explicit	18	18	273/16	1/16	1/16	false	false	false	G	-1	3	54		""	""	false					false	bach-fugue17.ly:165:4	""	T002495:454	17.0625	0.0625
+T002495	455	st1	LH	st1:anon2	explicit	18	18	137/8	1/16	1/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:165:7	""	T002495:455	17.125	0.0625
+T002495	456	st1	LH	st1:anon2	explicit	18	18	275/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:165:9	""	T002495:456	17.1875	0.0625
+T002495	457	st2	RH	st2:anon3	explicit	18	18	69/4	1/16	1/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:47:4	""	T002495:457	17.25	0.0625
+T002495	458	st2	RH	st2:anon4	explicit	18	18	69/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:83:4	""	T002495:458	17.25	0.125
+T002495	459	st1	LH	st1:anon1	explicit	18	18	69/4	1/2	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:121:4	""	T002495:459	17.25	0.5
+T002495	460	st1	LH	st1:anon2	explicit	18	18	69/4	1/16	1/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:165:12	""	T002495:460	17.25	0.0625
+T002495	461	st2	RH	st2:anon3	explicit	18	18	277/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:47:9	""	T002495:461	17.3125	0.0625
+T002495	462	st1	LH	st1:anon2	explicit	18	18	277/16	1/16	5/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:165:15	""	T002495:462	17.3125	0.0625
+T002495	463	st2	RH	st2:anon3	explicit	18	18	139/8	1/8	3/8	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:47:11	""	T002495:463	17.375	0.125
+T002495	464	st2	RH	st2:anon4	explicit	18	18	139/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:83:7	""	T002495:464	17.375	0.125
+T002495	465	st1	LH	st1:anon2	explicit	18	18	139/8	1/16	3/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:165:17	""	T002495:465	17.375	0.0625
+T002495	466	st1	LH	st1:anon2	explicit	18	18	279/16	1/16	7/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:165:20	""	T002495:466	17.4375	0.0625
+T002495	467	st2	RH	st2:anon3	explicit	18	18	35/2	1/8	1/2	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:47:16	""	T002495:467	17.5	0.125
+T002495	468	st2	RH	st2:anon4	explicit	18	18	35/2	1/8	1/2	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:83:10	""	T002495:468	17.5	0.125
+T002495	469	st1	LH	st1:anon2	explicit	18	18	35/2	1/16	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:165:23	""	T002495:469	17.5	0.0625
+T002495	470	st1	LH	st1:anon2	explicit	18	18	281/16	1/16	9/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:165:26	""	T002495:470	17.5625	0.0625
+T002495	471	st2	RH	st2:anon3	explicit	18	18	141/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:47:19	""	T002495:471	17.625	0.0625
+T002495	472	st2	RH	st2:anon4	explicit	18	18	141/8	1/8	5/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:83:13	""	T002495:472	17.625	0.125
+T002495	473	st1	LH	st1:anon2	explicit	18	18	141/8	1/16	5/8	false	false	false	G	-1	3	54		""	""	false					false	bach-fugue17.ly:165:28	""	T002495:473	17.625	0.0625
+T002495	474	st2	RH	st2:anon3	explicit	18	18	283/16	1/16	11/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:47:23	""	T002495:474	17.6875	0.0625
+T002495	475	st1	LH	st1:anon2	explicit	18	18	283/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:165:31	""	T002495:475	17.6875	0.0625
+T002495	476	st2	RH	st2:anon3	explicit	18	18	71/4	1/4	3/4	false	false	false	E	-1	5	75	start	""	""	false					false	bach-fugue17.ly:47:26	""	T002495:476	17.75	0.25
+T002495	477	st2	RH	st2:anon4	explicit	18	18	71/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:83:16	""	T002495:477	17.75	0.125
+T002495	478	st1	LH	st1:anon1	explicit	18	18	71/4	1/16	3/4	false	false	false	A	0	3	57		""	""	false					false	bach-fugue17.ly:121:9	""	T002495:478	17.75	0.0625
+T002495	479	st1	LH	st1:anon2	explicit	18	18	71/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:165:34	""	T002495:479	17.75	0.25
+T002495	480	st1	LH	st1:anon1	explicit	18	18	285/16	1/16	13/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:121:13	""	T002495:480	17.8125	0.0625
+T002495	481	st2	RH	st2:anon4	explicit	18	18	143/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	bach-fugue17.ly:83:19	""	T002495:481	17.875	0.125
+T002495	482	st1	LH	st1:anon1	explicit	18	18	143/8	1/16	7/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:121:16	""	T002495:482	17.875	0.0625
+T002495	483	st1	LH	st1:anon1	explicit	18	18	287/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	bach-fugue17.ly:121:18	""	T002495:483	17.9375	0.0625
+T002495	484	st2	RH	st2:anon3	explicit	19	19	18/1	1/16	0/1	false	false	false	E	-1	5	75	stop	""	""	false					false	bach-fugue17.ly:48:1	""	T002495:484	18.0	0.0625
+T002495	485	st2	RH	st2:anon4	explicit	19	19	18/1	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:84:1	""	T002495:485	18.0	0.25
+T002495	486	st1	LH	st1:anon1	explicit	19	19	18/1	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:122:1	""	T002495:486	18.0	0.125
+T002495	487	st1	LH	st1:anon2	explicit	19	19	18/1	1/4	0/1	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:166:1	""	T002495:487	18.0	0.25
+T002495	488	st2	RH	st2:anon3	explicit	19	19	289/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:48:6	""	T002495:488	18.0625	0.0625
+T002495	489	st2	RH	st2:anon3	explicit	19	19	145/8	1/16	1/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:48:8	""	T002495:489	18.125	0.0625
+T002495	490	st1	LH	st1:anon1	explicit	19	19	145/8	1/16	1/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:122:4	""	T002495:490	18.125	0.0625
+T002495	491	st2	RH	st2:anon3	explicit	19	19	291/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:48:11	""	T002495:491	18.1875	0.0625
+T002495	492	st1	LH	st1:anon1	explicit	19	19	291/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:122:9	""	T002495:492	18.1875	0.0625
+T002495	493	st2	RH	st2:anon3	explicit	19	19	73/4	1/8	1/4	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:48:13	""	T002495:493	18.25	0.125
+T002495	494	st2	RH	st2:anon4	explicit	19	19	73/4	1/16	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:84:5	""	T002495:494	18.25	0.0625
+T002495	495	st1	LH	st1:anon1	explicit	19	19	73/4	1/2	1/4	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:122:11	""	T002495:495	18.25	0.5
+T002495	496	st1	LH	st1:anon2	explicit	19	19	73/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:166:5	""	T002495:496	18.25	0.25
+T002495	497	st2	RH	st2:anon4	explicit	19	19	293/16	1/16	5/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:84:9	""	T002495:497	18.3125	0.0625
+T002495	498	st2	RH	st2:anon3	explicit	19	19	147/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:48:17	""	T002495:498	18.375	0.125
+T002495	499	st2	RH	st2:anon4	explicit	19	19	147/8	1/16	3/8	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:84:11	""	T002495:499	18.375	0.0625
+T002495	500	st2	RH	st2:anon4	explicit	19	19	295/16	1/16	7/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:84:14	""	T002495:500	18.4375	0.0625
+T002495	501	st2	RH	st2:anon3	explicit	19	19	37/2	1/8	1/2	false	false	false	G	-1	5	78		""	""	false					false	bach-fugue17.ly:48:19	""	T002495:501	18.5	0.125
+T002495	502	st2	RH	st2:anon4	explicit	19	19	37/2	1/16	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:84:17	""	T002495:502	18.5	0.0625
+T002495	503	st1	LH	st1:anon2	explicit	19	19	37/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:166:8	""	T002495:503	18.5	0.5
+T002495	504	st2	RH	st2:anon4	explicit	19	19	297/16	1/16	9/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:84:20	""	T002495:504	18.5625	0.0625
+T002495	505	st2	RH	st2:anon3	explicit	19	19	149/8	1/8	5/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:48:22	""	T002495:505	18.625	0.125
+T002495	506	st2	RH	st2:anon4	explicit	19	19	149/8	1/16	5/8	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:84:23	""	T002495:506	18.625	0.0625
+T002495	507	st2	RH	st2:anon4	explicit	19	19	299/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:84:26	""	T002495:507	18.6875	0.0625
+T002495	508	st2	RH	st2:anon3	explicit	19	19	75/4	1/8	3/4	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:48:25	""	T002495:508	18.75	0.125
+T002495	509	st2	RH	st2:anon4	explicit	19	19	75/4	1/16	3/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:84:28	""	T002495:509	18.75	0.0625
+T002495	510	st1	LH	st1:anon1	explicit	19	19	75/4	1/4	3/4	false	false	false	C	0	4	60	start	""	""	false					false	bach-fugue17.ly:122:15	""	T002495:510	18.75	0.25
+T002495	511	st2	RH	st2:anon4	explicit	19	19	301/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:84:31	""	T002495:511	18.8125	0.0625
+T002495	512	st2	RH	st2:anon3	explicit	19	19	151/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:48:28	""	T002495:512	18.875	0.125
+T002495	513	st2	RH	st2:anon4	explicit	19	19	151/8	1/16	7/8	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:84:33	""	T002495:513	18.875	0.0625
+T002495	514	st2	RH	st2:anon4	explicit	19	19	303/16	1/16	15/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:84:36	""	T002495:514	18.9375	0.0625
+T002495	515	st2	RH	st2:anon3	explicit	20	20	19/1	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:49:1	""	T002495:515	19.0	0.125
+T002495	516	st2	RH	st2:anon4	explicit	20	20	19/1	1/16	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:85:1	""	T002495:516	19.0	0.0625
+T002495	517	st1	LH	st1:anon1	explicit	20	20	19/1	1/4	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	bach-fugue17.ly:123:11	""	T002495:517	19.0	0.25
+T002495	518	st2	RH	st2:anon4	explicit	20	20	305/16	1/16	1/16	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:85:4	""	T002495:518	19.0625	0.0625
+T002495	519	st2	RH	st2:anon3	explicit	20	20	153/8	1/16	1/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:49:3	""	T002495:519	19.125	0.0625
+T002495	520	st2	RH	st2:anon4	explicit	20	20	153/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:85:7	""	T002495:520	19.125	0.0625
+T002495	521	st2	RH	st2:anon3	explicit	20	20	307/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:49:8	""	T002495:521	19.1875	0.0625
+T002495	522	st2	RH	st2:anon4	explicit	20	20	307/16	1/16	3/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:85:9	""	T002495:522	19.1875	0.0625
+T002495	523	st2	RH	st2:anon3	explicit	20	20	77/4	1/8	1/4	false	false	false	G	-1	5	78		""	""	false					false	bach-fugue17.ly:49:10	""	T002495:523	19.25	0.125
+T002495	524	st2	RH	st2:anon4	explicit	20	20	77/4	1/16	1/4	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:85:12	""	T002495:524	19.25	0.0625
+T002495	525	st1	LH	st1:anon1	explicit	20	20	77/4	1/2	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:123:14	""	T002495:525	19.25	0.5
+T002495	526	st2	RH	st2:anon4	explicit	20	20	309/16	1/16	5/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:85:15	""	T002495:526	19.3125	0.0625
+T002495	527	st2	RH	st2:anon3	explicit	20	20	155/8	1/8	3/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:49:14	""	T002495:527	19.375	0.125
+T002495	528	st2	RH	st2:anon4	explicit	20	20	155/8	1/16	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:85:18	""	T002495:528	19.375	0.0625
+T002495	529	st2	RH	st2:anon4	explicit	20	20	311/16	1/16	7/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:85:20	""	T002495:529	19.4375	0.0625
+T002495	530	st2	RH	st2:anon3	explicit	20	20	39/2	1/8	1/2	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:49:17	""	T002495:530	19.5	0.125
+T002495	531	st2	RH	st2:anon4	explicit	20	20	39/2	1/16	1/2	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:85:23	""	T002495:531	19.5	0.0625
+T002495	532	st2	RH	st2:anon4	explicit	20	20	313/16	1/16	9/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:85:26	""	T002495:532	19.5625	0.0625
+T002495	533	st2	RH	st2:anon3	explicit	20	20	157/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:49:20	""	T002495:533	19.625	0.125
+T002495	534	st2	RH	st2:anon4	explicit	20	20	157/8	1/16	5/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:85:28	""	T002495:534	19.625	0.0625
+T002495	535	st2	RH	st2:anon4	explicit	20	20	315/16	1/16	11/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:85:31	""	T002495:535	19.6875	0.0625
+T002495	536	st2	RH	st2:anon3	explicit	20	20	79/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:49:22	""	T002495:536	19.75	0.125
+T002495	537	st2	RH	st2:anon4	explicit	20	20	79/4	1/16	3/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:85:34	""	T002495:537	19.75	0.0625
+T002495	538	st1	LH	st1:anon1	explicit	20	20	79/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bach-fugue17.ly:123:18	""	T002495:538	19.75	0.25
+T002495	539	st2	RH	st2:anon4	explicit	20	20	317/16	1/16	13/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:85:36	""	T002495:539	19.8125	0.0625
+T002495	540	st2	RH	st2:anon3	explicit	20	20	159/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:49:24	""	T002495:540	19.875	0.125
+T002495	541	st2	RH	st2:anon4	explicit	20	20	159/8	1/16	7/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:85:39	""	T002495:541	19.875	0.0625
+T002495	542	st2	RH	st2:anon4	explicit	20	20	319/16	1/16	15/16	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:85:42	""	T002495:542	19.9375	0.0625
+T002495	543	st2	RH	st2:anon3	explicit	21	21	20/1	3/4	0/1	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:50:1	""	T002495:543	20.0	0.75
+T002495	544	st2	RH	st2:anon4	explicit	21	21	20/1	1/4	0/1	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:86:1	""	T002495:544	20.0	0.25
+T002495	545	st1	LH	st1:anon1	explicit	21	21	20/1	1/16	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:124:1	""	T002495:545	20.0	0.0625
+T002495	546	st1	LH	st1:anon1	explicit	21	21	321/16	1/16	1/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:124:6	""	T002495:546	20.0625	0.0625
+T002495	547	st1	LH	st1:anon1	explicit	21	21	161/8	1/16	1/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:124:9	""	T002495:547	20.125	0.0625
+T002495	548	st1	LH	st1:anon1	explicit	21	21	323/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:124:12	""	T002495:548	20.1875	0.0625
+T002495	549	st2	RH	st2:anon4	explicit	21	21	81/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:86:4	""	T002495:549	20.25	0.125
+T002495	550	st1	LH	st1:anon1	explicit	21	21	81/4	1/16	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:124:14	""	T002495:550	20.25	0.0625
+T002495	551	st1	LH	st1:anon1	explicit	21	21	325/16	1/16	5/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:124:17	""	T002495:551	20.3125	0.0625
+T002495	552	st2	RH	st2:anon4	explicit	21	21	163/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:86:7	""	T002495:552	20.375	0.125
+T002495	553	st1	LH	st1:anon1	explicit	21	21	163/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:124:20	""	T002495:553	20.375	0.0625
+T002495	554	st1	LH	st1:anon1	explicit	21	21	327/16	1/16	7/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:124:22	""	T002495:554	20.4375	0.0625
+T002495	555	st2	RH	st2:anon4	explicit	21	21	41/2	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:86:10	""	T002495:555	20.5	0.125
+T002495	556	st1	LH	st1:anon1	explicit	21	21	41/2	1/16	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:124:24	""	T002495:556	20.5	0.0625
+T002495	557	st1	LH	st1:anon1	explicit	21	21	329/16	1/16	9/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:124:27	""	T002495:557	20.5625	0.0625
+T002495	558	st2	RH	st2:anon4	explicit	21	21	165/8	1/8	5/8	false	false	false	E	-1	4	63	start	""	""	false					false	bach-fugue17.ly:86:12	""	T002495:558	20.625	0.125
+T002495	559	st1	LH	st1:anon1	explicit	21	21	165/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:124:31	""	T002495:559	20.625	0.0625
+T002495	560	st1	LH	st1:anon1	explicit	21	21	331/16	1/16	11/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:124:33	""	T002495:560	20.6875	0.0625
+T002495	561	st2	RH	st2:anon3	explicit	21	21	83/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:50:6	""	T002495:561	20.75	0.125
+T002495	562	st2	RH	st2:anon4	explicit	21	21	83/4	1/8	3/4	false	false	false	E	-1	4	63	stop	""	""	false					false	bach-fugue17.ly:86:16	""	T002495:562	20.75	0.125
+T002495	563	st1	LH	st1:anon1	explicit	21	21	83/4	1/16	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:124:36	""	T002495:563	20.75	0.0625
+T002495	564	st1	LH	st1:anon1	explicit	21	21	333/16	1/16	13/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:124:39	""	T002495:564	20.8125	0.0625
+T002495	565	st2	RH	st2:anon3	explicit	21	21	167/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:50:9	""	T002495:565	20.875	0.125
+T002495	566	st2	RH	st2:anon4	explicit	21	21	167/8	1/8	7/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:86:19	""	T002495:566	20.875	0.125
+T002495	567	st1	LH	st1:anon1	explicit	21	21	167/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:124:41	""	T002495:567	20.875	0.0625
+T002495	568	st1	LH	st1:anon1	explicit	21	21	335/16	1/16	15/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:124:43	""	T002495:568	20.9375	0.0625
+T002495	569	st2	RH	st2:anon3	explicit	22	22	21/1	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:51:1	""	T002495:569	21.0	0.125
+T002495	570	st2	RH	st2:anon4	explicit	22	22	21/1	1/8	0/1	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:87:1	""	T002495:570	21.0	0.125
+T002495	571	st1	LH	st1:anon1	explicit	22	22	21/1	1/16	0/1	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:125:1	""	T002495:571	21.0	0.0625
+T002495	572	st1	LH	st1:anon1	explicit	22	22	337/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:125:4	""	T002495:572	21.0625	0.0625
+T002495	573	st2	RH	st2:anon3	explicit	22	22	169/8	1/8	1/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:51:3	""	T002495:573	21.125	0.125
+T002495	574	st2	RH	st2:anon4	explicit	22	22	169/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	bach-fugue17.ly:87:3	""	T002495:574	21.125	0.125
+T002495	575	st1	LH	st1:anon1	explicit	22	22	169/8	1/16	1/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:125:6	""	T002495:575	21.125	0.0625
+T002495	576	st1	LH	st1:anon1	explicit	22	22	339/16	1/16	3/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:125:9	""	T002495:576	21.1875	0.0625
+T002495	577	st2	RH	st2:anon3	explicit	22	22	85/4	1/2	1/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:51:6	""	T002495:577	21.25	0.5
+T002495	578	st2	RH	st2:anon4	explicit	22	22	85/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:87:5	""	T002495:578	21.25	0.125
+T002495	579	st1	LH	st1:anon1	explicit	22	22	85/4	1/16	1/4	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:125:12	""	T002495:579	21.25	0.0625
+T002495	580	st1	LH	st1:anon1	explicit	22	22	341/16	1/16	5/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:125:14	""	T002495:580	21.3125	0.0625
+T002495	581	st2	RH	st2:anon4	explicit	22	22	171/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:87:7	""	T002495:581	21.375	0.125
+T002495	582	st1	LH	st1:anon1	explicit	22	22	171/8	1/16	3/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:125:16	""	T002495:582	21.375	0.0625
+T002495	583	st1	LH	st1:anon1	explicit	22	22	343/16	1/16	7/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:125:19	""	T002495:583	21.4375	0.0625
+T002495	584	st2	RH	st2:anon4	explicit	22	22	43/2	1/16	1/2	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:87:9	""	T002495:584	21.5	0.0625
+T002495	585	st1	LH	st1:anon1	explicit	22	22	43/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:125:22	""	T002495:585	21.5	0.125
+T002495	586	st2	RH	st2:anon4	explicit	22	22	345/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:87:14	""	T002495:586	21.5625	0.0625
+T002495	587	st2	RH	st2:anon4	explicit	22	22	173/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:87:17	""	T002495:587	21.625	0.0625
+T002495	588	st1	LH	st1:anon1	explicit	22	22	173/8	1/8	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:125:25	""	T002495:588	21.625	0.125
+T002495	589	st2	RH	st2:anon4	explicit	22	22	347/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:87:19	""	T002495:589	21.6875	0.0625
+T002495	590	st2	RH	st2:anon3	explicit	22	22	87/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:51:10	""	T002495:590	21.75	0.25
+T002495	591	st2	RH	st2:anon4	explicit	22	22	87/4	1/16	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:87:22	""	T002495:591	21.75	0.0625
+T002495	592	st1	LH	st1:anon1	explicit	22	22	87/4	1/8	3/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:125:29	""	T002495:592	21.75	0.125
+T002495	593	st2	RH	st2:anon4	explicit	22	22	349/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:87:25	""	T002495:593	21.8125	0.0625
+T002495	594	st2	RH	st2:anon4	explicit	22	22	175/8	1/16	7/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:87:27	""	T002495:594	21.875	0.0625
+T002495	595	st1	LH	st1:anon1	explicit	22	22	175/8	1/8	7/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:125:32	""	T002495:595	21.875	0.125
+T002495	596	st2	RH	st2:anon4	explicit	22	22	351/16	1/16	15/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:87:29	""	T002495:596	21.9375	0.0625
+T002495	597	st2	RH	st2:anon3	explicit	23	23	22/1	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:52:1	""	T002495:597	22.0	0.25
+T002495	598	st2	RH	st2:anon4	explicit	23	23	22/1	1/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:88:1	""	T002495:598	22.0	0.0625
+T002495	599	st1	LH	st1:anon1	explicit	23	23	22/1	1/4	0/1	false	false	false	E	-1	3	51	start	""	""	false					false	bach-fugue17.ly:126:1	""	T002495:599	22.0	0.25
+T002495	600	st2	RH	st2:anon4	explicit	23	23	353/16	1/16	1/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:88:3	""	T002495:600	22.0625	0.0625
+T002495	601	st2	RH	st2:anon4	explicit	23	23	177/8	1/16	1/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:88:6	""	T002495:601	22.125	0.0625
+T002495	602	st2	RH	st2:anon4	explicit	23	23	355/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:88:9	""	T002495:602	22.1875	0.0625
+T002495	603	st2	RH	st2:anon3	explicit	23	23	89/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:52:4	""	T002495:603	22.25	0.25
+T002495	604	st2	RH	st2:anon4	explicit	23	23	89/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:88:11	""	T002495:604	22.25	0.125
+T002495	605	st1	LH	st1:anon1	explicit	23	23	89/4	1/16	1/4	false	false	false	E	-1	3	51	stop	""	""	false					false	bach-fugue17.ly:126:6	""	T002495:605	22.25	0.0625
+T002495	606	st1	LH	st1:anon1	explicit	23	23	357/16	1/16	5/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:126:11	""	T002495:606	22.3125	0.0625
+T002495	607	st2	RH	st2:anon4	explicit	23	23	179/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:88:15	""	T002495:607	22.375	0.125
+T002495	608	st1	LH	st1:anon1	explicit	23	23	179/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:126:13	""	T002495:608	22.375	0.0625
+T002495	609	st1	LH	st1:anon1	explicit	23	23	359/16	1/16	7/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:126:15	""	T002495:609	22.4375	0.0625
+T002495	610	st2	RH	st2:anon3	explicit	23	23	45/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:52:6	""	T002495:610	22.5	0.5
+T002495	611	st2	RH	st2:anon4	explicit	23	23	45/2	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:88:19	""	T002495:611	22.5	0.125
+T002495	612	st1	LH	st1:anon1	explicit	23	23	45/2	1/16	1/2	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:126:18	""	T002495:612	22.5	0.0625
+T002495	613	st1	LH	st1:anon1	explicit	23	23	361/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:126:21	""	T002495:613	22.5625	0.0625
+T002495	614	st2	RH	st2:anon4	explicit	23	23	181/8	1/8	5/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:88:21	""	T002495:614	22.625	0.125
+T002495	615	st1	LH	st1:anon1	explicit	23	23	181/8	1/16	5/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:126:23	""	T002495:615	22.625	0.0625
+T002495	616	st1	LH	st1:anon1	explicit	23	23	363/16	1/16	11/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:126:26	""	T002495:616	22.6875	0.0625
+T002495	617	st2	RH	st2:anon4	explicit	23	23	91/4	1/8	3/4	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:88:24	""	T002495:617	22.75	0.125
+T002495	618	st1	LH	st1:anon1	explicit	23	23	91/4	1/16	3/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:126:28	""	T002495:618	22.75	0.0625
+T002495	619	st1	LH	st1:anon1	explicit	23	23	365/16	1/16	13/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:126:31	""	T002495:619	22.8125	0.0625
+T002495	620	st2	RH	st2:anon4	explicit	23	23	183/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:88:28	""	T002495:620	22.875	0.125
+T002495	621	st1	LH	st1:anon1	explicit	23	23	183/8	1/16	7/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:126:34	""	T002495:621	22.875	0.0625
+T002495	622	st1	LH	st1:anon1	explicit	23	23	367/16	1/16	15/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:126:36	""	T002495:622	22.9375	0.0625
+T002495	623	st2	RH	st2:anon3	explicit	24	24	23/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:53:1	""	T002495:623	23.0	0.25
+T002495	624	st2	RH	st2:anon4	explicit	24	24	23/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:89:1	""	T002495:624	23.0	0.25
+T002495	625	st1	LH	st1:anon1	explicit	24	24	23/1	1/16	0/1	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:127:1	""	T002495:625	23.0	0.0625
+T002495	626	st1	LH	st1:anon1	explicit	24	24	369/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:127:4	""	T002495:626	23.0625	0.0625
+T002495	627	st1	LH	st1:anon1	explicit	24	24	185/8	1/16	1/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:127:7	""	T002495:627	23.125	0.0625
+T002495	628	st1	LH	st1:anon1	explicit	24	24	371/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:127:9	""	T002495:628	23.1875	0.0625
+T002495	629	st2	RH	st2:anon3	explicit	24	24	93/4	1/8	1/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:53:4	""	T002495:629	23.25	0.125
+T002495	630	st2	RH	st2:anon4	explicit	24	24	93/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:89:4	""	T002495:630	23.25	0.25
+T002495	631	st1	LH	st1:anon1	explicit	24	24	93/4	1/16	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:127:11	""	T002495:631	23.25	0.0625
+T002495	632	st1	LH	st1:anon1	explicit	24	24	373/16	1/16	5/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:127:14	""	T002495:632	23.3125	0.0625
+T002495	633	st2	RH	st2:anon3	explicit	24	24	187/8	1/8	3/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:53:9	""	T002495:633	23.375	0.125
+T002495	634	st1	LH	st1:anon1	explicit	24	24	187/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:127:17	""	T002495:634	23.375	0.0625
+T002495	635	st1	LH	st1:anon1	explicit	24	24	375/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:127:19	""	T002495:635	23.4375	0.0625
+T002495	636	st2	RH	st2:anon3	explicit	24	24	47/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:53:13	""	T002495:636	23.5	0.125
+T002495	637	st2	RH	st2:anon4	explicit	24	24	47/2	1/4	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:89:6	""	T002495:637	23.5	0.25
+T002495	638	st1	LH	st1:anon1	explicit	24	24	47/2	1/16	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:127:22	""	T002495:638	23.5	0.0625
+T002495	639	st1	LH	st1:anon1	explicit	24	24	377/16	1/16	9/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:127:25	""	T002495:639	23.5625	0.0625
+T002495	640	st2	RH	st2:anon3	explicit	24	24	189/8	1/8	5/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:53:15	""	T002495:640	23.625	0.125
+T002495	641	st1	LH	st1:anon1	explicit	24	24	189/8	1/16	5/8	false	false	false	G	-1	4	66		""	""	false					false	bach-fugue17.ly:127:27	""	T002495:641	23.625	0.0625
+T002495	642	st1	LH	st1:anon1	explicit	24	24	379/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:127:30	""	T002495:642	23.6875	0.0625
+T002495	643	st2	RH	st2:anon3	explicit	24	24	95/4	1/8	3/4	false	false	false	G	-1	5	78		""	""	false					false	bach-fugue17.ly:53:18	""	T002495:643	23.75	0.125
+T002495	644	st2	RH	st2:anon4	explicit	24	24	95/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:89:8	""	T002495:644	23.75	0.125
+T002495	645	st1	LH	st1:anon1	explicit	24	24	95/4	1/16	3/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:127:32	""	T002495:645	23.75	0.0625
+T002495	646	st1	LH	st1:anon1	explicit	24	24	381/16	1/16	13/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:127:35	""	T002495:646	23.8125	0.0625
+T002495	647	st2	RH	st2:anon3	explicit	24	24	191/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:53:22	""	T002495:647	23.875	0.125
+T002495	648	st2	RH	st2:anon4	explicit	24	24	191/8	1/8	7/8	false	false	false	E	-1	5	75	start	""	""	false					false	bach-fugue17.ly:89:11	""	T002495:648	23.875	0.125
+T002495	649	st1	LH	st1:anon1	explicit	24	24	191/8	1/16	7/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:127:38	""	T002495:649	23.875	0.0625
+T002495	650	st1	LH	st1:anon1	explicit	24	24	383/16	1/16	15/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:127:40	""	T002495:650	23.9375	0.0625
+T002495	651	st2	RH	st2:anon3	explicit	25	25	24/1	1/4	0/1	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:54:1	""	T002495:651	24.0	0.25
+T002495	652	st2	RH	st2:anon4	explicit	25	25	24/1	1/8	0/1	false	false	false	E	-1	5	75	stop	""	""	false					false	bach-fugue17.ly:90:1	""	T002495:652	24.0	0.125
+T002495	653	st1	LH	st1:anon1	explicit	25	25	24/1	1/16	0/1	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:128:1	""	T002495:653	24.0	0.0625
+T002495	654	st1	LH	st1:anon1	explicit	25	25	385/16	1/16	1/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:128:4	""	T002495:654	24.0625	0.0625
+T002495	655	st2	RH	st2:anon4	explicit	25	25	193/8	1/8	1/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:90:4	""	T002495:655	24.125	0.125
+T002495	656	st1	LH	st1:anon1	explicit	25	25	193/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:128:7	""	T002495:656	24.125	0.0625
+T002495	657	st1	LH	st1:anon1	explicit	25	25	387/16	1/16	3/16	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:128:9	""	T002495:657	24.1875	0.0625
+T002495	658	st2	RH	st2:anon3	explicit	25	25	97/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:54:4	""	T002495:658	24.25	0.125
+T002495	659	st2	RH	st2:anon4	explicit	25	25	97/4	1/8	1/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:90:8	""	T002495:659	24.25	0.125
+T002495	660	st1	LH	st1:anon1	explicit	25	25	97/4	1/16	1/4	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:128:12	""	T002495:660	24.25	0.0625
+T002495	661	st1	LH	st1:anon1	explicit	25	25	389/16	1/16	5/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:128:15	""	T002495:661	24.3125	0.0625
+T002495	662	st2	RH	st2:anon3	explicit	25	25	195/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:54:7	""	T002495:662	24.375	0.125
+T002495	663	st2	RH	st2:anon4	explicit	25	25	195/8	1/8	3/8	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:90:11	""	T002495:663	24.375	0.125
+T002495	664	st1	LH	st1:anon1	explicit	25	25	195/8	1/16	3/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:128:17	""	T002495:664	24.375	0.0625
+T002495	665	st1	LH	st1:anon1	explicit	25	25	391/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:128:20	""	T002495:665	24.4375	0.0625
+T002495	666	st2	RH	st2:anon3	explicit	25	25	49/2	1/4	1/2	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:54:9	""	T002495:666	24.5	0.25
+T002495	667	st2	RH	st2:anon4	explicit	25	25	49/2	1/8	1/2	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:90:15	""	T002495:667	24.5	0.125
+T002495	668	st1	LH	st1:anon1	explicit	25	25	49/2	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:128:23	""	T002495:668	24.5	0.0625
+T002495	669	st1	LH	st1:anon1	explicit	25	25	393/16	1/16	9/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:128:25	""	T002495:669	24.5625	0.0625
+T002495	670	st2	RH	st2:anon4	explicit	25	25	197/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:90:18	""	T002495:670	24.625	0.125
+T002495	671	st1	LH	st1:anon1	explicit	25	25	197/8	1/16	5/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:128:28	""	T002495:671	24.625	0.0625
+T002495	672	st1	LH	st1:anon1	explicit	25	25	395/16	1/16	11/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:128:31	""	T002495:672	24.6875	0.0625
+T002495	673	st2	RH	st2:anon3	explicit	25	25	99/4	1/8	3/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:54:13	""	T002495:673	24.75	0.125
+T002495	674	st2	RH	st2:anon4	explicit	25	25	99/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	bach-fugue17.ly:90:21	""	T002495:674	24.75	0.125
+T002495	675	st1	LH	st1:anon1	explicit	25	25	99/4	1/16	3/4	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:128:34	""	T002495:675	24.75	0.0625
+T002495	676	st1	LH	st1:anon1	explicit	25	25	397/16	1/16	13/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:128:36	""	T002495:676	24.8125	0.0625
+T002495	677	st2	RH	st2:anon3	explicit	25	25	199/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:54:17	""	T002495:677	24.875	0.125
+T002495	678	st2	RH	st2:anon4	explicit	25	25	199/8	1/8	7/8	false	false	false	C	0	5	72	start	""	""	false					false	bach-fugue17.ly:90:23	""	T002495:678	24.875	0.125
+T002495	679	st1	LH	st1:anon1	explicit	25	25	199/8	1/16	7/8	false	false	false	A	0	3	57		""	""	false					false	bach-fugue17.ly:128:39	""	T002495:679	24.875	0.0625
+T002495	680	st1	LH	st1:anon1	explicit	25	25	399/16	1/16	15/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:128:41	""	T002495:680	24.9375	0.0625
+T002495	681	st2	RH	st2:anon3	explicit	26	26	25/1	1/4	0/1	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:55:1	""	T002495:681	25.0	0.25
+T002495	682	st2	RH	st2:anon4	explicit	26	26	25/1	1/8	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	bach-fugue17.ly:91:1	""	T002495:682	25.0	0.125
+T002495	683	st1	LH	st1:anon1	explicit	26	26	25/1	1/16	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:129:1	""	T002495:683	25.0	0.0625
+T002495	684	st1	LH	st1:anon1	explicit	26	26	401/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:129:4	""	T002495:684	25.0625	0.0625
+T002495	685	st2	RH	st2:anon4	explicit	26	26	201/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:91:3	""	T002495:685	25.125	0.125
+T002495	686	st1	LH	st1:anon1	explicit	26	26	201/8	1/16	1/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:129:6	""	T002495:686	25.125	0.0625
+T002495	687	st1	LH	st1:anon1	explicit	26	26	403/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:129:9	""	T002495:687	25.1875	0.0625
+T002495	688	st2	RH	st2:anon3	explicit	26	26	101/4	1/8	1/4	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:55:5	""	T002495:688	25.25	0.125
+T002495	689	st2	RH	st2:anon4	explicit	26	26	101/4	1/2	1/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:91:6	""	T002495:689	25.25	0.5
+T002495	690	st1	LH	st1:anon1	explicit	26	26	101/4	1/16	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:129:11	""	T002495:690	25.25	0.0625
+T002495	691	st1	LH	st1:anon1	explicit	26	26	405/16	1/16	5/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:129:14	""	T002495:691	25.3125	0.0625
+T002495	692	st2	RH	st2:anon3	explicit	26	26	203/8	1/8	3/8	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:55:9	""	T002495:692	25.375	0.125
+T002495	693	st1	LH	st1:anon1	explicit	26	26	203/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:129:17	""	T002495:693	25.375	0.0625
+T002495	694	st1	LH	st1:anon1	explicit	26	26	407/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:129:19	""	T002495:694	25.4375	0.0625
+T002495	695	st2	RH	st2:anon3	explicit	26	26	51/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:55:13	""	T002495:695	25.5	0.125
+T002495	696	st1	LH	st1:anon1	explicit	26	26	51/2	1/16	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:129:22	""	T002495:696	25.5	0.0625
+T002495	697	st1	LH	st1:anon1	explicit	26	26	409/16	1/16	9/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:129:25	""	T002495:697	25.5625	0.0625
+T002495	698	st2	RH	st2:anon3	explicit	26	26	205/8	1/16	5/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:55:16	""	T002495:698	25.625	0.0625
+T002495	699	st1	LH	st1:anon1	explicit	26	26	205/8	1/16	5/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:129:28	""	T002495:699	25.625	0.0625
+T002495	700	st2	RH	st2:anon3	explicit	26	26	411/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:55:21	""	T002495:700	25.6875	0.0625
+T002495	701	st1	LH	st1:anon1	explicit	26	26	411/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:129:31	""	T002495:701	25.6875	0.0625
+T002495	702	st2	RH	st2:anon3	explicit	26	26	103/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:55:24	""	T002495:702	25.75	0.125
+T002495	703	st2	RH	st2:anon4	explicit	26	26	103/4	1/4	3/4	false	false	false	A	-1	4	68	start	""	""	false					false	bach-fugue17.ly:91:10	""	T002495:703	25.75	0.25
+T002495	704	st1	LH	st1:anon1	explicit	26	26	103/4	1/16	3/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:129:33	""	T002495:704	25.75	0.0625
+T002495	705	st1	LH	st1:anon1	explicit	26	26	413/16	1/16	13/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:129:35	""	T002495:705	25.8125	0.0625
+T002495	706	st2	RH	st2:anon3	explicit	26	26	207/8	1/8	7/8	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:55:27	""	T002495:706	25.875	0.125
+T002495	707	st1	LH	st1:anon1	explicit	26	26	207/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:129:38	""	T002495:707	25.875	0.0625
+T002495	708	st1	LH	st1:anon1	explicit	26	26	415/16	1/16	15/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:129:40	""	T002495:708	25.9375	0.0625
+T002495	709	st2	RH	st2:anon3	explicit	27	27	26/1	1/4	0/1	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:56:1	""	T002495:709	26.0	0.25
+T002495	710	st2	RH	st2:anon4	explicit	27	27	26/1	1/16	0/1	false	false	false	A	-1	4	68	stop	""	""	false					false	bach-fugue17.ly:92:1	""	T002495:710	26.0	0.0625
+T002495	711	st1	LH	st1:anon1	explicit	27	27	26/1	1/16	0/1	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:130:11	""	T002495:711	26.0	0.0625
+T002495	712	st1	LH	st1:anon2	explicit	27	27	26/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:168:1	""	T002495:712	26.0	0.25
+T002495	713	st2	RH	st2:anon4	explicit	27	27	417/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:92:6	""	T002495:713	26.0625	0.0625
+T002495	714	st1	LH	st1:anon1	explicit	27	27	417/16	1/16	1/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:130:14	""	T002495:714	26.0625	0.0625
+T002495	715	st2	RH	st2:anon4	explicit	27	27	209/8	1/16	1/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:92:8	""	T002495:715	26.125	0.0625
+T002495	716	st1	LH	st1:anon1	explicit	27	27	209/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:130:17	""	T002495:716	26.125	0.0625
+T002495	717	st2	RH	st2:anon4	explicit	27	27	419/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:92:11	""	T002495:717	26.1875	0.0625
+T002495	718	st1	LH	st1:anon1	explicit	27	27	419/16	1/16	3/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:130:19	""	T002495:718	26.1875	0.0625
+T002495	719	st2	RH	st2:anon3	explicit	27	27	105/4	1/16	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:56:6	""	T002495:719	26.25	0.0625
+T002495	720	st2	RH	st2:anon4	explicit	27	27	105/4	1/4	1/4	false	false	false	C	0	5	72	start	""	""	false					false	bach-fugue17.ly:92:14	""	T002495:720	26.25	0.25
+T002495	721	st1	LH	st1:anon1	explicit	27	27	105/4	1/8	1/4	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:130:22	""	T002495:721	26.25	0.125
+T002495	722	st1	LH	st1:anon2	explicit	27	27	105/4	1/8	1/4	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:168:4	""	T002495:722	26.25	0.125
+T002495	723	st2	RH	st2:anon3	explicit	27	27	421/16	1/16	5/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:56:10	""	T002495:723	26.3125	0.0625
+T002495	724	st2	RH	st2:anon3	explicit	27	27	211/8	1/16	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:56:13	""	T002495:724	26.375	0.0625
+T002495	725	st1	LH	st1:anon1	explicit	27	27	211/8	1/8	3/8	true	false	false						""	""	false					false	bach-fugue17.ly:130:26	""	T002495:725	26.375	0.125
+T002495	726	st1	LH	st1:anon2	explicit	27	27	211/8	1/8	3/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:168:8	""	T002495:726	26.375	0.125
+T002495	727	st2	RH	st2:anon3	explicit	27	27	423/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:56:15	""	T002495:727	26.4375	0.0625
+T002495	728	st2	RH	st2:anon3	explicit	27	27	53/2	1/4	1/2	false	false	false	A	-1	5	80	start	""	""	false					false	bach-fugue17.ly:56:17	""	T002495:728	26.5	0.25
+T002495	729	st2	RH	st2:anon4	explicit	27	27	53/2	1/16	1/2	false	false	false	C	0	5	72	stop	""	""	false					false	bach-fugue17.ly:92:18	""	T002495:729	26.5	0.0625
+T002495	730	st1	LH	st1:anon1	explicit	27	27	53/2	1/2	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:130:29	""	T002495:730	26.5	0.5
+T002495	731	st1	LH	st1:anon2	explicit	27	27	53/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:168:12	""	T002495:731	26.5	0.125
+T002495	732	st2	RH	st2:anon4	explicit	27	27	425/16	1/16	9/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:92:22	""	T002495:732	26.5625	0.0625
+T002495	733	st2	RH	st2:anon4	explicit	27	27	213/8	1/16	5/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:92:25	""	T002495:733	26.625	0.0625
+T002495	734	st1	LH	st1:anon2	explicit	27	27	213/8	1/8	5/8	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:168:14	""	T002495:734	26.625	0.125
+T002495	735	st2	RH	st2:anon4	explicit	27	27	427/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:92:28	""	T002495:735	26.6875	0.0625
+T002495	736	st2	RH	st2:anon3	explicit	27	27	107/4	1/16	3/4	false	false	false	A	-1	5	80	stop	""	""	false					false	bach-fugue17.ly:56:22	""	T002495:736	26.75	0.0625
+T002495	737	st2	RH	st2:anon4	explicit	27	27	107/4	1/4	3/4	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:92:30	""	T002495:737	26.75	0.25
+T002495	738	st1	LH	st1:anon2	explicit	27	27	107/4	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:168:17	""	T002495:738	26.75	0.125
+T002495	739	st2	RH	st2:anon3	explicit	27	27	429/16	1/16	13/16	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:56:27	""	T002495:739	26.8125	0.0625
+T002495	740	st2	RH	st2:anon3	explicit	27	27	215/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:56:29	""	T002495:740	26.875	0.0625
+T002495	741	st1	LH	st1:anon2	explicit	27	27	215/8	1/8	7/8	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:168:20	""	T002495:741	26.875	0.125
+T002495	742	st2	RH	st2:anon3	explicit	27	27	431/16	1/16	15/16	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:56:31	""	T002495:742	26.9375	0.0625
+T002495	743	st2	RH	st2:anon3	explicit	28	28	27/1	3/4	0/1	false	false	false	G	0	5	79	start	""	""	false					false	bach-fugue17.ly:57:1	""	T002495:743	27.0	0.75
+T002495	744	st2	RH	st2:anon4	explicit	28	28	27/1	1/16	0/1	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:93:1	""	T002495:744	27.0	0.0625
+T002495	745	st1	LH	st1:anon1	explicit	28	28	27/1	1/4	0/1	true	false	false						""	""	false					false	bach-fugue17.ly:131:1	""	T002495:745	27.0	0.25
+T002495	746	st1	LH	st1:anon2	explicit	28	28	27/1	1/4	0/1	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:169:1	""	T002495:746	27.0	0.25
+T002495	747	st2	RH	st2:anon4	explicit	28	28	433/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:93:6	""	T002495:747	27.0625	0.0625
+T002495	748	st2	RH	st2:anon4	explicit	28	28	217/8	1/16	1/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:93:8	""	T002495:748	27.125	0.0625
+T002495	749	st2	RH	st2:anon4	explicit	28	28	435/16	1/16	3/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:93:11	""	T002495:749	27.1875	0.0625
+T002495	750	st2	RH	st2:anon4	explicit	28	28	109/4	1/4	1/4	false	false	false	C	0	5	72	start	""	""	false					false	bach-fugue17.ly:93:14	""	T002495:750	27.25	0.25
+T002495	751	st1	LH	st1:anon1	explicit	28	28	109/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:131:4	""	T002495:751	27.25	0.125
+T002495	752	st1	LH	st1:anon2	explicit	28	28	109/4	1/16	1/4	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:169:5	""	T002495:752	27.25	0.0625
+T002495	753	st1	LH	st1:anon2	explicit	28	28	437/16	1/16	5/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:169:9	""	T002495:753	27.3125	0.0625
+T002495	754	st1	LH	st1:anon1	explicit	28	28	219/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:131:8	""	T002495:754	27.375	0.125
+T002495	755	st1	LH	st1:anon2	explicit	28	28	219/8	1/16	3/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:169:13	""	T002495:755	27.375	0.0625
+T002495	756	st1	LH	st1:anon2	explicit	28	28	439/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:169:16	""	T002495:756	27.4375	0.0625
+T002495	757	st2	RH	st2:anon4	explicit	28	28	55/2	1/16	1/2	false	false	false	C	0	5	72	stop	""	""	false					false	bach-fugue17.ly:93:18	""	T002495:757	27.5	0.0625
+T002495	758	st1	LH	st1:anon1	explicit	28	28	55/2	1/8	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:131:10	""	T002495:758	27.5	0.125
+T002495	759	st1	LH	st1:anon2	explicit	28	28	55/2	1/2	1/2	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:169:18	""	T002495:759	27.5	0.5
+T002495	760	st2	RH	st2:anon4	explicit	28	28	441/16	1/16	9/16	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:93:22	""	T002495:760	27.5625	0.0625
+T002495	761	st2	RH	st2:anon4	explicit	28	28	221/8	1/16	5/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:93:25	""	T002495:761	27.625	0.0625
+T002495	762	st1	LH	st1:anon1	explicit	28	28	221/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:131:13	""	T002495:762	27.625	0.125
+T002495	763	st2	RH	st2:anon4	explicit	28	28	443/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:93:28	""	T002495:763	27.6875	0.0625
+T002495	764	st2	RH	st2:anon3	explicit	28	28	111/4	1/16	3/4	false	false	false	G	0	5	79	stop	""	""	false					false	bach-fugue17.ly:57:6	""	T002495:764	27.75	0.0625
+T002495	765	st2	RH	st2:anon4	explicit	28	28	111/4	3/16	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:93:30	""	T002495:765	27.75	0.1875
+T002495	766	st1	LH	st1:anon1	explicit	28	28	111/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	bach-fugue17.ly:131:15	""	T002495:766	27.75	0.125
+T002495	767	st2	RH	st2:anon3	explicit	28	28	445/16	1/16	13/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:57:10	""	T002495:767	27.8125	0.0625
+T002495	768	st2	RH	st2:anon3	explicit	28	28	223/8	1/8	7/8	false	false	false	F	0	5	77	start	""	""	false					false	bach-fugue17.ly:57:13	""	T002495:768	27.875	0.125
+T002495	769	st1	LH	st1:anon1	explicit	28	28	223/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	bach-fugue17.ly:131:17	""	T002495:769	27.875	0.125
+T002495	770	st2	RH	st2:anon4	explicit	28	28	447/16	1/16	15/16	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:93:35	""	T002495:770	27.9375	0.0625
+T002495	771	st2	RH	st2:anon3	explicit	29	29	28/1	1/16	0/1	false	false	false	F	0	5	77	stop	""	""	false					false	bach-fugue17.ly:58:1	""	T002495:771	28.0	0.0625
+T002495	772	st2	RH	st2:anon4	explicit	29	29	28/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:94:1	""	T002495:772	28.0	0.125
+T002495	773	st1	LH	st1:anon1	explicit	29	29	28/1	1/16	0/1	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:132:1	""	T002495:773	28.0	0.0625
+T002495	774	st1	LH	st1:anon2	explicit	29	29	28/1	1/2	0/1	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:170:1	""	T002495:774	28.0	0.5
+T002495	775	st2	RH	st2:anon3	explicit	29	29	449/16	1/16	1/16	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:58:5	""	T002495:775	28.0625	0.0625
+T002495	776	st1	LH	st1:anon1	explicit	29	29	449/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:132:5	""	T002495:776	28.0625	0.0625
+T002495	777	st2	RH	st2:anon3	explicit	29	29	225/8	1/16	1/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:58:8	""	T002495:777	28.125	0.0625
+T002495	778	st2	RH	st2:anon4	explicit	29	29	225/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:94:4	""	T002495:778	28.125	0.125
+T002495	779	st1	LH	st1:anon1	explicit	29	29	225/8	1/16	1/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:132:9	""	T002495:779	28.125	0.0625
+T002495	780	st2	RH	st2:anon3	explicit	29	29	451/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:58:11	""	T002495:780	28.1875	0.0625
+T002495	781	st1	LH	st1:anon1	explicit	29	29	451/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:132:11	""	T002495:781	28.1875	0.0625
+T002495	782	st2	RH	st2:anon3	explicit	29	29	113/4	1/2	1/4	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:58:13	""	T002495:782	28.25	0.5
+T002495	783	st2	RH	st2:anon4	explicit	29	29	113/4	1/8	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:94:6	""	T002495:783	28.25	0.125
+T002495	784	st1	LH	st1:anon1	explicit	29	29	113/4	1/16	1/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:132:13	""	T002495:784	28.25	0.0625
+T002495	785	st1	LH	st1:anon1	explicit	29	29	453/16	1/16	5/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:132:16	""	T002495:785	28.3125	0.0625
+T002495	786	st2	RH	st2:anon4	explicit	29	29	227/8	1/8	3/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:94:9	""	T002495:786	28.375	0.125
+T002495	787	st1	LH	st1:anon1	explicit	29	29	227/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:132:19	""	T002495:787	28.375	0.0625
+T002495	788	st1	LH	st1:anon1	explicit	29	29	455/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:132:21	""	T002495:788	28.4375	0.0625
+T002495	789	st2	RH	st2:anon4	explicit	29	29	57/2	1/8	1/2	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:94:12	""	T002495:789	28.5	0.125
+T002495	790	st1	LH	st1:anon1	explicit	29	29	57/2	1/16	1/2	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:132:24	""	T002495:790	28.5	0.0625
+T002495	791	st1	LH	st1:anon2	explicit	29	29	57/2	1/2	1/2	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:170:3	""	T002495:791	28.5	0.5
+T002495	792	st1	LH	st1:anon1	explicit	29	29	457/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:132:27	""	T002495:792	28.5625	0.0625
+T002495	793	st2	RH	st2:anon4	explicit	29	29	229/8	1/8	5/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:94:14	""	T002495:793	28.625	0.125
+T002495	794	st1	LH	st1:anon1	explicit	29	29	229/8	1/16	5/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:132:29	""	T002495:794	28.625	0.0625
+T002495	795	st1	LH	st1:anon1	explicit	29	29	459/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:132:31	""	T002495:795	28.6875	0.0625
+T002495	796	st2	RH	st2:anon3	explicit	29	29	115/4	1/4	3/4	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:58:17	""	T002495:796	28.75	0.25
+T002495	797	st2	RH	st2:anon4	explicit	29	29	115/4	1/8	3/4	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:94:17	""	T002495:797	28.75	0.125
+T002495	798	st1	LH	st1:anon1	explicit	29	29	115/4	1/16	3/4	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:132:33	""	T002495:798	28.75	0.0625
+T002495	799	st1	LH	st1:anon1	explicit	29	29	461/16	1/16	13/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:132:36	""	T002495:799	28.8125	0.0625
+T002495	800	st2	RH	st2:anon4	explicit	29	29	231/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:94:21	""	T002495:800	28.875	0.125
+T002495	801	st1	LH	st1:anon1	explicit	29	29	231/8	1/16	7/8	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:132:38	""	T002495:801	28.875	0.0625
+T002495	802	st1	LH	st1:anon1	explicit	29	29	463/16	1/16	15/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:132:40	""	T002495:802	28.9375	0.0625
+T002495	803	st2	RH	st2:anon3	explicit	30	30	29/1	1/16	0/1	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:59:1	""	T002495:803	29.0	0.0625
+T002495	804	st2	RH	st2:anon4	explicit	30	30	29/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:95:1	""	T002495:804	29.0	0.25
+T002495	805	st1	LH	st1:anon1	explicit	30	30	29/1	1/16	0/1	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:133:1	""	T002495:805	29.0	0.0625
+T002495	806	st1	LH	st1:anon2	explicit	30	30	29/1	1/4	0/1	false	false	false	A	-1	2	44	start	""	""	false					false	bach-fugue17.ly:171:1	""	T002495:806	29.0	0.25
+T002495	807	st2	RH	st2:anon3	explicit	30	30	465/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:59:6	""	T002495:807	29.0625	0.0625
+T002495	808	st1	LH	st1:anon1	explicit	30	30	465/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:133:3	""	T002495:808	29.0625	0.0625
+T002495	809	st2	RH	st2:anon3	explicit	30	30	233/8	1/16	1/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:59:8	""	T002495:809	29.125	0.0625
+T002495	810	st1	LH	st1:anon1	explicit	30	30	233/8	1/16	1/8	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:133:6	""	T002495:810	29.125	0.0625
+T002495	811	st2	RH	st2:anon3	explicit	30	30	467/16	1/16	3/16	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:59:11	""	T002495:811	29.1875	0.0625
+T002495	812	st1	LH	st1:anon1	explicit	30	30	467/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:133:9	""	T002495:812	29.1875	0.0625
+T002495	813	st2	RH	st2:anon3	explicit	30	30	117/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:59:14	""	T002495:813	29.25	0.125
+T002495	814	st2	RH	st2:anon4	explicit	30	30	117/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:95:5	""	T002495:814	29.25	0.25
+T002495	815	st1	LH	st1:anon1	explicit	30	30	117/4	1/8	1/4	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:133:11	""	T002495:815	29.25	0.125
+T002495	816	st1	LH	st1:anon2	explicit	30	30	117/4	1/16	1/4	false	false	false	A	-1	2	44	stop	""	""	false					false	bach-fugue17.ly:171:6	""	T002495:816	29.25	0.0625
+T002495	817	st1	LH	st1:anon2	explicit	30	30	469/16	1/16	5/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:171:11	""	T002495:817	29.3125	0.0625
+T002495	818	st2	RH	st2:anon3	explicit	30	30	235/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:59:17	""	T002495:818	29.375	0.125
+T002495	819	st1	LH	st1:anon1	explicit	30	30	235/8	1/8	3/8	true	false	false						""	""	false					false	bach-fugue17.ly:133:15	""	T002495:819	29.375	0.125
+T002495	820	st1	LH	st1:anon2	explicit	30	30	235/8	1/16	3/8	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:171:13	""	T002495:820	29.375	0.0625
+T002495	821	st1	LH	st1:anon2	explicit	30	30	471/16	1/16	7/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:171:15	""	T002495:821	29.4375	0.0625
+T002495	822	st2	RH	st2:anon3	explicit	30	30	59/2	1/8	1/2	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:59:19	""	T002495:822	29.5	0.125
+T002495	823	st2	RH	st2:anon4	explicit	30	30	59/2	1/4	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:95:7	""	T002495:823	29.5	0.25
+T002495	824	st1	LH	st1:anon1	explicit	30	30	59/2	1/4	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:133:18	""	T002495:824	29.5	0.25
+T002495	825	st1	LH	st1:anon2	explicit	30	30	59/2	1/16	1/2	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:171:18	""	T002495:825	29.5	0.0625
+T002495	826	st1	LH	st1:anon2	explicit	30	30	473/16	1/16	9/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:171:21	""	T002495:826	29.5625	0.0625
+T002495	827	st2	RH	st2:anon3	explicit	30	30	237/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:59:22	""	T002495:827	29.625	0.125
+T002495	828	st1	LH	st1:anon2	explicit	30	30	237/8	1/16	5/8	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:171:23	""	T002495:828	29.625	0.0625
+T002495	829	st1	LH	st1:anon2	explicit	30	30	475/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:171:26	""	T002495:829	29.6875	0.0625
+T002495	830	st2	RH	st2:anon3	explicit	30	30	119/4	1/8	3/4	false	false	false	G	-1	5	78		""	""	false					false	bach-fugue17.ly:59:25	""	T002495:830	29.75	0.125
+T002495	831	st2	RH	st2:anon4	explicit	30	30	119/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:95:9	""	T002495:831	29.75	0.125
+T002495	832	st1	LH	st1:anon1	explicit	30	30	119/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:133:21	""	T002495:832	29.75	0.125
+T002495	833	st1	LH	st1:anon2	explicit	30	30	119/4	1/16	3/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:171:29	""	T002495:833	29.75	0.0625
+T002495	834	st1	LH	st1:anon2	explicit	30	30	477/16	1/16	13/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:171:32	""	T002495:834	29.8125	0.0625
+T002495	835	st2	RH	st2:anon3	explicit	30	30	239/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:59:29	""	T002495:835	29.875	0.125
+T002495	836	st2	RH	st2:anon4	explicit	30	30	239/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:95:13	""	T002495:836	29.875	0.125
+T002495	837	st2	RH	st2:anon4	explicit	30	30	239/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:95:15	""	T002495:837	29.875	0.125
+T002495	838	st1	LH	st1:anon2	explicit	30	30	239/8	1/16	7/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:171:34	""	T002495:838	29.875	0.0625
+T002495	839	st1	LH	st1:anon2	explicit	30	30	479/16	1/16	15/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:171:37	""	T002495:839	29.9375	0.0625
+T002495	840	st2	RH	st2:anon3	explicit	31	31	30/1	1/4	0/1	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:60:1	""	T002495:840	30.0	0.25
+T002495	841	st2	RH	st2:anon4	explicit	31	31	30/1	1/8	0/1	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:96:1	""	T002495:841	30.0	0.125
+T002495	842	st2	RH	st2:anon1	explicit	31	31	30/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:135:1	""	T002495:842	30.0	0.25
+T002495	843	st1	LH	st1:anon2	explicit	31	31	30/1	1/16	0/1	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:172:11	""	T002495:843	30.0	0.0625
+T002495	844	st1	LH	st1:anon2	explicit	31	31	481/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:172:14	""	T002495:844	30.0625	0.0625
+T002495	845	st2	RH	st2:anon4	explicit	31	31	241/8	1/8	1/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:96:4	""	T002495:845	30.125	0.125
+T002495	846	st1	LH	st1:anon2	explicit	31	31	241/8	1/16	1/8	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:172:16	""	T002495:846	30.125	0.0625
+T002495	847	st1	LH	st1:anon2	explicit	31	31	483/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:172:19	""	T002495:847	30.1875	0.0625
+T002495	848	st2	RH	st2:anon3	explicit	31	31	121/4	1/8	1/4	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:60:4	""	T002495:848	30.25	0.125
+T002495	849	st2	RH	st2:anon4	explicit	31	31	121/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:96:7	""	T002495:849	30.25	0.125
+T002495	850	st2	RH	st2:anon1	explicit	31	31	121/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:135:6	""	T002495:850	30.25	0.125
+T002495	851	st1	LH	st1:anon2	explicit	31	31	121/4	1/16	1/4	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:172:21	""	T002495:851	30.25	0.0625
+T002495	852	st1	LH	st1:anon2	explicit	31	31	485/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:172:24	""	T002495:852	30.3125	0.0625
+T002495	853	st2	RH	st2:anon3	explicit	31	31	243/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:60:8	""	T002495:853	30.375	0.125
+T002495	854	st2	RH	st2:anon4	explicit	31	31	243/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	bach-fugue17.ly:96:15	""	T002495:854	30.375	0.125
+T002495	855	st2	RH	st2:anon4	explicit	31	31	243/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:96:17	""	T002495:855	30.375	0.125
+T002495	856	st1	LH	st1:anon2	explicit	31	31	243/8	1/16	3/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:172:26	""	T002495:856	30.375	0.0625
+T002495	857	st1	LH	st1:anon2	explicit	31	31	487/16	1/16	7/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:172:28	""	T002495:857	30.4375	0.0625
+T002495	858	st2	RH	st2:anon3	explicit	31	31	61/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:60:10	""	T002495:858	30.5	0.25
+T002495	859	st2	RH	st2:anon4	explicit	31	31	61/2	1/8	1/2	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:96:20	""	T002495:859	30.5	0.125
+T002495	860	st2	RH	st2:anon1	explicit	31	31	61/2	1/4	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:137:1	""	T002495:860	30.5	0.25
+T002495	861	st1	LH	st1:anon2	explicit	31	31	61/2	1/16	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:172:31	""	T002495:861	30.5	0.0625
+T002495	862	st1	LH	st1:anon2	explicit	31	31	489/16	1/16	9/16	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:172:34	""	T002495:862	30.5625	0.0625
+T002495	863	st2	RH	st2:anon4	explicit	31	31	245/8	1/8	5/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:96:22	""	T002495:863	30.625	0.125
+T002495	864	st1	LH	st1:anon2	explicit	31	31	245/8	1/16	5/8	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:172:36	""	T002495:864	30.625	0.0625
+T002495	865	st1	LH	st1:anon2	explicit	31	31	491/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:172:39	""	T002495:865	30.6875	0.0625
+T002495	866	st2	RH	st2:anon3	explicit	31	31	123/4	1/8	3/4	false	false	false	B	-1	5	82		""	""	false					false	bach-fugue17.ly:60:13	""	T002495:866	30.75	0.125
+T002495	867	st2	RH	st2:anon4	explicit	31	31	123/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:96:25	""	T002495:867	30.75	0.125
+T002495	868	st2	RH	st2:anon1	explicit	31	31	123/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:137:5	""	T002495:868	30.75	0.125
+T002495	869	st1	LH	st1:anon2	explicit	31	31	123/4	1/16	3/4	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:172:41	""	T002495:869	30.75	0.0625
+T002495	870	st1	LH	st1:anon2	explicit	31	31	493/16	1/16	13/16	false	false	false	E	0	3	52		""	""	false					false	bach-fugue17.ly:172:43	""	T002495:870	30.8125	0.0625
+T002495	871	st2	RH	st2:anon3	explicit	31	31	247/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:60:17	""	T002495:871	30.875	0.125
+T002495	872	st2	RH	st2:anon4	explicit	31	31	247/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	bach-fugue17.ly:96:33	""	T002495:872	30.875	0.125
+T002495	873	st2	RH	st2:anon4	explicit	31	31	247/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	bach-fugue17.ly:96:35	""	T002495:873	30.875	0.125
+T002495	874	st1	LH	st1:anon2	explicit	31	31	247/8	1/16	7/8	false	false	false	D	0	3	50		""	""	false					false	bach-fugue17.ly:172:45	""	T002495:874	30.875	0.0625
+T002495	875	st1	LH	st1:anon2	explicit	31	31	495/16	1/16	15/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:172:47	""	T002495:875	30.9375	0.0625
+T002495	876	st2	RH	st2:anon3	explicit	32	32	31/1	1/8	0/1	false	false	false	A	-1	5	80		""	""	false					false	bach-fugue17.ly:61:1	""	T002495:876	31.0	0.125
+T002495	877	st2	RH	st2:anon4	explicit	32	32	31/1	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:97:2	""	T002495:877	31.0	0.125
+T002495	878	st2	RH	st2:anon4	explicit	32	32	31/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:97:4	""	T002495:878	31.0	0.125
+T002495	879	st1	LH	st1:anon2	explicit	32	32	31/1	1/16	0/1	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:173:1	""	T002495:879	31.0	0.0625
+T002495	880	st1	LH	st1:anon2	explicit	32	32	497/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:173:3	""	T002495:880	31.0625	0.0625
+T002495	881	st2	RH	st2:anon3	explicit	32	32	249/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:61:4	""	T002495:881	31.125	0.125
+T002495	882	st2	RH	st2:anon4	explicit	32	32	249/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:97:7	""	T002495:882	31.125	0.125
+T002495	883	st2	RH	st2:anon1	explicit	32	32	249/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:138:3	""	T002495:883	31.125	0.125
+T002495	884	st1	LH	st1:anon2	explicit	32	32	249/8	1/16	1/8	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:173:5	""	T002495:884	31.125	0.0625
+T002495	885	st1	LH	st1:anon2	explicit	32	32	499/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:173:8	""	T002495:885	31.1875	0.0625
+T002495	886	st2	RH	st2:anon3	explicit	32	32	125/4	1/4	1/4	false	false	false	D	-1	5	73	start	""	""	false					false	bach-fugue17.ly:61:46	""	T002495:886	31.25	0.25
+T002495	887	st2	RH	st2:anon4	explicit	32	32	125/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:97:15	""	T002495:887	31.25	0.125
+T002495	888	st2	RH	st2:anon1	explicit	32	32	125/4	1/4	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:138:6	""	T002495:888	31.25	0.25
+T002495	889	st1	LH	st1:anon2	explicit	32	32	125/4	1/16	1/4	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:173:10	""	T002495:889	31.25	0.0625
+T002495	890	st1	LH	st1:anon2	explicit	32	32	501/16	1/16	5/16	false	false	false	A	-1	3	56		""	""	false					false	bach-fugue17.ly:173:13	""	T002495:890	31.3125	0.0625
+T002495	891	st2	RH	st2:anon4	explicit	32	32	251/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:97:34	""	T002495:891	31.375	0.125
+T002495	892	st1	LH	st1:anon2	explicit	32	32	251/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bach-fugue17.ly:173:16	""	T002495:892	31.375	0.0625
+T002495	893	st1	LH	st1:anon2	explicit	32	32	503/16	1/16	7/16	false	false	false	F	0	3	53		""	""	false					false	bach-fugue17.ly:173:18	""	T002495:893	31.4375	0.0625
+T002495	894	st2	RH	st2:anon3	explicit	32	32	63/2	1/8	1/2	false	false	false	D	-1	5	73	stop	""	""	false					false	bach-fugue17.ly:61:51	""	T002495:894	31.5	0.125
+T002495	895	st2	RH	st2:anon4	explicit	32	32	63/2	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:97:37	""	T002495:895	31.5	0.125
+T002495	896	st2	RH	st2:anon1	explicit	32	32	63/2	1/8	1/2	true	false	false						""	""	false					false	bach-fugue17.ly:138:15	""	T002495:896	31.5	0.125
+T002495	897	st1	LH	st1:anon2	explicit	32	32	63/2	1/16	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:173:20	""	T002495:897	31.5	0.0625
+T002495	898	st1	LH	st1:anon2	explicit	32	32	505/16	1/16	9/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:173:23	""	T002495:898	31.5625	0.0625
+T002495	899	st2	RH	st2:anon3	explicit	32	32	253/8	1/8	5/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:61:55	""	T002495:899	31.625	0.125
+T002495	900	st2	RH	st2:anon4	explicit	32	32	253/8	1/8	5/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:97:40	""	T002495:900	31.625	0.125
+T002495	901	st2	RH	st2:anon1	explicit	32	32	253/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:138:71	""	T002495:901	31.625	0.125
+T002495	902	st1	LH	st1:anon2	explicit	32	32	253/8	1/16	5/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:173:26	""	T002495:902	31.625	0.0625
+T002495	903	st1	LH	st1:anon2	explicit	32	32	507/16	1/16	11/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:173:28	""	T002495:903	31.6875	0.0625
+T002495	904	st2	RH	st2:anon3	explicit	32	32	127/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:61:58	""	T002495:904	31.75	0.125
+T002495	905	st2	RH	st2:anon4	explicit	32	32	127/4	1/8	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:97:54	""	T002495:905	31.75	0.125
+T002495	906	st1	LH	st1:anon2	explicit	32	32	127/4	1/16	3/4	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:173:31	""	T002495:906	31.75	0.0625
+T002495	907	st1	LH	st1:anon2	explicit	32	32	509/16	1/16	13/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:173:34	""	T002495:907	31.8125	0.0625
+T002495	908	st2	RH	st2:anon3	explicit	32	32	255/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:61:60	""	T002495:908	31.875	0.125
+T002495	909	st2	RH	st2:anon4	explicit	32	32	255/8	1/8	7/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:97:59	""	T002495:909	31.875	0.125
+T002495	910	st2	RH	st2:anon4	explicit	32	32	255/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:97:62	""	T002495:910	31.875	0.125
+T002495	911	st1	LH	st1:anon2	explicit	32	32	255/8	1/16	7/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:173:37	""	T002495:911	31.875	0.0625
+T002495	912	st1	LH	st1:anon2	explicit	32	32	511/16	1/16	15/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:173:39	""	T002495:912	31.9375	0.0625
+T002495	913	st2	RH	st2:anon3	explicit	33	33	32/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:62:1	""	T002495:913	32.0	0.25
+T002495	914	st2	RH	st2:anon4	explicit	33	33	32/1	3/8	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:98:1	""	T002495:914	32.0	0.375
+T002495	915	st2	RH	st2:anon1	explicit	33	33	32/1	1/4	0/1	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:140:1	""	T002495:915	32.0	0.25
+T002495	916	st1	LH	st1:anon2	explicit	33	33	32/1	1/16	0/1	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:174:1	""	T002495:916	32.0	0.0625
+T002495	917	st1	LH	st1:anon2	explicit	33	33	513/16	1/16	1/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:174:4	""	T002495:917	32.0625	0.0625
+T002495	918	st1	LH	st1:anon2	explicit	33	33	257/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:174:7	""	T002495:918	32.125	0.0625
+T002495	919	st1	LH	st1:anon2	explicit	33	33	515/16	1/16	3/16	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:174:9	""	T002495:919	32.1875	0.0625
+T002495	920	st2	RH	st2:anon3	explicit	33	33	129/4	1/4	1/4	false	false	false	B	-1	4	70	start	""	""	false					false	bach-fugue17.ly:62:4	""	T002495:920	32.25	0.25
+T002495	921	st2	RH	st2:anon1	explicit	33	33	129/4	1/4	1/4	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:140:5	""	T002495:921	32.25	0.25
+T002495	922	st1	LH	st1:anon2	explicit	33	33	129/4	1/8	1/4	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:174:12	""	T002495:922	32.25	0.125
+T002495	923	st2	RH	st2:anon4	explicit	33	33	259/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:98:6	""	T002495:923	32.375	0.125
+T002495	924	st1	LH	st1:anon2	explicit	33	33	259/8	1/8	3/8	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:174:16	""	T002495:924	32.375	0.125
+T002495	925	st2	RH	st2:anon3	explicit	33	33	65/2	1/8	1/2	false	false	false	B	-1	4	70	stop	""	""	false					false	bach-fugue17.ly:62:8	""	T002495:925	32.5	0.125
+T002495	926	st2	RH	st2:anon4	explicit	33	33	65/2	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:98:10	""	T002495:926	32.5	0.25
+T002495	927	st2	RH	st2:anon4	explicit	33	33	65/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:98:12	""	T002495:927	32.5	0.25
+T002495	928	st1	LH	st1:anon2	explicit	33	33	65/2	1/4	1/2	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:174:20	""	T002495:928	32.5	0.25
+T002495	929	st2	RH	st2:anon3	explicit	33	33	261/8	1/16	5/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:62:12	""	T002495:929	32.625	0.0625
+T002495	930	st2	RH	st2:anon3	explicit	33	33	523/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:62:17	""	T002495:930	32.6875	0.0625
+T002495	931	st2	RH	st2:anon3	explicit	33	33	131/4	1/8	3/4	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:62:19	""	T002495:931	32.75	0.125
+T002495	932	st2	RH	st2:anon4	explicit	33	33	131/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:98:16	""	T002495:932	32.75	0.125
+T002495	933	st2	RH	st2:anon1	explicit	33	33	131/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:140:10	""	T002495:933	32.75	0.125
+T002495	934	st1	LH	st1:anon2	explicit	33	33	131/4	1/16	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:174:23	""	T002495:934	32.75	0.0625
+T002495	935	st1	LH	st1:anon2	explicit	33	33	525/16	1/16	13/16	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:174:27	""	T002495:935	32.8125	0.0625
+T002495	936	st2	RH	st2:anon3	explicit	33	33	263/8	1/8	7/8	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:62:24	""	T002495:936	32.875	0.125
+T002495	937	st2	RH	st2:anon4	explicit	33	33	263/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:98:20	""	T002495:937	32.875	0.125
+T002495	938	st2	RH	st2:anon4	explicit	33	33	263/8	1/8	7/8	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:98:23	""	T002495:938	32.875	0.125
+T002495	939	st1	LH	st1:anon2	explicit	33	33	263/8	1/16	7/8	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:174:30	""	T002495:939	32.875	0.0625
+T002495	940	st1	LH	st1:anon2	explicit	33	33	527/16	1/16	15/16	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:174:32	""	T002495:940	32.9375	0.0625
+T002495	941	st2	RH	st2:anon3	explicit	34	34	33/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-fugue17.ly:63:1	""	T002495:941	33.0	0.125
+T002495	942	st2	RH	st2:anon4	explicit	34	34	33/1	1/8	0/1	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:99:2	""	T002495:942	33.0	0.125
+T002495	943	st2	RH	st2:anon4	explicit	34	34	33/1	1/8	0/1	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:99:5	""	T002495:943	33.0	0.125
+T002495	944	st1	LH	st1:anon2	explicit	34	34	33/1	1/16	0/1	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:175:1	""	T002495:944	33.0	0.0625
+T002495	945	st1	LH	st1:anon2	explicit	34	34	529/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:175:4	""	T002495:945	33.0625	0.0625
+T002495	946	st2	RH	st2:anon3	explicit	34	34	265/8	1/8	1/8	false	false	false	A	-1	4	68		""	""	false					false	bach-fugue17.ly:63:3	""	T002495:946	33.125	0.125
+T002495	947	st2	RH	st2:anon4	explicit	34	34	265/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:99:9	""	T002495:947	33.125	0.125
+T002495	948	st2	RH	st2:anon1	explicit	34	34	265/8	1/8	1/8	true	false	false						""	""	false					false	bach-fugue17.ly:141:3	""	T002495:948	33.125	0.125
+T002495	949	st1	LH	st1:anon2	explicit	34	34	265/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:175:7	""	T002495:949	33.125	0.0625
+T002495	950	st1	LH	st1:anon2	explicit	34	34	531/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:175:9	""	T002495:950	33.1875	0.0625
+T002495	951	st2	RH	st2:anon3	explicit	34	34	133/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	bach-fugue17.ly:63:6	""	T002495:951	33.25	0.125
+T002495	952	st2	RH	st2:anon4	explicit	34	34	133/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:99:11	""	T002495:952	33.25	0.125
+T002495	953	st2	RH	st2:anon1	explicit	34	34	133/4	1/8	1/4	true	false	false						""	""	false					false	bach-fugue17.ly:141:10	""	T002495:953	33.25	0.125
+T002495	954	st1	LH	st1:anon2	explicit	34	34	133/4	1/16	1/4	false	false	false	D	-1	3	49		""	""	false					false	bach-fugue17.ly:175:12	""	T002495:954	33.25	0.0625
+T002495	955	st1	LH	st1:anon2	explicit	34	34	533/16	1/16	5/16	false	false	false	C	0	3	48		""	""	false					false	bach-fugue17.ly:175:15	""	T002495:955	33.3125	0.0625
+T002495	956	st2	RH	st2:anon3	explicit	34	34	267/8	1/8	3/8	false	false	false	D	-1	5	73		""	""	false					false	bach-fugue17.ly:63:9	""	T002495:956	33.375	0.125
+T002495	957	st2	RH	st2:anon4	explicit	34	34	267/8	1/8	3/8	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:99:14	""	T002495:957	33.375	0.125
+T002495	958	st2	RH	st2:anon4	explicit	34	34	267/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:99:17	""	T002495:958	33.375	0.125
+T002495	959	st1	LH	st1:anon2	explicit	34	34	267/8	1/16	3/8	false	false	false	B	-1	2	46		""	""	false					false	bach-fugue17.ly:175:17	""	T002495:959	33.375	0.0625
+T002495	960	st1	LH	st1:anon2	explicit	34	34	535/16	1/16	7/16	false	false	false	A	-1	2	44		""	""	false					false	bach-fugue17.ly:175:20	""	T002495:960	33.4375	0.0625
+T002495	961	st2	RH	st2:anon3	explicit	34	34	67/2	1/8	1/2	false	false	false	E	-1	5	75		""	""	false					false	bach-fugue17.ly:63:12	""	T002495:961	33.5	0.125
+T002495	962	st2	RH	st2:anon4	explicit	34	34	67/2	1/8	1/2	false	false	false	B	-1	4	70		""	""	false					false	bach-fugue17.ly:99:21	""	T002495:962	33.5	0.125
+T002495	963	st2	RH	st2:anon4	explicit	34	34	67/2	1/8	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:99:24	""	T002495:963	33.5	0.125
+T002495	964	st1	LH	st1:anon2	explicit	34	34	67/2	1/16	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-fugue17.ly:175:23	""	T002495:964	33.5	0.0625
+T002495	965	st1	LH	st1:anon2	explicit	34	34	537/16	1/16	9/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:175:25	""	T002495:965	33.5625	0.0625
+T002495	966	st2	RH	st2:anon3	explicit	34	34	269/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:63:15	""	T002495:966	33.625	0.125
+T002495	967	st2	RH	st2:anon4	explicit	34	34	269/8	1/8	5/8	true	false	false						""	""	false					false	bach-fugue17.ly:99:29	""	T002495:967	33.625	0.125
+T002495	968	st2	RH	st2:anon1	explicit	34	34	269/8	1/8	5/8	true	false	false						""	""	false					false	bach-fugue17.ly:141:21	""	T002495:968	33.625	0.125
+T002495	969	st1	LH	st1:anon2	explicit	34	34	269/8	1/16	5/8	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:175:27	""	T002495:969	33.625	0.0625
+T002495	970	st1	LH	st1:anon2	explicit	34	34	539/16	1/16	11/16	false	false	false	D	-1	2	37		""	""	false					false	bach-fugue17.ly:175:30	""	T002495:970	33.6875	0.0625
+T002495	971	st2	RH	st2:anon3	explicit	34	34	135/4	1/4	3/4	false	false	false	A	-1	4	68	start	""	""	false					false	bach-fugue17.ly:63:18	""	T002495:971	33.75	0.25
+T002495	972	st2	RH	st2:anon4	explicit	34	34	135/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:99:37	""	T002495:972	33.75	0.125
+T002495	973	st1	LH	st1:anon1	explicit	34	34	135/4	1/8	3/4	true	false	false						""	""	false					false	bach-fugue17.ly:141:57	""	T002495:973	33.75	0.125
+T002495	974	st1	LH	st1:anon2	explicit	34	34	135/4	1/16	3/4	false	false	false	C	0	2	36		""	""	false					false	bach-fugue17.ly:175:33	""	T002495:974	33.75	0.0625
+T002495	975	st1	LH	st1:anon2	explicit	34	34	541/16	1/16	13/16	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:175:35	""	T002495:975	33.8125	0.0625
+T002495	976	st2	RH	st2:anon4	explicit	34	34	271/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:99:44	""	T002495:976	33.875	0.125
+T002495	977	st1	LH	st1:anon1	explicit	34	34	271/8	1/8	7/8	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:141:59	""	T002495:977	33.875	0.125
+T002495	978	st1	LH	st1:anon2	explicit	34	34	271/8	1/16	7/8	false	false	false	D	-1	2	37		""	""	false					false	bach-fugue17.ly:175:38	""	T002495:978	33.875	0.0625
+T002495	979	st1	LH	st1:anon2	explicit	34	34	543/16	1/16	15/16	false	false	false	F	0	2	41		""	""	false					false	bach-fugue17.ly:175:41	""	T002495:979	33.9375	0.0625
+T002495	980	st2	RH	st2:anon3	explicit	35	35	34/1	1/4	0/1	false	false	false	A	-1	4	68	stop	""	""	false					false	bach-fugue17.ly:64:1	""	T002495:980	34.0	0.25
+T002495	981	st2	RH	st2:anon4	explicit	35	35	34/1	1/16	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:100:1	""	T002495:981	34.0	0.0625
+T002495	982	st1	LH	st1:anon1	explicit	35	35	34/1	1/4	0/1	false	false	false	B	-1	3	58		""	""	false					false	bach-fugue17.ly:142:1	""	T002495:982	34.0	0.25
+T002495	983	st1	LH	st1:anon2	explicit	35	35	34/1	1/2	0/1	false	false	false	E	-1	2	39		""	""	false					false	bach-fugue17.ly:176:1	""	T002495:983	34.0	0.5
+T002495	984	st2	RH	st2:anon4	explicit	35	35	545/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:100:7	""	T002495:984	34.0625	0.0625
+T002495	985	st2	RH	st2:anon4	explicit	35	35	273/8	1/16	1/8	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:100:9	""	T002495:985	34.125	0.0625
+T002495	986	st2	RH	st2:anon4	explicit	35	35	547/16	1/16	3/16	false	false	false	F	0	4	65		""	""	false					false	bach-fugue17.ly:100:12	""	T002495:986	34.1875	0.0625
+T002495	987	st2	RH	st2:anon3	explicit	35	35	137/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	bach-fugue17.ly:64:4	""	T002495:987	34.25	0.25
+T002495	988	st2	RH	st2:anon4	explicit	35	35	137/4	1/16	1/4	false	false	false	E	-1	4	63		""	""	false					false	bach-fugue17.ly:100:14	""	T002495:988	34.25	0.0625
+T002495	989	st1	LH	st1:anon1	explicit	35	35	137/4	1/4	1/4	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:142:5	""	T002495:989	34.25	0.25
+T002495	990	st2	RH	st2:anon4	explicit	35	35	549/16	1/16	5/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:100:17	""	T002495:990	34.3125	0.0625
+T002495	991	st2	RH	st2:anon4	explicit	35	35	275/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:100:20	""	T002495:991	34.375	0.0625
+T002495	992	st2	RH	st2:anon4	explicit	35	35	551/16	1/16	7/16	false	false	false	D	-1	4	61		""	""	false					false	bach-fugue17.ly:100:22	""	T002495:992	34.4375	0.0625
+T002495	993	st2	RH	st2:anon3	explicit	35	35	69/2	1/2	1/2	false	false	false	A	-1	4	68		""	""	true					false	bach-fugue17.ly:64:6	""	T002495:993	34.5	0.5
+T002495	994	st2	RH	st2:anon4	explicit	35	35	69/2	1/2	1/2	false	false	false	C	0	4	60		""	""	false					false	bach-fugue17.ly:100:25	""	T002495:994	34.5	0.5
+T002495	995	st1	LH	st1:anon1	explicit	35	35	69/2	1/2	1/2	false	false	false	E	-1	3	51		""	""	false					false	bach-fugue17.ly:142:9	""	T002495:995	34.5	0.5
+T002495	996	st1	LH	st1:anon2	explicit	35	35	69/2	1/2	1/2	false	false	false	A	-1	2	44		""	""	true					false	bach-fugue17.ly:176:15	""	T002495:996	34.5	0.5

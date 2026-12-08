@@ -1,648 +1,286 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002514	0	st1	upper	st1:anon1	explicit	1	1	0/1	1/16	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:59:8	""	T002514:0	0.0	0.0625
-T002514	1	st2	lower	st2:anon2	explicit	1	1	0/1	3/16	0/1	false	false	false	G	0	3	55	start	""	""	false					false	bwv-988-v11.ly:107:19	""	T002514:1	0.0	0.1875
-T002514	2	st1	upper	st1:anon1	explicit	1	1	1/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:59:14	""	T002514:2	0.0625	0.0625
-T002514	3	st1	upper	st1:anon1	explicit	1	1	1/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:59:16	""	T002514:3	0.125	0.0625
-T002514	4	st1	upper	st1:anon1	explicit	1	1	3/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:59:20	""	T002514:4	0.1875	0.0625
-T002514	5	st2	lower	st2:anon2	explicit	1	1	3/16	1/8	3/16	false	false	false	G	0	3	55	stop	""	""	false					false	bwv-988-v11.ly:107:27	""	T002514:5	0.1875	0.125
-T002514	6	st1	upper	st1:anon1	explicit	1	1	1/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:59:26	""	T002514:6	0.25	0.0625
-T002514	7	st1	upper	st1:anon1	explicit	1	1	5/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:59:28	""	T002514:7	0.3125	0.0625
-T002514	8	st2	lower	st2:anon2	explicit	1	1	5/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:107:30	""	T002514:8	0.3125	0.0625
-T002514	9	st1	upper	st1:anon1	explicit	1	1	3/8	3/16	3/8	false	false	false	C	1	4	61	start	""	""	false					false	bwv-988-v11.ly:59:32	""	T002514:9	0.375	0.1875
-T002514	10	st2	lower	st2:anon2	explicit	1	1	3/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:107:36	""	T002514:10	0.375	0.0625
-T002514	11	st2	lower	st2:anon2	explicit	1	1	7/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:107:40	""	T002514:11	0.4375	0.0625
-T002514	12	st2	lower	st2:anon2	explicit	1	1	1/2	1/16	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:107:42	""	T002514:12	0.5	0.0625
-T002514	13	st1	upper	st1:anon1	explicit	1	1	9/16	1/8	9/16	false	false	false	C	1	4	61	stop	""	""	false					false	bwv-988-v11.ly:59:42	""	T002514:13	0.5625	0.125
-T002514	14	st2	lower	st2:anon2	explicit	1	1	9/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:107:48	""	T002514:14	0.5625	0.0625
-T002514	15	st2	lower	st2:anon2	explicit	1	1	5/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:107:52	""	T002514:15	0.625	0.0625
-T002514	16	st1	upper	st1:anon1	explicit	1	1	11/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:59:47	""	T002514:16	0.6875	0.0625
-T002514	17	st2	lower	st2:anon2	explicit	1	1	11/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:107:54	""	T002514:17	0.6875	0.0625
-T002514	18	st1	upper	st1:anon1	explicit	2	2	3/4	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:60:8	""	T002514:18	0.75	0.0625
-T002514	19	st2	lower	st2:anon2	explicit	2	2	3/4	3/16	0/1	false	false	false	F	1	3	54	start	""	""	false					false	bwv-988-v11.ly:108:8	""	T002514:19	0.75	0.1875
-T002514	20	st1	upper	st1:anon1	explicit	2	2	13/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:60:14	""	T002514:20	0.8125	0.0625
-T002514	21	st1	upper	st1:anon1	explicit	2	2	7/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:60:16	""	T002514:21	0.875	0.0625
-T002514	22	st1	upper	st1:anon1	explicit	2	2	15/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:60:22	""	T002514:22	0.9375	0.0625
-T002514	23	st2	lower	st2:anon2	explicit	2	2	15/16	1/8	3/16	false	false	false	F	1	3	54	stop	""	""	false					false	bwv-988-v11.ly:108:18	""	T002514:23	0.9375	0.125
-T002514	24	st1	upper	st1:anon1	explicit	2	2	1/1	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:60:26	""	T002514:24	1.0	0.0625
-T002514	25	st1	upper	st1:anon1	explicit	2	2	17/16	1/16	5/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:60:28	""	T002514:25	1.0625	0.0625
-T002514	26	st2	lower	st2:anon2	explicit	2	2	17/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:108:23	""	T002514:26	1.0625	0.0625
-T002514	27	st1	upper	st1:anon1	explicit	2	2	9/8	3/16	3/8	false	false	false	B	0	3	59	start	""	""	false					false	bwv-988-v11.ly:60:46	""	T002514:27	1.125	0.1875
-T002514	28	st2	lower	st2:anon2	explicit	2	2	9/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:108:30	""	T002514:28	1.125	0.0625
-T002514	29	st2	lower	st2:anon2	explicit	2	2	19/16	1/16	7/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:108:34	""	T002514:29	1.1875	0.0625
-T002514	30	st2	lower	st2:anon2	explicit	2	2	5/4	1/16	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:108:38	""	T002514:30	1.25	0.0625
-T002514	31	st1	upper	st1:anon1	explicit	2	2	21/16	1/8	9/16	false	false	false	B	0	3	59	stop	""	""	false					false	bwv-988-v11.ly:60:54	""	T002514:31	1.3125	0.125
-T002514	32	st2	lower	st2:anon2	explicit	2	2	21/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:108:42	""	T002514:32	1.3125	0.0625
-T002514	33	st2	lower	st2:anon2	explicit	2	2	11/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:108:46	""	T002514:33	1.375	0.0625
-T002514	34	st1	upper	st1:anon1	explicit	2	2	23/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:60:57	""	T002514:34	1.4375	0.0625
-T002514	35	st2	lower	st2:anon2	explicit	2	2	23/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:108:48	""	T002514:35	1.4375	0.0625
-T002514	36	st1	upper	st1:anon1	explicit	3	3	3/2	1/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:61:8	""	T002514:36	1.5	0.0625
-T002514	37	st2	lower	st2:anon2	explicit	3	3	3/2	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:109:8	""	T002514:37	1.5	0.125
-T002514	38	st1	upper	st1:anon1	explicit	3	3	25/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:61:14	""	T002514:38	1.5625	0.0625
-T002514	39	st1	upper	st1:anon1	explicit	3	3	13/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:61:18	""	T002514:39	1.625	0.0625
-T002514	40	st2	lower	st2:anon2	explicit	3	3	13/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:109:13	""	T002514:40	1.625	0.0625
-T002514	41	st1	upper	st1:anon1	explicit	3	3	27/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:61:22	""	T002514:41	1.6875	0.0625
-T002514	42	st2	lower	st2:anon2	explicit	3	3	27/16	1/8	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:109:17	""	T002514:42	1.6875	0.125
-T002514	43	st1	upper	st1:anon1	explicit	3	3	7/4	1/16	1/4	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:61:26	""	T002514:43	1.75	0.0625
-T002514	44	st1	upper	st1:anon1	explicit	3	3	29/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:61:30	""	T002514:44	1.8125	0.0625
-T002514	45	st2	lower	st2:anon2	explicit	3	3	29/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:109:20	""	T002514:45	1.8125	0.0625
-T002514	46	st1	upper	st1:anon1	explicit	3	3	15/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:61:34	""	T002514:46	1.875	0.125
-T002514	47	st2	lower	st2:anon2	explicit	3	3	15/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:109:26	""	T002514:47	1.875	0.0625
-T002514	48	st2	lower	st2:anon2	explicit	3	3	31/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:109:32	""	T002514:48	1.9375	0.0625
-T002514	49	st1	upper	st1:anon1	explicit	3	3	2/1	1/16	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:61:39	""	T002514:49	2.0	0.0625
-T002514	50	st2	lower	st2:anon2	explicit	3	3	2/1	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:109:34	""	T002514:50	2.0	0.0625
-T002514	51	st1	upper	st1:anon1	explicit	3	3	33/16	1/8	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:61:46	""	T002514:51	2.0625	0.125
-T002514	52	st2	lower	st2:anon2	explicit	3	3	33/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:109:38	""	T002514:52	2.0625	0.0625
-T002514	53	st2	lower	st2:anon2	explicit	3	3	17/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:109:42	""	T002514:53	2.125	0.0625
-T002514	54	st1	upper	st1:anon1	explicit	3	3	35/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:61:50	""	T002514:54	2.1875	0.0625
-T002514	55	st2	lower	st2:anon2	explicit	3	3	35/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:109:46	""	T002514:55	2.1875	0.0625
-T002514	56	st1	upper	st1:anon1	explicit	4	4	9/4	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:62:8	""	T002514:56	2.25	0.0625
-T002514	57	st2	lower	st2:anon2	explicit	4	4	9/4	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:110:8	""	T002514:57	2.25	0.0625
-T002514	58	st1	upper	st1:anon1	explicit	4	4	37/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:62:16	""	T002514:58	2.3125	0.0625
-T002514	59	st2	lower	st2:anon2	explicit	4	4	37/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:110:14	""	T002514:59	2.3125	0.0625
-T002514	60	st1	upper	st1:anon1	explicit	4	4	19/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:62:18	""	T002514:60	2.375	0.0625
-T002514	61	st2	lower	st2:anon2	explicit	4	4	19/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:110:16	""	T002514:61	2.375	0.0625
-T002514	62	st1	upper	st1:anon1	explicit	4	4	39/16	1/16	3/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:62:22	""	T002514:62	2.4375	0.0625
-T002514	63	st2	lower	st2:anon2	explicit	4	4	39/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:110:22	""	T002514:63	2.4375	0.0625
-T002514	64	st1	upper	st1:anon1	explicit	4	4	5/2	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:62:28	""	T002514:64	2.5	0.0625
-T002514	65	st2	lower	st2:anon2	explicit	4	4	5/2	1/16	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:110:26	""	T002514:65	2.5	0.0625
-T002514	66	st1	upper	st1:anon1	explicit	4	4	41/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:62:30	""	T002514:66	2.5625	0.0625
-T002514	67	st2	lower	st2:anon2	explicit	4	4	41/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:110:28	""	T002514:67	2.5625	0.0625
-T002514	68	st1	upper	st1:anon1	explicit	4	4	21/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:62:48	""	T002514:68	2.625	0.0625
-T002514	69	st2	lower	st2:anon2	explicit	4	4	21/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:110:47	""	T002514:69	2.625	0.0625
-T002514	70	st1	upper	st1:anon1	explicit	4	4	43/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:62:52	""	T002514:70	2.6875	0.0625
-T002514	71	st2	lower	st2:anon2	explicit	4	4	43/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:110:53	""	T002514:71	2.6875	0.0625
-T002514	72	st1	upper	st1:anon1	explicit	4	4	11/4	1/16	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:62:56	""	T002514:72	2.75	0.0625
-T002514	73	st2	lower	st2:anon2	explicit	4	4	11/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:110:55	""	T002514:73	2.75	0.0625
-T002514	74	st1	upper	st1:anon1	explicit	4	4	45/16	1/16	9/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:62:60	""	T002514:74	2.8125	0.0625
-T002514	75	st2	lower	st2:anon2	explicit	4	4	45/16	1/16	9/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:110:59	""	T002514:75	2.8125	0.0625
-T002514	76	st1	upper	st1:anon1	explicit	4	4	23/8	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:62:64	""	T002514:76	2.875	0.0625
-T002514	77	st2	lower	st2:anon2	explicit	4	4	23/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:110:65	""	T002514:77	2.875	0.0625
-T002514	78	st1	upper	st1:anon1	explicit	4	4	47/16	1/16	11/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:62:66	""	T002514:78	2.9375	0.0625
-T002514	79	st2	lower	st2:anon2	explicit	4	4	47/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:110:67	""	T002514:79	2.9375	0.0625
-T002514	80	st1	upper	st1:anon1	explicit	5	5	3/1	1/16	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v11.ly:63:8	""	T002514:80	3.0	0.0625
-T002514	81	st2	lower	st2:anon2	explicit	5	5	3/1	3/8	0/1	false	false	false	G	0	4	67	start	trill_short	""	false					false	bwv-988-v11.ly:111:19	""	T002514:81	3.0	0.375
-T002514	82	st1	upper	st1:anon1	explicit	5	5	49/16	1/16	1/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:63:14	""	T002514:82	3.0625	0.0625
-T002514	83	st1	upper	st1:anon1	explicit	5	5	25/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:63:16	""	T002514:83	3.125	0.0625
-T002514	84	st1	upper	st1:anon1	explicit	5	5	51/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:63:32	""	T002514:84	3.1875	0.0625
-T002514	85	st1	upper	st1:anon1	explicit	5	5	13/4	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:63:36	""	T002514:85	3.25	0.0625
-T002514	86	st1	upper	st1:anon1	explicit	5	5	53/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:63:38	""	T002514:86	3.3125	0.0625
-T002514	87	st1	upper	st1:anon1	explicit	5	5	27/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:63:42	""	T002514:87	3.375	0.0625
-T002514	88	st2	lower	st2:anon2	explicit	5	5	27/8	1/8	3/8	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v11.ly:111:37	""	T002514:88	3.375	0.125
-T002514	89	st1	upper	st1:anon1	explicit	5	5	55/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:63:46	""	T002514:89	3.4375	0.0625
-T002514	90	st1	upper	st1:anon1	explicit	5	5	7/2	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:63:48	""	T002514:90	3.5	0.0625
-T002514	91	st2	lower	st2:anon2	explicit	5	5	7/2	1/16	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:111:42	""	T002514:91	3.5	0.0625
-T002514	92	st1	upper	st1:anon1	explicit	5	5	57/16	1/16	9/16	false	false	false	F	0	3	53		""	""	false					false	bwv-988-v11.ly:63:52	""	T002514:92	3.5625	0.0625
-T002514	93	st2	lower	st2:anon2	explicit	5	5	57/16	1/8	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:111:49	""	T002514:93	3.5625	0.125
-T002514	94	st1	upper	st1:anon1	explicit	5	5	29/8	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:63:56	""	T002514:94	3.625	0.0625
-T002514	95	st1	upper	st1:anon1	explicit	5	5	59/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:63:58	""	T002514:95	3.6875	0.0625
-T002514	96	st2	lower	st2:anon2	explicit	5	5	59/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:111:54	""	T002514:96	3.6875	0.0625
-T002514	97	st1	upper	st1:anon1	explicit	6	6	15/4	1/16	0/1	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v11.ly:64:20	""	T002514:97	3.75	0.0625
-T002514	98	st2	lower	st2:anon2	explicit	6	6	15/4	3/8	0/1	false	false	false	G	0	4	67	start	ornament	""	false					false	bwv-988-v11.ly:112:19	""	T002514:98	3.75	0.375
-T002514	99	st1	upper	st1:anon1	explicit	6	6	61/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:64:28	""	T002514:99	3.8125	0.0625
-T002514	100	st1	upper	st1:anon1	explicit	6	6	31/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:64:30	""	T002514:100	3.875	0.0625
-T002514	101	st1	upper	st1:anon1	explicit	6	6	63/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false					false	bwv-988-v11.ly:64:46	""	T002514:101	3.9375	0.0625
-T002514	102	st1	upper	st1:anon1	explicit	6	6	4/1	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:64:52	""	T002514:102	4.0	0.0625
-T002514	103	st1	upper	st1:anon1	explicit	6	6	65/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:64:54	""	T002514:103	4.0625	0.0625
-T002514	104	st1	upper	st1:anon1	explicit	6	6	33/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:64:58	""	T002514:104	4.125	0.0625
-T002514	105	st2	lower	st2:anon2	explicit	6	6	33/8	1/8	3/8	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v11.ly:112:34	""	T002514:105	4.125	0.125
-T002514	106	st1	upper	st1:anon1	explicit	6	6	67/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false					false	bwv-988-v11.ly:64:62	""	T002514:106	4.1875	0.0625
-T002514	107	st1	upper	st1:anon1	explicit	6	6	17/4	1/16	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:64:66	""	T002514:107	4.25	0.0625
-T002514	108	st2	lower	st2:anon2	explicit	6	6	17/4	1/16	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:112:39	""	T002514:108	4.25	0.0625
-T002514	109	st1	upper	st1:anon1	explicit	6	6	69/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:64:70	""	T002514:109	4.3125	0.0625
-T002514	110	st2	lower	st2:anon2	explicit	6	6	69/16	1/8	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:112:48	""	T002514:110	4.3125	0.125
-T002514	111	st1	upper	st1:anon1	explicit	6	6	35/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:64:74	""	T002514:111	4.375	0.0625
-T002514	112	st1	upper	st1:anon1	explicit	6	6	71/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:64:78	""	T002514:112	4.4375	0.0625
-T002514	113	st2	lower	st2:anon2	explicit	6	6	71/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:112:53	""	T002514:113	4.4375	0.0625
-T002514	114	st1	upper	st1:anon1	explicit	7	7	9/2	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:65:8	""	T002514:114	4.5	0.0625
-T002514	115	st2	lower	st2:anon2	explicit	7	7	9/2	3/8	0/1	false	false	false	G	0	4	67	start	ornament	""	false					false	bwv-988-v11.ly:113:19	""	T002514:115	4.5	0.375
-T002514	116	st1	upper	st1:anon1	explicit	7	7	73/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:65:14	""	T002514:116	4.5625	0.0625
-T002514	117	st1	upper	st1:anon1	explicit	7	7	37/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:65:16	""	T002514:117	4.625	0.0625
-T002514	118	st1	upper	st1:anon1	explicit	7	7	75/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:65:21	""	T002514:118	4.6875	0.0625
-T002514	119	st1	upper	st1:anon1	explicit	7	7	19/4	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:65:41	""	T002514:119	4.75	0.0625
-T002514	120	st1	upper	st1:anon1	explicit	7	7	77/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:65:43	""	T002514:120	4.8125	0.0625
-T002514	121	st1	upper	st1:anon1	explicit	7	7	39/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:65:47	""	T002514:121	4.875	0.0625
-T002514	122	st2	lower	st2:anon2	explicit	7	7	39/8	1/16	3/8	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v11.ly:113:34	""	T002514:122	4.875	0.0625
-T002514	123	st1	upper	st1:anon1	explicit	7	7	79/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:65:51	""	T002514:123	4.9375	0.0625
-T002514	124	st2	lower	st2:anon2	explicit	7	7	79/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:113:40	""	T002514:124	4.9375	0.0625
-T002514	125	st1	upper	st1:anon1	explicit	7	7	5/1	1/16	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:65:55	""	T002514:125	5.0	0.0625
-T002514	126	st2	lower	st2:anon2	explicit	7	7	5/1	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:113:42	""	T002514:126	5.0	0.0625
-T002514	127	st1	upper	st1:anon1	explicit	7	7	81/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:65:59	""	T002514:127	5.0625	0.0625
-T002514	128	st2	lower	st2:anon2	explicit	7	7	81/16	1/16	9/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:113:46	""	T002514:128	5.0625	0.0625
-T002514	129	st1	upper	st1:anon1	explicit	7	7	41/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:65:63	""	T002514:129	5.125	0.0625
-T002514	130	st2	lower	st2:anon2	explicit	7	7	41/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:113:53	""	T002514:130	5.125	0.0625
-T002514	131	st1	upper	st1:anon1	explicit	7	7	83/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:65:65	""	T002514:131	5.1875	0.0625
-T002514	132	st2	lower	st2:anon2	explicit	7	7	83/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:113:55	""	T002514:132	5.1875	0.0625
-T002514	133	st1	upper	st1:anon1	explicit	8	8	21/4	1/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:66:8	""	T002514:133	5.25	0.0625
-T002514	134	st2	lower	st2:anon2	explicit	8	8	21/4	3/16	0/1	false	false	false	B	0	4	71	start	""	""	false					false	bwv-988-v11.ly:114:28	""	T002514:134	5.25	0.1875
-T002514	135	st1	upper	st1:anon1	explicit	8	8	85/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:66:14	""	T002514:135	5.3125	0.0625
-T002514	136	st1	upper	st1:anon1	explicit	8	8	43/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:66:16	""	T002514:136	5.375	0.0625
-T002514	137	st1	upper	st1:anon1	explicit	8	8	87/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:66:20	""	T002514:137	5.4375	0.0625
-T002514	138	st2	lower	st2:anon2	explicit	8	8	87/16	1/16	3/16	false	false	false	B	0	4	71	stop	""	""	false					false	bwv-988-v11.ly:114:58	""	T002514:138	5.4375	0.0625
-T002514	139	st1	upper	st1:anon1	explicit	8	8	11/2	1/16	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:66:24	""	T002514:139	5.5	0.0625
-T002514	140	st2	lower	st2:anon2	explicit	8	8	11/2	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:114:64	""	T002514:140	5.5	0.0625
-T002514	141	st1	upper	st1:anon1	explicit	8	8	89/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:66:26	""	T002514:141	5.5625	0.0625
-T002514	142	st2	lower	st2:anon2	explicit	8	8	89/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:114:66	""	T002514:142	5.5625	0.0625
-T002514	143	st1	upper	st1:anon1	explicit	8	8	45/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:66:30	""	T002514:143	5.625	0.125
-T002514	144	st2	lower	st2:anon2	explicit	8	8	45/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:114:70	""	T002514:144	5.625	0.0625
-T002514	145	st2	lower	st2:anon2	explicit	8	8	91/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:114:74	""	T002514:145	5.6875	0.0625
-T002514	146	st1	upper	st1:anon1	explicit	8	8	23/4	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:66:35	""	T002514:146	5.75	0.0625
-T002514	147	st2	lower	st2:anon2	explicit	8	8	23/4	1/16	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:114:76	""	T002514:147	5.75	0.0625
-T002514	148	st1	upper	st1:anon1	explicit	8	8	93/16	1/8	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:66:41	""	T002514:148	5.8125	0.125
-T002514	149	st2	lower	st2:anon2	explicit	8	8	93/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:114:80	""	T002514:149	5.8125	0.0625
-T002514	150	st2	lower	st2:anon2	explicit	8	8	47/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:114:84	""	T002514:150	5.875	0.0625
-T002514	151	st1	upper	st1:anon1	explicit	8	8	95/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:66:46	""	T002514:151	5.9375	0.0625
-T002514	152	st2	lower	st2:anon2	explicit	8	8	95/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:114:86	""	T002514:152	5.9375	0.0625
-T002514	153	st1	upper	st1:anon1	explicit	9	9	6/1	3/16	0/1	false	false	false	G	0	4	67	start	""	""	false					false	bwv-988-v11.ly:67:19	""	T002514:153	6.0	0.1875
-T002514	154	st2	lower	st2:anon2	explicit	9	9	6/1	1/16	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:115:8	""	T002514:154	6.0	0.0625
-T002514	155	st2	lower	st2:anon2	explicit	9	9	97/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:115:14	""	T002514:155	6.0625	0.0625
-T002514	156	st2	lower	st2:anon2	explicit	9	9	49/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:115:16	""	T002514:156	6.125	0.0625
-T002514	157	st1	upper	st1:anon1	explicit	9	9	99/16	1/8	3/16	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v11.ly:67:27	""	T002514:157	6.1875	0.125
-T002514	158	st2	lower	st2:anon2	explicit	9	9	99/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:115:20	""	T002514:158	6.1875	0.0625
-T002514	159	st2	lower	st2:anon2	explicit	9	9	25/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:115:26	""	T002514:159	6.25	0.0625
-T002514	160	st1	upper	st1:anon1	explicit	9	9	101/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:67:30	""	T002514:160	6.3125	0.0625
-T002514	161	st2	lower	st2:anon2	explicit	9	9	101/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:115:28	""	T002514:161	6.3125	0.0625
-T002514	162	st1	upper	st1:anon1	explicit	9	9	51/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:67:36	""	T002514:162	6.375	0.0625
-T002514	163	st2	lower	st2:anon2	explicit	9	9	51/8	3/16	3/8	false	false	false	C	1	4	61	start	""	""	false					false	bwv-988-v11.ly:115:32	""	T002514:163	6.375	0.1875
-T002514	164	st1	upper	st1:anon1	explicit	9	9	103/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:67:40	""	T002514:164	6.4375	0.0625
-T002514	165	st1	upper	st1:anon1	explicit	9	9	13/2	1/16	1/2	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:67:42	""	T002514:165	6.5	0.0625
-T002514	166	st1	upper	st1:anon1	explicit	9	9	105/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:67:48	""	T002514:166	6.5625	0.0625
-T002514	167	st2	lower	st2:anon2	explicit	9	9	105/16	1/8	9/16	false	false	false	C	1	4	61	stop	""	""	false					false	bwv-988-v11.ly:115:42	""	T002514:167	6.5625	0.125
-T002514	168	st1	upper	st1:anon1	explicit	9	9	53/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:67:52	""	T002514:168	6.625	0.0625
-T002514	169	st1	upper	st1:anon1	explicit	9	9	107/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:67:54	""	T002514:169	6.6875	0.0625
-T002514	170	st2	lower	st2:anon2	explicit	9	9	107/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:115:47	""	T002514:170	6.6875	0.0625
-T002514	171	st1	upper	st1:anon1	explicit	10	10	27/4	3/16	0/1	false	false	false	F	1	4	66	start	""	""	false					false	bwv-988-v11.ly:68:19	""	T002514:171	6.75	0.1875
-T002514	172	st2	lower	st2:anon2	explicit	10	10	27/4	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:116:8	""	T002514:172	6.75	0.0625
-T002514	173	st2	lower	st2:anon2	explicit	10	10	109/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:116:14	""	T002514:173	6.8125	0.0625
-T002514	174	st2	lower	st2:anon2	explicit	10	10	55/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:116:16	""	T002514:174	6.875	0.0625
-T002514	175	st1	upper	st1:anon1	explicit	10	10	111/16	1/8	3/16	false	false	false	F	1	4	66	stop	""	""	false					false	bwv-988-v11.ly:68:29	""	T002514:175	6.9375	0.125
-T002514	176	st2	lower	st2:anon2	explicit	10	10	111/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:116:22	""	T002514:176	6.9375	0.0625
-T002514	177	st2	lower	st2:anon2	explicit	10	10	7/1	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:116:26	""	T002514:177	7.0	0.0625
-T002514	178	st1	upper	st1:anon1	explicit	10	10	113/16	1/16	5/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:68:34	""	T002514:178	7.0625	0.0625
-T002514	179	st2	lower	st2:anon2	explicit	10	10	113/16	1/16	5/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:116:28	""	T002514:179	7.0625	0.0625
-T002514	180	st1	upper	st1:anon1	explicit	10	10	57/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:68:41	""	T002514:180	7.125	0.0625
-T002514	181	st2	lower	st2:anon2	explicit	10	10	57/8	3/16	3/8	false	false	false	B	0	3	59	start	""	""	false					false	bwv-988-v11.ly:116:34	""	T002514:181	7.125	0.1875
-T002514	182	st1	upper	st1:anon1	explicit	10	10	115/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:68:45	""	T002514:182	7.1875	0.0625
-T002514	183	st1	upper	st1:anon1	explicit	10	10	29/4	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:68:49	""	T002514:183	7.25	0.0625
-T002514	184	st1	upper	st1:anon1	explicit	10	10	117/16	1/16	9/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:68:53	""	T002514:184	7.3125	0.0625
-T002514	185	st2	lower	st2:anon2	explicit	10	10	117/16	1/8	9/16	false	false	false	B	0	3	59	stop	""	""	false					false	bwv-988-v11.ly:116:42	""	T002514:185	7.3125	0.125
-T002514	186	st1	upper	st1:anon1	explicit	10	10	59/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:68:57	""	T002514:186	7.375	0.0625
-T002514	187	st1	upper	st1:anon1	explicit	10	10	119/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:68:59	""	T002514:187	7.4375	0.0625
-T002514	188	st2	lower	st2:anon2	explicit	10	10	119/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:116:45	""	T002514:188	7.4375	0.0625
-T002514	189	st1	upper	st1:anon1	explicit	11	11	15/2	3/16	0/1	false	false	false	E	0	4	64	start	""	""	false					false	bwv-988-v11.ly:69:19	""	T002514:189	7.5	0.1875
-T002514	190	st2	lower	st2:anon2	explicit	11	11	15/2	1/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:117:20	""	T002514:190	7.5	0.0625
-T002514	191	st2	lower	st2:anon2	explicit	11	11	121/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:117:26	""	T002514:191	7.5625	0.0625
-T002514	192	st2	lower	st2:anon2	explicit	11	11	61/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:117:30	""	T002514:192	7.625	0.0625
-T002514	193	st1	upper	st1:anon1	explicit	11	11	123/16	1/16	3/16	false	false	false	E	0	4	64	stop	""	""	false					false	bwv-988-v11.ly:69:25	""	T002514:193	7.6875	0.0625
-T002514	194	st2	lower	st2:anon2	explicit	11	11	123/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:117:46	""	T002514:194	7.6875	0.0625
-T002514	195	st1	upper	st1:anon1	explicit	11	11	31/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:69:31	""	T002514:195	7.75	0.0625
-T002514	196	st2	lower	st2:anon2	explicit	11	11	31/4	1/16	1/4	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:117:50	""	T002514:196	7.75	0.0625
-T002514	197	st1	upper	st1:anon1	explicit	11	11	125/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:69:35	""	T002514:197	7.8125	0.0625
-T002514	198	st2	lower	st2:anon2	explicit	11	11	125/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:117:54	""	T002514:198	7.8125	0.0625
-T002514	199	st1	upper	st1:anon1	explicit	11	11	63/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:69:39	""	T002514:199	7.875	0.0625
-T002514	200	st2	lower	st2:anon2	explicit	11	11	63/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:117:70	""	T002514:200	7.875	0.0625
-T002514	201	st1	upper	st1:anon1	explicit	11	11	127/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:69:46	""	T002514:201	7.9375	0.0625
-T002514	202	st2	lower	st2:anon2	explicit	11	11	127/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:117:74	""	T002514:202	7.9375	0.0625
-T002514	203	st1	upper	st1:anon1	explicit	11	11	8/1	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:69:49	""	T002514:203	8.0	0.0625
-T002514	204	st2	lower	st2:anon2	explicit	11	11	8/1	1/16	1/2	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:117:76	""	T002514:204	8.0	0.0625
-T002514	205	st1	upper	st1:anon1	explicit	11	11	129/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:69:53	""	T002514:205	8.0625	0.0625
-T002514	206	st2	lower	st2:anon2	explicit	11	11	129/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:117:94	""	T002514:206	8.0625	0.0625
-T002514	207	st1	upper	st1:anon1	explicit	11	11	65/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:69:57	""	T002514:207	8.125	0.0625
-T002514	208	st2	lower	st2:anon2	explicit	11	11	65/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:117:98	""	T002514:208	8.125	0.0625
-T002514	209	st1	upper	st1:anon1	explicit	11	11	131/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:69:59	""	T002514:209	8.1875	0.0625
-T002514	210	st2	lower	st2:anon2	explicit	11	11	131/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:117:100	""	T002514:210	8.1875	0.0625
-T002514	211	st1	upper	st1:anon1	explicit	12	12	33/4	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:70:8	""	T002514:211	8.25	0.0625
-T002514	212	st2	lower	st2:anon2	explicit	12	12	33/4	1/16	0/1	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:118:8	""	T002514:212	8.25	0.0625
-T002514	213	st1	upper	st1:anon1	explicit	12	12	133/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:70:15	""	T002514:213	8.3125	0.0625
-T002514	214	st2	lower	st2:anon2	explicit	12	12	133/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:118:16	""	T002514:214	8.3125	0.0625
-T002514	215	st1	upper	st1:anon1	explicit	12	12	67/8	1/16	1/8	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:70:18	""	T002514:215	8.375	0.0625
-T002514	216	st2	lower	st2:anon2	explicit	12	12	67/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:118:18	""	T002514:216	8.375	0.0625
-T002514	217	st1	upper	st1:anon1	explicit	12	12	135/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:70:24	""	T002514:217	8.4375	0.0625
-T002514	218	st2	lower	st2:anon2	explicit	12	12	135/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:118:22	""	T002514:218	8.4375	0.0625
-T002514	219	st1	upper	st1:anon1	explicit	12	12	17/2	1/16	1/4	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:70:28	""	T002514:219	8.5	0.0625
-T002514	220	st2	lower	st2:anon2	explicit	12	12	17/2	1/16	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:118:26	""	T002514:220	8.5	0.0625
-T002514	221	st1	upper	st1:anon1	explicit	12	12	137/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:70:32	""	T002514:221	8.5625	0.0625
-T002514	222	st2	lower	st2:anon2	explicit	12	12	137/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:118:30	""	T002514:222	8.5625	0.0625
-T002514	223	st1	upper	st1:anon1	explicit	12	12	69/8	1/16	3/8	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:70:36	""	T002514:223	8.625	0.0625
-T002514	224	st2	lower	st2:anon2	explicit	12	12	69/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:118:34	""	T002514:224	8.625	0.0625
-T002514	225	st1	upper	st1:anon1	explicit	12	12	139/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:70:42	""	T002514:225	8.6875	0.0625
-T002514	226	st2	lower	st2:anon2	explicit	12	12	139/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:118:38	""	T002514:226	8.6875	0.0625
-T002514	227	st1	upper	st1:anon1	explicit	12	12	35/4	1/16	1/2	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:70:44	""	T002514:227	8.75	0.0625
-T002514	228	st2	lower	st2:anon2	explicit	12	12	35/4	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:118:40	""	T002514:228	8.75	0.0625
-T002514	229	st1	upper	st1:anon1	explicit	12	12	141/16	1/16	9/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:70:50	""	T002514:229	8.8125	0.0625
-T002514	230	st2	lower	st2:anon2	explicit	12	12	141/16	1/16	9/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:118:46	""	T002514:230	8.8125	0.0625
-T002514	231	st1	upper	st1:anon1	explicit	12	12	71/8	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:70:54	""	T002514:231	8.875	0.0625
-T002514	232	st2	lower	st2:anon2	explicit	12	12	71/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:118:50	""	T002514:232	8.875	0.0625
-T002514	233	st1	upper	st1:anon1	explicit	12	12	143/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:70:58	""	T002514:233	8.9375	0.0625
-T002514	234	st2	lower	st2:anon2	explicit	12	12	143/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:118:54	""	T002514:234	8.9375	0.0625
-T002514	235	st1	upper	st1:anon1	explicit	13	13	9/1	3/8	0/1	false	false	false	D	0	5	74	start	ornament	""	false					false	bwv-988-v11.ly:71:19	""	T002514:235	9.0	0.375
-T002514	236	st2	lower	st2:anon2	explicit	13	13	9/1	1/16	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:119:8	""	T002514:236	9.0	0.0625
-T002514	237	st2	lower	st2:anon2	explicit	13	13	145/16	1/16	1/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:119:16	""	T002514:237	9.0625	0.0625
-T002514	238	st2	lower	st2:anon2	explicit	13	13	73/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:119:18	""	T002514:238	9.125	0.0625
-T002514	239	st2	lower	st2:anon2	explicit	13	13	147/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:119:38	""	T002514:239	9.1875	0.0625
-T002514	240	st2	lower	st2:anon2	explicit	13	13	37/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:119:44	""	T002514:240	9.25	0.0625
-T002514	241	st2	lower	st2:anon2	explicit	13	13	149/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:119:46	""	T002514:241	9.3125	0.0625
-T002514	242	st1	upper	st1:anon1	explicit	13	13	75/8	1/8	3/8	false	false	false	D	0	5	74	stop	""	""	false					false	bwv-988-v11.ly:71:36	""	T002514:242	9.375	0.125
-T002514	243	st2	lower	st2:anon2	explicit	13	13	75/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:119:50	""	T002514:243	9.375	0.0625
-T002514	244	st2	lower	st2:anon2	explicit	13	13	151/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:119:54	""	T002514:244	9.4375	0.0625
-T002514	245	st1	upper	st1:anon1	explicit	13	13	19/2	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:71:41	""	T002514:245	9.5	0.0625
-T002514	246	st2	lower	st2:anon2	explicit	13	13	19/2	1/16	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:119:58	""	T002514:246	9.5	0.0625
-T002514	247	st1	upper	st1:anon1	explicit	13	13	153/16	1/8	9/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:71:50	""	T002514:247	9.5625	0.125
-T002514	248	st2	lower	st2:anon2	explicit	13	13	153/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:119:62	""	T002514:248	9.5625	0.0625
-T002514	249	st2	lower	st2:anon2	explicit	13	13	77/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:119:66	""	T002514:249	9.625	0.0625
-T002514	250	st1	upper	st1:anon1	explicit	13	13	155/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:71:55	""	T002514:250	9.6875	0.0625
-T002514	251	st2	lower	st2:anon2	explicit	13	13	155/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:119:68	""	T002514:251	9.6875	0.0625
-T002514	252	st1	upper	st1:anon1	explicit	14	14	39/4	3/8	0/1	false	false	false	D	0	5	74	start	ornament	""	false					false	bwv-988-v11.ly:72:19	""	T002514:252	9.75	0.375
-T002514	253	st2	lower	st2:anon2	explicit	14	14	39/4	1/16	0/1	false	false	false	G	1	3	56		""	""	false					false	bwv-988-v11.ly:120:8	""	T002514:253	9.75	0.0625
-T002514	254	st2	lower	st2:anon2	explicit	14	14	157/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:120:16	""	T002514:254	9.8125	0.0625
-T002514	255	st2	lower	st2:anon2	explicit	14	14	79/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:120:18	""	T002514:255	9.875	0.0625
-T002514	256	st2	lower	st2:anon2	explicit	14	14	159/16	1/16	3/16	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v11.ly:120:22	""	T002514:256	9.9375	0.0625
-T002514	257	st2	lower	st2:anon2	explicit	14	14	10/1	1/16	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:120:26	""	T002514:257	10.0	0.0625
-T002514	258	st2	lower	st2:anon2	explicit	14	14	161/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:120:28	""	T002514:258	10.0625	0.0625
-T002514	259	st1	upper	st1:anon1	explicit	14	14	81/8	1/8	3/8	false	false	false	D	0	5	74	stop	""	""	false					false	bwv-988-v11.ly:72:34	""	T002514:259	10.125	0.125
-T002514	260	st2	lower	st2:anon2	explicit	14	14	81/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:120:32	""	T002514:260	10.125	0.0625
-T002514	261	st2	lower	st2:anon2	explicit	14	14	163/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v11.ly:120:36	""	T002514:261	10.1875	0.0625
-T002514	262	st1	upper	st1:anon1	explicit	14	14	41/4	1/16	1/2	false	false	false	G	1	4	68		""	""	false					false	bwv-988-v11.ly:72:39	""	T002514:262	10.25	0.0625
-T002514	263	st2	lower	st2:anon2	explicit	14	14	41/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:120:38	""	T002514:263	10.25	0.0625
-T002514	264	st1	upper	st1:anon1	explicit	14	14	165/16	1/8	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:72:48	""	T002514:264	10.3125	0.125
-T002514	265	st2	lower	st2:anon2	explicit	14	14	165/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:120:42	""	T002514:265	10.3125	0.0625
-T002514	266	st2	lower	st2:anon2	explicit	14	14	83/8	1/16	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:120:46	""	T002514:266	10.375	0.0625
-T002514	267	st1	upper	st1:anon1	explicit	14	14	167/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:72:53	""	T002514:267	10.4375	0.0625
-T002514	268	st2	lower	st2:anon2	explicit	14	14	167/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:120:50	""	T002514:268	10.4375	0.0625
-T002514	269	st1	upper	st1:anon1	explicit	15	15	21/2	3/8	0/1	false	false	false	D	0	5	74	start	ornament	""	false					false	bwv-988-v11.ly:73:19	""	T002514:269	10.5	0.375
-T002514	270	st2	lower	st2:anon2	explicit	15	15	21/2	1/16	0/1	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:121:8	""	T002514:270	10.5	0.0625
-T002514	271	st2	lower	st2:anon2	explicit	15	15	169/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:121:14	""	T002514:271	10.5625	0.0625
-T002514	272	st2	lower	st2:anon2	explicit	15	15	85/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:121:16	""	T002514:272	10.625	0.0625
-T002514	273	st2	lower	st2:anon2	explicit	15	15	171/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:121:23	""	T002514:273	10.6875	0.0625
-T002514	274	st2	lower	st2:anon2	explicit	15	15	43/4	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:121:27	""	T002514:274	10.75	0.0625
-T002514	275	st2	lower	st2:anon2	explicit	15	15	173/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:121:29	""	T002514:275	10.8125	0.0625
-T002514	276	st1	upper	st1:anon1	explicit	15	15	87/8	1/16	3/8	false	false	false	D	0	5	74	stop	""	""	false					false	bwv-988-v11.ly:73:34	""	T002514:276	10.875	0.0625
-T002514	277	st2	lower	st2:anon2	explicit	15	15	87/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:121:35	""	T002514:277	10.875	0.0625
-T002514	278	st1	upper	st1:anon1	explicit	15	15	175/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:73:40	""	T002514:278	10.9375	0.0625
-T002514	279	st2	lower	st2:anon2	explicit	15	15	175/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:121:39	""	T002514:279	10.9375	0.0625
-T002514	280	st1	upper	st1:anon1	explicit	15	15	11/1	1/16	1/2	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:73:42	""	T002514:280	11.0	0.0625
-T002514	281	st2	lower	st2:anon2	explicit	15	15	11/1	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:121:43	""	T002514:281	11.0	0.0625
-T002514	282	st1	upper	st1:anon1	explicit	15	15	177/16	1/16	9/16	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:73:46	""	T002514:282	11.0625	0.0625
-T002514	283	st2	lower	st2:anon2	explicit	15	15	177/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:121:47	""	T002514:283	11.0625	0.0625
-T002514	284	st1	upper	st1:anon1	explicit	15	15	89/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:73:53	""	T002514:284	11.125	0.0625
-T002514	285	st2	lower	st2:anon2	explicit	15	15	89/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:121:51	""	T002514:285	11.125	0.0625
-T002514	286	st1	upper	st1:anon1	explicit	15	15	179/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:73:55	""	T002514:286	11.1875	0.0625
-T002514	287	st2	lower	st2:anon2	explicit	15	15	179/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:121:55	""	T002514:287	11.1875	0.0625
-T002514	288	st1	upper	st1:anon1	explicit	16	16	45/4	3/16	0/1	false	false	false	F	1	5	78	start	""	""	false					false	bwv-988-v11.ly:74:8	""	T002514:288	11.25	0.1875
-T002514	289	st2	lower	st2:anon2	explicit	16	16	45/4	1/16	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:122:8	""	T002514:289	11.25	0.0625
-T002514	290	st2	lower	st2:anon2	explicit	16	16	181/16	1/16	1/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:122:27	""	T002514:290	11.3125	0.0625
-T002514	291	st2	lower	st2:anon2	explicit	16	16	91/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:122:29	""	T002514:291	11.375	0.0625
-T002514	292	st1	upper	st1:anon1	explicit	16	16	183/16	1/16	3/16	false	false	false	F	1	5	78	stop	""	""	false					false	bwv-988-v11.ly:74:16	""	T002514:292	11.4375	0.0625
-T002514	293	st2	lower	st2:anon2	explicit	16	16	183/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:122:35	""	T002514:293	11.4375	0.0625
-T002514	294	st1	upper	st1:anon1	explicit	16	16	23/2	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:74:24	""	T002514:294	11.5	0.0625
-T002514	295	st2	lower	st2:anon2	explicit	16	16	23/2	1/16	1/4	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v11.ly:122:39	""	T002514:295	11.5	0.0625
-T002514	296	st1	upper	st1:anon1	explicit	16	16	185/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:74:26	""	T002514:296	11.5625	0.0625
-T002514	297	st2	lower	st2:anon2	explicit	16	16	185/16	1/16	5/16	false	false	false	F	1	2	42		""	""	false					false	bwv-988-v11.ly:122:41	""	T002514:297	11.5625	0.0625
-T002514	298	st1	upper	st1:anon1	explicit	16	16	93/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:74:30	""	T002514:298	11.625	0.0625
-T002514	299	st2	lower	st2:anon2	explicit	16	16	93/8	1/16	3/8	false	false	false	D	0	2	38		""	""	false					false	bwv-988-v11.ly:122:47	""	T002514:299	11.625	0.0625
-T002514	300	st1	upper	st1:anon1	explicit	16	16	187/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:74:36	""	T002514:300	11.6875	0.0625
-T002514	301	st2	lower	st2:anon2	explicit	16	16	187/16	1/16	7/16	false	false	false	F	1	2	42		""	""	false					false	bwv-988-v11.ly:122:51	""	T002514:301	11.6875	0.0625
-T002514	302	st1	upper	st1:anon1	explicit	16	16	47/4	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:74:38	""	T002514:302	11.75	0.0625
-T002514	303	st2	lower	st2:anon2	explicit	16	16	47/4	1/16	1/2	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v11.ly:122:55	""	T002514:303	11.75	0.0625
-T002514	304	st1	upper	st1:anon1	explicit	16	16	189/16	1/16	9/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:74:44	""	T002514:304	11.8125	0.0625
-T002514	305	st2	lower	st2:anon2	explicit	16	16	189/16	3/16	9/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:122:59	""	T002514:305	11.8125	0.1875
-T002514	306	st1	upper	st1:anon1	explicit	16	16	95/8	1/16	5/8	false	false	false	C	1	5	73		""	""	false					false	bwv-988-v11.ly:74:48	""	T002514:306	11.875	0.0625
-T002514	307	st1	upper	st1:anon1	explicit	16	16	191/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:74:52	""	T002514:307	11.9375	0.0625
-T002514	308	st1	upper	st1:anon1	explicit	17	17	12/1	3/8	0/1	true	false	false						""	""	false					false	bwv-988-v11.ly:79:2	""	T002514:308	12.0	0.375
-T002514	309	st2	lower	st2:anon2	explicit	17	17	12/1	1/16	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:127:9	""	T002514:309	12.0	0.0625
-T002514	310	st2	lower	st2:anon2	explicit	17	17	193/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:127:15	""	T002514:310	12.0625	0.0625
-T002514	311	st2	lower	st2:anon2	explicit	17	17	97/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:127:17	""	T002514:311	12.125	0.0625
-T002514	312	st2	lower	st2:anon2	explicit	17	17	195/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:127:23	""	T002514:312	12.1875	0.0625
-T002514	313	st2	lower	st2:anon2	explicit	17	17	49/4	1/16	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:127:27	""	T002514:313	12.25	0.0625
-T002514	314	st2	lower	st2:anon2	explicit	17	17	197/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:127:29	""	T002514:314	12.3125	0.0625
-T002514	315	st1	upper	st1:anon1	explicit	17	17	99/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:79:6	""	T002514:315	12.375	0.0625
-T002514	316	st2	lower	st2:anon2	explicit	17	17	99/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:127:33	""	T002514:316	12.375	0.0625
-T002514	317	st1	upper	st1:anon1	explicit	17	17	199/16	1/16	7/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:79:13	""	T002514:317	12.4375	0.0625
-T002514	318	st2	lower	st2:anon2	explicit	17	17	199/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:127:37	""	T002514:318	12.4375	0.0625
-T002514	319	st1	upper	st1:anon1	explicit	17	17	25/2	1/16	1/2	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:79:15	""	T002514:319	12.5	0.0625
-T002514	320	st2	lower	st2:anon2	explicit	17	17	25/2	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:127:40	""	T002514:320	12.5	0.0625
-T002514	321	st1	upper	st1:anon1	explicit	17	17	201/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:79:21	""	T002514:321	12.5625	0.0625
-T002514	322	st2	lower	st2:anon2	explicit	17	17	201/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:127:47	""	T002514:322	12.5625	0.0625
-T002514	323	st1	upper	st1:anon1	explicit	17	17	101/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:79:25	""	T002514:323	12.625	0.0625
-T002514	324	st2	lower	st2:anon2	explicit	17	17	101/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:127:53	""	T002514:324	12.625	0.0625
-T002514	325	st1	upper	st1:anon1	explicit	17	17	203/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:79:27	""	T002514:325	12.6875	0.0625
-T002514	326	st2	lower	st2:anon2	explicit	17	17	203/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:127:55	""	T002514:326	12.6875	0.0625
-T002514	327	st1	upper	st1:anon1	explicit	18	18	51/4	1/16	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:80:8	""	T002514:327	12.75	0.0625
-T002514	328	st2	lower	st2:anon2	explicit	18	18	51/4	1/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:128:8	""	T002514:328	12.75	0.0625
-T002514	329	st1	upper	st1:anon1	explicit	18	18	205/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:80:14	""	T002514:329	12.8125	0.0625
-T002514	330	st2	lower	st2:anon2	explicit	18	18	205/16	1/16	1/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:128:14	""	T002514:330	12.8125	0.0625
-T002514	331	st1	upper	st1:anon1	explicit	18	18	103/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:80:16	""	T002514:331	12.875	0.0625
-T002514	332	st2	lower	st2:anon2	explicit	18	18	103/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:128:16	""	T002514:332	12.875	0.0625
-T002514	333	st1	upper	st1:anon1	explicit	18	18	207/16	3/16	3/16	true	false	false						""	""	false					false	bwv-988-v11.ly:80:20	""	T002514:333	12.9375	0.1875
-T002514	334	st2	lower	st2:anon2	explicit	18	18	207/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:128:35	""	T002514:334	12.9375	0.0625
-T002514	335	st2	lower	st2:anon2	explicit	18	18	13/1	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:128:39	""	T002514:335	13.0	0.0625
-T002514	336	st2	lower	st2:anon2	explicit	18	18	209/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:128:41	""	T002514:336	13.0625	0.0625
-T002514	337	st1	upper	st1:anon1	explicit	18	18	105/8	1/16	3/8	false	false	false	D	0	6	86		""	""	false					false	bwv-988-v11.ly:80:24	""	T002514:337	13.125	0.0625
-T002514	338	st2	lower	st2:anon2	explicit	18	18	105/8	1/16	3/8	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v11.ly:128:45	""	T002514:338	13.125	0.0625
-T002514	339	st1	upper	st1:anon1	explicit	18	18	211/16	1/16	7/16	false	false	false	C	0	6	84		""	""	false					false	bwv-988-v11.ly:80:32	""	T002514:339	13.1875	0.0625
-T002514	340	st2	lower	st2:anon2	explicit	18	18	211/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:128:49	""	T002514:340	13.1875	0.0625
-T002514	341	st1	upper	st1:anon1	explicit	18	18	53/4	1/16	1/2	false	false	false	B	0	5	83		""	""	false					false	bwv-988-v11.ly:80:34	""	T002514:341	13.25	0.0625
-T002514	342	st2	lower	st2:anon2	explicit	18	18	53/4	1/16	1/2	false	false	false	F	0	4	65	start	""	""	false					false	bwv-988-v11.ly:128:52	""	T002514:342	13.25	0.0625
-T002514	343	st1	upper	st1:anon1	explicit	18	18	213/16	1/16	9/16	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:80:38	""	T002514:343	13.3125	0.0625
-T002514	344	st2	lower	st2:anon2	explicit	18	18	213/16	1/16	9/16	false	false	false	F	0	4	65	stop	""	""	false					false	bwv-988-v11.ly:128:59	""	T002514:344	13.3125	0.0625
-T002514	345	st1	upper	st1:anon1	explicit	18	18	107/8	1/16	5/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:80:42	""	T002514:345	13.375	0.0625
-T002514	346	st2	lower	st2:anon2	explicit	18	18	107/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:128:63	""	T002514:346	13.375	0.0625
-T002514	347	st1	upper	st1:anon1	explicit	18	18	215/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false					false	bwv-988-v11.ly:80:44	""	T002514:347	13.4375	0.0625
-T002514	348	st2	lower	st2:anon2	explicit	18	18	215/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:128:65	""	T002514:348	13.4375	0.0625
-T002514	349	st1	upper	st1:anon1	explicit	19	19	27/2	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:81:8	""	T002514:349	13.5	0.0625
-T002514	350	st2	lower	st2:anon2	explicit	19	19	27/2	3/16	0/1	false	false	false	C	0	4	60	start	""	""	false					false	bwv-988-v11.ly:129:8	""	T002514:350	13.5	0.1875
-T002514	351	st1	upper	st1:anon1	explicit	19	19	217/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:81:14	""	T002514:351	13.5625	0.0625
-T002514	352	st1	upper	st1:anon1	explicit	19	19	109/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:81:16	""	T002514:352	13.625	0.0625
-T002514	353	st1	upper	st1:anon1	explicit	19	19	219/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:81:20	""	T002514:353	13.6875	0.0625
-T002514	354	st2	lower	st2:anon2	explicit	19	19	219/16	1/16	3/16	false	false	false	C	0	4	60	stop	""	""	false					false	bwv-988-v11.ly:129:14	""	T002514:354	13.6875	0.0625
-T002514	355	st1	upper	st1:anon1	explicit	19	19	55/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:81:24	""	T002514:355	13.75	0.0625
-T002514	356	st2	lower	st2:anon2	explicit	19	19	55/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:129:20	""	T002514:356	13.75	0.0625
-T002514	357	st1	upper	st1:anon1	explicit	19	19	221/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:81:26	""	T002514:357	13.8125	0.0625
-T002514	358	st2	lower	st2:anon2	explicit	19	19	221/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:129:22	""	T002514:358	13.8125	0.0625
-T002514	359	st1	upper	st1:anon1	explicit	19	19	111/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:81:30	""	T002514:359	13.875	0.125
-T002514	360	st2	lower	st2:anon2	explicit	19	19	111/8	1/16	3/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:129:26	""	T002514:360	13.875	0.0625
-T002514	361	st2	lower	st2:anon2	explicit	19	19	223/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:129:30	""	T002514:361	13.9375	0.0625
-T002514	362	st1	upper	st1:anon1	explicit	19	19	14/1	1/16	1/2	false	false	false	D	1	5	75		""	""	false					false	bwv-988-v11.ly:81:37	""	T002514:362	14.0	0.0625
-T002514	363	st2	lower	st2:anon2	explicit	19	19	14/1	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:129:32	""	T002514:363	14.0	0.0625
-T002514	364	st1	upper	st1:anon1	explicit	19	19	225/16	1/8	9/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:81:46	""	T002514:364	14.0625	0.125
-T002514	365	st2	lower	st2:anon2	explicit	19	19	225/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:129:36	""	T002514:365	14.0625	0.0625
-T002514	366	st2	lower	st2:anon2	explicit	19	19	113/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:129:40	""	T002514:366	14.125	0.0625
-T002514	367	st1	upper	st1:anon1	explicit	19	19	227/16	1/16	11/16	false	false	false	A	1	4	70		""	""	false					false	bwv-988-v11.ly:81:51	""	T002514:367	14.1875	0.0625
-T002514	368	st2	lower	st2:anon2	explicit	19	19	227/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:129:44	""	T002514:368	14.1875	0.0625
-T002514	369	st1	upper	st1:anon1	explicit	20	20	57/4	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:82:8	""	T002514:369	14.25	0.125
-T002514	370	st2	lower	st2:anon2	explicit	20	20	57/4	1/16	0/1	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v11.ly:130:8	""	T002514:370	14.25	0.0625
-T002514	371	st2	lower	st2:anon2	explicit	20	20	229/16	1/16	1/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:130:16	""	T002514:371	14.3125	0.0625
-T002514	372	st1	upper	st1:anon1	explicit	20	20	115/8	1/16	1/8	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v11.ly:82:13	""	T002514:372	14.375	0.0625
-T002514	373	st2	lower	st2:anon2	explicit	20	20	115/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:130:20	""	T002514:373	14.375	0.0625
-T002514	374	st1	upper	st1:anon1	explicit	20	20	231/16	1/8	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:82:22	""	T002514:374	14.4375	0.125
-T002514	375	st2	lower	st2:anon2	explicit	20	20	231/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:130:38	""	T002514:375	14.4375	0.0625
-T002514	376	st2	lower	st2:anon2	explicit	20	20	29/2	1/16	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:130:42	""	T002514:376	14.5	0.0625
-T002514	377	st1	upper	st1:anon1	explicit	20	20	233/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:82:29	""	T002514:377	14.5625	0.0625
-T002514	378	st2	lower	st2:anon2	explicit	20	20	233/16	1/16	5/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:130:44	""	T002514:378	14.5625	0.0625
-T002514	379	st1	upper	st1:anon1	explicit	20	20	117/8	1/16	3/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:82:35	""	T002514:379	14.625	0.0625
-T002514	380	st2	lower	st2:anon2	explicit	20	20	117/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:130:50	""	T002514:380	14.625	0.0625
-T002514	381	st1	upper	st1:anon1	explicit	20	20	235/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:82:39	""	T002514:381	14.6875	0.0625
-T002514	382	st2	lower	st2:anon2	explicit	20	20	235/16	1/16	7/16	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v11.ly:130:54	""	T002514:382	14.6875	0.0625
-T002514	383	st1	upper	st1:anon1	explicit	20	20	59/4	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:82:41	""	T002514:383	14.75	0.0625
-T002514	384	st2	lower	st2:anon2	explicit	20	20	59/4	1/16	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v11.ly:130:58	""	T002514:384	14.75	0.0625
-T002514	385	st1	upper	st1:anon1	explicit	20	20	237/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:82:45	""	T002514:385	14.8125	0.0625
-T002514	386	st2	lower	st2:anon2	explicit	20	20	237/16	1/16	9/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v11.ly:130:64	""	T002514:386	14.8125	0.0625
-T002514	387	st1	upper	st1:anon1	explicit	20	20	119/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:82:49	""	T002514:387	14.875	0.0625
-T002514	388	st2	lower	st2:anon2	explicit	20	20	119/8	1/16	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:130:68	""	T002514:388	14.875	0.0625
-T002514	389	st1	upper	st1:anon1	explicit	20	20	239/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:82:51	""	T002514:389	14.9375	0.0625
-T002514	390	st2	lower	st2:anon2	explicit	20	20	239/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	bwv-988-v11.ly:130:70	""	T002514:390	14.9375	0.0625
-T002514	391	st1	upper	st1:anon1	explicit	21	21	15/1	1/16	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:83:8	""	T002514:391	15.0	0.0625
-T002514	392	st2	lower	st2:anon2	explicit	21	21	15/1	3/16	0/1	false	false	false	G	0	2	43	start	""	""	false					false	bwv-988-v11.ly:131:19	""	T002514:392	15.0	0.1875
-T002514	393	st1	upper	st1:anon1	explicit	21	21	241/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:83:14	""	T002514:393	15.0625	0.0625
-T002514	394	st1	upper	st1:anon1	explicit	21	21	121/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:83:16	""	T002514:394	15.125	0.0625
-T002514	395	st1	upper	st1:anon1	explicit	21	21	243/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:83:20	""	T002514:395	15.1875	0.0625
-T002514	396	st2	lower	st2:anon2	explicit	21	21	243/16	1/16	3/16	false	false	false	G	0	2	43	stop	""	""	false					false	bwv-988-v11.ly:131:25	""	T002514:396	15.1875	0.0625
-T002514	397	st1	upper	st1:anon1	explicit	21	21	61/4	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:83:24	""	T002514:397	15.25	0.0625
-T002514	398	st2	lower	st2:anon2	explicit	21	21	61/4	1/16	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v11.ly:131:31	""	T002514:398	15.25	0.0625
-T002514	399	st1	upper	st1:anon1	explicit	21	21	245/16	1/16	5/16	false	false	false	B	0	5	83		""	""	false					false	bwv-988-v11.ly:83:26	""	T002514:399	15.3125	0.0625
-T002514	400	st2	lower	st2:anon2	explicit	21	21	245/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:131:33	""	T002514:400	15.3125	0.0625
-T002514	401	st1	upper	st1:anon1	explicit	21	21	123/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:83:30	""	T002514:401	15.375	0.0625
-T002514	402	st2	lower	st2:anon2	explicit	21	21	123/8	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:131:37	""	T002514:402	15.375	0.0625
-T002514	403	st1	upper	st1:anon1	explicit	21	21	247/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:83:34	""	T002514:403	15.4375	0.0625
-T002514	404	st2	lower	st2:anon2	explicit	21	21	247/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:131:41	""	T002514:404	15.4375	0.0625
-T002514	405	st1	upper	st1:anon1	explicit	21	21	31/2	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:83:36	""	T002514:405	15.5	0.0625
-T002514	406	st2	lower	st2:anon2	explicit	21	21	31/2	1/16	1/2	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v11.ly:131:43	""	T002514:406	15.5	0.0625
-T002514	407	st1	upper	st1:anon1	explicit	21	21	249/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:83:40	""	T002514:407	15.5625	0.0625
-T002514	408	st2	lower	st2:anon2	explicit	21	21	249/16	1/8	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:131:61	""	T002514:408	15.5625	0.125
-T002514	409	st1	upper	st1:anon1	explicit	21	21	125/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:83:44	""	T002514:409	15.625	0.0625
-T002514	410	st1	upper	st1:anon1	explicit	21	21	251/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:83:48	""	T002514:410	15.6875	0.0625
-T002514	411	st2	lower	st2:anon2	explicit	21	21	251/16	1/16	11/16	false	false	false	G	0	2	43		""	""	false					false	bwv-988-v11.ly:131:75	""	T002514:411	15.6875	0.0625
-T002514	412	st1	upper	st1:anon1	explicit	22	22	63/4	1/16	0/1	false	false	false	F	0	4	65		""	""	false					false	bwv-988-v11.ly:84:8	""	T002514:412	15.75	0.0625
-T002514	413	st2	lower	st2:anon2	explicit	22	22	63/4	3/16	0/1	false	false	false	A	0	2	45	start	""	""	false					false	bwv-988-v11.ly:132:19	""	T002514:413	15.75	0.1875
-T002514	414	st1	upper	st1:anon1	explicit	22	22	253/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:84:14	""	T002514:414	15.8125	0.0625
-T002514	415	st1	upper	st1:anon1	explicit	22	22	127/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:84:16	""	T002514:415	15.875	0.0625
-T002514	416	st1	upper	st1:anon1	explicit	22	22	255/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bwv-988-v11.ly:84:20	""	T002514:416	15.9375	0.0625
-T002514	417	st2	lower	st2:anon2	explicit	22	22	255/16	1/16	3/16	false	false	false	A	0	2	45	stop	""	""	false					false	bwv-988-v11.ly:132:25	""	T002514:417	15.9375	0.0625
-T002514	418	st1	upper	st1:anon1	explicit	22	22	16/1	1/16	1/4	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:84:24	""	T002514:418	16.0	0.0625
-T002514	419	st2	lower	st2:anon2	explicit	22	22	16/1	1/16	1/4	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:132:31	""	T002514:419	16.0	0.0625
-T002514	420	st1	upper	st1:anon1	explicit	22	22	257/16	1/16	5/16	false	false	false	C	0	6	84		""	""	false					false	bwv-988-v11.ly:84:26	""	T002514:420	16.0625	0.0625
-T002514	421	st2	lower	st2:anon2	explicit	22	22	257/16	1/16	5/16	false	false	false	F	0	3	53		""	""	false					false	bwv-988-v11.ly:132:33	""	T002514:421	16.0625	0.0625
-T002514	422	st1	upper	st1:anon1	explicit	22	22	129/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:84:30	""	T002514:422	16.125	0.0625
-T002514	423	st2	lower	st2:anon2	explicit	22	22	129/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:132:37	""	T002514:423	16.125	0.0625
-T002514	424	st1	upper	st1:anon1	explicit	22	22	259/16	1/16	7/16	false	false	false	F	0	5	77		""	""	false					false	bwv-988-v11.ly:84:34	""	T002514:424	16.1875	0.0625
-T002514	425	st2	lower	st2:anon2	explicit	22	22	259/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:132:41	""	T002514:425	16.1875	0.0625
-T002514	426	st1	upper	st1:anon1	explicit	22	22	65/4	1/16	1/2	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:84:36	""	T002514:426	16.25	0.0625
-T002514	427	st2	lower	st2:anon2	explicit	22	22	65/4	1/16	1/2	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v11.ly:132:43	""	T002514:427	16.25	0.0625
-T002514	428	st1	upper	st1:anon1	explicit	22	22	261/16	1/16	9/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:84:40	""	T002514:428	16.3125	0.0625
-T002514	429	st2	lower	st2:anon2	explicit	22	22	261/16	1/8	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:132:61	""	T002514:429	16.3125	0.125
-T002514	430	st1	upper	st1:anon1	explicit	22	22	131/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:84:44	""	T002514:430	16.375	0.0625
-T002514	431	st1	upper	st1:anon1	explicit	22	22	263/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:84:46	""	T002514:431	16.4375	0.0625
-T002514	432	st2	lower	st2:anon2	explicit	22	22	263/16	1/16	11/16	false	false	false	A	1	2	46		""	""	false					false	bwv-988-v11.ly:132:74	""	T002514:432	16.4375	0.0625
-T002514	433	st1	upper	st1:anon1	explicit	23	23	33/2	1/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:85:8	""	T002514:433	16.5	0.0625
-T002514	434	st2	lower	st2:anon2	explicit	23	23	33/2	3/16	0/1	false	false	false	B	0	2	47	start	""	""	false					false	bwv-988-v11.ly:133:19	""	T002514:434	16.5	0.1875
-T002514	435	st1	upper	st1:anon1	explicit	23	23	265/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:85:14	""	T002514:435	16.5625	0.0625
-T002514	436	st1	upper	st1:anon1	explicit	23	23	133/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:85:16	""	T002514:436	16.625	0.0625
-T002514	437	st1	upper	st1:anon1	explicit	23	23	267/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:85:20	""	T002514:437	16.6875	0.0625
-T002514	438	st2	lower	st2:anon2	explicit	23	23	267/16	1/16	3/16	false	false	false	B	0	2	47	stop	""	""	false					false	bwv-988-v11.ly:133:25	""	T002514:438	16.6875	0.0625
-T002514	439	st1	upper	st1:anon1	explicit	23	23	67/4	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:85:24	""	T002514:439	16.75	0.0625
-T002514	440	st2	lower	st2:anon2	explicit	23	23	67/4	1/16	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv-988-v11.ly:133:31	""	T002514:440	16.75	0.0625
-T002514	441	st1	upper	st1:anon1	explicit	23	23	269/16	1/16	5/16	false	false	false	C	0	6	84		""	""	false					false	bwv-988-v11.ly:85:26	""	T002514:441	16.8125	0.0625
-T002514	442	st2	lower	st2:anon2	explicit	23	23	269/16	1/16	5/16	false	false	false	D	1	3	51		""	""	false					false	bwv-988-v11.ly:133:35	""	T002514:442	16.8125	0.0625
-T002514	443	st1	upper	st1:anon1	explicit	23	23	135/8	1/16	3/8	false	false	false	B	0	5	83		""	""	false					false	bwv-988-v11.ly:85:31	""	T002514:443	16.875	0.0625
-T002514	444	st2	lower	st2:anon2	explicit	23	23	135/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:133:41	""	T002514:444	16.875	0.0625
-T002514	445	st1	upper	st1:anon1	explicit	23	23	271/16	1/16	7/16	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:85:35	""	T002514:445	16.9375	0.0625
-T002514	446	st2	lower	st2:anon2	explicit	23	23	271/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:133:45	""	T002514:446	16.9375	0.0625
-T002514	447	st1	upper	st1:anon1	explicit	23	23	17/1	1/16	1/2	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:85:37	""	T002514:447	17.0	0.0625
-T002514	448	st2	lower	st2:anon2	explicit	23	23	17/1	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:133:49	""	T002514:448	17.0	0.0625
-T002514	449	st1	upper	st1:anon1	explicit	23	23	273/16	1/16	9/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:85:41	""	T002514:449	17.0625	0.0625
-T002514	450	st2	lower	st2:anon2	explicit	23	23	273/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:133:53	""	T002514:450	17.0625	0.0625
-T002514	451	st1	upper	st1:anon1	explicit	23	23	137/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:85:47	""	T002514:451	17.125	0.0625
-T002514	452	st2	lower	st2:anon2	explicit	23	23	137/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:133:57	""	T002514:452	17.125	0.0625
-T002514	453	st1	upper	st1:anon1	explicit	23	23	275/16	1/16	11/16	false	false	false	D	1	5	75		""	""	false					false	bwv-988-v11.ly:85:49	""	T002514:453	17.1875	0.0625
-T002514	454	st2	lower	st2:anon2	explicit	23	23	275/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:133:59	""	T002514:454	17.1875	0.0625
-T002514	455	st1	upper	st1:anon1	explicit	24	24	69/4	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:86:8	""	T002514:455	17.25	0.0625
-T002514	456	st2	lower	st2:anon2	explicit	24	24	69/4	1/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:134:8	""	T002514:456	17.25	0.0625
-T002514	457	st1	upper	st1:anon1	explicit	24	24	277/16	1/16	1/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:86:14	""	T002514:457	17.3125	0.0625
-T002514	458	st2	lower	st2:anon2	explicit	24	24	277/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:134:14	""	T002514:458	17.3125	0.0625
-T002514	459	st1	upper	st1:anon1	explicit	24	24	139/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:86:16	""	T002514:459	17.375	0.0625
-T002514	460	st2	lower	st2:anon2	explicit	24	24	139/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:134:16	""	T002514:460	17.375	0.0625
-T002514	461	st1	upper	st1:anon1	explicit	24	24	279/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:86:20	""	T002514:461	17.4375	0.0625
-T002514	462	st2	lower	st2:anon2	explicit	24	24	279/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:134:20	""	T002514:462	17.4375	0.0625
-T002514	463	st1	upper	st1:anon1	explicit	24	24	35/2	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:86:24	""	T002514:463	17.5	0.0625
-T002514	464	st2	lower	st2:anon2	explicit	24	24	35/2	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:134:24	""	T002514:464	17.5	0.0625
-T002514	465	st1	upper	st1:anon1	explicit	24	24	281/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:86:26	""	T002514:465	17.5625	0.0625
-T002514	466	st2	lower	st2:anon2	explicit	24	24	281/16	1/16	5/16	false	false	false	D	1	4	63		""	""	false					false	bwv-988-v11.ly:134:26	""	T002514:466	17.5625	0.0625
-T002514	467	st1	upper	st1:anon1	explicit	24	24	141/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:86:32	""	T002514:467	17.625	0.0625
-T002514	468	st2	lower	st2:anon2	explicit	24	24	141/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:134:32	""	T002514:468	17.625	0.0625
-T002514	469	st1	upper	st1:anon1	explicit	24	24	283/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:86:36	""	T002514:469	17.6875	0.0625
-T002514	470	st2	lower	st2:anon2	explicit	24	24	283/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:134:36	""	T002514:470	17.6875	0.0625
-T002514	471	st1	upper	st1:anon1	explicit	24	24	71/4	1/16	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:86:38	""	T002514:471	17.75	0.0625
-T002514	472	st2	lower	st2:anon2	explicit	24	24	71/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:134:38	""	T002514:472	17.75	0.0625
-T002514	473	st1	upper	st1:anon1	explicit	24	24	285/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:86:42	""	T002514:473	17.8125	0.0625
-T002514	474	st2	lower	st2:anon2	explicit	24	24	285/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:134:42	""	T002514:474	17.8125	0.0625
-T002514	475	st1	upper	st1:anon1	explicit	24	24	143/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:86:46	""	T002514:475	17.875	0.0625
-T002514	476	st2	lower	st2:anon2	explicit	24	24	143/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:134:46	""	T002514:476	17.875	0.0625
-T002514	477	st1	upper	st1:anon1	explicit	24	24	287/16	1/16	11/16	false	false	false	D	1	5	75		""	""	false					false	bwv-988-v11.ly:86:48	""	T002514:477	17.9375	0.0625
-T002514	478	st2	lower	st2:anon2	explicit	24	24	287/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:134:48	""	T002514:478	17.9375	0.0625
-T002514	479	st1	upper	st1:anon1	explicit	25	25	18/1	1/16	0/1	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:87:8	""	T002514:479	18.0	0.0625
-T002514	480	st2	lower	st2:anon2	explicit	25	25	18/1	3/16	0/1	false	false	false	C	0	3	48	start	""	""	false					false	bwv-988-v11.ly:135:39	""	T002514:480	18.0	0.1875
-T002514	481	st1	upper	st1:anon1	explicit	25	25	289/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:87:14	""	T002514:481	18.0625	0.0625
-T002514	482	st1	upper	st1:anon1	explicit	25	25	145/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:87:16	""	T002514:482	18.125	0.0625
-T002514	483	st1	upper	st1:anon1	explicit	25	25	291/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:87:20	""	T002514:483	18.1875	0.0625
-T002514	484	st2	lower	st2:anon2	explicit	25	25	291/16	1/8	3/16	false	false	false	C	0	3	48	stop	""	""	false					false	bwv-988-v11.ly:135:48	""	T002514:484	18.1875	0.125
-T002514	485	st1	upper	st1:anon1	explicit	25	25	73/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:87:24	""	T002514:485	18.25	0.0625
-T002514	486	st1	upper	st1:anon1	explicit	25	25	293/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:87:26	""	T002514:486	18.3125	0.0625
-T002514	487	st2	lower	st2:anon2	explicit	25	25	293/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:135:61	""	T002514:487	18.3125	0.0625
-T002514	488	st1	upper	st1:anon1	explicit	25	25	147/8	3/16	3/8	false	false	false	F	1	4	66	start	""	""	false					false	bwv-988-v11.ly:87:41	""	T002514:488	18.375	0.1875
-T002514	489	st2	lower	st2:anon2	explicit	25	25	147/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:135:97	""	T002514:489	18.375	0.0625
-T002514	490	st2	lower	st2:anon2	explicit	25	25	295/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:135:101	""	T002514:490	18.4375	0.0625
-T002514	491	st2	lower	st2:anon2	explicit	25	25	37/2	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:135:103	""	T002514:491	18.5	0.0625
-T002514	492	st1	upper	st1:anon1	explicit	25	25	297/16	1/8	9/16	false	false	false	F	1	4	66	stop	""	""	false					false	bwv-988-v11.ly:87:51	""	T002514:492	18.5625	0.125
-T002514	493	st2	lower	st2:anon2	explicit	25	25	297/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:135:109	""	T002514:493	18.5625	0.0625
-T002514	494	st2	lower	st2:anon2	explicit	25	25	149/8	1/16	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:135:113	""	T002514:494	18.625	0.0625
-T002514	495	st1	upper	st1:anon1	explicit	25	25	299/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:87:56	""	T002514:495	18.6875	0.0625
-T002514	496	st2	lower	st2:anon2	explicit	25	25	299/16	1/16	11/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:135:115	""	T002514:496	18.6875	0.0625
-T002514	497	st1	upper	st1:anon1	explicit	26	26	75/4	1/16	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:88:8	""	T002514:497	18.75	0.0625
-T002514	498	st2	lower	st2:anon2	explicit	26	26	75/4	3/16	0/1	false	false	false	B	0	3	59	start	""	""	false					false	bwv-988-v11.ly:136:19	""	T002514:498	18.75	0.1875
-T002514	499	st1	upper	st1:anon1	explicit	26	26	301/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:88:14	""	T002514:499	18.8125	0.0625
-T002514	500	st1	upper	st1:anon1	explicit	26	26	151/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:88:16	""	T002514:500	18.875	0.0625
-T002514	501	st1	upper	st1:anon1	explicit	26	26	303/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:88:20	""	T002514:501	18.9375	0.0625
-T002514	502	st2	lower	st2:anon2	explicit	26	26	303/16	1/8	3/16	false	false	false	B	0	3	59	stop	""	""	false					false	bwv-988-v11.ly:136:27	""	T002514:502	18.9375	0.125
-T002514	503	st1	upper	st1:anon1	explicit	26	26	19/1	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:88:24	""	T002514:503	19.0	0.0625
-T002514	504	st1	upper	st1:anon1	explicit	26	26	305/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:88:26	""	T002514:504	19.0625	0.0625
-T002514	505	st2	lower	st2:anon2	explicit	26	26	305/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:136:30	""	T002514:505	19.0625	0.0625
-T002514	506	st1	upper	st1:anon1	explicit	26	26	153/8	3/16	3/8	false	false	false	E	0	4	64	start	""	""	false					false	bwv-988-v11.ly:88:43	""	T002514:506	19.125	0.1875
-T002514	507	st2	lower	st2:anon2	explicit	26	26	153/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:136:37	""	T002514:507	19.125	0.0625
-T002514	508	st2	lower	st2:anon2	explicit	26	26	307/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:136:41	""	T002514:508	19.1875	0.0625
-T002514	509	st2	lower	st2:anon2	explicit	26	26	77/4	1/16	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:136:45	""	T002514:509	19.25	0.0625
-T002514	510	st1	upper	st1:anon1	explicit	26	26	309/16	1/8	9/16	false	false	false	E	0	4	64	stop	""	""	false					false	bwv-988-v11.ly:88:51	""	T002514:510	19.3125	0.125
-T002514	511	st2	lower	st2:anon2	explicit	26	26	309/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:136:49	""	T002514:511	19.3125	0.0625
-T002514	512	st2	lower	st2:anon2	explicit	26	26	155/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:136:53	""	T002514:512	19.375	0.0625
-T002514	513	st1	upper	st1:anon1	explicit	26	26	311/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:88:54	""	T002514:513	19.4375	0.0625
-T002514	514	st2	lower	st2:anon2	explicit	26	26	311/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:136:55	""	T002514:514	19.4375	0.0625
-T002514	515	st1	upper	st1:anon1	explicit	27	27	39/2	1/16	0/1	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:89:8	""	T002514:515	19.5	0.0625
-T002514	516	st2	lower	st2:anon2	explicit	27	27	39/2	3/16	0/1	false	false	false	A	0	3	57	start	""	""	false					false	bwv-988-v11.ly:137:19	""	T002514:516	19.5	0.1875
-T002514	517	st1	upper	st1:anon1	explicit	27	27	313/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:89:14	""	T002514:517	19.5625	0.0625
-T002514	518	st1	upper	st1:anon1	explicit	27	27	157/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:89:16	""	T002514:518	19.625	0.0625
-T002514	519	st1	upper	st1:anon1	explicit	27	27	315/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:89:20	""	T002514:519	19.6875	0.0625
-T002514	520	st2	lower	st2:anon2	explicit	27	27	315/16	1/16	3/16	false	false	false	A	0	3	57	stop	""	""	false					false	bwv-988-v11.ly:137:25	""	T002514:520	19.6875	0.0625
-T002514	521	st1	upper	st1:anon1	explicit	27	27	79/4	1/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:89:24	""	T002514:521	19.75	0.0625
-T002514	522	st2	lower	st2:anon2	explicit	27	27	79/4	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:137:31	""	T002514:522	19.75	0.0625
-T002514	523	st1	upper	st1:anon1	explicit	27	27	317/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:89:28	""	T002514:523	19.8125	0.0625
-T002514	524	st2	lower	st2:anon2	explicit	27	27	317/16	1/16	5/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:137:33	""	T002514:524	19.8125	0.0625
-T002514	525	st1	upper	st1:anon1	explicit	27	27	159/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:89:32	""	T002514:525	19.875	0.0625
-T002514	526	st2	lower	st2:anon2	explicit	27	27	159/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:137:37	""	T002514:526	19.875	0.0625
-T002514	527	st1	upper	st1:anon1	explicit	27	27	319/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:89:38	""	T002514:527	19.9375	0.0625
-T002514	528	st2	lower	st2:anon2	explicit	27	27	319/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:137:41	""	T002514:528	19.9375	0.0625
-T002514	529	st1	upper	st1:anon1	explicit	27	27	20/1	1/16	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:89:40	""	T002514:529	20.0	0.0625
-T002514	530	st2	lower	st2:anon2	explicit	27	27	20/1	1/16	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:137:43	""	T002514:530	20.0	0.0625
-T002514	531	st1	upper	st1:anon1	explicit	27	27	321/16	1/16	9/16	false	false	false	C	1	4	61		""	""	false					false	bwv-988-v11.ly:89:44	""	T002514:531	20.0625	0.0625
-T002514	532	st2	lower	st2:anon2	explicit	27	27	321/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:137:49	""	T002514:532	20.0625	0.0625
-T002514	533	st1	upper	st1:anon1	explicit	27	27	161/8	1/16	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:89:50	""	T002514:533	20.125	0.0625
-T002514	534	st2	lower	st2:anon2	explicit	27	27	161/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:137:53	""	T002514:534	20.125	0.0625
-T002514	535	st1	upper	st1:anon1	explicit	27	27	323/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:89:52	""	T002514:535	20.1875	0.0625
-T002514	536	st2	lower	st2:anon2	explicit	27	27	323/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:137:57	""	T002514:536	20.1875	0.0625
-T002514	537	st1	upper	st1:anon1	explicit	28	28	81/4	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:90:8	""	T002514:537	20.25	0.0625
-T002514	538	st2	lower	st2:anon2	explicit	28	28	81/4	3/16	0/1	false	false	false	D	0	4	62	start	""	""	false					false	bwv-988-v11.ly:138:19	""	T002514:538	20.25	0.1875
-T002514	539	st1	upper	st1:anon1	explicit	28	28	325/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:90:16	""	T002514:539	20.3125	0.0625
-T002514	540	st1	upper	st1:anon1	explicit	28	28	163/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:90:18	""	T002514:540	20.375	0.0625
-T002514	541	st1	upper	st1:anon1	explicit	28	28	327/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:90:35	""	T002514:541	20.4375	0.0625
-T002514	542	st2	lower	st2:anon2	explicit	28	28	327/16	1/16	3/16	false	false	false	D	0	4	62	stop	""	""	false					false	bwv-988-v11.ly:138:25	""	T002514:542	20.4375	0.0625
-T002514	543	st1	upper	st1:anon1	explicit	28	28	41/2	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:90:40	""	T002514:543	20.5	0.0625
-T002514	544	st2	lower	st2:anon2	explicit	28	28	41/2	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:138:31	""	T002514:544	20.5	0.0625
-T002514	545	st1	upper	st1:anon1	explicit	28	28	329/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:90:42	""	T002514:545	20.5625	0.0625
-T002514	546	st2	lower	st2:anon2	explicit	28	28	329/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:138:33	""	T002514:546	20.5625	0.0625
-T002514	547	st1	upper	st1:anon1	explicit	28	28	165/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:90:46	""	T002514:547	20.625	0.0625
-T002514	548	st2	lower	st2:anon2	explicit	28	28	165/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:138:39	""	T002514:548	20.625	0.0625
-T002514	549	st1	upper	st1:anon1	explicit	28	28	331/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:90:50	""	T002514:549	20.6875	0.0625
-T002514	550	st2	lower	st2:anon2	explicit	28	28	331/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:138:43	""	T002514:550	20.6875	0.0625
-T002514	551	st1	upper	st1:anon1	explicit	28	28	83/4	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:90:52	""	T002514:551	20.75	0.0625
-T002514	552	st2	lower	st2:anon2	explicit	28	28	83/4	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:138:45	""	T002514:552	20.75	0.0625
-T002514	553	st1	upper	st1:anon1	explicit	28	28	333/16	1/16	9/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:90:56	""	T002514:553	20.8125	0.0625
-T002514	554	st2	lower	st2:anon2	explicit	28	28	333/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:138:49	""	T002514:554	20.8125	0.0625
-T002514	555	st1	upper	st1:anon1	explicit	28	28	167/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:90:62	""	T002514:555	20.875	0.0625
-T002514	556	st2	lower	st2:anon2	explicit	28	28	167/8	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:138:53	""	T002514:556	20.875	0.0625
-T002514	557	st1	upper	st1:anon1	explicit	28	28	335/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:90:64	""	T002514:557	20.9375	0.0625
-T002514	558	st2	lower	st2:anon2	explicit	28	28	335/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:138:55	""	T002514:558	20.9375	0.0625
-T002514	559	st1	upper	st1:anon1	explicit	29	29	21/1	1/16	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:91:8	""	T002514:559	21.0	0.0625
-T002514	560	st2	lower	st2:anon2	explicit	29	29	21/1	3/16	0/1	false	false	false	G	0	4	67	start	""	""	false					false	bwv-988-v11.ly:139:19	""	T002514:560	21.0	0.1875
-T002514	561	st1	upper	st1:anon1	explicit	29	29	337/16	1/16	1/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:91:14	""	T002514:561	21.0625	0.0625
-T002514	562	st1	upper	st1:anon1	explicit	29	29	169/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:91:16	""	T002514:562	21.125	0.0625
-T002514	563	st1	upper	st1:anon1	explicit	29	29	339/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false					false	bwv-988-v11.ly:91:20	""	T002514:563	21.1875	0.0625
-T002514	564	st2	lower	st2:anon2	explicit	29	29	339/16	1/16	3/16	false	false	false	G	0	4	67	stop	""	""	false					false	bwv-988-v11.ly:139:25	""	T002514:564	21.1875	0.0625
-T002514	565	st1	upper	st1:anon1	explicit	29	29	85/4	1/16	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:91:24	""	T002514:565	21.25	0.0625
-T002514	566	st2	lower	st2:anon2	explicit	29	29	85/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:139:31	""	T002514:566	21.25	0.0625
-T002514	567	st1	upper	st1:anon1	explicit	29	29	341/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:91:26	""	T002514:567	21.3125	0.0625
-T002514	568	st2	lower	st2:anon2	explicit	29	29	341/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:139:33	""	T002514:568	21.3125	0.0625
-T002514	569	st1	upper	st1:anon1	explicit	29	29	171/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:91:30	""	T002514:569	21.375	0.0625
-T002514	570	st2	lower	st2:anon2	explicit	29	29	171/8	1/16	3/8	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:139:37	""	T002514:570	21.375	0.0625
-T002514	571	st1	upper	st1:anon1	explicit	29	29	343/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:91:34	""	T002514:571	21.4375	0.0625
-T002514	572	st2	lower	st2:anon2	explicit	29	29	343/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:139:41	""	T002514:572	21.4375	0.0625
-T002514	573	st1	upper	st1:anon1	explicit	29	29	43/2	1/16	1/2	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:91:36	""	T002514:573	21.5	0.0625
-T002514	574	st2	lower	st2:anon2	explicit	29	29	43/2	1/16	1/2	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:139:43	""	T002514:574	21.5	0.0625
-T002514	575	st1	upper	st1:anon1	explicit	29	29	345/16	1/16	9/16	false	false	false	B	0	2	47		""	""	false					false	bwv-988-v11.ly:91:40	""	T002514:575	21.5625	0.0625
-T002514	576	st2	lower	st2:anon2	explicit	29	29	345/16	1/16	9/16	false	false	false	F	0	5	77		""	""	false					false	bwv-988-v11.ly:139:47	""	T002514:576	21.5625	0.0625
-T002514	577	st1	upper	st1:anon1	explicit	29	29	173/8	1/16	5/8	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:91:44	""	T002514:577	21.625	0.0625
-T002514	578	st2	lower	st2:anon2	explicit	29	29	173/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:139:51	""	T002514:578	21.625	0.0625
-T002514	579	st1	upper	st1:anon1	explicit	29	29	347/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:91:46	""	T002514:579	21.6875	0.0625
-T002514	580	st2	lower	st2:anon2	explicit	29	29	347/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:139:53	""	T002514:580	21.6875	0.0625
-T002514	581	st1	upper	st1:anon1	explicit	30	30	87/4	1/16	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:92:8	""	T002514:581	21.75	0.0625
-T002514	582	st2	lower	st2:anon2	explicit	30	30	87/4	3/16	0/1	false	false	false	C	0	5	72	start	""	""	false					false	bwv-988-v11.ly:140:19	""	T002514:582	21.75	0.1875
-T002514	583	st1	upper	st1:anon1	explicit	30	30	349/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false					false	bwv-988-v11.ly:92:14	""	T002514:583	21.8125	0.0625
-T002514	584	st1	upper	st1:anon1	explicit	30	30	175/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false					false	bwv-988-v11.ly:92:16	""	T002514:584	21.875	0.0625
-T002514	585	st1	upper	st1:anon1	explicit	30	30	351/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:92:20	""	T002514:585	21.9375	0.0625
-T002514	586	st2	lower	st2:anon2	explicit	30	30	351/16	1/16	3/16	false	false	false	C	0	5	72	stop	""	""	false					false	bwv-988-v11.ly:140:25	""	T002514:586	21.9375	0.0625
-T002514	587	st1	upper	st1:anon1	explicit	30	30	22/1	1/16	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:92:24	""	T002514:587	22.0	0.0625
-T002514	588	st2	lower	st2:anon2	explicit	30	30	22/1	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	bwv-988-v11.ly:140:31	""	T002514:588	22.0	0.0625
-T002514	589	st1	upper	st1:anon1	explicit	30	30	353/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:92:26	""	T002514:589	22.0625	0.0625
-T002514	590	st2	lower	st2:anon2	explicit	30	30	353/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:140:33	""	T002514:590	22.0625	0.0625
-T002514	591	st1	upper	st1:anon1	explicit	30	30	177/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:92:30	""	T002514:591	22.125	0.0625
-T002514	592	st2	lower	st2:anon2	explicit	30	30	177/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:140:37	""	T002514:592	22.125	0.0625
-T002514	593	st1	upper	st1:anon1	explicit	30	30	355/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:92:34	""	T002514:593	22.1875	0.0625
-T002514	594	st2	lower	st2:anon2	explicit	30	30	355/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:140:41	""	T002514:594	22.1875	0.0625
-T002514	595	st1	upper	st1:anon1	explicit	30	30	89/4	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:92:36	""	T002514:595	22.25	0.0625
-T002514	596	st2	lower	st2:anon2	explicit	30	30	89/4	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:140:43	""	T002514:596	22.25	0.0625
-T002514	597	st1	upper	st1:anon1	explicit	30	30	357/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:92:55	""	T002514:597	22.3125	0.0625
-T002514	598	st2	lower	st2:anon2	explicit	30	30	357/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:140:47	""	T002514:598	22.3125	0.0625
-T002514	599	st1	upper	st1:anon1	explicit	30	30	179/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:92:59	""	T002514:599	22.375	0.0625
-T002514	600	st2	lower	st2:anon2	explicit	30	30	179/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:140:51	""	T002514:600	22.375	0.0625
-T002514	601	st1	upper	st1:anon1	explicit	30	30	359/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:92:61	""	T002514:601	22.4375	0.0625
-T002514	602	st2	lower	st2:anon2	explicit	30	30	359/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	bwv-988-v11.ly:140:53	""	T002514:602	22.4375	0.0625
-T002514	603	st1	upper	st1:anon1	explicit	31	31	45/2	1/16	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:93:8	""	T002514:603	22.5	0.0625
-T002514	604	st2	lower	st2:anon2	explicit	31	31	45/2	1/16	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:141:8	""	T002514:604	22.5	0.0625
-T002514	605	st1	upper	st1:anon1	explicit	31	31	361/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:93:17	""	T002514:605	22.5625	0.0625
-T002514	606	st2	lower	st2:anon2	explicit	31	31	361/16	1/16	1/16	false	false	false	C	0	5	72		""	""	false					false	bwv-988-v11.ly:141:14	""	T002514:606	22.5625	0.0625
-T002514	607	st1	upper	st1:anon1	explicit	31	31	181/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:93:19	""	T002514:607	22.625	0.0625
-T002514	608	st2	lower	st2:anon2	explicit	31	31	181/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:141:16	""	T002514:608	22.625	0.0625
-T002514	609	st1	upper	st1:anon1	explicit	31	31	363/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:93:25	""	T002514:609	22.6875	0.0625
-T002514	610	st2	lower	st2:anon2	explicit	31	31	363/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:141:20	""	T002514:610	22.6875	0.0625
-T002514	611	st1	upper	st1:anon1	explicit	31	31	91/4	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:93:29	""	T002514:611	22.75	0.0625
-T002514	612	st2	lower	st2:anon2	explicit	31	31	91/4	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:141:26	""	T002514:612	22.75	0.0625
-T002514	613	st1	upper	st1:anon1	explicit	31	31	365/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:93:31	""	T002514:613	22.8125	0.0625
-T002514	614	st2	lower	st2:anon2	explicit	31	31	365/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:141:28	""	T002514:614	22.8125	0.0625
-T002514	615	st1	upper	st1:anon1	explicit	31	31	183/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:93:37	""	T002514:615	22.875	0.0625
-T002514	616	st2	lower	st2:anon2	explicit	31	31	183/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:141:45	""	T002514:616	22.875	0.0625
-T002514	617	st1	upper	st1:anon1	explicit	31	31	367/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv-988-v11.ly:93:41	""	T002514:617	22.9375	0.0625
-T002514	618	st2	lower	st2:anon2	explicit	31	31	367/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv-988-v11.ly:141:51	""	T002514:618	22.9375	0.0625
-T002514	619	st1	upper	st1:anon1	explicit	31	31	23/1	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:93:43	""	T002514:619	23.0	0.0625
-T002514	620	st2	lower	st2:anon2	explicit	31	31	23/1	1/16	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:141:53	""	T002514:620	23.0	0.0625
-T002514	621	st1	upper	st1:anon1	explicit	31	31	369/16	1/16	9/16	false	false	false	F	1	5	78		""	""	false					false	bwv-988-v11.ly:93:47	""	T002514:621	23.0625	0.0625
-T002514	622	st2	lower	st2:anon2	explicit	31	31	369/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bwv-988-v11.ly:141:59	""	T002514:622	23.0625	0.0625
-T002514	623	st1	upper	st1:anon1	explicit	31	31	185/8	1/16	5/8	false	false	false	A	0	5	81		""	""	false					false	bwv-988-v11.ly:93:53	""	T002514:623	23.125	0.0625
-T002514	624	st2	lower	st2:anon2	explicit	31	31	185/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	bwv-988-v11.ly:141:63	""	T002514:624	23.125	0.0625
-T002514	625	st1	upper	st1:anon1	explicit	31	31	371/16	1/16	11/16	false	false	false	C	0	6	84		""	""	false					false	bwv-988-v11.ly:93:55	""	T002514:625	23.1875	0.0625
-T002514	626	st2	lower	st2:anon2	explicit	31	31	371/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	bwv-988-v11.ly:141:65	""	T002514:626	23.1875	0.0625
-T002514	627	st1	upper	st1:anon1	explicit	32	32	93/4	1/16	0/1	false	false	false	B	0	5	83		""	""	false					false	bwv-988-v11.ly:94:8	""	T002514:627	23.25	0.0625
-T002514	628	st2	lower	st2:anon2	explicit	32	32	93/4	1/16	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv-988-v11.ly:142:8	""	T002514:628	23.25	0.0625
-T002514	629	st1	upper	st1:anon1	explicit	32	32	373/16	1/16	1/16	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:94:14	""	T002514:629	23.3125	0.0625
-T002514	630	st2	lower	st2:anon2	explicit	32	32	373/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bwv-988-v11.ly:142:14	""	T002514:630	23.3125	0.0625
-T002514	631	st1	upper	st1:anon1	explicit	32	32	187/8	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:94:16	""	T002514:631	23.375	0.0625
-T002514	632	st2	lower	st2:anon2	explicit	32	32	187/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv-988-v11.ly:142:16	""	T002514:632	23.375	0.0625
-T002514	633	st1	upper	st1:anon1	explicit	32	32	375/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:94:20	""	T002514:633	23.4375	0.0625
-T002514	634	st2	lower	st2:anon2	explicit	32	32	375/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:142:36	""	T002514:634	23.4375	0.0625
-T002514	635	st1	upper	st1:anon1	explicit	32	32	47/2	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:94:24	""	T002514:635	23.5	0.0625
-T002514	636	st2	lower	st2:anon2	explicit	32	32	47/2	1/16	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:142:40	""	T002514:636	23.5	0.0625
-T002514	637	st1	upper	st1:anon1	explicit	32	32	377/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	bwv-988-v11.ly:94:26	""	T002514:637	23.5625	0.0625
-T002514	638	st2	lower	st2:anon2	explicit	32	32	377/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:142:42	""	T002514:638	23.5625	0.0625
-T002514	639	st1	upper	st1:anon1	explicit	32	32	189/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv-988-v11.ly:94:32	""	T002514:639	23.625	0.0625
-T002514	640	st2	lower	st2:anon2	explicit	32	32	189/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	bwv-988-v11.ly:142:46	""	T002514:640	23.625	0.0625
-T002514	641	st1	upper	st1:anon1	explicit	32	32	379/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:94:36	""	T002514:641	23.6875	0.0625
-T002514	642	st2	lower	st2:anon2	explicit	32	32	379/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:142:50	""	T002514:642	23.6875	0.0625
-T002514	643	st1	upper	st1:anon1	explicit	32	32	95/4	1/16	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv-988-v11.ly:94:38	""	T002514:643	23.75	0.0625
-T002514	644	st2	lower	st2:anon2	explicit	32	32	95/4	1/16	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv-988-v11.ly:142:52	""	T002514:644	23.75	0.0625
-T002514	645	st1	upper	st1:anon1	explicit	32	32	381/16	3/16	9/16	false	false	false	G	0	5	79		""	""	true					false	bwv-988-v11.ly:94:51	""	T002514:645	23.8125	0.1875
-T002514	646	st2	lower	st2:anon2	explicit	32	32	381/16	3/16	9/16	false	false	false	G	0	4	67		""	""	true					false	bwv-988-v11.ly:142:65	""	T002514:646	23.8125	0.1875
+T002514	0	st1	one	st1:anon1	explicit	1	1	0/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:24:3	""	T002514:0	0.0	0.0625
+T002514	1	st2	two	st2:anon2	explicit	1	1	0/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:64:3	""	T002514:1	0.0	0.25
+T002514	2	st1	one	st1:anon1	explicit	1	1	1/16	1/16	1/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:24:7	""	T002514:2	0.0625	0.0625
+T002514	3	st1	one	st1:anon1	explicit	1	1	1/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:24:9	""	T002514:3	0.125	0.0625
+T002514	4	st1	one	st1:anon1	explicit	1	1	3/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:24:11	""	T002514:4	0.1875	0.0625
+T002514	5	st1	one	st1:anon1	explicit	1	1	1/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:24:13	""	T002514:5	0.25	0.0625
+T002514	6	st2	two	st2:anon2	explicit	1	1	1/4	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	bach-prelude-bwv924a.ly:64:6	""	T002514:6	0.25	0.25
+T002514	7	st1	one	st1:anon1	explicit	1	1	5/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:24:15	""	T002514:7	0.3125	0.0625
+T002514	8	st1	one	st1:anon1	explicit	1	1	3/8	1/16	3/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:24:18	""	T002514:8	0.375	0.0625
+T002514	9	st1	one	st1:anon1	explicit	1	1	7/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:24:20	""	T002514:9	0.4375	0.0625
+T002514	10	st1	one	st1:anon1	explicit	1	1	1/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:24:22	""	T002514:10	0.5	0.0625
+T002514	11	st2	two	st2:anon2	explicit	1	1	1/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:64:8	""	T002514:11	0.5	0.25
+T002514	12	st1	one	st1:anon1	explicit	1	1	9/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:24:24	""	T002514:12	0.5625	0.0625
+T002514	13	st1	one	st1:anon1	explicit	1	1	5/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:24:27	""	T002514:13	0.625	0.0625
+T002514	14	st1	one	st1:anon1	explicit	1	1	11/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:24:29	""	T002514:14	0.6875	0.0625
+T002514	15	st1	one	st1:anon1	explicit	1	1	3/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:24:31	""	T002514:15	0.75	0.0625
+T002514	16	st2	two	st2:anon2	explicit	1	1	3/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:64:10	""	T002514:16	0.75	0.25
+T002514	17	st1	one	st1:anon1	explicit	1	1	13/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:24:33	""	T002514:17	0.8125	0.0625
+T002514	18	st1	one	st1:anon1	explicit	1	1	7/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:24:36	""	T002514:18	0.875	0.0625
+T002514	19	st1	one	st1:anon1	explicit	1	1	15/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:24:38	""	T002514:19	0.9375	0.0625
+T002514	20	st1	one	st1:anon1	explicit	2	2	1/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:25:3	""	T002514:20	1.0	0.0625
+T002514	21	st2	two	st2:anon2	explicit	2	2	1/1	1/4	0/1	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:65:3	""	T002514:21	1.0	0.25
+T002514	22	st1	one	st1:anon1	explicit	2	2	17/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:25:5	""	T002514:22	1.0625	0.0625
+T002514	23	st1	one	st1:anon1	explicit	2	2	9/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:25:8	""	T002514:23	1.125	0.0625
+T002514	24	st1	one	st1:anon1	explicit	2	2	19/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:25:11	""	T002514:24	1.1875	0.0625
+T002514	25	st1	one	st1:anon1	explicit	2	2	5/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:25:13	""	T002514:25	1.25	0.0625
+T002514	26	st2	two	st2:anon2	explicit	2	2	5/4	1/4	1/4	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:65:5	""	T002514:26	1.25	0.25
+T002514	27	st1	one	st1:anon1	explicit	2	2	21/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:25:15	""	T002514:27	1.3125	0.0625
+T002514	28	st1	one	st1:anon1	explicit	2	2	11/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:25:18	""	T002514:28	1.375	0.0625
+T002514	29	st1	one	st1:anon1	explicit	2	2	23/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:25:20	""	T002514:29	1.4375	0.0625
+T002514	30	st1	one	st1:anon1	explicit	2	2	3/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:25:22	""	T002514:30	1.5	0.0625
+T002514	31	st2	two	st2:anon2	explicit	2	2	3/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bach-prelude-bwv924a.ly:65:7	""	T002514:31	1.5	0.25
+T002514	32	st1	one	st1:anon1	explicit	2	2	25/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:25:24	""	T002514:32	1.5625	0.0625
+T002514	33	st1	one	st1:anon1	explicit	2	2	13/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:25:27	""	T002514:33	1.625	0.0625
+T002514	34	st1	one	st1:anon1	explicit	2	2	27/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:25:29	""	T002514:34	1.6875	0.0625
+T002514	35	st1	one	st1:anon1	explicit	2	2	7/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:25:31	""	T002514:35	1.75	0.0625
+T002514	36	st2	two	st2:anon2	explicit	2	2	7/4	1/4	3/4	false	false	false	E	0	2	40		""	""	false					false	bach-prelude-bwv924a.ly:65:9	""	T002514:36	1.75	0.25
+T002514	37	st1	one	st1:anon1	explicit	2	2	29/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:25:33	""	T002514:37	1.8125	0.0625
+T002514	38	st1	one	st1:anon1	explicit	2	2	15/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:25:35	""	T002514:38	1.875	0.0625
+T002514	39	st1	one	st1:anon1	explicit	2	2	31/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:25:37	""	T002514:39	1.9375	0.0625
+T002514	40	st1	one	st1:anon1	explicit	3	3	2/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:26:3	""	T002514:40	2.0	0.0625
+T002514	41	st2	two	st2:anon2	explicit	3	3	2/1	1/4	0/1	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:66:3	""	T002514:41	2.0	0.25
+T002514	42	st1	one	st1:anon1	explicit	3	3	33/16	1/16	1/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:26:5	""	T002514:42	2.0625	0.0625
+T002514	43	st1	one	st1:anon1	explicit	3	3	17/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:26:8	""	T002514:43	2.125	0.0625
+T002514	44	st1	one	st1:anon1	explicit	3	3	35/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:26:11	""	T002514:44	2.1875	0.0625
+T002514	45	st1	one	st1:anon1	explicit	3	3	9/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:26:13	""	T002514:45	2.25	0.0625
+T002514	46	st2	two	st2:anon2	explicit	3	3	9/4	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	bach-prelude-bwv924a.ly:66:5	""	T002514:46	2.25	0.25
+T002514	47	st1	one	st1:anon1	explicit	3	3	37/16	1/16	5/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:26:15	""	T002514:47	2.3125	0.0625
+T002514	48	st1	one	st1:anon1	explicit	3	3	19/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:26:18	""	T002514:48	2.375	0.0625
+T002514	49	st1	one	st1:anon1	explicit	3	3	39/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:26:20	""	T002514:49	2.4375	0.0625
+T002514	50	st1	one	st1:anon1	explicit	3	3	5/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:26:23	""	T002514:50	2.5	0.0625
+T002514	51	st2	two	st2:anon2	explicit	3	3	5/2	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:66:7	""	T002514:51	2.5	0.25
+T002514	52	st1	one	st1:anon1	explicit	3	3	41/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:26:25	""	T002514:52	2.5625	0.0625
+T002514	53	st1	one	st1:anon1	explicit	3	3	21/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:26:28	""	T002514:53	2.625	0.0625
+T002514	54	st1	one	st1:anon1	explicit	3	3	43/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:26:30	""	T002514:54	2.6875	0.0625
+T002514	55	st1	one	st1:anon1	explicit	3	3	11/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:26:33	""	T002514:55	2.75	0.0625
+T002514	56	st2	two	st2:anon2	explicit	3	3	11/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false					false	bach-prelude-bwv924a.ly:66:9	""	T002514:56	2.75	0.25
+T002514	57	st1	one	st1:anon1	explicit	3	3	45/16	1/16	13/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:26:35	""	T002514:57	2.8125	0.0625
+T002514	58	st1	one	st1:anon1	explicit	3	3	23/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:26:38	""	T002514:58	2.875	0.0625
+T002514	59	st1	one	st1:anon1	explicit	3	3	47/16	1/16	15/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:26:40	""	T002514:59	2.9375	0.0625
+T002514	60	st1	one	st1:anon1	explicit	4	4	3/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:27:3	""	T002514:60	3.0	0.0625
+T002514	61	st2	two	st2:anon2	explicit	4	4	3/1	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bach-prelude-bwv924a.ly:67:3	""	T002514:61	3.0	0.25
+T002514	62	st1	one	st1:anon1	explicit	4	4	49/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:27:5	""	T002514:62	3.0625	0.0625
+T002514	63	st1	one	st1:anon1	explicit	4	4	25/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:27:8	""	T002514:63	3.125	0.0625
+T002514	64	st1	one	st1:anon1	explicit	4	4	51/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:27:11	""	T002514:64	3.1875	0.0625
+T002514	65	st1	one	st1:anon1	explicit	4	4	13/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:27:13	""	T002514:65	3.25	0.0625
+T002514	66	st2	two	st2:anon2	explicit	4	4	13/4	1/4	1/4	false	false	false	G	1	3	56		""	""	false					false	bach-prelude-bwv924a.ly:67:7	""	T002514:66	3.25	0.25
+T002514	67	st1	one	st1:anon1	explicit	4	4	53/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:27:15	""	T002514:67	3.3125	0.0625
+T002514	68	st1	one	st1:anon1	explicit	4	4	27/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:27:18	""	T002514:68	3.375	0.0625
+T002514	69	st1	one	st1:anon1	explicit	4	4	55/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:27:20	""	T002514:69	3.4375	0.0625
+T002514	70	st1	one	st1:anon1	explicit	4	4	7/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:27:23	""	T002514:70	3.5	0.0625
+T002514	71	st2	two	st2:anon2	explicit	4	4	7/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:67:11	""	T002514:71	3.5	0.25
+T002514	72	st1	one	st1:anon1	explicit	4	4	57/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:27:25	""	T002514:72	3.5625	0.0625
+T002514	73	st1	one	st1:anon1	explicit	4	4	29/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:27:28	""	T002514:73	3.625	0.0625
+T002514	74	st1	one	st1:anon1	explicit	4	4	59/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:27:30	""	T002514:74	3.6875	0.0625
+T002514	75	st1	one	st1:anon1	explicit	4	4	15/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:27:33	""	T002514:75	3.75	0.0625
+T002514	76	st2	two	st2:anon2	explicit	4	4	15/4	1/4	3/4	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:67:13	""	T002514:76	3.75	0.25
+T002514	77	st1	one	st1:anon1	explicit	4	4	61/16	1/16	13/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:27:35	""	T002514:77	3.8125	0.0625
+T002514	78	st1	one	st1:anon1	explicit	4	4	31/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:27:38	""	T002514:78	3.875	0.0625
+T002514	79	st1	one	st1:anon1	explicit	4	4	63/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:27:40	""	T002514:79	3.9375	0.0625
+T002514	80	st1	one	st1:anon1	explicit	5	5	4/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:28:3	""	T002514:80	4.0	0.0625
+T002514	81	st2	two	st2:anon2	explicit	5	5	4/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	bach-prelude-bwv924a.ly:68:3	""	T002514:81	4.0	0.25
+T002514	82	st1	one	st1:anon1	explicit	5	5	65/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bach-prelude-bwv924a.ly:28:5	""	T002514:82	4.0625	0.0625
+T002514	83	st1	one	st1:anon1	explicit	5	5	33/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:28:8	""	T002514:83	4.125	0.0625
+T002514	84	st1	one	st1:anon1	explicit	5	5	67/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:28:11	""	T002514:84	4.1875	0.0625
+T002514	85	st1	one	st1:anon1	explicit	5	5	17/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:28:13	""	T002514:85	4.25	0.0625
+T002514	86	st2	two	st2:anon2	explicit	5	5	17/4	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	bach-prelude-bwv924a.ly:68:5	""	T002514:86	4.25	0.25
+T002514	87	st1	one	st1:anon1	explicit	5	5	69/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	bach-prelude-bwv924a.ly:28:15	""	T002514:87	4.3125	0.0625
+T002514	88	st1	one	st1:anon1	explicit	5	5	35/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:28:18	""	T002514:88	4.375	0.0625
+T002514	89	st1	one	st1:anon1	explicit	5	5	71/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:28:20	""	T002514:89	4.4375	0.0625
+T002514	90	st1	one	st1:anon1	explicit	5	5	9/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:28:22	""	T002514:90	4.5	0.0625
+T002514	91	st2	two	st2:anon2	explicit	5	5	9/2	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:68:7	""	T002514:91	4.5	0.25
+T002514	92	st1	one	st1:anon1	explicit	5	5	73/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:28:24	""	T002514:92	4.5625	0.0625
+T002514	93	st1	one	st1:anon1	explicit	5	5	37/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:28:27	""	T002514:93	4.625	0.0625
+T002514	94	st1	one	st1:anon1	explicit	5	5	75/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:28:29	""	T002514:94	4.6875	0.0625
+T002514	95	st1	one	st1:anon1	explicit	5	5	19/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:28:31	""	T002514:95	4.75	0.0625
+T002514	96	st2	two	st2:anon2	explicit	5	5	19/4	1/4	3/4	false	false	false	B	0	2	47		""	""	false					false	bach-prelude-bwv924a.ly:68:10	""	T002514:96	4.75	0.25
+T002514	97	st1	one	st1:anon1	explicit	5	5	77/16	1/16	13/16	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:28:33	""	T002514:97	4.8125	0.0625
+T002514	98	st1	one	st1:anon1	explicit	5	5	39/8	1/16	7/8	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:28:36	""	T002514:98	4.875	0.0625
+T002514	99	st1	one	st1:anon1	explicit	5	5	79/16	1/16	15/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:28:39	""	T002514:99	4.9375	0.0625
+T002514	100	st1	one	st1:anon1	explicit	6	6	5/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:29:3	""	T002514:100	5.0	0.0625
+T002514	101	st2	two	st2:anon2	explicit	6	6	5/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:69:3	""	T002514:101	5.0	0.25
+T002514	102	st1	one	st1:anon1	explicit	6	6	81/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:29:5	""	T002514:102	5.0625	0.0625
+T002514	103	st1	one	st1:anon1	explicit	6	6	41/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:29:8	""	T002514:103	5.125	0.0625
+T002514	104	st1	one	st1:anon1	explicit	6	6	83/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:29:11	""	T002514:104	5.1875	0.0625
+T002514	105	st1	one	st1:anon1	explicit	6	6	21/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:29:13	""	T002514:105	5.25	0.0625
+T002514	106	st2	two	st2:anon2	explicit	6	6	21/4	1/4	1/4	false	false	false	B	-1	2	46		""	""	false					false	bach-prelude-bwv924a.ly:69:5	""	T002514:106	5.25	0.25
+T002514	107	st1	one	st1:anon1	explicit	6	6	85/16	1/16	5/16	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:29:15	""	T002514:107	5.3125	0.0625
+T002514	108	st1	one	st1:anon1	explicit	6	6	43/8	1/16	3/8	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:29:18	""	T002514:108	5.375	0.0625
+T002514	109	st1	one	st1:anon1	explicit	6	6	87/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:29:20	""	T002514:109	5.4375	0.0625
+T002514	110	st1	one	st1:anon1	explicit	6	6	11/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:29:22	""	T002514:110	5.5	0.0625
+T002514	111	st2	two	st2:anon2	explicit	6	6	11/2	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:69:9	""	T002514:111	5.5	0.25
+T002514	112	st1	one	st1:anon1	explicit	6	6	89/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:29:24	""	T002514:112	5.5625	0.0625
+T002514	113	st1	one	st1:anon1	explicit	6	6	45/8	1/16	5/8	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:29:27	""	T002514:113	5.625	0.0625
+T002514	114	st1	one	st1:anon1	explicit	6	6	91/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:29:29	""	T002514:114	5.6875	0.0625
+T002514	115	st1	one	st1:anon1	explicit	6	6	23/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:29:31	""	T002514:115	5.75	0.0625
+T002514	116	st2	two	st2:anon2	explicit	6	6	23/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:69:11	""	T002514:116	5.75	0.25
+T002514	117	st1	one	st1:anon1	explicit	6	6	93/16	1/16	13/16	false	false	false	B	-1	3	58		""	""	false					false	bach-prelude-bwv924a.ly:29:33	""	T002514:117	5.8125	0.0625
+T002514	118	st1	one	st1:anon1	explicit	6	6	47/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:29:38	""	T002514:118	5.875	0.0625
+T002514	119	st1	one	st1:anon1	explicit	6	6	95/16	1/16	15/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:29:40	""	T002514:119	5.9375	0.0625
+T002514	120	st1	one	st1:anon1	explicit	7	7	6/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:30:3	""	T002514:120	6.0	0.0625
+T002514	121	st2	two	st2:anon2	explicit	7	7	6/1	1/4	0/1	false	false	false	F	0	2	41		""	""	false					false	bach-prelude-bwv924a.ly:70:3	""	T002514:121	6.0	0.25
+T002514	122	st1	one	st1:anon1	explicit	7	7	97/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:30:5	""	T002514:122	6.0625	0.0625
+T002514	123	st1	one	st1:anon1	explicit	7	7	49/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:30:8	""	T002514:123	6.125	0.0625
+T002514	124	st1	one	st1:anon1	explicit	7	7	99/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:30:10	""	T002514:124	6.1875	0.0625
+T002514	125	st1	one	st1:anon1	explicit	7	7	25/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:30:12	""	T002514:125	6.25	0.0625
+T002514	126	st2	two	st2:anon2	explicit	7	7	25/4	1/4	1/4	false	false	false	E	0	2	40		""	""	false					false	bach-prelude-bwv924a.ly:70:5	""	T002514:126	6.25	0.25
+T002514	127	st1	one	st1:anon1	explicit	7	7	101/16	1/16	5/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:30:14	""	T002514:127	6.3125	0.0625
+T002514	128	st1	one	st1:anon1	explicit	7	7	51/8	1/16	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:30:17	""	T002514:128	6.375	0.0625
+T002514	129	st1	one	st1:anon1	explicit	7	7	103/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:30:19	""	T002514:129	6.4375	0.0625
+T002514	130	st1	one	st1:anon1	explicit	7	7	13/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:30:21	""	T002514:130	6.5	0.0625
+T002514	131	st2	two	st2:anon2	explicit	7	7	13/2	1/4	1/2	false	false	false	D	0	2	38		""	""	false					false	bach-prelude-bwv924a.ly:70:7	""	T002514:131	6.5	0.25
+T002514	132	st1	one	st1:anon1	explicit	7	7	105/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:30:23	""	T002514:132	6.5625	0.0625
+T002514	133	st1	one	st1:anon1	explicit	7	7	53/8	1/16	5/8	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:30:26	""	T002514:133	6.625	0.0625
+T002514	134	st1	one	st1:anon1	explicit	7	7	107/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:30:28	""	T002514:134	6.6875	0.0625
+T002514	135	st1	one	st1:anon1	explicit	7	7	27/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:30:30	""	T002514:135	6.75	0.0625
+T002514	136	st2	two	st2:anon2	explicit	7	7	27/4	1/4	3/4	false	false	false	C	0	2	36		""	""	false					false	bach-prelude-bwv924a.ly:70:9	""	T002514:136	6.75	0.25
+T002514	137	st1	one	st1:anon1	explicit	7	7	109/16	1/16	13/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:30:32	""	T002514:137	6.8125	0.0625
+T002514	138	st1	one	st1:anon1	explicit	7	7	55/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:30:35	""	T002514:138	6.875	0.0625
+T002514	139	st1	one	st1:anon1	explicit	7	7	111/16	1/16	15/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:30:37	""	T002514:139	6.9375	0.0625
+T002514	140	st1	one	st1:anon1	explicit	8	8	7/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:31:3	""	T002514:140	7.0	0.0625
+T002514	141	st2	two	st2:anon2	explicit	8	8	7/1	1/4	0/1	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:71:3	""	T002514:141	7.0	0.25
+T002514	142	st1	one	st1:anon1	explicit	8	8	113/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:31:5	""	T002514:142	7.0625	0.0625
+T002514	143	st1	one	st1:anon1	explicit	8	8	57/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:31:8	""	T002514:143	7.125	0.0625
+T002514	144	st1	one	st1:anon1	explicit	8	8	115/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:31:10	""	T002514:144	7.1875	0.0625
+T002514	145	st1	one	st1:anon1	explicit	8	8	29/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:31:12	""	T002514:145	7.25	0.0625
+T002514	146	st2	two	st2:anon2	explicit	8	8	29/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:71:6	""	T002514:146	7.25	0.25
+T002514	147	st1	one	st1:anon1	explicit	8	8	117/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:31:14	""	T002514:147	7.3125	0.0625
+T002514	148	st1	one	st1:anon1	explicit	8	8	59/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:31:17	""	T002514:148	7.375	0.0625
+T002514	149	st1	one	st1:anon1	explicit	8	8	119/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:31:19	""	T002514:149	7.4375	0.0625
+T002514	150	st1	one	st1:anon1	explicit	8	8	15/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:31:21	""	T002514:150	7.5	0.0625
+T002514	151	st2	two	st2:anon2	explicit	8	8	15/2	1/4	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:71:9	""	T002514:151	7.5	0.25
+T002514	152	st1	one	st1:anon1	explicit	8	8	121/16	1/16	9/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:31:23	""	T002514:152	7.5625	0.0625
+T002514	153	st1	one	st1:anon1	explicit	8	8	61/8	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:31:26	""	T002514:153	7.625	0.0625
+T002514	154	st1	one	st1:anon1	explicit	8	8	123/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:31:28	""	T002514:154	7.6875	0.0625
+T002514	155	st1	one	st1:anon1	explicit	8	8	31/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:31:30	""	T002514:155	7.75	0.0625
+T002514	156	st2	two	st2:anon2	explicit	8	8	31/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:71:12	""	T002514:156	7.75	0.25
+T002514	157	st1	one	st1:anon1	explicit	8	8	125/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:31:32	""	T002514:157	7.8125	0.0625
+T002514	158	st1	one	st1:anon1	explicit	8	8	63/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:31:35	""	T002514:158	7.875	0.0625
+T002514	159	st1	one	st1:anon1	explicit	8	8	127/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:31:37	""	T002514:159	7.9375	0.0625
+T002514	160	st1	one	st1:anon1	explicit	9	9	8/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:32:3	""	T002514:160	8.0	0.0625
+T002514	161	st2	two	st2:anon2	explicit	9	9	8/1	1/4	0/1	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:72:3	""	T002514:161	8.0	0.25
+T002514	162	st1	one	st1:anon1	explicit	9	9	129/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:32:5	""	T002514:162	8.0625	0.0625
+T002514	163	st1	one	st1:anon1	explicit	9	9	65/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:32:8	""	T002514:163	8.125	0.0625
+T002514	164	st1	one	st1:anon1	explicit	9	9	131/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false					false	bach-prelude-bwv924a.ly:32:10	""	T002514:164	8.1875	0.0625
+T002514	165	st1	one	st1:anon1	explicit	9	9	33/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:32:12	""	T002514:165	8.25	0.0625
+T002514	166	st2	two	st2:anon2	explicit	9	9	33/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:72:6	""	T002514:166	8.25	0.25
+T002514	167	st1	one	st1:anon1	explicit	9	9	133/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:32:14	""	T002514:167	8.3125	0.0625
+T002514	168	st1	one	st1:anon1	explicit	9	9	67/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:32:17	""	T002514:168	8.375	0.0625
+T002514	169	st1	one	st1:anon1	explicit	9	9	135/16	1/16	7/16	false	false	false	F	0	5	77		""	""	false					false	bach-prelude-bwv924a.ly:32:19	""	T002514:169	8.4375	0.0625
+T002514	170	st1	one	st1:anon1	explicit	9	9	17/2	1/16	1/2	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:32:21	""	T002514:170	8.5	0.0625
+T002514	171	st2	two	st2:anon2	explicit	9	9	17/2	1/4	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:72:9	""	T002514:171	8.5	0.25
+T002514	172	st1	one	st1:anon1	explicit	9	9	137/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:32:23	""	T002514:172	8.5625	0.0625
+T002514	173	st1	one	st1:anon1	explicit	9	9	69/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:32:26	""	T002514:173	8.625	0.0625
+T002514	174	st1	one	st1:anon1	explicit	9	9	139/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:32:28	""	T002514:174	8.6875	0.0625
+T002514	175	st1	one	st1:anon1	explicit	9	9	35/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:32:30	""	T002514:175	8.75	0.0625
+T002514	176	st2	two	st2:anon2	explicit	9	9	35/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:72:12	""	T002514:176	8.75	0.25
+T002514	177	st1	one	st1:anon1	explicit	9	9	141/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:32:32	""	T002514:177	8.8125	0.0625
+T002514	178	st1	one	st1:anon1	explicit	9	9	71/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:32:35	""	T002514:178	8.875	0.0625
+T002514	179	st1	one	st1:anon1	explicit	9	9	143/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:32:37	""	T002514:179	8.9375	0.0625
+T002514	180	st1	one	st1:anon1	explicit	10	10	9/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:33:3	""	T002514:180	9.0	0.0625
+T002514	181	st2	two	st2:anon2	explicit	10	10	9/1	1/4	0/1	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:73:3	""	T002514:181	9.0	0.25
+T002514	182	st1	one	st1:anon1	explicit	10	10	145/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:33:5	""	T002514:182	9.0625	0.0625
+T002514	183	st1	one	st1:anon1	explicit	10	10	73/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:33:8	""	T002514:183	9.125	0.0625
+T002514	184	st1	one	st1:anon1	explicit	10	10	147/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:33:10	""	T002514:184	9.1875	0.0625
+T002514	185	st1	one	st1:anon1	explicit	10	10	37/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:33:12	""	T002514:185	9.25	0.0625
+T002514	186	st2	two	st2:anon2	explicit	10	10	37/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:73:6	""	T002514:186	9.25	0.25
+T002514	187	st1	one	st1:anon1	explicit	10	10	149/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:33:14	""	T002514:187	9.3125	0.0625
+T002514	188	st1	one	st1:anon1	explicit	10	10	75/8	1/16	3/8	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:33:17	""	T002514:188	9.375	0.0625
+T002514	189	st1	one	st1:anon1	explicit	10	10	151/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:33:19	""	T002514:189	9.4375	0.0625
+T002514	190	st1	one	st1:1	ambiguous	10	10	19/2	1/16	1/2	false	false	false	E	-1	4	63		""	""	false					false	bach-prelude-bwv924a.ly:35:18	""	T002514:190	9.5	0.0625
+T002514	191	st2	two	st2:anon2	explicit	10	10	19/2	1/2	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:73:9	""	T002514:191	9.5	0.5
+T002514	192	st1	one	st1:1	ambiguous	10	10	153/16	1/16	9/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:35:23	""	T002514:192	9.5625	0.0625
+T002514	193	st1	one	st1:1	ambiguous	10	10	77/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:35:25	""	T002514:193	9.625	0.0625
+T002514	194	st1	one	st1:2	ambiguous	10	10	77/8	1/8	5/8	false	false	false	C	0	5	72	start	""	""	false					false	bach-prelude-bwv924a.ly:36:26	""	T002514:194	9.625	0.125
+T002514	195	st1	one	st1:1	ambiguous	10	10	155/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:35:27	""	T002514:195	9.6875	0.0625
+T002514	196	st1	one	st1:1	ambiguous	10	10	39/4	1/16	3/4	false	false	false	E	-1	4	63		""	""	false					false	bach-prelude-bwv924a.ly:35:29	""	T002514:196	9.75	0.0625
+T002514	197	st1	one	st1:2	ambiguous	10	10	39/4	1/4	3/4	false	false	false	C	0	5	72	stop	""	""	false					false	bach-prelude-bwv924a.ly:36:32	""	T002514:197	9.75	0.25
+T002514	198	st1	one	st1:1	ambiguous	10	10	157/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:35:33	""	T002514:198	9.8125	0.0625
+T002514	199	st1	one	st1:1	ambiguous	10	10	79/8	1/16	7/8	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:35:35	""	T002514:199	9.875	0.0625
+T002514	200	st1	one	st1:1	ambiguous	10	10	159/16	1/16	15/16	false	false	false	E	-1	4	63		""	""	false					false	bach-prelude-bwv924a.ly:35:38	""	T002514:200	9.9375	0.0625
+T002514	201	st1	one	st1:anon1	explicit	11	11	10/1	1/16	0/1	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:39:3	""	T002514:201	10.0	0.0625
+T002514	202	st1	one	st1:anon1	explicit	11	11	161/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:39:8	""	T002514:202	10.0625	0.0625
+T002514	203	st1	one	st1:anon1	explicit	11	11	81/8	1/16	1/8	false	false	false	E	-1	4	63		""	""	false					false	bach-prelude-bwv924a.ly:39:10	""	T002514:203	10.125	0.0625
+T002514	204	st1	one	st1:anon1	explicit	11	11	163/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:39:14	""	T002514:204	10.1875	0.0625
+T002514	205	st2	two	st2:anon2	explicit	11	11	41/4	1/16	1/4	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:74:6	""	T002514:205	10.25	0.0625
+T002514	206	st2	two	st2:anon2	explicit	11	11	165/16	1/16	5/16	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:74:11	""	T002514:206	10.3125	0.0625
+T002514	207	st2	two	st2:anon2	explicit	11	11	83/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	bach-prelude-bwv924a.ly:74:13	""	T002514:207	10.375	0.0625
+T002514	208	st2	two	st2:anon2	explicit	11	11	167/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:74:18	""	T002514:208	10.4375	0.0625
+T002514	209	st2	two	st2:anon2	explicit	11	11	21/2	1/16	1/2	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:74:20	""	T002514:209	10.5	0.0625
+T002514	210	st2	two	st2:anon2	explicit	11	11	169/16	1/16	9/16	false	false	false	E	-1	3	51		""	""	false					false	bach-prelude-bwv924a.ly:74:23	""	T002514:210	10.5625	0.0625
+T002514	211	st2	two	st2:anon2	explicit	11	11	85/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:74:27	""	T002514:211	10.625	0.0625
+T002514	212	st2	two	st2:anon2	explicit	11	11	171/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false					false	bach-prelude-bwv924a.ly:74:29	""	T002514:212	10.6875	0.0625
+T002514	213	st2	two	st2:anon2	explicit	11	11	43/4	1/16	3/4	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:74:33	""	T002514:213	10.75	0.0625
+T002514	214	st2	two	st2:anon2	explicit	11	11	173/16	1/16	13/16	false	false	false	E	-1	3	51		""	""	false					false	bach-prelude-bwv924a.ly:74:35	""	T002514:214	10.8125	0.0625
+T002514	215	st2	two	st2:anon2	explicit	11	11	87/8	1/16	7/8	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:74:40	""	T002514:215	10.875	0.0625
+T002514	216	st2	two	st2:anon2	explicit	11	11	175/16	1/16	15/16	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:74:43	""	T002514:216	10.9375	0.0625
+T002514	217	st1	one	st1:anon1	explicit	12	12	11/1	1/8	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:40:3	""	T002514:217	11.0	0.125
+T002514	218	st2	two	st2:1	ambiguous	12	12	11/1	1/2	0/1	false	false	false	F	1	2	42		""	""	false					false	bach-prelude-bwv924a.ly:76:18	""	T002514:218	11.0	0.5
+T002514	219	st2	two	st2:2	ambiguous	12	12	11/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:77:18	""	T002514:219	11.0	0.0625
+T002514	220	st2	two	st2:3	ambiguous	12	12	11/1	1/8	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:78:8	""	T002514:220	11.0	0.125
+T002514	221	st2	two	st2:2	ambiguous	12	12	177/16	3/16	1/16	false	false	false	A	0	2	45		""	""	false					false	bach-prelude-bwv924a.ly:77:28	""	T002514:221	11.0625	0.1875
+T002514	222	st1	one	st1:anon1	explicit	12	12	89/8	1/16	1/8	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:40:6	""	T002514:222	11.125	0.0625
+T002514	223	st2	two	st2:3	ambiguous	12	12	89/8	1/8	1/8	false	false	false	D	0	3	50	start	""	""	false					false	bach-prelude-bwv924a.ly:78:16	""	T002514:223	11.125	0.125
+T002514	224	st1	one	st1:anon1	explicit	12	12	179/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:40:10	""	T002514:224	11.1875	0.0625
+T002514	225	st1	one	st1:anon1	explicit	12	12	45/4	1/16	1/4	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:40:15	""	T002514:225	11.25	0.0625
+T002514	226	st2	two	st2:3	ambiguous	12	12	45/4	1/4	1/4	false	false	false	D	0	3	50	continue	""	""	false					false	bach-prelude-bwv924a.ly:78:22	""	T002514:226	11.25	0.25
+T002514	227	st1	one	st1:anon1	explicit	12	12	181/16	1/16	5/16	false	false	false	F	1	5	78		""	""	false					false	bach-prelude-bwv924a.ly:40:18	""	T002514:227	11.3125	0.0625
+T002514	228	st1	one	st1:anon1	explicit	12	12	91/8	1/16	3/8	false	false	false	A	0	5	81		""	""	false					false	bach-prelude-bwv924a.ly:40:22	""	T002514:228	11.375	0.0625
+T002514	229	st1	one	st1:anon1	explicit	12	12	183/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:40:24	""	T002514:229	11.4375	0.0625
+T002514	230	st1	one	st1:anon1	explicit	12	12	23/2	1/32	1/2	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:41:3	""	T002514:230	11.5	0.03125
+T002514	231	st2	two	st2:1	ambiguous	12	12	23/2	1/4	1/2	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:76:24	""	T002514:231	11.5	0.25
+T002514	232	st2	two	st2:3	ambiguous	12	12	23/2	1/4	1/2	false	false	false	D	0	3	50	stop	""	""	false					false	bach-prelude-bwv924a.ly:78:27	""	T002514:232	11.5	0.25
+T002514	233	st1	one	st1:anon1	explicit	12	12	369/32	1/32	17/32	false	false	false	G	0	5	79		""	""	false					false	bach-prelude-bwv924a.ly:41:8	""	T002514:233	11.53125	0.03125
+T002514	234	st1	one	st1:anon1	explicit	12	12	185/16	1/32	9/16	false	false	false	F	0	5	77		""	""	false					false	bach-prelude-bwv924a.ly:41:11	""	T002514:234	11.5625	0.03125
+T002514	235	st1	one	st1:anon1	explicit	12	12	371/32	1/32	19/32	false	false	false	E	0	5	76		""	""	false					false	bach-prelude-bwv924a.ly:41:13	""	T002514:235	11.59375	0.03125
+T002514	236	st1	one	st1:anon1	explicit	12	12	93/8	1/32	5/8	false	false	false	D	0	5	74		""	""	false					false	bach-prelude-bwv924a.ly:41:15	""	T002514:236	11.625	0.03125
+T002514	237	st1	one	st1:anon1	explicit	12	12	373/32	1/32	21/32	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:41:17	""	T002514:237	11.65625	0.03125
+T002514	238	st1	one	st1:anon1	explicit	12	12	187/16	1/32	11/16	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:41:19	""	T002514:238	11.6875	0.03125
+T002514	239	st1	one	st1:anon1	explicit	12	12	375/32	1/32	23/32	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:41:21	""	T002514:239	11.71875	0.03125
+T002514	240	st1	one	st1:1	ambiguous	12	12	47/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:43:8	""	T002514:240	11.75	0.25
+T002514	241	st1	one	st1:2	ambiguous	12	12	47/4	1/32	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:44:8	""	T002514:241	11.75	0.03125
+T002514	242	st2	two	st2:1	ambiguous	12	12	47/4	1/4	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:76:27	""	T002514:242	11.75	0.25
+T002514	243	st2	two	st2:2	ambiguous	12	12	47/4	1/8	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:77:36	""	T002514:243	11.75	0.125
+T002514	244	st1	one	st1:2	ambiguous	12	12	377/32	1/32	25/32	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:44:12	""	T002514:244	11.78125	0.03125
+T002514	245	st1	one	st1:2	ambiguous	12	12	189/16	1/32	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:44:15	""	T002514:245	11.8125	0.03125
+T002514	246	st1	one	st1:2	ambiguous	12	12	379/32	1/32	27/32	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:44:18	""	T002514:246	11.84375	0.03125
+T002514	247	st1	one	st1:2	ambiguous	12	12	95/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:44:20	""	T002514:247	11.875	0.125
+T002514	248	st2	two	st2:2	ambiguous	12	12	95/8	1/32	7/8	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:77:45	""	T002514:248	11.875	0.03125
+T002514	249	st2	two	st2:2	ambiguous	12	12	381/32	1/32	29/32	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:77:54	""	T002514:249	11.90625	0.03125
+T002514	250	st2	two	st2:2	ambiguous	12	12	191/16	1/32	15/16	false	false	false	B	0	3	59		""	""	false					false	bach-prelude-bwv924a.ly:77:56	""	T002514:250	11.9375	0.03125
+T002514	251	st2	two	st2:2	ambiguous	12	12	383/32	1/32	31/32	false	false	false	A	0	3	57		""	""	false					false	bach-prelude-bwv924a.ly:77:58	""	T002514:251	11.96875	0.03125
+T002514	252	st1	one	st1:1	ambiguous	13	13	12/1	1/16	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:48:18	""	T002514:252	12.0	0.0625
+T002514	253	st1	one	st1:2	ambiguous	13	13	12/1	1/4	0/1	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:49:18	""	T002514:253	12.0	0.25
+T002514	254	st2	two	st2:anon2	explicit	13	13	12/1	1/2	0/1	false	false	false	G	0	3	55	start	""	""	false					false	bach-prelude-bwv924a.ly:81:3	""	T002514:254	12.0	0.5
+T002514	255	st1	one	st1:1	ambiguous	13	13	193/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	bach-prelude-bwv924a.ly:48:27	""	T002514:255	12.0625	0.0625
+T002514	256	st1	one	st1:1	ambiguous	13	13	97/8	1/16	1/8	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:48:29	""	T002514:256	12.125	0.0625
+T002514	257	st1	one	st1:1	ambiguous	13	13	195/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:48:31	""	T002514:257	12.1875	0.0625
+T002514	258	st1	one	st1:1	ambiguous	13	13	49/4	3/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:48:33	""	T002514:258	12.25	0.1875
+T002514	259	st1	one	st1:2	ambiguous	13	13	49/4	1/16	1/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:49:27	""	T002514:259	12.25	0.0625
+T002514	260	st1	one	st1:2	ambiguous	13	13	197/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:49:36	""	T002514:260	12.3125	0.0625
+T002514	261	st1	one	st1:2	ambiguous	13	13	99/8	1/8	3/8	false	false	false	C	0	5	72	start	""	""	false					false	bach-prelude-bwv924a.ly:49:39	""	T002514:261	12.375	0.125
+T002514	262	st1	one	st1:1	ambiguous	13	13	199/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:48:37	""	T002514:262	12.4375	0.0625
+T002514	263	st1	one	st1:1	ambiguous	13	13	25/2	1/4	1/2	false	false	false	D	0	4	62	start	""	""	false					false	bach-prelude-bwv924a.ly:48:41	""	T002514:263	12.5	0.25
+T002514	264	st1	one	st1:2	ambiguous	13	13	25/2	1/16	1/2	false	false	false	C	0	5	72	stop	""	""	false					false	bach-prelude-bwv924a.ly:49:44	""	T002514:264	12.5	0.0625
+T002514	265	st2	two	st2:anon2	explicit	13	13	25/2	1/4	1/2	false	false	false	G	0	3	55	stop	""	""	false					false	bach-prelude-bwv924a.ly:81:8	""	T002514:265	12.5	0.25
+T002514	266	st1	one	st1:2	ambiguous	13	13	201/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:49:48	""	T002514:266	12.5625	0.0625
+T002514	267	st1	one	st1:2	ambiguous	13	13	101/8	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:49:50	""	T002514:267	12.625	0.0625
+T002514	268	st1	one	st1:2	ambiguous	13	13	203/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:49:52	""	T002514:268	12.6875	0.0625
+T002514	269	st1	one	st1:1	ambiguous	13	13	51/4	1/16	3/4	false	false	false	D	0	4	62	stop	""	""	false					false	bach-prelude-bwv924a.ly:48:46	""	T002514:269	12.75	0.0625
+T002514	270	st1	one	st1:2	ambiguous	13	13	51/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	bach-prelude-bwv924a.ly:49:54	""	T002514:270	12.75	0.25
+T002514	271	st1	one	st1:3	ambiguous	13	13	51/4	1/16	3/4	true	false	false						""	""	false					false	bach-prelude-bwv924a.ly:53:9	""	T002514:271	12.75	0.0625
+T002514	272	st2	two	st2:anon2	explicit	13	13	51/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	bach-prelude-bwv924a.ly:81:11	""	T002514:272	12.75	0.25
+T002514	273	st1	one	st1:1	ambiguous	13	13	205/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:48:50	""	T002514:273	12.8125	0.0625
+T002514	274	st1	one	st1:3	ambiguous	13	13	205/16	1/16	13/16	false	false	false	A	0	4	69		""	""	false					false	bach-prelude-bwv924a.ly:54:9	""	T002514:274	12.8125	0.0625
+T002514	275	st1	one	st1:1	ambiguous	13	13	103/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:48:52	""	T002514:275	12.875	0.0625
+T002514	276	st1	one	st1:3	ambiguous	13	13	103/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:54:11	""	T002514:276	12.875	0.0625
+T002514	277	st1	one	st1:1	ambiguous	13	13	207/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	bach-prelude-bwv924a.ly:48:54	""	T002514:277	12.9375	0.0625
+T002514	278	st1	one	st1:3	ambiguous	13	13	207/16	1/16	15/16	false	false	false	F	0	4	65		""	""	false					false	bach-prelude-bwv924a.ly:54:13	""	T002514:278	12.9375	0.0625
+T002514	279	st1	one	st1:anon1	explicit	14	14	13/1	1/1	0/1	false	false	false	C	0	4	60		""	""	false					false	bach-prelude-bwv924a.ly:58:6	""	T002514:279	13.0	1.0
+T002514	280	st1	one	st1:anon1	explicit	14	14	13/1	1/1	0/1	false	false	false	E	0	4	64		""	""	false					false	bach-prelude-bwv924a.ly:58:9	""	T002514:280	13.0	1.0
+T002514	281	st1	one	st1:anon1	explicit	14	14	13/1	1/1	0/1	false	false	false	G	0	4	67		""	""	false					false	bach-prelude-bwv924a.ly:58:11	""	T002514:281	13.0	1.0
+T002514	282	st1	one	st1:anon1	explicit	14	14	13/1	1/1	0/1	false	false	false	C	0	5	72		""	""	false					false	bach-prelude-bwv924a.ly:58:13	""	T002514:282	13.0	1.0
+T002514	283	st2	two	st2:anon2	explicit	14	14	13/1	1/1	0/1	false	false	false	C	0	3	48		""	""	false					false	bach-prelude-bwv924a.ly:82:6	""	T002514:283	13.0	1.0
+T002514	284	st2	two	st2:anon2	explicit	14	14	13/1	1/1	0/1	false	false	false	G	0	3	55		""	""	false					false	bach-prelude-bwv924a.ly:82:9	""	T002514:284	13.0	1.0

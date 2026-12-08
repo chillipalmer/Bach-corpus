@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 
-ADAPTER_VERSION = "git-pinned/0.1"
+ADAPTER_VERSION = "git-pinned/0.2"
 TIER_ROOT = {"open_core": Path("data/raw"), "restricted_local": Path("data/restricted/raw")}
 
 
@@ -74,15 +74,20 @@ MUTOPIA_LICENCE_RE = r'(?:license|copyright|mutopiacopyright)\s*=\s*"([^"]+)"'
 
 
 def resolve_licence(src: GitSource, item_dir: Path) -> str:
-    """Per-item licence. For Mutopia the licence is declared in each piece's LilyPond header."""
+    """Per-item licence. For Mutopia the licence is declared in the piece's LilyPond header, which
+    may live in an included file (.ly, .ily, .lyi). The `license` field wins over `copyright`."""
     if src.licence != "per-item:mutopia-header":
         return src.licence
     import re
 
-    for ly in sorted(item_dir.rglob("*.ly")) if item_dir.is_dir() else [item_dir]:
-        m = re.search(MUTOPIA_LICENCE_RE, ly.read_text(encoding="utf-8", errors="replace"))
-        if m:
-            return m.group(1)
+    files = sorted(x for x in item_dir.rglob("*") if x.suffix in (".ly", ".ily", ".lyi")) \
+        if item_dir.is_dir() else [item_dir]
+    texts = [f.read_text(encoding="utf-8", errors="replace") for f in files]
+    for pattern in (r'\blicen[cs]e\s*=\s*"([^"]+)"', MUTOPIA_LICENCE_RE):
+        for t in texts:
+            m = re.search(pattern, t)
+            if m:
+                return m.group(1)
     return "UNMARKED"
 
 

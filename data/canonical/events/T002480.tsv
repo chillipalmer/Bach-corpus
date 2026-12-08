@@ -1,906 +1,306 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002480	0	st1	fugaUpper	st1:1	ambiguous	1	1	0/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:18:1	""	T002480:0	0.0	0.125
-T002480	1	st2	fugaLower	st2:2	ambiguous	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	fuga.ly:67:1	""	T002480:1	0.0	1.0
-T002480	2	st1	fugaUpper	st1:1	ambiguous	1	1	1/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:18:11	""	T002480:2	0.125	0.125
-T002480	3	st1	fugaUpper	st1:1	ambiguous	1	1	1/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:18:13	""	T002480:3	0.25	0.125
-T002480	4	st1	fugaUpper	st1:1	ambiguous	1	1	3/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:18:15	""	T002480:4	0.375	0.125
-T002480	5	st1	fugaUpper	st1:1	ambiguous	1	1	1/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:18:17	""	T002480:5	0.5	0.125
-T002480	6	st1	fugaUpper	st1:1	ambiguous	1	1	5/8	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:18:20	""	T002480:6	0.625	0.125
-T002480	7	st1	fugaUpper	st1:1	ambiguous	1	1	3/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:18:23	""	T002480:7	0.75	0.125
-T002480	8	st1	fugaUpper	st1:1	ambiguous	1	1	7/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:18:25	""	T002480:8	0.875	0.125
-T002480	9	st1	fugaUpper	st1:1	ambiguous	2	2	1/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:19:1	""	T002480:9	1.0	0.125
-T002480	10	st2	fugaLower	st2:2	ambiguous	2	2	1/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:68:1	""	T002480:10	1.0	0.5
-T002480	11	st1	fugaUpper	st1:1	ambiguous	2	2	9/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:19:3	""	T002480:11	1.125	0.125
-T002480	12	st1	fugaUpper	st1:1	ambiguous	2	2	5/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:19:5	""	T002480:12	1.25	0.125
-T002480	13	st1	fugaUpper	st1:1	ambiguous	2	2	11/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:19:7	""	T002480:13	1.375	0.125
-T002480	14	st1	fugaUpper	st1:1	ambiguous	2	2	3/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:19:9	""	T002480:14	1.5	0.125
-T002480	15	st2	fugaLower	st2:2	ambiguous	2	2	3/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:68:9	""	T002480:15	1.5	0.125
-T002480	16	st1	fugaUpper	st1:1	ambiguous	2	2	13/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:19:11	""	T002480:16	1.625	0.0625
-T002480	17	st2	fugaLower	st2:2	ambiguous	2	2	13/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:68:17	""	T002480:17	1.625	0.125
-T002480	18	st1	fugaUpper	st1:1	ambiguous	2	2	27/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:19:15	""	T002480:18	1.6875	0.0625
-T002480	19	st1	fugaUpper	st1:1	ambiguous	2	2	7/4	1/16	3/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:19:17	""	T002480:19	1.75	0.0625
-T002480	20	st2	fugaLower	st2:2	ambiguous	2	2	7/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:68:20	""	T002480:20	1.75	0.125
-T002480	21	st1	fugaUpper	st1:1	ambiguous	2	2	29/16	1/16	13/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:19:19	""	T002480:21	1.8125	0.0625
-T002480	22	st1	fugaUpper	st1:1	ambiguous	2	2	15/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:19:21	""	T002480:22	1.875	0.0625
-T002480	23	st2	fugaLower	st2:2	ambiguous	2	2	15/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:68:22	""	T002480:23	1.875	0.125
-T002480	24	st1	fugaUpper	st1:1	ambiguous	2	2	31/16	1/16	15/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:19:23	""	T002480:24	1.9375	0.0625
-T002480	25	st1	fugaUpper	st1:1	ambiguous	3	3	2/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:20:1	""	T002480:25	2.0	0.125
-T002480	26	st2	fugaLower	st2:2	ambiguous	3	3	2/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:69:1	""	T002480:26	2.0	0.125
-T002480	27	st1	fugaUpper	st1:1	ambiguous	3	3	17/8	1/16	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:20:4	""	T002480:27	2.125	0.0625
-T002480	28	st2	fugaLower	st2:2	ambiguous	3	3	17/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:69:3	""	T002480:28	2.125	0.125
-T002480	29	st1	fugaUpper	st1:1	ambiguous	3	3	35/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:20:8	""	T002480:29	2.1875	0.0625
-T002480	30	st1	fugaUpper	st1:1	ambiguous	3	3	9/4	1/16	1/4	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:20:12	""	T002480:30	2.25	0.0625
-T002480	31	st2	fugaLower	st2:2	ambiguous	3	3	9/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:69:6	""	T002480:31	2.25	0.125
-T002480	32	st1	fugaUpper	st1:1	ambiguous	3	3	37/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:20:14	""	T002480:32	2.3125	0.0625
-T002480	33	st1	fugaUpper	st1:1	ambiguous	3	3	19/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:20:16	""	T002480:33	2.375	0.0625
-T002480	34	st2	fugaLower	st2:2	ambiguous	3	3	19/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:69:8	""	T002480:34	2.375	0.125
-T002480	35	st1	fugaUpper	st1:1	ambiguous	3	3	39/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:20:18	""	T002480:35	2.4375	0.0625
-T002480	36	st1	fugaUpper	st1:1	ambiguous	3	3	5/2	1/8	1/2	false	false	false	D	1	4	63		""	""	false					false	fuga.ly:20:20	""	T002480:36	2.5	0.125
-T002480	37	st2	fugaLower	st2:2	ambiguous	3	3	5/2	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:69:10	""	T002480:37	2.5	0.125
-T002480	38	st1	fugaUpper	st1:1	ambiguous	3	3	21/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:20:26	""	T002480:38	2.625	0.0625
-T002480	39	st2	fugaLower	st2:2	ambiguous	3	3	21/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:69:12	""	T002480:39	2.625	0.125
-T002480	40	st1	fugaUpper	st1:1	ambiguous	3	3	43/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:20:30	""	T002480:40	2.6875	0.0625
-T002480	41	st1	fugaUpper	st1:1	ambiguous	3	3	11/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:20:34	""	T002480:41	2.75	0.125
-T002480	42	st2	fugaLower	st2:2	ambiguous	3	3	11/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:69:14	""	T002480:42	2.75	0.125
-T002480	43	st1	fugaUpper	st1:1	ambiguous	3	3	23/8	1/16	7/8	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:20:38	""	T002480:43	2.875	0.0625
-T002480	44	st2	fugaLower	st2:2	ambiguous	3	3	23/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:69:16	""	T002480:44	2.875	0.125
-T002480	45	st1	fugaUpper	st1:1	ambiguous	3	3	47/16	1/16	15/16	false	false	false	D	1	4	63		""	""	false					false	fuga.ly:20:44	""	T002480:45	2.9375	0.0625
-T002480	46	st1	fugaUpper	st1:1	ambiguous	4	4	3/1	3/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:21:1	""	T002480:46	3.0	0.375
-T002480	47	st2	fugaLower	st2:2	ambiguous	4	4	3/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:70:1	""	T002480:47	3.0	0.125
-T002480	48	st2	fugaLower	st2:2	ambiguous	4	4	25/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:70:3	""	T002480:48	3.125	0.0625
-T002480	49	st2	fugaLower	st2:2	ambiguous	4	4	51/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:70:9	""	T002480:49	3.1875	0.0625
-T002480	50	st2	fugaLower	st2:2	ambiguous	4	4	13/4	1/4	1/4	false	false	false	B	0	3	59	start	""	""	false					false	fuga.ly:70:11	""	T002480:50	3.25	0.25
-T002480	51	st1	fugaUpper	st1:1	ambiguous	4	4	27/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:21:5	""	T002480:51	3.375	0.0625
-T002480	52	st1	fugaUpper	st1:1	ambiguous	4	4	55/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:21:10	""	T002480:52	3.4375	0.0625
-T002480	53	st1	fugaUpper	st1:1	ambiguous	4	4	7/2	1/4	1/2	false	false	false	D	0	4	62	start	mordent	""	false					false	fuga.ly:21:13	""	T002480:53	3.5	0.25
-T002480	54	st2	fugaLower	st2:2	ambiguous	4	4	7/2	1/16	1/2	false	false	false	B	0	3	59	stop	""	""	false					false	fuga.ly:70:17	""	T002480:54	3.5	0.0625
-T002480	55	st2	fugaLower	st2:2	ambiguous	4	4	57/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:70:21	""	T002480:55	3.5625	0.0625
-T002480	56	st2	fugaLower	st2:2	ambiguous	4	4	29/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:70:23	""	T002480:56	3.625	0.0625
-T002480	57	st2	fugaLower	st2:2	ambiguous	4	4	59/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:70:25	""	T002480:57	3.6875	0.0625
-T002480	58	st1	fugaUpper	st1:1	ambiguous	4	4	15/4	1/16	3/4	false	false	false	D	0	4	62	stop	""	""	false					false	fuga.ly:21:47	""	T002480:58	3.75	0.0625
-T002480	59	st2	fugaLower	st2:2	ambiguous	4	4	15/4	1/4	3/4	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:70:29	""	T002480:59	3.75	0.25
-T002480	60	st1	fugaUpper	st1:1	ambiguous	4	4	61/16	1/16	13/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:21:51	""	T002480:60	3.8125	0.0625
-T002480	61	st1	fugaUpper	st1:1	ambiguous	4	4	31/8	1/16	7/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:21:53	""	T002480:61	3.875	0.0625
-T002480	62	st2	fugaLower	st2:1	ambiguous	4	4	63/16	1/16	15/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:21:69	""	T002480:62	3.9375	0.0625
-T002480	63	st2	fugaLower	st2:1	ambiguous	5	5	4/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:23:1	""	T002480:63	4.0	0.125
-T002480	64	st2	fugaLower	st2:2	ambiguous	5	5	4/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:73:1	""	T002480:64	4.0	0.125
-T002480	65	st1	fugaUpper	st1:1	ambiguous	5	5	4/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:122:1	""	T002480:65	4.0	0.125
-T002480	66	st2	fugaLower	st2:1	ambiguous	5	5	33/8	1/16	1/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:23:4	""	T002480:66	4.125	0.0625
-T002480	67	st2	fugaLower	st2:2	ambiguous	5	5	33/8	1/8	1/8	true	false	false						""	""	false					false	fuga.ly:73:4	""	T002480:67	4.125	0.125
-T002480	68	st1	fugaUpper	st1:1	ambiguous	5	5	33/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:122:9	""	T002480:68	4.125	0.125
-T002480	69	st2	fugaLower	st2:1	ambiguous	5	5	67/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:23:8	""	T002480:69	4.1875	0.0625
-T002480	70	st2	fugaLower	st2:1	ambiguous	5	5	17/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:23:10	""	T002480:70	4.25	0.25
-T002480	71	st2	fugaLower	st2:2	ambiguous	5	5	17/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:73:12	""	T002480:71	4.25	0.125
-T002480	72	st1	fugaUpper	st1:1	ambiguous	5	5	17/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:122:11	""	T002480:72	4.25	0.125
-T002480	73	st2	fugaLower	st2:2	ambiguous	5	5	35/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:73:15	""	T002480:73	4.375	0.125
-T002480	74	st1	fugaUpper	st1:1	ambiguous	5	5	35/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:122:13	""	T002480:74	4.375	0.125
-T002480	75	st2	fugaLower	st2:1	ambiguous	5	5	9/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:23:13	""	T002480:75	4.5	0.0625
-T002480	76	st2	fugaLower	st2:2	ambiguous	5	5	9/2	1/4	1/2	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:73:18	""	T002480:76	4.5	0.25
-T002480	77	st1	fugaUpper	st1:1	ambiguous	5	5	9/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:122:15	""	T002480:77	4.5	0.125
-T002480	78	st2	fugaLower	st2:1	ambiguous	5	5	73/16	1/16	9/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:23:17	""	T002480:78	4.5625	0.0625
-T002480	79	st2	fugaLower	st2:1	ambiguous	5	5	37/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:23:19	""	T002480:79	4.625	0.0625
-T002480	80	st1	fugaUpper	st1:1	ambiguous	5	5	37/8	1/8	5/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:122:18	""	T002480:80	4.625	0.125
-T002480	81	st2	fugaLower	st2:1	ambiguous	5	5	75/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:23:21	""	T002480:81	4.6875	0.0625
-T002480	82	st2	fugaLower	st2:1	ambiguous	5	5	19/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:23:23	""	T002480:82	4.75	0.25
-T002480	83	st2	fugaLower	st2:2	ambiguous	5	5	19/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:73:22	""	T002480:83	4.75	0.125
-T002480	84	st1	fugaUpper	st1:1	ambiguous	5	5	19/4	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:122:21	""	T002480:84	4.75	0.125
-T002480	85	st2	fugaLower	st2:2	ambiguous	5	5	39/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:73:30	""	T002480:85	4.875	0.125
-T002480	86	st1	fugaUpper	st1:1	ambiguous	5	5	39/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:122:23	""	T002480:86	4.875	0.125
-T002480	87	st2	fugaLower	st2:1	ambiguous	6	6	5/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:24:1	""	T002480:87	5.0	0.125
-T002480	88	st2	fugaLower	st2:2	ambiguous	6	6	5/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:74:1	""	T002480:88	5.0	0.25
-T002480	89	st1	fugaUpper	st1:1	ambiguous	6	6	5/1	1/8	0/1	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:123:1	""	T002480:89	5.0	0.125
-T002480	90	st1	fugaUpper	st1:2	ambiguous	6	6	5/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:170:1	""	T002480:90	5.0	0.5
-T002480	91	st2	fugaLower	st2:1	ambiguous	6	6	41/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:24:4	""	T002480:91	5.125	0.125
-T002480	92	st1	fugaUpper	st1:1	ambiguous	6	6	41/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:123:3	""	T002480:92	5.125	0.125
-T002480	93	st2	fugaLower	st2:1	ambiguous	6	6	21/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:24:6	""	T002480:93	5.25	0.125
-T002480	94	st2	fugaLower	st2:2	ambiguous	6	6	21/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:74:4	""	T002480:94	5.25	0.125
-T002480	95	st1	fugaUpper	st1:1	ambiguous	6	6	21/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:123:5	""	T002480:95	5.25	0.125
-T002480	96	st2	fugaLower	st2:1	ambiguous	6	6	43/8	1/8	3/8	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:24:8	""	T002480:96	5.375	0.125
-T002480	97	st2	fugaLower	st2:2	ambiguous	6	6	43/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:74:12	""	T002480:97	5.375	0.125
-T002480	98	st1	fugaUpper	st1:1	ambiguous	6	6	43/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:123:7	""	T002480:98	5.375	0.125
-T002480	99	st2	fugaLower	st2:1	ambiguous	6	6	11/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:24:12	""	T002480:99	5.5	0.125
-T002480	100	st2	fugaLower	st2:2	ambiguous	6	6	11/2	1/8	1/2	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:74:14	""	T002480:100	5.5	0.125
-T002480	101	st1	fugaUpper	st1:1	ambiguous	6	6	11/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:123:9	""	T002480:101	5.5	0.125
-T002480	102	st1	fugaUpper	st1:2	ambiguous	6	6	11/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:170:4	""	T002480:102	5.5	0.125
-T002480	103	st2	fugaLower	st2:1	ambiguous	6	6	45/8	1/8	5/8	true	false	false						""	""	false					false	fuga.ly:24:14	""	T002480:103	5.625	0.125
-T002480	104	st2	fugaLower	st2:2	ambiguous	6	6	45/8	1/16	5/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:74:17	""	T002480:104	5.625	0.0625
-T002480	105	st1	fugaUpper	st1:1	ambiguous	6	6	45/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:123:11	""	T002480:105	5.625	0.125
-T002480	106	st1	fugaUpper	st1:2	ambiguous	6	6	45/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:170:7	""	T002480:106	5.625	0.125
-T002480	107	st2	fugaLower	st2:2	ambiguous	6	6	91/16	1/16	11/16	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:74:21	""	T002480:107	5.6875	0.0625
-T002480	108	st2	fugaLower	st2:1	ambiguous	6	6	23/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:24:16	""	T002480:108	5.75	0.25
-T002480	109	st2	fugaLower	st2:2	ambiguous	6	6	23/4	1/16	3/4	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:74:23	""	T002480:109	5.75	0.0625
-T002480	110	st1	fugaUpper	st1:1	ambiguous	6	6	23/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:123:13	""	T002480:110	5.75	0.125
-T002480	111	st1	fugaUpper	st1:2	ambiguous	6	6	23/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:170:9	""	T002480:111	5.75	0.125
-T002480	112	st2	fugaLower	st2:2	ambiguous	6	6	93/16	1/16	13/16	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:74:25	""	T002480:112	5.8125	0.0625
-T002480	113	st2	fugaLower	st2:2	ambiguous	6	6	47/8	1/16	7/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:74:27	""	T002480:113	5.875	0.0625
-T002480	114	st1	fugaUpper	st1:1	ambiguous	6	6	47/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:123:15	""	T002480:114	5.875	0.125
-T002480	115	st1	fugaUpper	st1:2	ambiguous	6	6	47/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:170:11	""	T002480:115	5.875	0.125
-T002480	116	st2	fugaLower	st2:2	ambiguous	6	6	95/16	1/16	15/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:74:29	""	T002480:116	5.9375	0.0625
-T002480	117	st2	fugaLower	st2:2	ambiguous	7	7	6/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:75:1	""	T002480:117	6.0	0.125
-T002480	118	st1	fugaUpper	st1:1	ambiguous	7	7	6/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:124:1	""	T002480:118	6.0	0.125
-T002480	119	st1	fugaUpper	st1:2	ambiguous	7	7	6/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:171:1	""	T002480:119	6.0	0.125
-T002480	120	st2	fugaLower	st2:2	ambiguous	7	7	49/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:75:5	""	T002480:120	6.125	0.0625
-T002480	121	st1	fugaUpper	st1:1	ambiguous	7	7	49/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:124:3	""	T002480:121	6.125	0.125
-T002480	122	st1	fugaUpper	st1:2	ambiguous	7	7	49/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:171:3	""	T002480:122	6.125	0.125
-T002480	123	st2	fugaLower	st2:2	ambiguous	7	7	99/16	1/16	3/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:75:9	""	T002480:123	6.1875	0.0625
-T002480	124	st2	fugaLower	st2:2	ambiguous	7	7	25/4	1/16	1/4	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:75:13	""	T002480:124	6.25	0.0625
-T002480	125	st1	fugaUpper	st1:1	ambiguous	7	7	25/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:124:5	""	T002480:125	6.25	0.125
-T002480	126	st1	fugaUpper	st1:2	ambiguous	7	7	25/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:171:6	""	T002480:126	6.25	0.125
-T002480	127	st2	fugaLower	st2:2	ambiguous	7	7	101/16	1/16	5/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:75:15	""	T002480:127	6.3125	0.0625
-T002480	128	st2	fugaLower	st2:2	ambiguous	7	7	51/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:75:17	""	T002480:128	6.375	0.0625
-T002480	129	st1	fugaUpper	st1:1	ambiguous	7	7	51/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:124:7	""	T002480:129	6.375	0.125
-T002480	130	st1	fugaUpper	st1:2	ambiguous	7	7	51/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:171:8	""	T002480:130	6.375	0.125
-T002480	131	st2	fugaLower	st2:2	ambiguous	7	7	103/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:75:19	""	T002480:131	6.4375	0.0625
-T002480	132	st2	fugaLower	st2:2	ambiguous	7	7	13/2	1/8	1/2	false	false	false	D	1	3	51		""	""	false					false	fuga.ly:75:21	""	T002480:132	6.5	0.125
-T002480	133	st1	fugaUpper	st1:1	ambiguous	7	7	13/2	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:124:9	""	T002480:133	6.5	0.25
-T002480	134	st1	fugaUpper	st1:2	ambiguous	7	7	13/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:171:10	""	T002480:134	6.5	0.125
-T002480	135	st2	fugaLower	st2:2	ambiguous	7	7	53/8	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:75:27	""	T002480:135	6.625	0.0625
-T002480	136	st1	fugaUpper	st1:2	ambiguous	7	7	53/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:171:12	""	T002480:136	6.625	0.125
-T002480	137	st2	fugaLower	st2:2	ambiguous	7	7	107/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:75:31	""	T002480:137	6.6875	0.0625
-T002480	138	st2	fugaLower	st2:2	ambiguous	7	7	27/4	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:75:35	""	T002480:138	6.75	0.125
-T002480	139	st1	fugaUpper	st1:1	ambiguous	7	7	27/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:124:14	""	T002480:139	6.75	0.125
-T002480	140	st1	fugaUpper	st1:2	ambiguous	7	7	27/4	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:171:14	""	T002480:140	6.75	0.125
-T002480	141	st2	fugaLower	st2:2	ambiguous	7	7	55/8	1/16	7/8	false	false	false	C	1	3	49		""	""	false					false	fuga.ly:75:39	""	T002480:141	6.875	0.0625
-T002480	142	st1	fugaUpper	st1:1	ambiguous	7	7	55/8	1/8	7/8	false	false	false	F	1	5	78	start	""	""	false					false	fuga.ly:124:17	""	T002480:142	6.875	0.125
-T002480	143	st1	fugaUpper	st1:2	ambiguous	7	7	55/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:171:16	""	T002480:143	6.875	0.125
-T002480	144	st2	fugaLower	st2:2	ambiguous	7	7	111/16	1/16	15/16	false	false	false	D	1	3	51		""	""	false					false	fuga.ly:75:45	""	T002480:144	6.9375	0.0625
-T002480	145	st2	fugaLower	st2:2	ambiguous	8	8	7/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:76:1	""	T002480:145	7.0	0.25
-T002480	146	st1	fugaUpper	st1:1	ambiguous	8	8	7/1	1/8	0/1	false	false	false	F	1	5	78	stop	""	""	false					false	fuga.ly:125:1	""	T002480:146	7.0	0.125
-T002480	147	st1	fugaUpper	st1:2	ambiguous	8	8	7/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:172:1	""	T002480:147	7.0	0.25
-T002480	148	st1	fugaUpper	st1:1	ambiguous	8	8	57/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:125:5	""	T002480:148	7.125	0.0625
-T002480	149	st1	fugaUpper	st1:1	ambiguous	8	8	115/16	1/16	3/16	false	false	false	D	1	5	75		""	""	false					false	fuga.ly:125:9	""	T002480:149	7.1875	0.0625
-T002480	150	st2	fugaLower	st2:2	ambiguous	8	8	29/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:76:4	""	T002480:150	7.25	0.0625
-T002480	151	st1	fugaUpper	st1:1	ambiguous	8	8	29/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:125:13	""	T002480:151	7.25	0.125
-T002480	152	st1	fugaUpper	st1:2	ambiguous	8	8	29/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:172:4	""	T002480:152	7.25	0.125
-T002480	153	st2	fugaLower	st2:2	ambiguous	8	8	117/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:76:13	""	T002480:153	7.3125	0.0625
-T002480	154	st2	fugaLower	st2:2	ambiguous	8	8	59/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:76:15	""	T002480:154	7.375	0.0625
-T002480	155	st1	fugaUpper	st1:1	ambiguous	8	8	59/8	1/8	3/8	false	false	false	E	0	5	76	start	""	""	false					false	fuga.ly:125:16	""	T002480:155	7.375	0.125
-T002480	156	st1	fugaUpper	st1:2	ambiguous	8	8	59/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:172:7	""	T002480:156	7.375	0.125
-T002480	157	st2	fugaLower	st2:2	ambiguous	8	8	119/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:76:19	""	T002480:157	7.4375	0.0625
-T002480	158	st2	fugaLower	st2:2	ambiguous	8	8	15/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:76:21	""	T002480:158	7.5	0.125
-T002480	159	st1	fugaUpper	st1:1	ambiguous	8	8	15/2	1/16	1/2	false	false	false	E	0	5	76	stop	""	""	false					false	fuga.ly:125:20	""	T002480:159	7.5	0.0625
-T002480	160	st1	fugaUpper	st1:2	ambiguous	8	8	15/2	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:172:9	""	T002480:160	7.5	0.25
-T002480	161	st1	fugaUpper	st1:1	ambiguous	8	8	121/16	1/16	9/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:125:24	""	T002480:161	7.5625	0.0625
-T002480	162	st2	fugaLower	st2:2	ambiguous	8	8	61/8	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:76:24	""	T002480:162	7.625	0.125
-T002480	163	st1	fugaUpper	st1:1	ambiguous	8	8	61/8	1/16	5/8	false	false	false	D	1	5	75		""	""	false					false	fuga.ly:125:26	""	T002480:163	7.625	0.0625
-T002480	164	st1	fugaUpper	st1:1	ambiguous	8	8	123/16	1/16	11/16	false	false	false	C	1	5	73		""	""	false					false	fuga.ly:125:30	""	T002480:164	7.6875	0.0625
-T002480	165	st2	fugaLower	st2:2	ambiguous	8	8	31/4	1/16	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:76:28	""	T002480:165	7.75	0.0625
-T002480	166	st1	fugaUpper	st1:1	ambiguous	8	8	31/4	1/4	3/4	false	false	false	D	1	5	75		""	""	false					false	fuga.ly:125:34	""	T002480:166	7.75	0.25
-T002480	167	st1	fugaUpper	st1:2	ambiguous	8	8	31/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:172:14	""	T002480:167	7.75	0.125
-T002480	168	st2	fugaLower	st2:2	ambiguous	8	8	125/16	1/16	13/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:76:32	""	T002480:168	7.8125	0.0625
-T002480	169	st2	fugaLower	st2:2	ambiguous	8	8	63/8	1/16	7/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:76:35	""	T002480:169	7.875	0.0625
-T002480	170	st1	fugaUpper	st1:2	ambiguous	8	8	63/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:172:17	""	T002480:170	7.875	0.125
-T002480	171	st2	fugaLower	st2:2	ambiguous	8	8	127/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:76:37	""	T002480:171	7.9375	0.0625
-T002480	172	st2	fugaLower	st2:2	ambiguous	9	9	8/1	1/8	0/1	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:77:1	""	T002480:172	8.0	0.125
-T002480	173	st1	fugaUpper	st1:1	ambiguous	9	9	8/1	1/16	0/1	true	false	false						""	""	false					false	fuga.ly:126:1	""	T002480:173	8.0	0.0625
-T002480	174	st1	fugaUpper	st1:2	ambiguous	9	9	8/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:173:1	""	T002480:174	8.0	0.25
-T002480	175	st1	fugaUpper	st1:1	ambiguous	9	9	129/16	1/16	1/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:126:5	""	T002480:175	8.0625	0.0625
-T002480	176	st2	fugaLower	st2:2	ambiguous	9	9	65/8	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:77:6	""	T002480:176	8.125	0.125
-T002480	177	st1	fugaUpper	st1:1	ambiguous	9	9	65/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:126:8	""	T002480:177	8.125	0.0625
-T002480	178	st1	fugaUpper	st1:1	ambiguous	9	9	131/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:126:10	""	T002480:178	8.1875	0.0625
-T002480	179	st2	fugaLower	st2:2	ambiguous	9	9	33/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:77:8	""	T002480:179	8.25	0.125
-T002480	180	st1	fugaUpper	st1:1	ambiguous	9	9	33/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:126:12	""	T002480:180	8.25	0.25
-T002480	181	st1	fugaUpper	st1:2	ambiguous	9	9	33/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:173:4	""	T002480:181	8.25	0.0625
-T002480	182	st1	fugaUpper	st1:2	ambiguous	9	9	133/16	1/16	5/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:173:8	""	T002480:182	8.3125	0.0625
-T002480	183	st2	fugaLower	st2:2	ambiguous	9	9	67/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:77:10	""	T002480:183	8.375	0.125
-T002480	184	st1	fugaUpper	st1:2	ambiguous	9	9	67/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:173:11	""	T002480:184	8.375	0.0625
-T002480	185	st1	fugaUpper	st1:2	ambiguous	9	9	135/16	1/16	7/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:173:13	""	T002480:185	8.4375	0.0625
-T002480	186	st2	fugaLower	st2:2	ambiguous	9	9	17/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:77:12	""	T002480:186	8.5	0.125
-T002480	187	st1	fugaUpper	st1:1	ambiguous	9	9	17/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:126:16	""	T002480:187	8.5	0.0625
-T002480	188	st1	fugaUpper	st1:2	ambiguous	9	9	17/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:173:17	""	T002480:188	8.5	0.25
-T002480	189	st1	fugaUpper	st1:1	ambiguous	9	9	137/16	1/16	9/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:126:20	""	T002480:189	8.5625	0.0625
-T002480	190	st2	fugaLower	st2:2	ambiguous	9	9	69/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:77:15	""	T002480:190	8.625	0.125
-T002480	191	st1	fugaUpper	st1:1	ambiguous	9	9	69/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:126:22	""	T002480:191	8.625	0.0625
-T002480	192	st1	fugaUpper	st1:1	ambiguous	9	9	139/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:126:24	""	T002480:192	8.6875	0.0625
-T002480	193	st2	fugaLower	st2:2	ambiguous	9	9	35/4	1/8	3/4	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:77:17	""	T002480:193	8.75	0.125
-T002480	194	st1	fugaUpper	st1:1	ambiguous	9	9	35/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:126:26	""	T002480:194	8.75	0.25
-T002480	195	st1	fugaUpper	st1:2	ambiguous	9	9	35/4	1/16	3/4	true	false	false						""	""	false					false	fuga.ly:173:20	""	T002480:195	8.75	0.0625
-T002480	196	st1	fugaUpper	st1:2	ambiguous	9	9	141/16	1/16	13/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:173:24	""	T002480:196	8.8125	0.0625
-T002480	197	st2	fugaLower	st2:2	ambiguous	9	9	71/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:77:19	""	T002480:197	8.875	0.125
-T002480	198	st1	fugaUpper	st1:2	ambiguous	9	9	71/8	1/16	7/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:173:26	""	T002480:198	8.875	0.0625
-T002480	199	st1	fugaUpper	st1:2	ambiguous	9	9	143/16	1/16	15/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:173:31	""	T002480:199	8.9375	0.0625
-T002480	200	st2	fugaLower	st2:1	ambiguous	10	10	9/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:29:1	""	T002480:200	9.0	0.125
-T002480	201	st2	fugaLower	st2:2	ambiguous	10	10	9/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:79:1	""	T002480:201	9.0	0.125
-T002480	202	st1	fugaUpper	st1:1	ambiguous	10	10	9/1	1/16	0/1	true	false	false						""	""	false					false	fuga.ly:128:1	""	T002480:202	9.0	0.0625
-T002480	203	st1	fugaUpper	st1:2	ambiguous	10	10	9/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:175:1	""	T002480:203	9.0	0.125
-T002480	204	st1	fugaUpper	st1:1	ambiguous	10	10	145/16	1/16	1/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:128:5	""	T002480:204	9.0625	0.0625
-T002480	205	st2	fugaLower	st2:1	ambiguous	10	10	73/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:29:4	""	T002480:205	9.125	0.125
-T002480	206	st2	fugaLower	st2:2	ambiguous	10	10	73/8	1/8	1/8	true	false	false						""	""	false					false	fuga.ly:79:3	""	T002480:206	9.125	0.125
-T002480	207	st1	fugaUpper	st1:1	ambiguous	10	10	73/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:128:7	""	T002480:207	9.125	0.0625
-T002480	208	st1	fugaUpper	st1:2	ambiguous	10	10	73/8	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:175:6	""	T002480:208	9.125	0.125
-T002480	209	st1	fugaUpper	st1:1	ambiguous	10	10	147/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:128:9	""	T002480:209	9.1875	0.0625
-T002480	210	st2	fugaLower	st2:1	ambiguous	10	10	37/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:29:7	""	T002480:210	9.25	0.125
-T002480	211	st2	fugaLower	st2:2	ambiguous	10	10	37/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:79:10	""	T002480:211	9.25	0.25
-T002480	212	st1	fugaUpper	st1:1	ambiguous	10	10	37/4	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:128:11	""	T002480:212	9.25	0.0625
-T002480	213	st1	fugaUpper	st1:2	ambiguous	10	10	37/4	1/8	1/4	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:175:10	""	T002480:213	9.25	0.125
-T002480	214	st1	fugaUpper	st1:1	ambiguous	10	10	149/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:128:13	""	T002480:214	9.3125	0.0625
-T002480	215	st2	fugaLower	st2:1	ambiguous	10	10	75/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:29:9	""	T002480:215	9.375	0.125
-T002480	216	st1	fugaUpper	st1:1	ambiguous	10	10	75/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:128:15	""	T002480:216	9.375	0.0625
-T002480	217	st1	fugaUpper	st1:2	ambiguous	10	10	75/8	1/8	3/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:175:14	""	T002480:217	9.375	0.125
-T002480	218	st1	fugaUpper	st1:1	ambiguous	10	10	151/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:128:17	""	T002480:218	9.4375	0.0625
-T002480	219	st2	fugaLower	st2:1	ambiguous	10	10	19/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:29:12	""	T002480:219	9.5	0.125
-T002480	220	st2	fugaLower	st2:2	ambiguous	10	10	19/2	1/2	1/2	true	false	false						""	""	false					false	fuga.ly:79:18	""	T002480:220	9.5	0.5
-T002480	221	st1	fugaUpper	st1:1	ambiguous	10	10	19/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:128:19	""	T002480:221	9.5	0.125
-T002480	222	st1	fugaUpper	st1:2	ambiguous	10	10	19/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:175:19	""	T002480:222	9.5	0.125
-T002480	223	st2	fugaLower	st2:1	ambiguous	10	10	77/8	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:29:15	""	T002480:223	9.625	0.125
-T002480	224	st1	fugaUpper	st1:1	ambiguous	10	10	77/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:128:22	""	T002480:224	9.625	0.0625
-T002480	225	st1	fugaUpper	st1:2	ambiguous	10	10	77/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:175:21	""	T002480:225	9.625	0.125
-T002480	226	st1	fugaUpper	st1:1	ambiguous	10	10	155/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:128:26	""	T002480:226	9.6875	0.0625
-T002480	227	st2	fugaLower	st2:1	ambiguous	10	10	39/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:29:19	""	T002480:227	9.75	0.125
-T002480	228	st1	fugaUpper	st1:1	ambiguous	10	10	39/4	1/16	3/4	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:128:28	""	T002480:228	9.75	0.0625
-T002480	229	st1	fugaUpper	st1:2	ambiguous	10	10	39/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:175:23	""	T002480:229	9.75	0.125
-T002480	230	st1	fugaUpper	st1:1	ambiguous	10	10	157/16	1/16	13/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:128:31	""	T002480:230	9.8125	0.0625
-T002480	231	st2	fugaLower	st2:1	ambiguous	10	10	79/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:29:21	""	T002480:231	9.875	0.125
-T002480	232	st1	fugaUpper	st1:1	ambiguous	10	10	79/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:128:33	""	T002480:232	9.875	0.0625
-T002480	233	st1	fugaUpper	st1:2	ambiguous	10	10	79/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:175:25	""	T002480:233	9.875	0.125
-T002480	234	st1	fugaUpper	st1:1	ambiguous	10	10	159/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:128:35	""	T002480:234	9.9375	0.0625
-T002480	235	st2	fugaLower	st2:1	ambiguous	11	11	10/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:30:1	""	T002480:235	10.0	0.125
-T002480	236	st2	fugaLower	st2:2	ambiguous	11	11	10/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:80:1	""	T002480:236	10.0	0.5
-T002480	237	st1	fugaUpper	st1:1	ambiguous	11	11	10/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:129:1	""	T002480:237	10.0	0.125
-T002480	238	st1	fugaUpper	st1:2	ambiguous	11	11	10/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:176:1	""	T002480:238	10.0	0.125
-T002480	239	st2	fugaLower	st2:1	ambiguous	11	11	81/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:30:3	""	T002480:239	10.125	0.125
-T002480	240	st1	fugaUpper	st1:1	ambiguous	11	11	81/8	1/16	1/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:129:7	""	T002480:240	10.125	0.0625
-T002480	241	st1	fugaUpper	st1:2	ambiguous	11	11	81/8	1/8	1/8	true	false	false						""	""	false					false	fuga.ly:176:5	""	T002480:241	10.125	0.125
-T002480	242	st1	fugaUpper	st1:1	ambiguous	11	11	163/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:129:13	""	T002480:242	10.1875	0.0625
-T002480	243	st2	fugaLower	st2:1	ambiguous	11	11	41/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:30:5	""	T002480:243	10.25	0.125
-T002480	244	st1	fugaUpper	st1:1	ambiguous	11	11	41/4	1/16	1/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:129:15	""	T002480:244	10.25	0.0625
-T002480	245	st1	fugaUpper	st1:2	ambiguous	11	11	41/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:176:7	""	T002480:245	10.25	0.25
-T002480	246	st1	fugaUpper	st1:1	ambiguous	11	11	165/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:129:17	""	T002480:246	10.3125	0.0625
-T002480	247	st2	fugaLower	st2:1	ambiguous	11	11	83/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:30:7	""	T002480:247	10.375	0.125
-T002480	248	st1	fugaUpper	st1:1	ambiguous	11	11	83/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:129:19	""	T002480:248	10.375	0.0625
-T002480	249	st1	fugaUpper	st1:1	ambiguous	11	11	167/16	1/16	7/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:129:21	""	T002480:249	10.4375	0.0625
-T002480	250	st2	fugaLower	st2:1	ambiguous	11	11	21/2	1/16	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:30:9	""	T002480:250	10.5	0.0625
-T002480	251	st2	fugaLower	st2:2	ambiguous	11	11	21/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:80:8	""	T002480:251	10.5	0.125
-T002480	252	st1	fugaUpper	st1:1	ambiguous	11	11	21/2	1/4	1/2	false	false	false	A	0	4	69		mordent	""	false					false	fuga.ly:129:25	""	T002480:252	10.5	0.25
-T002480	253	st2	fugaLower	st2:1	ambiguous	11	11	169/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:30:13	""	T002480:253	10.5625	0.0625
-T002480	254	st2	fugaLower	st2:1	ambiguous	11	11	85/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:30:15	""	T002480:254	10.625	0.0625
-T002480	255	st2	fugaLower	st2:2	ambiguous	11	11	85/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:80:16	""	T002480:255	10.625	0.125
-T002480	256	st1	fugaUpper	st1:1	ambiguous	11	11	171/16	1/16	11/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:30:40	""	T002480:256	10.6875	0.0625
-T002480	257	st1	fugaUpper	st1:1	ambiguous	11	11	43/4	1/16	3/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:30:42	""	T002480:257	10.75	0.0625
-T002480	258	st2	fugaLower	st2:2	ambiguous	11	11	43/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:80:19	""	T002480:258	10.75	0.125
-T002480	259	st1	fugaUpper	st1:1	ambiguous	11	11	43/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:129:36	""	T002480:259	10.75	0.25
-T002480	260	st1	fugaUpper	st1:1	ambiguous	11	11	173/16	1/16	13/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:30:44	""	T002480:260	10.8125	0.0625
-T002480	261	st1	fugaUpper	st1:1	ambiguous	11	11	87/8	1/16	7/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:30:46	""	T002480:261	10.875	0.0625
-T002480	262	st2	fugaLower	st2:2	ambiguous	11	11	87/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:80:21	""	T002480:262	10.875	0.125
-T002480	263	st1	fugaUpper	st1:1	ambiguous	11	11	175/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:30:48	""	T002480:263	10.9375	0.0625
-T002480	264	st1	fugaUpper	st1:1	ambiguous	12	12	11/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:31:1	""	T002480:264	11.0	0.125
-T002480	265	st2	fugaLower	st2:2	ambiguous	12	12	11/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:81:1	""	T002480:265	11.0	0.125
-T002480	266	st1	fugaUpper	st1:1	ambiguous	12	12	89/8	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:31:4	""	T002480:266	11.125	0.0625
-T002480	267	st2	fugaLower	st2:2	ambiguous	12	12	89/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:81:3	""	T002480:267	11.125	0.125
-T002480	268	st1	fugaUpper	st1:1	ambiguous	12	12	179/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:31:10	""	T002480:268	11.1875	0.0625
-T002480	269	st1	fugaUpper	st1:1	ambiguous	12	12	45/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:31:13	""	T002480:269	11.25	0.0625
-T002480	270	st2	fugaLower	st2:2	ambiguous	12	12	45/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:81:6	""	T002480:270	11.25	0.125
-T002480	271	st1	fugaUpper	st1:1	ambiguous	12	12	181/16	1/16	5/16	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:31:15	""	T002480:271	11.3125	0.0625
-T002480	272	st1	fugaUpper	st1:1	ambiguous	12	12	91/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:31:17	""	T002480:272	11.375	0.0625
-T002480	273	st2	fugaLower	st2:2	ambiguous	12	12	91/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:81:8	""	T002480:273	11.375	0.125
-T002480	274	st1	fugaUpper	st1:1	ambiguous	12	12	183/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:31:21	""	T002480:274	11.4375	0.0625
-T002480	275	st1	fugaUpper	st1:1	ambiguous	12	12	23/2	1/16	1/2	false	false	false	D	1	4	63		""	""	false					false	fuga.ly:31:23	""	T002480:275	11.5	0.0625
-T002480	276	st2	fugaLower	st2:2	ambiguous	12	12	23/2	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:81:10	""	T002480:276	11.5	0.125
-T002480	277	st1	fugaUpper	st1:1	ambiguous	12	12	185/16	1/16	9/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:31:27	""	T002480:277	11.5625	0.0625
-T002480	278	st1	fugaUpper	st1:1	ambiguous	12	12	93/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:31:31	""	T002480:278	11.625	0.0625
-T002480	279	st2	fugaLower	st2:2	ambiguous	12	12	93/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:81:12	""	T002480:279	11.625	0.125
-T002480	280	st1	fugaUpper	st1:1	ambiguous	12	12	187/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:31:33	""	T002480:280	11.6875	0.0625
-T002480	281	st1	fugaUpper	st1:1	ambiguous	12	12	47/4	1/16	3/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:31:35	""	T002480:281	11.75	0.0625
-T002480	282	st2	fugaLower	st2:2	ambiguous	12	12	47/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:81:14	""	T002480:282	11.75	0.125
-T002480	283	st1	fugaUpper	st1:1	ambiguous	12	12	189/16	1/16	13/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:31:37	""	T002480:283	11.8125	0.0625
-T002480	284	st1	fugaUpper	st1:1	ambiguous	12	12	95/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:31:39	""	T002480:284	11.875	0.0625
-T002480	285	st2	fugaLower	st2:2	ambiguous	12	12	95/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:81:17	""	T002480:285	11.875	0.125
-T002480	286	st1	fugaUpper	st1:1	ambiguous	12	12	191/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:31:41	""	T002480:286	11.9375	0.0625
-T002480	287	st1	fugaUpper	st1:1	ambiguous	13	13	12/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:32:1	""	T002480:287	12.0	0.125
-T002480	288	st2	fugaLower	st2:2	ambiguous	13	13	12/1	1/16	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:82:1	""	T002480:288	12.0	0.0625
-T002480	289	st1	fugaUpper	st1:1	ambiguous	13	13	12/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:131:1	""	T002480:289	12.0	0.5
-T002480	290	st2	fugaLower	st2:2	ambiguous	13	13	193/16	1/16	1/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:82:5	""	T002480:290	12.0625	0.0625
-T002480	291	st1	fugaUpper	st1:1	ambiguous	13	13	97/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:32:6	""	T002480:291	12.125	0.125
-T002480	292	st2	fugaLower	st2:2	ambiguous	13	13	97/8	1/16	1/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:82:8	""	T002480:292	12.125	0.0625
-T002480	293	st2	fugaLower	st2:2	ambiguous	13	13	195/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:82:10	""	T002480:293	12.1875	0.0625
-T002480	294	st1	fugaUpper	st1:1	ambiguous	13	13	49/4	3/16	1/4	false	false	false	A	0	4	69		mordent_upper	""	false					false	fuga.ly:32:8	""	T002480:294	12.25	0.1875
-T002480	295	st2	fugaLower	st2:2	ambiguous	13	13	49/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:82:12	""	T002480:295	12.25	0.0625
-T002480	296	st2	fugaLower	st2:2	ambiguous	13	13	197/16	1/16	5/16	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:82:14	""	T002480:296	12.3125	0.0625
-T002480	297	st2	fugaLower	st2:2	ambiguous	13	13	99/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:82:17	""	T002480:297	12.375	0.0625
-T002480	298	st1	fugaUpper	st1:1	ambiguous	13	13	199/16	1/16	7/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:32:18	""	T002480:298	12.4375	0.0625
-T002480	299	st2	fugaLower	st2:2	ambiguous	13	13	199/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:82:19	""	T002480:299	12.4375	0.0625
-T002480	300	st1	fugaUpper	st1:1	ambiguous	13	13	25/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:32:24	""	T002480:300	12.5	0.125
-T002480	301	st2	fugaLower	st2:2	ambiguous	13	13	25/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:82:21	""	T002480:301	12.5	0.125
-T002480	302	st1	fugaUpper	st1:1	ambiguous	13	13	25/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:131:4	""	T002480:302	12.5	0.125
-T002480	303	st1	fugaUpper	st1:1	ambiguous	13	13	101/8	1/8	5/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:32:27	""	T002480:303	12.625	0.125
-T002480	304	st2	fugaLower	st2:2	ambiguous	13	13	101/8	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:82:31	""	T002480:304	12.625	0.0625
-T002480	305	st1	fugaUpper	st1:1	ambiguous	13	13	101/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:131:7	""	T002480:305	12.625	0.125
-T002480	306	st2	fugaLower	st2:2	ambiguous	13	13	203/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:82:36	""	T002480:306	12.6875	0.0625
-T002480	307	st1	fugaUpper	st1:1	ambiguous	13	13	51/4	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:32:31	""	T002480:307	12.75	0.125
-T002480	308	st2	fugaLower	st2:2	ambiguous	13	13	51/4	1/16	3/4	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:82:40	""	T002480:308	12.75	0.0625
-T002480	309	st1	fugaUpper	st1:1	ambiguous	13	13	51/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:131:9	""	T002480:309	12.75	0.125
-T002480	310	st2	fugaLower	st2:2	ambiguous	13	13	205/16	1/16	13/16	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:82:44	""	T002480:310	12.8125	0.0625
-T002480	311	st1	fugaUpper	st1:1	ambiguous	13	13	103/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:32:33	""	T002480:311	12.875	0.125
-T002480	312	st2	fugaLower	st2:2	ambiguous	13	13	103/8	1/16	7/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:82:46	""	T002480:312	12.875	0.0625
-T002480	313	st1	fugaUpper	st1:1	ambiguous	13	13	103/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:131:11	""	T002480:313	12.875	0.125
-T002480	314	st2	fugaLower	st2:2	ambiguous	13	13	207/16	1/16	15/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:82:50	""	T002480:314	12.9375	0.0625
-T002480	315	st1	fugaUpper	st1:1	ambiguous	14	14	13/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:33:1	""	T002480:315	13.0	0.125
-T002480	316	st2	fugaLower	st2:2	ambiguous	14	14	13/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:83:1	""	T002480:316	13.0	0.125
-T002480	317	st1	fugaUpper	st1:1	ambiguous	14	14	13/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:132:1	""	T002480:317	13.0	0.125
-T002480	318	st1	fugaUpper	st1:1	ambiguous	14	14	105/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:33:3	""	T002480:318	13.125	0.125
-T002480	319	st2	fugaLower	st2:2	ambiguous	14	14	105/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:83:4	""	T002480:319	13.125	0.0625
-T002480	320	st1	fugaUpper	st1:1	ambiguous	14	14	105/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:132:4	""	T002480:320	13.125	0.125
-T002480	321	st2	fugaLower	st2:2	ambiguous	14	14	211/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:83:8	""	T002480:321	13.1875	0.0625
-T002480	322	st1	fugaUpper	st1:1	ambiguous	14	14	53/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:33:5	""	T002480:322	13.25	0.125
-T002480	323	st2	fugaLower	st2:2	ambiguous	14	14	53/4	1/16	1/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:83:10	""	T002480:323	13.25	0.0625
-T002480	324	st1	fugaUpper	st1:1	ambiguous	14	14	53/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:132:8	""	T002480:324	13.25	0.125
-T002480	325	st2	fugaLower	st2:2	ambiguous	14	14	213/16	1/16	5/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:83:12	""	T002480:325	13.3125	0.0625
-T002480	326	st1	fugaUpper	st1:1	ambiguous	14	14	107/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:33:7	""	T002480:326	13.375	0.125
-T002480	327	st2	fugaLower	st2:2	ambiguous	14	14	107/8	1/16	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:83:14	""	T002480:327	13.375	0.0625
-T002480	328	st1	fugaUpper	st1:1	ambiguous	14	14	107/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:132:10	""	T002480:328	13.375	0.125
-T002480	329	st2	fugaLower	st2:2	ambiguous	14	14	215/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:83:16	""	T002480:329	13.4375	0.0625
-T002480	330	st1	fugaUpper	st1:1	ambiguous	14	14	27/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:33:9	""	T002480:330	13.5	0.125
-T002480	331	st2	fugaLower	st2:2	ambiguous	14	14	27/2	1/16	1/2	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:83:18	""	T002480:331	13.5	0.0625
-T002480	332	st1	fugaUpper	st1:1	ambiguous	14	14	27/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:132:12	""	T002480:332	13.5	0.125
-T002480	333	st2	fugaLower	st2:2	ambiguous	14	14	217/16	1/32	9/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:83:22	""	T002480:333	13.5625	0.03125
-T002480	334	st2	fugaLower	st2:2	ambiguous	14	14	435/32	1/32	19/32	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:83:26	""	T002480:334	13.59375	0.03125
-T002480	335	st1	fugaUpper	st1:1	ambiguous	14	14	109/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:33:11	""	T002480:335	13.625	0.125
-T002480	336	st2	fugaLower	st2:2	ambiguous	14	14	109/8	1/16	5/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:83:28	""	T002480:336	13.625	0.0625
-T002480	337	st1	fugaUpper	st1:1	ambiguous	14	14	109/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:132:14	""	T002480:337	13.625	0.125
-T002480	338	st2	fugaLower	st2:2	ambiguous	14	14	219/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:83:32	""	T002480:338	13.6875	0.0625
-T002480	339	st1	fugaUpper	st1:1	ambiguous	14	14	55/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:33:13	""	T002480:339	13.75	0.125
-T002480	340	st2	fugaLower	st2:2	ambiguous	14	14	55/4	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:83:34	""	T002480:340	13.75	0.125
-T002480	341	st1	fugaUpper	st1:1	ambiguous	14	14	55/4	3/16	3/4	false	false	false	C	0	5	72		mordent_upper	""	false					false	fuga.ly:132:16	""	T002480:341	13.75	0.1875
-T002480	342	st1	fugaUpper	st1:1	ambiguous	14	14	111/8	1/8	7/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:33:15	""	T002480:342	13.875	0.125
-T002480	343	st2	fugaLower	st2:2	ambiguous	14	14	111/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:83:37	""	T002480:343	13.875	0.125
-T002480	344	st1	fugaUpper	st1:1	ambiguous	14	14	223/16	1/16	15/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:132:27	""	T002480:344	13.9375	0.0625
-T002480	345	st1	fugaUpper	st1:1	ambiguous	15	15	14/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:35:1	""	T002480:345	14.0	0.125
-T002480	346	st2	fugaLower	st2:2	ambiguous	15	15	14/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:85:1	""	T002480:346	14.0	0.125
-T002480	347	st1	fugaUpper	st1:1	ambiguous	15	15	14/1	1/16	0/1	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:134:1	""	T002480:347	14.0	0.0625
-T002480	348	st2	fugaLower	st2:2	ambiguous	15	15	14/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:181:30	""	T002480:348	14.0	0.125
-T002480	349	st1	fugaUpper	st1:1	ambiguous	15	15	225/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:134:3	""	T002480:349	14.0625	0.0625
-T002480	350	st1	fugaUpper	st1:1	ambiguous	15	15	113/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:35:3	""	T002480:350	14.125	0.125
-T002480	351	st2	fugaLower	st2:2	ambiguous	15	15	113/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:85:3	""	T002480:351	14.125	0.125
-T002480	352	st1	fugaUpper	st1:1	ambiguous	15	15	113/8	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:134:5	""	T002480:352	14.125	0.0625
-T002480	353	st2	fugaLower	st2:2	ambiguous	15	15	113/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:181:38	""	T002480:353	14.125	0.125
-T002480	354	st1	fugaUpper	st1:1	ambiguous	15	15	227/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:134:7	""	T002480:354	14.1875	0.0625
-T002480	355	st1	fugaUpper	st1:1	ambiguous	15	15	57/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:35:5	""	T002480:355	14.25	0.125
-T002480	356	st2	fugaLower	st2:2	ambiguous	15	15	57/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:85:5	""	T002480:356	14.25	0.125
-T002480	357	st1	fugaUpper	st1:1	ambiguous	15	15	57/4	1/16	1/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:134:9	""	T002480:357	14.25	0.0625
-T002480	358	st2	fugaLower	st2:2	ambiguous	15	15	57/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:181:40	""	T002480:358	14.25	0.125
-T002480	359	st1	fugaUpper	st1:1	ambiguous	15	15	229/16	1/16	5/16	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:134:11	""	T002480:359	14.3125	0.0625
-T002480	360	st1	fugaUpper	st1:1	ambiguous	15	15	115/8	1/8	3/8	true	false	false						""	""	false					false	fuga.ly:35:7	""	T002480:360	14.375	0.125
-T002480	361	st2	fugaLower	st2:2	ambiguous	15	15	115/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:85:7	""	T002480:361	14.375	0.125
-T002480	362	st1	fugaUpper	st1:1	ambiguous	15	15	115/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:134:13	""	T002480:362	14.375	0.0625
-T002480	363	st2	fugaLower	st2:2	ambiguous	15	15	115/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:181:42	""	T002480:363	14.375	0.125
-T002480	364	st1	fugaUpper	st1:1	ambiguous	15	15	231/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:134:15	""	T002480:364	14.4375	0.0625
-T002480	365	st1	fugaUpper	st1:1	ambiguous	15	15	29/2	1/2	1/2	true	false	false						""	""	false					false	fuga.ly:35:14	""	T002480:365	14.5	0.5
-T002480	366	st2	fugaLower	st2:2	ambiguous	15	15	29/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:85:10	""	T002480:366	14.5	0.125
-T002480	367	st1	fugaUpper	st1:1	ambiguous	15	15	29/2	1/16	1/2	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:134:17	""	T002480:367	14.5	0.0625
-T002480	368	st2	fugaLower	st2:2	ambiguous	15	15	29/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:181:44	""	T002480:368	14.5	0.125
-T002480	369	st1	fugaUpper	st1:1	ambiguous	15	15	233/16	1/16	9/16	false	false	false	G	1	5	80		""	""	false					false	fuga.ly:134:19	""	T002480:369	14.5625	0.0625
-T002480	370	st2	fugaLower	st2:2	ambiguous	15	15	117/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:85:12	""	T002480:370	14.625	0.125
-T002480	371	st1	fugaUpper	st1:1	ambiguous	15	15	117/8	1/16	5/8	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:134:23	""	T002480:371	14.625	0.0625
-T002480	372	st2	fugaLower	st2:2	ambiguous	15	15	117/8	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:181:47	""	T002480:372	14.625	0.125
-T002480	373	st1	fugaUpper	st1:1	ambiguous	15	15	235/16	1/16	11/16	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:134:25	""	T002480:373	14.6875	0.0625
-T002480	374	st2	fugaLower	st2:2	ambiguous	15	15	59/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:85:15	""	T002480:374	14.75	0.125
-T002480	375	st1	fugaUpper	st1:1	ambiguous	15	15	59/4	1/16	3/4	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:134:27	""	T002480:375	14.75	0.0625
-T002480	376	st2	fugaLower	st2:2	ambiguous	15	15	59/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:181:50	""	T002480:376	14.75	0.125
-T002480	377	st1	fugaUpper	st1:1	ambiguous	15	15	237/16	1/16	13/16	false	false	false	C	0	6	84		""	""	false					false	fuga.ly:134:29	""	T002480:377	14.8125	0.0625
-T002480	378	st2	fugaLower	st2:2	ambiguous	15	15	119/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:85:17	""	T002480:378	14.875	0.125
-T002480	379	st1	fugaUpper	st1:1	ambiguous	15	15	119/8	1/16	7/8	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:134:31	""	T002480:379	14.875	0.0625
-T002480	380	st2	fugaLower	st2:2	ambiguous	15	15	119/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:181:52	""	T002480:380	14.875	0.125
-T002480	381	st1	fugaUpper	st1:1	ambiguous	15	15	239/16	1/16	15/16	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:134:33	""	T002480:381	14.9375	0.0625
-T002480	382	st1	fugaUpper	st1:1	ambiguous	16	16	15/1	1/1	0/1	true	false	false						""	""	false					false	fuga.ly:36:1	""	T002480:382	15.0	1.0
-T002480	383	st2	fugaLower	st2:2	ambiguous	16	16	15/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:86:1	""	T002480:383	15.0	0.25
-T002480	384	st1	fugaUpper	st1:1	ambiguous	16	16	15/1	1/8	0/1	false	false	false	G	1	5	80		""	""	false					false	fuga.ly:135:1	""	T002480:384	15.0	0.125
-T002480	385	st2	fugaLower	st2:2	ambiguous	16	16	15/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:182:1	""	T002480:385	15.0	0.125
-T002480	386	st1	fugaUpper	st1:1	ambiguous	16	16	121/8	1/16	1/8	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:135:6	""	T002480:386	15.125	0.0625
-T002480	387	st2	fugaLower	st2:2	ambiguous	16	16	121/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:182:3	""	T002480:387	15.125	0.125
-T002480	388	st1	fugaUpper	st1:1	ambiguous	16	16	243/16	1/16	3/16	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:135:10	""	T002480:388	15.1875	0.0625
-T002480	389	st2	fugaLower	st2:2	ambiguous	16	16	61/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:86:5	""	T002480:389	15.25	0.125
-T002480	390	st1	fugaUpper	st1:1	ambiguous	16	16	61/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:135:12	""	T002480:390	15.25	0.125
-T002480	391	st2	fugaLower	st2:2	ambiguous	16	16	61/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:182:5	""	T002480:391	15.25	0.125
-T002480	392	st2	fugaLower	st2:2	ambiguous	16	16	123/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:86:13	""	T002480:392	15.375	0.125
-T002480	393	st1	fugaUpper	st1:1	ambiguous	16	16	123/8	1/16	3/8	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:135:16	""	T002480:393	15.375	0.0625
-T002480	394	st2	fugaLower	st2:2	ambiguous	16	16	123/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:182:7	""	T002480:394	15.375	0.125
-T002480	395	st1	fugaUpper	st1:1	ambiguous	16	16	247/16	1/16	7/16	false	false	false	G	1	5	80		""	""	false					false	fuga.ly:135:22	""	T002480:395	15.4375	0.0625
-T002480	396	st2	fugaLower	st2:2	ambiguous	16	16	31/2	1/8	1/2	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:86:15	""	T002480:396	15.5	0.125
-T002480	397	st1	fugaUpper	st1:1	ambiguous	16	16	31/2	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:135:26	""	T002480:397	15.5	0.125
-T002480	398	st2	fugaLower	st2:2	ambiguous	16	16	31/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:182:9	""	T002480:398	15.5	0.25
-T002480	399	st2	fugaLower	st2:2	ambiguous	16	16	125/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:86:19	""	T002480:399	15.625	0.125
-T002480	400	st1	fugaUpper	st1:1	ambiguous	16	16	125/8	1/16	5/8	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:135:29	""	T002480:400	15.625	0.0625
-T002480	401	st1	fugaUpper	st1:1	ambiguous	16	16	251/16	1/16	11/16	false	false	false	C	0	6	84		""	""	false					false	fuga.ly:135:33	""	T002480:401	15.6875	0.0625
-T002480	402	st2	fugaLower	st2:2	ambiguous	16	16	63/4	1/8	3/4	false	false	false	D	1	3	51		""	""	false					false	fuga.ly:86:21	""	T002480:402	15.75	0.125
-T002480	403	st1	fugaUpper	st1:1	ambiguous	16	16	63/4	1/8	3/4	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:135:35	""	T002480:403	15.75	0.125
-T002480	404	st2	fugaLower	st2:2	ambiguous	16	16	63/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:182:12	""	T002480:404	15.75	0.25
-T002480	405	st2	fugaLower	st2:2	ambiguous	16	16	127/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:86:25	""	T002480:405	15.875	0.125
-T002480	406	st1	fugaUpper	st1:1	ambiguous	16	16	127/8	1/16	7/8	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:135:41	""	T002480:406	15.875	0.0625
-T002480	407	st1	fugaUpper	st1:1	ambiguous	16	16	255/16	1/16	15/16	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:135:45	""	T002480:407	15.9375	0.0625
-T002480	408	st1	fugaUpper	st1:1	ambiguous	17	17	16/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:37:1	""	T002480:408	16.0	0.125
-T002480	409	st2	fugaLower	st2:2	ambiguous	17	17	16/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:87:1	""	T002480:409	16.0	0.125
-T002480	410	st1	fugaUpper	st1:1	ambiguous	17	17	16/1	3/16	0/1	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:136:1	""	T002480:410	16.0	0.1875
-T002480	411	st2	fugaLower	st2:2	ambiguous	17	17	16/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:183:1	""	T002480:411	16.0	0.25
-T002480	412	st1	fugaUpper	st1:1	ambiguous	17	17	129/8	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:37:9	""	T002480:412	16.125	0.125
-T002480	413	st2	fugaLower	st2:2	ambiguous	17	17	129/8	1/8	1/8	false	false	false	D	1	3	51		""	""	false					false	fuga.ly:87:3	""	T002480:413	16.125	0.125
-T002480	414	st1	fugaUpper	st1:1	ambiguous	17	17	259/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:136:5	""	T002480:414	16.1875	0.0625
-T002480	415	st1	fugaUpper	st1:1	ambiguous	17	17	65/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:37:11	""	T002480:415	16.25	0.125
-T002480	416	st2	fugaLower	st2:2	ambiguous	17	17	65/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:87:7	""	T002480:416	16.25	0.125
-T002480	417	st1	fugaUpper	st1:1	ambiguous	17	17	65/4	1/16	1/4	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:136:11	""	T002480:417	16.25	0.0625
-T002480	418	st2	fugaLower	st2:2	ambiguous	17	17	65/4	1/4	1/4	false	false	false	B	0	3	59	start	""	""	false					false	fuga.ly:183:3	""	T002480:418	16.25	0.25
-T002480	419	st1	fugaUpper	st1:1	ambiguous	17	17	261/16	1/16	5/16	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:136:13	""	T002480:419	16.3125	0.0625
-T002480	420	st1	fugaUpper	st1:1	ambiguous	17	17	131/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:37:13	""	T002480:420	16.375	0.125
-T002480	421	st2	fugaLower	st2:2	ambiguous	17	17	131/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:87:9	""	T002480:421	16.375	0.125
-T002480	422	st1	fugaUpper	st1:1	ambiguous	17	17	131/8	1/16	3/8	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:136:15	""	T002480:422	16.375	0.0625
-T002480	423	st1	fugaUpper	st1:1	ambiguous	17	17	263/16	1/16	7/16	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:136:17	""	T002480:423	16.4375	0.0625
-T002480	424	st1	fugaUpper	st1:1	ambiguous	17	17	33/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:37:15	""	T002480:424	16.5	0.125
-T002480	425	st2	fugaLower	st2:2	ambiguous	17	17	33/2	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:87:11	""	T002480:425	16.5	0.25
-T002480	426	st1	fugaUpper	st1:1	ambiguous	17	17	33/2	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:136:21	""	T002480:426	16.5	0.25
-T002480	427	st2	fugaLower	st2:2	ambiguous	17	17	33/2	1/16	1/2	false	false	false	B	0	3	59	stop	""	""	false					false	fuga.ly:183:7	""	T002480:427	16.5	0.0625
-T002480	428	st2	fugaLower	st2:2	ambiguous	17	17	265/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:183:11	""	T002480:428	16.5625	0.0625
-T002480	429	st1	fugaUpper	st1:1	ambiguous	17	17	133/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:37:18	""	T002480:429	16.625	0.125
-T002480	430	st2	fugaLower	st2:2	ambiguous	17	17	133/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:183:13	""	T002480:430	16.625	0.0625
-T002480	431	st2	fugaLower	st2:2	ambiguous	17	17	267/16	1/16	11/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:183:15	""	T002480:431	16.6875	0.0625
-T002480	432	st1	fugaUpper	st1:1	ambiguous	17	17	67/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:37:21	""	T002480:432	16.75	0.125
-T002480	433	st2	fugaLower	st2:2	ambiguous	17	17	67/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:87:14	""	T002480:433	16.75	0.125
-T002480	434	st1	fugaUpper	st1:1	ambiguous	17	17	67/4	1/16	3/4	true	false	false						""	""	false					false	fuga.ly:136:24	""	T002480:434	16.75	0.0625
-T002480	435	st2	fugaLower	st2:2	ambiguous	17	17	67/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:183:19	""	T002480:435	16.75	0.125
-T002480	436	st1	fugaUpper	st1:1	ambiguous	17	17	269/16	1/16	13/16	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:136:28	""	T002480:436	16.8125	0.0625
-T002480	437	st1	fugaUpper	st1:1	ambiguous	17	17	135/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:37:23	""	T002480:437	16.875	0.125
-T002480	438	st2	fugaLower	st2:2	ambiguous	17	17	135/8	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:87:22	""	T002480:438	16.875	0.125
-T002480	439	st1	fugaUpper	st1:1	ambiguous	17	17	135/8	1/16	7/8	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:136:30	""	T002480:439	16.875	0.0625
-T002480	440	st2	fugaLower	st2:2	ambiguous	17	17	135/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:183:22	""	T002480:440	16.875	0.125
-T002480	441	st1	fugaUpper	st1:1	ambiguous	17	17	271/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:136:34	""	T002480:441	16.9375	0.0625
-T002480	442	st1	fugaUpper	st1:1	ambiguous	18	18	17/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:38:1	""	T002480:442	17.0	0.125
-T002480	443	st2	fugaLower	st2:2	ambiguous	18	18	17/1	1/4	0/1	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:88:1	""	T002480:443	17.0	0.25
-T002480	444	st1	fugaUpper	st1:1	ambiguous	18	18	17/1	1/8	0/1	false	false	false	D	1	5	75		""	""	false					false	fuga.ly:137:1	""	T002480:444	17.0	0.125
-T002480	445	st2	fugaLower	st2:2	ambiguous	18	18	17/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:184:1	""	T002480:445	17.0	0.25
-T002480	446	st1	fugaUpper	st1:1	ambiguous	18	18	137/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:38:3	""	T002480:446	17.125	0.125
-T002480	447	st1	fugaUpper	st1:1	ambiguous	18	18	137/8	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:137:6	""	T002480:447	17.125	0.0625
-T002480	448	st1	fugaUpper	st1:1	ambiguous	18	18	275/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:137:10	""	T002480:448	17.1875	0.0625
-T002480	449	st1	fugaUpper	st1:1	ambiguous	18	18	69/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:38:5	""	T002480:449	17.25	0.125
-T002480	450	st2	fugaLower	st2:2	ambiguous	18	18	69/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:88:4	""	T002480:450	17.25	0.125
-T002480	451	st1	fugaUpper	st1:1	ambiguous	18	18	69/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:137:14	""	T002480:451	17.25	0.125
-T002480	452	st1	fugaUpper	st1:1	ambiguous	18	18	139/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:38:7	""	T002480:452	17.375	0.125
-T002480	453	st2	fugaLower	st2:2	ambiguous	18	18	139/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:88:20	""	T002480:453	17.375	0.125
-T002480	454	st1	fugaUpper	st1:1	ambiguous	18	18	139/8	1/16	3/8	false	false	false	C	1	5	73		""	""	false					false	fuga.ly:137:18	""	T002480:454	17.375	0.0625
-T002480	455	st1	fugaUpper	st1:1	ambiguous	18	18	279/16	1/16	7/16	false	false	false	D	1	5	75		""	""	false					false	fuga.ly:137:24	""	T002480:455	17.4375	0.0625
-T002480	456	st1	fugaUpper	st1:1	ambiguous	18	18	35/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:38:11	""	T002480:456	17.5	0.125
-T002480	457	st2	fugaLower	st2:2	ambiguous	18	18	35/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:88:23	""	T002480:457	17.5	0.125
-T002480	458	st1	fugaUpper	st1:1	ambiguous	18	18	35/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:137:29	""	T002480:458	17.5	0.125
-T002480	459	st1	fugaUpper	st1:1	ambiguous	18	18	141/8	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:38:13	""	T002480:459	17.625	0.0625
-T002480	460	st2	fugaLower	st2:2	ambiguous	18	18	141/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:88:26	""	T002480:460	17.625	0.125
-T002480	461	st1	fugaUpper	st1:1	ambiguous	18	18	141/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:137:32	""	T002480:461	17.625	0.125
-T002480	462	st1	fugaUpper	st1:1	ambiguous	18	18	283/16	1/16	11/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:38:19	""	T002480:462	17.6875	0.0625
-T002480	463	st1	fugaUpper	st1:1	ambiguous	18	18	71/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:38:23	""	T002480:463	17.75	0.125
-T002480	464	st2	fugaLower	st2:2	ambiguous	18	18	71/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:88:28	""	T002480:464	17.75	0.125
-T002480	465	st1	fugaUpper	st1:1	ambiguous	18	18	71/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:137:34	""	T002480:465	17.75	0.125
-T002480	466	st1	fugaUpper	st1:1	ambiguous	18	18	143/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:38:26	""	T002480:466	17.875	0.125
-T002480	467	st2	fugaLower	st2:2	ambiguous	18	18	143/8	1/16	7/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:88:30	""	T002480:467	17.875	0.0625
-T002480	468	st1	fugaUpper	st1:1	ambiguous	18	18	143/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:137:36	""	T002480:468	17.875	0.125
-T002480	469	st2	fugaLower	st2:2	ambiguous	18	18	287/16	1/16	15/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:88:34	""	T002480:469	17.9375	0.0625
-T002480	470	st1	fugaUpper	st1:1	ambiguous	19	19	18/1	1/8	0/1	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:39:1	""	T002480:470	18.0	0.125
-T002480	471	st2	fugaLower	st2:2	ambiguous	19	19	18/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:89:1	""	T002480:471	18.0	0.125
-T002480	472	st1	fugaUpper	st1:1	ambiguous	19	19	18/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:138:1	""	T002480:472	18.0	0.125
-T002480	473	st1	fugaUpper	st1:1	ambiguous	19	19	145/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:39:5	""	T002480:473	18.125	0.125
-T002480	474	st2	fugaLower	st2:2	ambiguous	19	19	145/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:89:4	""	T002480:474	18.125	0.125
-T002480	475	st1	fugaUpper	st1:1	ambiguous	19	19	145/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:138:3	""	T002480:475	18.125	0.0625
-T002480	476	st1	fugaUpper	st1:1	ambiguous	19	19	291/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:138:7	""	T002480:476	18.1875	0.0625
-T002480	477	st1	fugaUpper	st1:1	ambiguous	19	19	73/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:39:7	""	T002480:477	18.25	0.125
-T002480	478	st2	fugaLower	st2:2	ambiguous	19	19	73/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:89:6	""	T002480:478	18.25	0.125
-T002480	479	st1	fugaUpper	st1:1	ambiguous	19	19	73/4	1/4	1/4	false	false	false	D	0	5	74	start	""	""	false					false	fuga.ly:138:9	""	T002480:479	18.25	0.25
-T002480	480	st1	fugaUpper	st1:1	ambiguous	19	19	147/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:39:9	""	T002480:480	18.375	0.0625
-T002480	481	st2	fugaLower	st2:2	ambiguous	19	19	147/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:89:8	""	T002480:481	18.375	0.125
-T002480	482	st1	fugaUpper	st1:1	ambiguous	19	19	295/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:39:13	""	T002480:482	18.4375	0.0625
-T002480	483	st1	fugaUpper	st1:1	ambiguous	19	19	37/2	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:39:15	""	T002480:483	18.5	0.125
-T002480	484	st2	fugaLower	st2:2	ambiguous	19	19	37/2	1/4	1/2	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:89:10	""	T002480:484	18.5	0.25
-T002480	485	st1	fugaUpper	st1:1	ambiguous	19	19	37/2	1/16	1/2	false	false	false	D	0	5	74	stop	""	""	false					false	fuga.ly:138:14	""	T002480:485	18.5	0.0625
-T002480	486	st1	fugaUpper	st1:1	ambiguous	19	19	297/16	1/16	9/16	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:138:18	""	T002480:486	18.5625	0.0625
-T002480	487	st1	fugaUpper	st1:1	ambiguous	19	19	149/8	1/4	5/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:39:19	""	T002480:487	18.625	0.25
-T002480	488	st1	fugaUpper	st1:1	ambiguous	19	19	149/8	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:138:20	""	T002480:488	18.625	0.0625
-T002480	489	st1	fugaUpper	st1:1	ambiguous	19	19	299/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:138:22	""	T002480:489	18.6875	0.0625
-T002480	490	st2	fugaLower	st2:2	ambiguous	19	19	75/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:89:15	""	T002480:490	18.75	0.125
-T002480	491	st1	fugaUpper	st1:1	ambiguous	19	19	75/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:138:24	""	T002480:491	18.75	0.125
-T002480	492	st1	fugaUpper	st1:1	ambiguous	19	19	151/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:39:22	""	T002480:492	18.875	0.125
-T002480	493	st2	fugaLower	st2:2	ambiguous	19	19	151/8	1/8	7/8	false	false	false	D	0	4	62	start	""	""	false					false	fuga.ly:89:25	""	T002480:493	18.875	0.125
-T002480	494	st1	fugaUpper	st1:1	ambiguous	19	19	151/8	1/16	7/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:138:27	""	T002480:494	18.875	0.0625
-T002480	495	st1	fugaUpper	st1:1	ambiguous	19	19	303/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:138:31	""	T002480:495	18.9375	0.0625
-T002480	496	st1	fugaUpper	st1:1	ambiguous	20	20	19/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:41:1	""	T002480:496	19.0	0.25
-T002480	497	st2	fugaLower	st2:2	ambiguous	20	20	19/1	1/16	0/1	false	false	false	D	0	4	62	stop	""	""	false					false	fuga.ly:91:1	""	T002480:497	19.0	0.0625
-T002480	498	st1	fugaUpper	st1:1	ambiguous	20	20	19/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:140:1	""	T002480:498	19.0	0.125
-T002480	499	st2	fugaLower	st2:2	ambiguous	20	20	19/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:187:1	""	T002480:499	19.0	0.125
-T002480	500	st2	fugaLower	st2:2	ambiguous	20	20	305/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:91:5	""	T002480:500	19.0625	0.0625
-T002480	501	st2	fugaLower	st2:2	ambiguous	20	20	153/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:91:7	""	T002480:501	19.125	0.0625
-T002480	502	st1	fugaUpper	st1:1	ambiguous	20	20	153/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:140:6	""	T002480:502	19.125	0.125
-T002480	503	st2	fugaLower	st2:2	ambiguous	20	20	153/8	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:187:29	""	T002480:503	19.125	0.125
-T002480	504	st2	fugaLower	st2:2	ambiguous	20	20	307/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:91:9	""	T002480:504	19.1875	0.0625
-T002480	505	st1	fugaUpper	st1:1	ambiguous	20	20	77/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:41:4	""	T002480:505	19.25	0.25
-T002480	506	st2	fugaLower	st2:2	ambiguous	20	20	77/4	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:91:11	""	T002480:506	19.25	0.25
-T002480	507	st1	fugaUpper	st1:1	ambiguous	20	20	77/4	3/16	1/4	false	false	false	A	0	4	69		mordent_upper	""	false					false	fuga.ly:140:8	""	T002480:507	19.25	0.1875
-T002480	508	st2	fugaLower	st2:2	ambiguous	20	20	77/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:187:31	""	T002480:508	19.25	0.125
-T002480	509	st2	fugaLower	st2:2	ambiguous	20	20	155/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:187:33	""	T002480:509	19.375	0.125
-T002480	510	st1	fugaUpper	st1:1	ambiguous	20	20	311/16	1/16	7/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:140:19	""	T002480:510	19.4375	0.0625
-T002480	511	st1	fugaUpper	st1:1	ambiguous	20	20	39/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:41:6	""	T002480:511	19.5	0.125
-T002480	512	st2	fugaLower	st2:2	ambiguous	20	20	39/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:92:1	""	T002480:512	19.5	0.125
-T002480	513	st1	fugaUpper	st1:1	ambiguous	20	20	39/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:140:25	""	T002480:513	19.5	0.125
-T002480	514	st2	fugaLower	st2:2	ambiguous	20	20	39/2	1/8	1/2	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:187:35	""	T002480:514	19.5	0.125
-T002480	515	st1	fugaUpper	st1:1	ambiguous	20	20	157/8	1/8	5/8	true	false	false						""	""	false					false	fuga.ly:41:16	""	T002480:515	19.625	0.125
-T002480	516	st2	fugaLower	st2:2	ambiguous	20	20	157/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:92:4	""	T002480:516	19.625	0.0625
-T002480	517	st2	fugaLower	st2:2	ambiguous	20	20	157/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:187:38	""	T002480:517	19.625	0.125
-T002480	518	st2	fugaLower	st2:2	ambiguous	20	20	315/16	1/16	11/16	false	false	false	A	0	3	57	start	""	""	false					false	fuga.ly:92:8	""	T002480:518	19.6875	0.0625
-T002480	519	st1	fugaUpper	st1:1	ambiguous	20	20	79/4	1/4	3/4	false	false	false	D	0	4	62	start	""	""	false					false	fuga.ly:41:24	""	T002480:519	19.75	0.25
-T002480	520	st2	fugaLower	st2:2	ambiguous	20	20	79/4	1/16	3/4	false	false	false	A	0	3	57	stop	""	""	false					false	fuga.ly:92:12	""	T002480:520	19.75	0.0625
-T002480	521	st1	fugaUpper	st1:1	ambiguous	20	20	79/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:140:30	""	T002480:521	19.75	0.25
-T002480	522	st2	fugaLower	st2:2	ambiguous	20	20	79/4	1/8	3/4	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:187:41	""	T002480:522	19.75	0.125
-T002480	523	st2	fugaLower	st2:2	ambiguous	20	20	317/16	1/16	13/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:92:14	""	T002480:523	19.8125	0.0625
-T002480	524	st2	fugaLower	st2:2	ambiguous	20	20	159/8	1/16	7/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:92:16	""	T002480:524	19.875	0.0625
-T002480	525	st2	fugaLower	st2:2	ambiguous	20	20	159/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:187:43	""	T002480:525	19.875	0.125
-T002480	526	st2	fugaLower	st2:2	ambiguous	20	20	319/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:92:18	""	T002480:526	19.9375	0.0625
-T002480	527	st1	fugaUpper	st1:1	ambiguous	21	21	20/1	1/16	0/1	false	false	false	D	0	4	62	stop	""	""	false					false	fuga.ly:42:1	""	T002480:527	20.0	0.0625
-T002480	528	st2	fugaLower	st2:2	ambiguous	21	21	20/1	1/8	0/1	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:93:1	""	T002480:528	20.0	0.125
-T002480	529	st1	fugaUpper	st1:1	ambiguous	21	21	20/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:141:1	""	T002480:529	20.0	0.5
-T002480	530	st2	fugaLower	st2:2	ambiguous	21	21	20/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:188:1	""	T002480:530	20.0	0.125
-T002480	531	st1	fugaUpper	st1:1	ambiguous	21	21	321/16	1/8	1/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:42:5	""	T002480:531	20.0625	0.125
-T002480	532	st2	fugaLower	st2:2	ambiguous	21	21	161/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:93:6	""	T002480:532	20.125	0.125
-T002480	533	st2	fugaLower	st2:2	ambiguous	21	21	161/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:188:3	""	T002480:533	20.125	0.125
-T002480	534	st1	fugaUpper	st1:1	ambiguous	21	21	323/16	1/16	3/16	false	false	false	B	0	3	59	start	""	""	false					false	fuga.ly:42:8	""	T002480:534	20.1875	0.0625
-T002480	535	st1	fugaUpper	st1:1	ambiguous	21	21	81/4	1/16	1/4	false	false	false	B	0	3	59	stop	""	""	false					false	fuga.ly:42:14	""	T002480:535	20.25	0.0625
-T002480	536	st2	fugaLower	st2:2	ambiguous	21	21	81/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:93:10	""	T002480:536	20.25	0.125
-T002480	537	st2	fugaLower	st2:2	ambiguous	21	21	81/4	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:188:5	""	T002480:537	20.25	0.125
-T002480	538	st1	fugaUpper	st1:1	ambiguous	21	21	325/16	1/8	5/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:42:16	""	T002480:538	20.3125	0.125
-T002480	539	st2	fugaLower	st2:2	ambiguous	21	21	163/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:93:12	""	T002480:539	20.375	0.125
-T002480	540	st2	fugaLower	st2:2	ambiguous	21	21	163/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:188:7	""	T002480:540	20.375	0.125
-T002480	541	st1	fugaUpper	st1:1	ambiguous	21	21	327/16	1/16	7/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:42:19	""	T002480:541	20.4375	0.0625
-T002480	542	st1	fugaUpper	st1:1	ambiguous	21	21	41/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:42:25	""	T002480:542	20.5	0.25
-T002480	543	st2	fugaLower	st2:2	ambiguous	21	21	41/2	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:93:26	""	T002480:543	20.5	0.25
-T002480	544	st1	fugaUpper	st1:1	ambiguous	21	21	41/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:141:9	""	T002480:544	20.5	0.125
-T002480	545	st2	fugaLower	st2:2	ambiguous	21	21	41/2	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:188:9	""	T002480:545	20.5	0.25
-T002480	546	st1	fugaUpper	st1:1	ambiguous	21	21	165/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:141:17	""	T002480:546	20.625	0.125
-T002480	547	st1	fugaUpper	st1:1	ambiguous	21	21	83/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:42:28	""	T002480:547	20.75	0.125
-T002480	548	st2	fugaLower	st2:2	ambiguous	21	21	83/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:93:29	""	T002480:548	20.75	0.25
-T002480	549	st1	fugaUpper	st1:1	ambiguous	21	21	83/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:141:19	""	T002480:549	20.75	0.125
-T002480	550	st2	fugaLower	st2:2	ambiguous	21	21	83/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:188:12	""	T002480:550	20.75	0.125
-T002480	551	st1	fugaUpper	st1:1	ambiguous	21	21	167/8	1/16	7/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:42:31	""	T002480:551	20.875	0.0625
-T002480	552	st1	fugaUpper	st1:1	ambiguous	21	21	167/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:141:21	""	T002480:552	20.875	0.125
-T002480	553	st2	fugaLower	st2:2	ambiguous	21	21	167/8	1/16	7/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:188:15	""	T002480:553	20.875	0.0625
-T002480	554	st1	fugaUpper	st1:1	ambiguous	21	21	335/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:42:35	""	T002480:554	20.9375	0.0625
-T002480	555	st2	fugaLower	st2:2	ambiguous	21	21	335/16	1/16	15/16	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:188:19	""	T002480:555	20.9375	0.0625
-T002480	556	st1	fugaUpper	st1:1	ambiguous	22	22	21/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:43:1	""	T002480:556	21.0	0.125
-T002480	557	st1	fugaUpper	st1:1	ambiguous	22	22	21/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:142:1	""	T002480:557	21.0	0.125
-T002480	558	st2	fugaLower	st2:2	ambiguous	22	22	21/1	1/16	0/1	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:189:1	""	T002480:558	21.0	0.0625
-T002480	559	st2	fugaLower	st2:2	ambiguous	22	22	337/16	1/16	1/16	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:189:3	""	T002480:559	21.0625	0.0625
-T002480	560	st1	fugaUpper	st1:1	ambiguous	22	22	169/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:43:4	""	T002480:560	21.125	0.125
-T002480	561	st1	fugaUpper	st1:1	ambiguous	22	22	169/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:142:3	""	T002480:561	21.125	0.125
-T002480	562	st2	fugaLower	st2:2	ambiguous	22	22	169/8	1/16	1/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:189:5	""	T002480:562	21.125	0.0625
-T002480	563	st2	fugaLower	st2:2	ambiguous	22	22	339/16	1/16	3/16	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:189:7	""	T002480:563	21.1875	0.0625
-T002480	564	st1	fugaUpper	st1:1	ambiguous	22	22	85/4	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:43:6	""	T002480:564	21.25	0.0625
-T002480	565	st1	fugaUpper	st1:1	ambiguous	22	22	85/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:142:6	""	T002480:565	21.25	0.125
-T002480	566	st2	fugaLower	st2:2	ambiguous	22	22	85/4	1/16	1/4	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:189:9	""	T002480:566	21.25	0.0625
-T002480	567	st1	fugaUpper	st1:1	ambiguous	22	22	341/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:43:10	""	T002480:567	21.3125	0.0625
-T002480	568	st2	fugaLower	st2:2	ambiguous	22	22	341/16	1/16	5/16	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:189:11	""	T002480:568	21.3125	0.0625
-T002480	569	st1	fugaUpper	st1:1	ambiguous	22	22	171/8	1/16	3/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:43:14	""	T002480:569	21.375	0.0625
-T002480	570	st1	fugaUpper	st1:1	ambiguous	22	22	171/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:142:8	""	T002480:570	21.375	0.125
-T002480	571	st2	fugaLower	st2:2	ambiguous	22	22	171/8	1/16	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:189:13	""	T002480:571	21.375	0.0625
-T002480	572	st1	fugaUpper	st1:1	ambiguous	22	22	343/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:43:17	""	T002480:572	21.4375	0.0625
-T002480	573	st2	fugaLower	st2:2	ambiguous	22	22	343/16	1/16	7/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:189:15	""	T002480:573	21.4375	0.0625
-T002480	574	st1	fugaUpper	st1:1	ambiguous	22	22	43/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:43:19	""	T002480:574	21.5	0.125
-T002480	575	st1	fugaUpper	st1:1	ambiguous	22	22	43/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:142:10	""	T002480:575	21.5	0.125
-T002480	576	st2	fugaLower	st2:2	ambiguous	22	22	43/2	1/16	1/2	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:189:19	""	T002480:576	21.5	0.0625
-T002480	577	st2	fugaLower	st2:2	ambiguous	22	22	345/16	1/16	9/16	false	false	false	F	1	3	54		""	""	false					false	fuga.ly:189:22	""	T002480:577	21.5625	0.0625
-T002480	578	st1	fugaUpper	st1:1	ambiguous	22	22	173/8	1/8	5/8	false	false	false	F	1	4	66	start	""	""	false					false	fuga.ly:43:22	""	T002480:578	21.625	0.125
-T002480	579	st1	fugaUpper	st1:1	ambiguous	22	22	173/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:142:12	""	T002480:579	21.625	0.125
-T002480	580	st2	fugaLower	st2:2	ambiguous	22	22	173/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:189:26	""	T002480:580	21.625	0.0625
-T002480	581	st2	fugaLower	st2:2	ambiguous	22	22	347/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:189:28	""	T002480:581	21.6875	0.0625
-T002480	582	st1	fugaUpper	st1:1	ambiguous	22	22	87/4	1/16	3/4	false	false	false	F	1	4	66	stop	""	""	false					false	fuga.ly:43:28	""	T002480:582	21.75	0.0625
-T002480	583	st1	fugaUpper	st1:1	ambiguous	22	22	87/4	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:142:14	""	T002480:583	21.75	0.125
-T002480	584	st2	fugaLower	st2:2	ambiguous	22	22	87/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:189:30	""	T002480:584	21.75	0.125
-T002480	585	st1	fugaUpper	st1:1	ambiguous	22	22	349/16	1/8	13/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:43:34	""	T002480:585	21.8125	0.125
-T002480	586	st1	fugaUpper	st1:1	ambiguous	22	22	175/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:142:16	""	T002480:586	21.875	0.125
-T002480	587	st2	fugaLower	st2:2	ambiguous	22	22	175/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:189:33	""	T002480:587	21.875	0.125
-T002480	588	st1	fugaUpper	st1:1	ambiguous	22	22	351/16	1/16	15/16	false	false	false	D	1	4	63		""	""	false					false	fuga.ly:43:37	""	T002480:588	21.9375	0.0625
-T002480	589	st1	fugaUpper	st1:1	ambiguous	23	23	22/1	1/16	0/1	true	false	false						""	""	false					false	fuga.ly:44:1	""	T002480:589	22.0	0.0625
-T002480	590	st1	fugaUpper	st1:1	ambiguous	23	23	22/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:143:1	""	T002480:590	22.0	0.125
-T002480	591	st2	fugaLower	st2:2	ambiguous	23	23	22/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:190:1	""	T002480:591	22.0	0.125
-T002480	592	st1	fugaUpper	st1:1	ambiguous	23	23	353/16	1/8	1/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:44:3	""	T002480:592	22.0625	0.125
-T002480	593	st1	fugaUpper	st1:1	ambiguous	23	23	177/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:143:3	""	T002480:593	22.125	0.125
-T002480	594	st2	fugaLower	st2:2	ambiguous	23	23	177/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:190:3	""	T002480:594	22.125	0.125
-T002480	595	st1	fugaUpper	st1:1	ambiguous	23	23	355/16	1/8	3/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:44:6	""	T002480:595	22.1875	0.125
-T002480	596	st1	fugaUpper	st1:1	ambiguous	23	23	89/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:143:6	""	T002480:596	22.25	0.125
-T002480	597	st2	fugaLower	st2:2	ambiguous	23	23	89/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:190:6	""	T002480:597	22.25	0.125
-T002480	598	st1	fugaUpper	st1:1	ambiguous	23	23	357/16	1/8	5/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:44:9	""	T002480:598	22.3125	0.125
-T002480	599	st1	fugaUpper	st1:1	ambiguous	23	23	179/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:143:8	""	T002480:599	22.375	0.125
-T002480	600	st2	fugaLower	st2:2	ambiguous	23	23	179/8	1/8	3/8	false	false	false	G	0	2	43		""	""	false					false	fuga.ly:190:8	""	T002480:600	22.375	0.125
-T002480	601	st1	fugaUpper	st1:1	ambiguous	23	23	359/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:44:12	""	T002480:601	22.4375	0.0625
-T002480	602	st1	fugaUpper	st1:1	ambiguous	23	23	45/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:44:16	""	T002480:602	22.5	0.0625
-T002480	603	st1	fugaUpper	st1:1	ambiguous	23	23	45/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:143:10	""	T002480:603	22.5	0.125
-T002480	604	st2	fugaLower	st2:2	ambiguous	23	23	45/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:190:11	""	T002480:604	22.5	0.125
-T002480	605	st1	fugaUpper	st1:1	ambiguous	23	23	361/16	1/8	9/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:44:18	""	T002480:605	22.5625	0.125
-T002480	606	st1	fugaUpper	st1:1	ambiguous	23	23	181/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:143:12	""	T002480:606	22.625	0.125
-T002480	607	st2	fugaLower	st2:2	ambiguous	23	23	181/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:190:13	""	T002480:607	22.625	0.125
-T002480	608	st1	fugaUpper	st1:1	ambiguous	23	23	363/16	1/8	11/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:44:21	""	T002480:608	22.6875	0.125
-T002480	609	st1	fugaUpper	st1:1	ambiguous	23	23	91/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:143:14	""	T002480:609	22.75	0.125
-T002480	610	st2	fugaLower	st2:2	ambiguous	23	23	91/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:190:15	""	T002480:610	22.75	0.125
-T002480	611	st1	fugaUpper	st1:1	ambiguous	23	23	365/16	1/8	13/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:44:23	""	T002480:611	22.8125	0.125
-T002480	612	st1	fugaUpper	st1:1	ambiguous	23	23	183/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:143:16	""	T002480:612	22.875	0.125
-T002480	613	st2	fugaLower	st2:2	ambiguous	23	23	183/8	1/8	7/8	false	false	false	E	0	2	40		""	""	false					false	fuga.ly:190:17	""	T002480:613	22.875	0.125
-T002480	614	st1	fugaUpper	st1:1	ambiguous	23	23	367/16	1/16	15/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:44:26	""	T002480:614	22.9375	0.0625
-T002480	615	st1	fugaUpper	st1:1	ambiguous	24	24	23/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:45:1	""	T002480:615	23.0	0.25
-T002480	616	st2	fugaLower	st2:2	ambiguous	24	24	23/1	1/8	0/1	true	false	false						""	""	false					false	fuga.ly:96:1	""	T002480:616	23.0	0.125
-T002480	617	st1	fugaUpper	st1:1	ambiguous	24	24	23/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:144:1	""	T002480:617	23.0	0.25
-T002480	618	st2	fugaLower	st2:2	ambiguous	24	24	23/1	1/4	0/1	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:191:1	""	T002480:618	23.0	0.25
-T002480	619	st2	fugaLower	st2:2	ambiguous	24	24	185/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:96:4	""	T002480:619	23.125	0.125
-T002480	620	st2	fugaLower	st2:2	ambiguous	24	24	93/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:96:7	""	T002480:620	23.25	0.125
-T002480	621	st1	fugaUpper	st1:1	ambiguous	24	24	93/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:144:4	""	T002480:621	23.25	0.125
-T002480	622	st2	fugaLower	st2:2	ambiguous	24	24	93/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:191:4	""	T002480:622	23.25	0.125
-T002480	623	st1	fugaUpper	st1:1	ambiguous	24	24	187/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:45:7	""	T002480:623	23.375	0.125
-T002480	624	st2	fugaLower	st2:2	ambiguous	24	24	187/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:96:9	""	T002480:624	23.375	0.125
-T002480	625	st1	fugaUpper	st1:1	ambiguous	24	24	187/8	1/8	3/8	false	false	false	A	0	4	69	start	""	""	false					false	fuga.ly:144:13	""	T002480:625	23.375	0.125
-T002480	626	st2	fugaLower	st2:2	ambiguous	24	24	187/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:191:12	""	T002480:626	23.375	0.125
-T002480	627	st1	fugaUpper	st1:1	ambiguous	24	24	47/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:45:11	""	T002480:627	23.5	0.25
-T002480	628	st2	fugaLower	st2:2	ambiguous	24	24	47/2	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:96:11	""	T002480:628	23.5	0.125
-T002480	629	st1	fugaUpper	st1:1	ambiguous	24	24	47/2	1/8	1/2	false	false	false	A	0	4	69	stop	""	""	false					false	fuga.ly:144:17	""	T002480:629	23.5	0.125
-T002480	630	st2	fugaLower	st2:2	ambiguous	24	24	47/2	1/4	1/2	false	false	false	B	-1	2	46		""	""	false					false	fuga.ly:191:14	""	T002480:630	23.5	0.25
-T002480	631	st2	fugaLower	st2:2	ambiguous	24	24	189/8	1/8	5/8	false	false	false	B	-1	3	58		""	""	false					false	fuga.ly:96:14	""	T002480:631	23.625	0.125
-T002480	632	st1	fugaUpper	st1:1	ambiguous	24	24	189/8	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:144:19	""	T002480:632	23.625	0.0625
-T002480	633	st1	fugaUpper	st1:1	ambiguous	24	24	379/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:144:23	""	T002480:633	23.6875	0.0625
-T002480	634	st1	fugaUpper	st1:1	ambiguous	24	24	95/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:45:14	""	T002480:634	23.75	0.125
-T002480	635	st2	fugaLower	st2:2	ambiguous	24	24	95/4	1/8	3/4	false	false	false	B	-1	3	58		""	""	false					false	fuga.ly:96:19	""	T002480:635	23.75	0.125
-T002480	636	st1	fugaUpper	st1:1	ambiguous	24	24	95/4	1/4	3/4	false	false	false	G	0	4	67	start	""	""	false					false	fuga.ly:144:27	""	T002480:636	23.75	0.25
-T002480	637	st2	fugaLower	st2:2	ambiguous	24	24	95/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:191:19	""	T002480:637	23.75	0.125
-T002480	638	st1	fugaUpper	st1:1	ambiguous	24	24	191/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:45:17	""	T002480:638	23.875	0.0625
-T002480	639	st2	fugaLower	st2:2	ambiguous	24	24	191/8	1/8	7/8	false	false	false	B	-1	3	58		""	""	false					false	fuga.ly:96:24	""	T002480:639	23.875	0.125
-T002480	640	st2	fugaLower	st2:2	ambiguous	24	24	191/8	1/8	7/8	false	false	false	G	0	2	43		""	""	false					false	fuga.ly:191:27	""	T002480:640	23.875	0.125
-T002480	641	st1	fugaUpper	st1:1	ambiguous	24	24	383/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:45:21	""	T002480:641	23.9375	0.0625
-T002480	642	st1	fugaUpper	st1:1	ambiguous	25	25	24/1	1/4	0/1	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:47:1	""	T002480:642	24.0	0.25
-T002480	643	st2	fugaLower	st2:2	ambiguous	25	25	24/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:98:1	""	T002480:643	24.0	0.125
-T002480	644	st1	fugaUpper	st1:1	ambiguous	25	25	24/1	1/16	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	fuga.ly:146:1	""	T002480:644	24.0	0.0625
-T002480	645	st2	fugaLower	st2:2	ambiguous	25	25	24/1	1/2	0/1	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:193:1	""	T002480:645	24.0	0.5
-T002480	646	st1	fugaUpper	st1:1	ambiguous	25	25	385/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:146:5	""	T002480:646	24.0625	0.0625
-T002480	647	st2	fugaLower	st2:2	ambiguous	25	25	193/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:98:3	""	T002480:647	24.125	0.125
-T002480	648	st1	fugaUpper	st1:1	ambiguous	25	25	193/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:146:7	""	T002480:648	24.125	0.0625
-T002480	649	st1	fugaUpper	st1:1	ambiguous	25	25	387/16	1/16	3/16	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:146:10	""	T002480:649	24.1875	0.0625
-T002480	650	st1	fugaUpper	st1:1	ambiguous	25	25	97/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:47:6	""	T002480:650	24.25	0.0625
-T002480	651	st2	fugaLower	st2:2	ambiguous	25	25	97/4	1/8	1/4	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:98:5	""	T002480:651	24.25	0.125
-T002480	652	st1	fugaUpper	st1:1	ambiguous	25	25	97/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:146:12	""	T002480:652	24.25	0.125
-T002480	653	st1	fugaUpper	st1:1	ambiguous	25	25	389/16	1/8	5/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:47:10	""	T002480:653	24.3125	0.125
-T002480	654	st2	fugaLower	st2:2	ambiguous	25	25	195/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:98:7	""	T002480:654	24.375	0.125
-T002480	655	st1	fugaUpper	st1:1	ambiguous	25	25	195/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:146:15	""	T002480:655	24.375	0.125
-T002480	656	st1	fugaUpper	st1:1	ambiguous	25	25	391/16	1/16	7/16	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:47:13	""	T002480:656	24.4375	0.0625
-T002480	657	st1	fugaUpper	st1:1	ambiguous	25	25	49/2	1/16	1/2	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:47:19	""	T002480:657	24.5	0.0625
-T002480	658	st2	fugaLower	st2:2	ambiguous	25	25	49/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:98:9	""	T002480:658	24.5	0.25
-T002480	659	st1	fugaUpper	st1:1	ambiguous	25	25	49/2	1/4	1/2	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:146:17	""	T002480:659	24.5	0.25
-T002480	660	st2	fugaLower	st2:2	ambiguous	25	25	49/2	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:193:4	""	T002480:660	24.5	0.125
-T002480	661	st1	fugaUpper	st1:1	ambiguous	25	25	393/16	1/16	9/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:47:21	""	T002480:661	24.5625	0.0625
-T002480	662	st1	fugaUpper	st1:1	ambiguous	25	25	197/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:47:23	""	T002480:662	24.625	0.0625
-T002480	663	st2	fugaLower	st2:2	ambiguous	25	25	197/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:193:7	""	T002480:663	24.625	0.125
-T002480	664	st1	fugaUpper	st1:1	ambiguous	25	25	395/16	1/16	11/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:47:26	""	T002480:664	24.6875	0.0625
-T002480	665	st1	fugaUpper	st1:1	ambiguous	25	25	99/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:47:28	""	T002480:665	24.75	0.125
-T002480	666	st2	fugaLower	st2:2	ambiguous	25	25	99/4	1/16	3/4	true	false	false						""	""	false					false	fuga.ly:99:1	""	T002480:666	24.75	0.0625
-T002480	667	st1	fugaUpper	st1:1	ambiguous	25	25	99/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:146:20	""	T002480:667	24.75	0.25
-T002480	668	st2	fugaLower	st2:2	ambiguous	25	25	99/4	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:193:10	""	T002480:668	24.75	0.125
-T002480	669	st2	fugaLower	st2:2	ambiguous	25	25	397/16	1/8	13/16	false	false	false	G	0	3	55		""	""	false					false	fuga.ly:99:10	""	T002480:669	24.8125	0.125
-T002480	670	st1	fugaUpper	st1:1	ambiguous	25	25	199/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:47:31	""	T002480:670	24.875	0.125
-T002480	671	st2	fugaLower	st2:2	ambiguous	25	25	199/8	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:193:13	""	T002480:671	24.875	0.125
-T002480	672	st2	fugaLower	st2:2	ambiguous	25	25	399/16	1/16	15/16	false	false	false	F	0	3	53	start	""	""	false					false	fuga.ly:99:13	""	T002480:672	24.9375	0.0625
-T002480	673	st1	fugaUpper	st1:1	ambiguous	26	26	25/1	1/4	0/1	false	false	false	B	0	3	59	start	""	""	false					false	fuga.ly:48:1	""	T002480:673	25.0	0.25
-T002480	674	st2	fugaLower	st2:2	ambiguous	26	26	25/1	1/16	0/1	false	false	false	F	0	3	53	stop	""	""	false					false	fuga.ly:100:1	""	T002480:674	25.0	0.0625
-T002480	675	st1	fugaUpper	st1:1	ambiguous	26	26	25/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:147:1	""	T002480:675	25.0	0.5
-T002480	676	st2	fugaLower	st2:2	ambiguous	26	26	25/1	1/4	0/1	false	false	false	G	1	2	44		""	""	false					false	fuga.ly:194:1	""	T002480:676	25.0	0.25
-T002480	677	st2	fugaLower	st2:2	ambiguous	26	26	401/16	1/16	1/16	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:100:3	""	T002480:677	25.0625	0.0625
-T002480	678	st2	fugaLower	st2:2	ambiguous	26	26	201/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:100:5	""	T002480:678	25.125	0.0625
-T002480	679	st2	fugaLower	st2:2	ambiguous	26	26	403/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:100:7	""	T002480:679	25.1875	0.0625
-T002480	680	st1	fugaUpper	st1:1	ambiguous	26	26	101/4	1/16	1/4	false	false	false	B	0	3	59	stop	""	""	false					false	fuga.ly:48:6	""	T002480:680	25.25	0.0625
-T002480	681	st2	fugaLower	st2:2	ambiguous	26	26	101/4	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:100:9	""	T002480:681	25.25	0.125
-T002480	682	st2	fugaLower	st2:2	ambiguous	26	26	101/4	1/8	1/4	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:194:6	""	T002480:682	25.25	0.125
-T002480	683	st1	fugaUpper	st1:1	ambiguous	26	26	405/16	1/16	5/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:48:10	""	T002480:683	25.3125	0.0625
-T002480	684	st1	fugaUpper	st1:1	ambiguous	26	26	203/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:48:12	""	T002480:684	25.375	0.0625
-T002480	685	st2	fugaLower	st2:2	ambiguous	26	26	203/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:100:12	""	T002480:685	25.375	0.125
-T002480	686	st2	fugaLower	st2:2	ambiguous	26	26	203/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	fuga.ly:194:9	""	T002480:686	25.375	0.125
-T002480	687	st1	fugaUpper	st1:1	ambiguous	26	26	407/16	1/16	7/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:48:14	""	T002480:687	25.4375	0.0625
-T002480	688	st1	fugaUpper	st1:1	ambiguous	26	26	51/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:48:18	""	T002480:688	25.5	0.125
-T002480	689	st2	fugaLower	st2:2	ambiguous	26	26	51/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:100:14	""	T002480:689	25.5	0.125
-T002480	690	st1	fugaUpper	st1:1	ambiguous	26	26	51/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:147:9	""	T002480:690	25.5	0.125
-T002480	691	st2	fugaLower	st2:2	ambiguous	26	26	51/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:194:11	""	T002480:691	25.5	0.125
-T002480	692	st1	fugaUpper	st1:1	ambiguous	26	26	205/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:48:21	""	T002480:692	25.625	0.125
-T002480	693	st2	fugaLower	st2:2	ambiguous	26	26	205/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:100:16	""	T002480:693	25.625	0.125
-T002480	694	st1	fugaUpper	st1:1	ambiguous	26	26	205/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:147:12	""	T002480:694	25.625	0.125
-T002480	695	st2	fugaLower	st2:2	ambiguous	26	26	205/8	1/16	5/8	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:194:13	""	T002480:695	25.625	0.0625
-T002480	696	st2	fugaLower	st2:2	ambiguous	26	26	411/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:194:17	""	T002480:696	25.6875	0.0625
-T002480	697	st1	fugaUpper	st1:1	ambiguous	26	26	103/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:48:24	""	T002480:697	25.75	0.125
-T002480	698	st2	fugaLower	st2:2	ambiguous	26	26	103/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:100:20	""	T002480:698	25.75	0.125
-T002480	699	st1	fugaUpper	st1:1	ambiguous	26	26	103/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:147:14	""	T002480:699	25.75	0.125
-T002480	700	st2	fugaLower	st2:2	ambiguous	26	26	103/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:194:19	""	T002480:700	25.75	0.25
-T002480	701	st1	fugaUpper	st1:1	ambiguous	26	26	207/8	1/8	7/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:48:26	""	T002480:701	25.875	0.125
-T002480	702	st2	fugaLower	st2:2	ambiguous	26	26	207/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:100:22	""	T002480:702	25.875	0.0625
-T002480	703	st1	fugaUpper	st1:1	ambiguous	26	26	207/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:147:16	""	T002480:703	25.875	0.125
-T002480	704	st2	fugaLower	st2:2	ambiguous	26	26	415/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:100:26	""	T002480:704	25.9375	0.0625
-T002480	705	st1	fugaUpper	st1:1	ambiguous	27	27	26/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:49:1	""	T002480:705	26.0	0.25
-T002480	706	st2	fugaLower	st2:2	ambiguous	27	27	26/1	1/16	0/1	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:101:1	""	T002480:706	26.0	0.0625
-T002480	707	st1	fugaUpper	st1:1	ambiguous	27	27	26/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:148:1	""	T002480:707	26.0	0.125
-T002480	708	st2	fugaLower	st2:2	ambiguous	27	27	26/1	1/4	0/1	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:195:1	""	T002480:708	26.0	0.25
-T002480	709	st2	fugaLower	st2:2	ambiguous	27	27	417/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:101:4	""	T002480:709	26.0625	0.0625
-T002480	710	st2	fugaLower	st2:2	ambiguous	27	27	209/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:101:7	""	T002480:710	26.125	0.0625
-T002480	711	st1	fugaUpper	st1:1	ambiguous	27	27	209/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:148:4	""	T002480:711	26.125	0.125
-T002480	712	st2	fugaLower	st2:2	ambiguous	27	27	419/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:101:9	""	T002480:712	26.1875	0.0625
-T002480	713	st1	fugaUpper	st1:1	ambiguous	27	27	105/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:49:4	""	T002480:713	26.25	0.0625
-T002480	714	st2	fugaLower	st2:2	ambiguous	27	27	105/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:101:11	""	T002480:714	26.25	0.25
-T002480	715	st1	fugaUpper	st1:1	ambiguous	27	27	105/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:148:7	""	T002480:715	26.25	0.125
-T002480	716	st2	fugaLower	st2:2	ambiguous	27	27	105/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:195:3	""	T002480:716	26.25	0.25
-T002480	717	st1	fugaUpper	st1:1	ambiguous	27	27	421/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:49:8	""	T002480:717	26.3125	0.0625
-T002480	718	st1	fugaUpper	st1:1	ambiguous	27	27	211/8	1/16	3/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:49:10	""	T002480:718	26.375	0.0625
-T002480	719	st1	fugaUpper	st1:1	ambiguous	27	27	211/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:148:9	""	T002480:719	26.375	0.125
-T002480	720	st1	fugaUpper	st1:1	ambiguous	27	27	423/16	1/16	7/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:49:12	""	T002480:720	26.4375	0.0625
-T002480	721	st1	fugaUpper	st1:1	ambiguous	27	27	53/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:49:14	""	T002480:721	26.5	0.0625
-T002480	722	st2	fugaLower	st2:2	ambiguous	27	27	53/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:101:14	""	T002480:722	26.5	0.125
-T002480	723	st1	fugaUpper	st1:1	ambiguous	27	27	53/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:148:11	""	T002480:723	26.5	0.125
-T002480	724	st2	fugaLower	st2:2	ambiguous	27	27	53/2	1/8	1/2	true	false	false						""	""	false					false	fuga.ly:195:11	""	T002480:724	26.5	0.125
-T002480	725	st1	fugaUpper	st1:1	ambiguous	27	27	425/16	1/8	9/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:49:16	""	T002480:725	26.5625	0.125
-T002480	726	st2	fugaLower	st2:2	ambiguous	27	27	213/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:101:17	""	T002480:726	26.625	0.125
-T002480	727	st1	fugaUpper	st1:1	ambiguous	27	27	213/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:148:13	""	T002480:727	26.625	0.125
-T002480	728	st2	fugaLower	st2:2	ambiguous	27	27	213/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:195:19	""	T002480:728	26.625	0.125
-T002480	729	st1	fugaUpper	st1:1	ambiguous	27	27	427/16	1/16	11/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:49:19	""	T002480:729	26.6875	0.0625
-T002480	730	st1	fugaUpper	st1:1	ambiguous	27	27	107/4	1/16	3/4	true	false	false						""	""	false					false	fuga.ly:49:25	""	T002480:730	26.75	0.0625
-T002480	731	st2	fugaLower	st2:2	ambiguous	27	27	107/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:101:19	""	T002480:731	26.75	0.125
-T002480	732	st1	fugaUpper	st1:1	ambiguous	27	27	107/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:148:15	""	T002480:732	26.75	0.125
-T002480	733	st2	fugaLower	st2:2	ambiguous	27	27	107/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:195:21	""	T002480:733	26.75	0.125
-T002480	734	st1	fugaUpper	st1:1	ambiguous	27	27	429/16	1/8	13/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:49:27	""	T002480:734	26.8125	0.125
-T002480	735	st2	fugaLower	st2:2	ambiguous	27	27	215/8	1/8	7/8	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:101:21	""	T002480:735	26.875	0.125
-T002480	736	st1	fugaUpper	st1:1	ambiguous	27	27	215/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:148:17	""	T002480:736	26.875	0.125
-T002480	737	st2	fugaLower	st2:2	ambiguous	27	27	215/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:195:23	""	T002480:737	26.875	0.125
-T002480	738	st1	fugaUpper	st1:1	ambiguous	27	27	431/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:49:30	""	T002480:738	26.9375	0.0625
-T002480	739	st1	fugaUpper	st1:1	ambiguous	28	28	27/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:50:1	""	T002480:739	27.0	0.125
-T002480	740	st2	fugaLower	st2:2	ambiguous	28	28	27/1	1/16	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:102:1	""	T002480:740	27.0	0.0625
-T002480	741	st1	fugaUpper	st1:1	ambiguous	28	28	27/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:149:1	""	T002480:741	27.0	0.125
-T002480	742	st2	fugaLower	st2:2	ambiguous	28	28	27/1	1/8	0/1	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:196:1	""	T002480:742	27.0	0.125
-T002480	743	st2	fugaLower	st2:2	ambiguous	28	28	433/16	1/16	1/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:102:5	""	T002480:743	27.0625	0.0625
-T002480	744	st1	fugaUpper	st1:1	ambiguous	28	28	217/8	1/8	1/8	true	false	false						""	""	false					false	fuga.ly:50:4	""	T002480:744	27.125	0.125
-T002480	745	st2	fugaLower	st2:2	ambiguous	28	28	217/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:102:7	""	T002480:745	27.125	0.0625
-T002480	746	st1	fugaUpper	st1:1	ambiguous	28	28	217/8	1/8	1/8	true	false	false						""	""	false					false	fuga.ly:149:3	""	T002480:746	27.125	0.125
-T002480	747	st2	fugaLower	st2:2	ambiguous	28	28	217/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:196:4	""	T002480:747	27.125	0.125
-T002480	748	st2	fugaLower	st2:2	ambiguous	28	28	435/16	1/16	3/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:102:9	""	T002480:748	27.1875	0.0625
-T002480	749	st1	fugaUpper	st1:1	ambiguous	28	28	109/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:50:6	""	T002480:749	27.25	0.0625
-T002480	750	st2	fugaLower	st2:2	ambiguous	28	28	109/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:102:11	""	T002480:750	27.25	0.25
-T002480	751	st1	fugaUpper	st1:1	ambiguous	28	28	109/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:149:5	""	T002480:751	27.25	0.25
-T002480	752	st2	fugaLower	st2:2	ambiguous	28	28	109/4	1/8	1/4	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:196:7	""	T002480:752	27.25	0.125
-T002480	753	st1	fugaUpper	st1:1	ambiguous	28	28	437/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:50:10	""	T002480:753	27.3125	0.0625
-T002480	754	st1	fugaUpper	st1:1	ambiguous	28	28	219/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:50:13	""	T002480:754	27.375	0.0625
-T002480	755	st2	fugaLower	st2:2	ambiguous	28	28	219/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	fuga.ly:196:9	""	T002480:755	27.375	0.125
-T002480	756	st1	fugaUpper	st1:1	ambiguous	28	28	439/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:50:15	""	T002480:756	27.4375	0.0625
-T002480	757	st1	fugaUpper	st1:1	ambiguous	28	28	55/2	1/4	1/2	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:50:17	""	T002480:757	27.5	0.25
-T002480	758	st2	fugaLower	st2:2	ambiguous	28	28	55/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:102:14	""	T002480:758	27.5	0.125
-T002480	759	st1	fugaUpper	st1:1	ambiguous	28	28	55/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:149:8	""	T002480:759	27.5	0.0625
-T002480	760	st2	fugaLower	st2:2	ambiguous	28	28	55/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:196:11	""	T002480:760	27.5	0.125
-T002480	761	st1	fugaUpper	st1:1	ambiguous	28	28	441/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:149:12	""	T002480:761	27.5625	0.0625
-T002480	762	st2	fugaLower	st2:2	ambiguous	28	28	221/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:102:17	""	T002480:762	27.625	0.125
-T002480	763	st1	fugaUpper	st1:1	ambiguous	28	28	221/8	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:149:14	""	T002480:763	27.625	0.0625
-T002480	764	st2	fugaLower	st2:2	ambiguous	28	28	221/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:196:13	""	T002480:764	27.625	0.125
-T002480	765	st1	fugaUpper	st1:1	ambiguous	28	28	443/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:149:16	""	T002480:765	27.6875	0.0625
-T002480	766	st1	fugaUpper	st1:1	ambiguous	28	28	111/4	1/16	3/4	true	false	false						""	""	false					false	fuga.ly:50:22	""	T002480:766	27.75	0.0625
-T002480	767	st2	fugaLower	st2:2	ambiguous	28	28	111/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:102:19	""	T002480:767	27.75	0.125
-T002480	768	st1	fugaUpper	st1:1	ambiguous	28	28	111/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:149:18	""	T002480:768	27.75	0.125
-T002480	769	st2	fugaLower	st2:2	ambiguous	28	28	111/4	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:196:15	""	T002480:769	27.75	0.125
-T002480	770	st1	fugaUpper	st1:1	ambiguous	28	28	445/16	1/8	13/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:50:31	""	T002480:770	27.8125	0.125
-T002480	771	st2	fugaLower	st2:2	ambiguous	28	28	223/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:102:21	""	T002480:771	27.875	0.125
-T002480	772	st1	fugaUpper	st1:1	ambiguous	28	28	223/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	fuga.ly:149:21	""	T002480:772	27.875	0.125
-T002480	773	st2	fugaLower	st2:2	ambiguous	28	28	223/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:196:17	""	T002480:773	27.875	0.125
-T002480	774	st1	fugaUpper	st1:1	ambiguous	28	28	447/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:50:34	""	T002480:774	27.9375	0.0625
-T002480	775	st1	fugaUpper	st1:1	ambiguous	29	29	28/1	1/16	0/1	true	false	false						""	""	false					false	fuga.ly:51:1	""	T002480:775	28.0	0.0625
-T002480	776	st2	fugaLower	st2:2	ambiguous	29	29	28/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:103:1	""	T002480:776	28.0	0.125
-T002480	777	st1	fugaUpper	st1:1	ambiguous	29	29	28/1	1/8	0/1	false	false	false	G	1	5	80		""	""	false					false	fuga.ly:150:1	""	T002480:777	28.0	0.125
-T002480	778	st2	fugaLower	st2:2	ambiguous	29	29	28/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:197:1	""	T002480:778	28.0	0.125
-T002480	779	st1	fugaUpper	st1:1	ambiguous	29	29	449/16	1/8	1/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:51:8	""	T002480:779	28.0625	0.125
-T002480	780	st2	fugaLower	st2:2	ambiguous	29	29	225/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:103:3	""	T002480:780	28.125	0.125
-T002480	781	st1	fugaUpper	st1:1	ambiguous	29	29	225/8	1/8	1/8	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:150:5	""	T002480:781	28.125	0.125
-T002480	782	st2	fugaLower	st2:2	ambiguous	29	29	225/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:197:3	""	T002480:782	28.125	0.125
-T002480	783	st1	fugaUpper	st1:1	ambiguous	29	29	451/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:51:11	""	T002480:783	28.1875	0.0625
-T002480	784	st1	fugaUpper	st1:1	ambiguous	29	29	113/4	1/16	1/4	true	false	false						""	""	false					false	fuga.ly:51:15	""	T002480:784	28.25	0.0625
-T002480	785	st2	fugaLower	st2:2	ambiguous	29	29	113/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:103:5	""	T002480:785	28.25	0.25
-T002480	786	st1	fugaUpper	st1:1	ambiguous	29	29	113/4	1/4	1/4	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:150:7	""	T002480:786	28.25	0.25
-T002480	787	st2	fugaLower	st2:2	ambiguous	29	29	113/4	1/4	1/4	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:197:5	""	T002480:787	28.25	0.25
-T002480	788	st1	fugaUpper	st1:1	ambiguous	29	29	453/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:51:22	""	T002480:788	28.3125	0.0625
-T002480	789	st1	fugaUpper	st1:1	ambiguous	29	29	227/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:51:24	""	T002480:789	28.375	0.0625
-T002480	790	st1	fugaUpper	st1:1	ambiguous	29	29	455/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:51:26	""	T002480:790	28.4375	0.0625
-T002480	791	st1	fugaUpper	st1:1	ambiguous	29	29	57/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:51:28	""	T002480:791	28.5	0.25
-T002480	792	st2	fugaLower	st2:2	ambiguous	29	29	57/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:103:8	""	T002480:792	28.5	0.25
-T002480	793	st1	fugaUpper	st1:1	ambiguous	29	29	57/2	1/16	1/2	true	false	false						""	""	false					false	fuga.ly:150:10	""	T002480:793	28.5	0.0625
-T002480	794	st2	fugaLower	st2:2	ambiguous	29	29	57/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:197:10	""	T002480:794	28.5	0.25
-T002480	795	st1	fugaUpper	st1:1	ambiguous	29	29	457/16	1/16	9/16	false	false	false	B	0	5	83		""	""	false					false	fuga.ly:150:14	""	T002480:795	28.5625	0.0625
-T002480	796	st1	fugaUpper	st1:1	ambiguous	29	29	229/8	1/16	5/8	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:150:16	""	T002480:796	28.625	0.0625
-T002480	797	st1	fugaUpper	st1:1	ambiguous	29	29	459/16	1/16	11/16	false	false	false	G	1	5	80		""	""	false					false	fuga.ly:150:18	""	T002480:797	28.6875	0.0625
-T002480	798	st1	fugaUpper	st1:1	ambiguous	29	29	115/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:51:31	""	T002480:798	28.75	0.125
-T002480	799	st2	fugaLower	st2:2	ambiguous	29	29	115/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:103:10	""	T002480:799	28.75	0.125
-T002480	800	st1	fugaUpper	st1:1	ambiguous	29	29	115/4	1/16	3/4	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:150:23	""	T002480:800	28.75	0.0625
-T002480	801	st2	fugaLower	st2:2	ambiguous	29	29	115/4	1/8	3/4	true	false	false						""	""	false					false	fuga.ly:197:12	""	T002480:801	28.75	0.125
-T002480	802	st1	fugaUpper	st1:1	ambiguous	29	29	461/16	1/16	13/16	false	false	false	G	0	5	79		""	""	false					false	fuga.ly:150:25	""	T002480:802	28.8125	0.0625
-T002480	803	st1	fugaUpper	st1:1	ambiguous	29	29	231/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:51:39	""	T002480:803	28.875	0.125
-T002480	804	st2	fugaLower	st2:2	ambiguous	29	29	231/8	1/8	7/8	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:103:13	""	T002480:804	28.875	0.125
-T002480	805	st1	fugaUpper	st1:1	ambiguous	29	29	231/8	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:150:27	""	T002480:805	28.875	0.0625
-T002480	806	st2	fugaLower	st2:2	ambiguous	29	29	231/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:197:21	""	T002480:806	28.875	0.125
-T002480	807	st1	fugaUpper	st1:1	ambiguous	29	29	463/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:150:30	""	T002480:807	28.9375	0.0625
-T002480	808	st1	fugaUpper	st1:1	ambiguous	30	30	29/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:53:1	""	T002480:808	29.0	0.25
-T002480	809	st2	fugaLower	st2:2	ambiguous	30	30	29/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:105:1	""	T002480:809	29.0	0.25
-T002480	810	st1	fugaUpper	st1:1	ambiguous	30	30	29/1	1/16	0/1	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:152:1	""	T002480:810	29.0	0.0625
-T002480	811	st2	fugaLower	st2:2	ambiguous	30	30	29/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:199:1	""	T002480:811	29.0	0.25
-T002480	812	st1	fugaUpper	st1:1	ambiguous	30	30	465/16	1/16	1/16	false	false	false	A	0	5	81		""	""	false					false	fuga.ly:152:3	""	T002480:812	29.0625	0.0625
-T002480	813	st1	fugaUpper	st1:1	ambiguous	30	30	233/8	1/16	1/8	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:152:5	""	T002480:813	29.125	0.0625
-T002480	814	st1	fugaUpper	st1:1	ambiguous	30	30	467/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:152:7	""	T002480:814	29.1875	0.0625
-T002480	815	st1	fugaUpper	st1:1	ambiguous	30	30	117/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:53:4	""	T002480:815	29.25	0.25
-T002480	816	st1	fugaUpper	st1:1	ambiguous	30	30	117/4	1/16	1/4	false	false	false	F	0	5	77		""	""	false					false	fuga.ly:152:9	""	T002480:816	29.25	0.0625
-T002480	817	st2	fugaLower	st2:2	ambiguous	30	30	117/4	1/4	1/4	true	false	false						""	""	false					false	fuga.ly:199:5	""	T002480:817	29.25	0.25
-T002480	818	st1	fugaUpper	st1:1	ambiguous	30	30	469/16	1/16	5/16	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:152:11	""	T002480:818	29.3125	0.0625
-T002480	819	st1	fugaUpper	st1:1	ambiguous	30	30	235/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	fuga.ly:152:14	""	T002480:819	29.375	0.0625
-T002480	820	st1	fugaUpper	st1:1	ambiguous	30	30	471/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	fuga.ly:152:17	""	T002480:820	29.4375	0.0625
-T002480	821	st1	fugaUpper	st1:1	ambiguous	30	30	59/2	1/2	1/2	true	false	false						""	""	false					false	fuga.ly:53:12	""	T002480:821	29.5	0.5
-T002480	822	st1	fugaUpper	st1:1	ambiguous	30	30	59/2	1/16	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:152:20	""	T002480:822	29.5	0.0625
-T002480	823	st2	fugaLower	st2:2	ambiguous	30	30	59/2	1/2	1/2	true	false	false						""	""	false					false	fuga.ly:199:12	""	T002480:823	29.5	0.5
-T002480	824	st1	fugaUpper	st1:1	ambiguous	30	30	473/16	1/16	9/16	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:152:22	""	T002480:824	29.5625	0.0625
-T002480	825	st1	fugaUpper	st1:1	ambiguous	30	30	237/8	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:152:24	""	T002480:825	29.625	0.0625
-T002480	826	st1	fugaUpper	st1:1	ambiguous	30	30	475/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:152:26	""	T002480:826	29.6875	0.0625
-T002480	827	st1	fugaUpper	st1:1	ambiguous	30	30	119/4	1/16	3/4	false	false	false	D	0	5	74		""	""	false					false	fuga.ly:152:28	""	T002480:827	29.75	0.0625
-T002480	828	st1	fugaUpper	st1:1	ambiguous	30	30	477/16	1/16	13/16	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:152:31	""	T002480:828	29.8125	0.0625
-T002480	829	st1	fugaUpper	st1:1	ambiguous	30	30	239/8	1/16	7/8	false	false	false	C	0	5	72		""	""	false					false	fuga.ly:152:34	""	T002480:829	29.875	0.0625
-T002480	830	st1	fugaUpper	st1:1	ambiguous	30	30	479/16	1/16	15/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:152:38	""	T002480:830	29.9375	0.0625
-T002480	831	st2	fugaLower	st2:2	ambiguous	31	31	30/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:106:1	""	T002480:831	30.0	0.5
-T002480	832	st1	fugaUpper	st1:1	ambiguous	31	31	30/1	1/16	0/1	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:153:1	""	T002480:832	30.0	0.0625
-T002480	833	st2	fugaLower	st2:2	ambiguous	31	31	30/1	1/2	0/1	true	false	false						""	""	false					false	fuga.ly:200:1	""	T002480:833	30.0	0.5
-T002480	834	st1	fugaUpper	st1:1	ambiguous	31	31	481/16	1/16	1/16	false	false	false	B	-1	4	70		""	""	false					false	fuga.ly:153:3	""	T002480:834	30.0625	0.0625
-T002480	835	st1	fugaUpper	st1:1	ambiguous	31	31	241/8	1/16	1/8	false	false	false	F	0	4	65		""	""	false					false	fuga.ly:153:7	""	T002480:835	30.125	0.0625
-T002480	836	st1	fugaUpper	st1:1	ambiguous	31	31	483/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:153:9	""	T002480:836	30.1875	0.0625
-T002480	837	st1	fugaUpper	st1:1	ambiguous	31	31	121/4	1/16	1/4	false	false	false	B	-1	4	70		""	""	false					false	fuga.ly:153:11	""	T002480:837	30.25	0.0625
-T002480	838	st1	fugaUpper	st1:1	ambiguous	31	31	485/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:153:16	""	T002480:838	30.3125	0.0625
-T002480	839	st1	fugaUpper	st1:1	ambiguous	31	31	243/8	1/16	3/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:153:19	""	T002480:839	30.375	0.0625
-T002480	840	st1	fugaUpper	st1:1	ambiguous	31	31	487/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:153:22	""	T002480:840	30.4375	0.0625
-T002480	841	st2	fugaLower	st2:2	ambiguous	31	31	61/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:106:4	""	T002480:841	30.5	0.25
-T002480	842	st1	fugaUpper	st1:1	ambiguous	31	31	61/2	1/16	1/2	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:153:25	""	T002480:842	30.5	0.0625
-T002480	843	st2	fugaLower	st2:2	ambiguous	31	31	61/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:200:8	""	T002480:843	30.5	0.25
-T002480	844	st1	fugaUpper	st1:1	ambiguous	31	31	489/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:153:30	""	T002480:844	30.5625	0.0625
-T002480	845	st1	fugaUpper	st1:1	ambiguous	31	31	245/8	1/16	5/8	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:153:32	""	T002480:845	30.625	0.0625
-T002480	846	st1	fugaUpper	st1:1	ambiguous	31	31	491/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:153:36	""	T002480:846	30.6875	0.0625
-T002480	847	st2	fugaLower	st2:2	ambiguous	31	31	123/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:106:8	""	T002480:847	30.75	0.25
-T002480	848	st1	fugaUpper	st1:1	ambiguous	31	31	123/4	1/16	3/4	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:153:38	""	T002480:848	30.75	0.0625
-T002480	849	st2	fugaLower	st2:2	ambiguous	31	31	123/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:200:11	""	T002480:849	30.75	0.25
-T002480	850	st1	fugaUpper	st1:1	ambiguous	31	31	493/16	1/16	13/16	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:153:42	""	T002480:850	30.8125	0.0625
-T002480	851	st1	fugaUpper	st1:1	ambiguous	31	31	247/8	1/16	7/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:153:45	""	T002480:851	30.875	0.0625
-T002480	852	st1	fugaUpper	st1:1	ambiguous	31	31	495/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:153:50	""	T002480:852	30.9375	0.0625
-T002480	853	st2	fugaLower	st2:2	ambiguous	32	32	31/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:107:2	""	T002480:853	31.0	0.25
-T002480	854	st2	fugaLower	st2:2	ambiguous	32	32	31/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:107:4	""	T002480:854	31.0	0.25
-T002480	855	st1	fugaUpper	st1:1	ambiguous	32	32	31/1	1/16	0/1	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:154:1	""	T002480:855	31.0	0.0625
-T002480	856	st2	fugaLower	st2:2	ambiguous	32	32	31/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:201:1	""	T002480:856	31.0	0.25
-T002480	857	st1	fugaUpper	st1:1	ambiguous	32	32	497/16	1/16	1/16	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:154:5	""	T002480:857	31.0625	0.0625
-T002480	858	st1	fugaUpper	st1:1	ambiguous	32	32	249/8	1/16	1/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:154:8	""	T002480:858	31.125	0.0625
-T002480	859	st1	fugaUpper	st1:1	ambiguous	32	32	499/16	1/16	3/16	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:154:11	""	T002480:859	31.1875	0.0625
-T002480	860	st1	fugaUpper	st1:1	ambiguous	32	32	125/4	1/16	1/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:154:25	""	T002480:860	31.25	0.0625
-T002480	861	st2	fugaLower	st2:1	ambiguous	32	32	501/16	1/16	5/16	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:154:41	""	T002480:861	31.3125	0.0625
-T002480	862	st2	fugaLower	st2:1	ambiguous	32	32	251/8	1/16	3/8	false	false	false	G	1	3	56		""	""	false					false	fuga.ly:154:45	""	T002480:862	31.375	0.0625
-T002480	863	st2	fugaLower	st2:1	ambiguous	32	32	503/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:154:49	""	T002480:863	31.4375	0.0625
-T002480	864	st1	fugaUpper	st1:2	ambiguous	32	32	63/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:107:23	""	T002480:864	31.5	0.25
-T002480	865	st2	fugaLower	st2:1	ambiguous	32	32	63/2	1/16	1/2	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:154:61	""	T002480:865	31.5	0.0625
-T002480	866	st1	fugaUpper	st1:2	ambiguous	32	32	63/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:201:29	""	T002480:866	31.5	0.25
-T002480	867	st2	fugaLower	st2:3	ambiguous	32	32	63/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:210:11	""	T002480:867	31.5	0.25
-T002480	868	st2	fugaLower	st2:1	ambiguous	32	32	505/16	1/16	9/16	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:154:63	""	T002480:868	31.5625	0.0625
-T002480	869	st2	fugaLower	st2:1	ambiguous	32	32	253/8	1/16	5/8	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:154:65	""	T002480:869	31.625	0.0625
-T002480	870	st2	fugaLower	st2:1	ambiguous	32	32	507/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	fuga.ly:154:67	""	T002480:870	31.6875	0.0625
-T002480	871	st1	fugaUpper	st1:2	ambiguous	32	32	127/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:107:26	""	T002480:871	31.75	0.25
-T002480	872	st2	fugaLower	st2:1	ambiguous	32	32	127/4	1/16	3/4	false	false	false	D	0	3	50		""	""	false					false	fuga.ly:154:69	""	T002480:872	31.75	0.0625
-T002480	873	st2	fugaLower	st2:2	ambiguous	32	32	127/4	1/4	3/4	true	false	false						""	""	false					false	fuga.ly:201:47	""	T002480:873	31.75	0.25
-T002480	874	st2	fugaLower	st2:1	ambiguous	32	32	509/16	1/16	13/16	false	false	false	F	0	2	41		""	""	false					false	fuga.ly:154:71	""	T002480:874	31.8125	0.0625
-T002480	875	st2	fugaLower	st2:1	ambiguous	32	32	255/8	1/16	7/8	false	false	false	C	0	3	48		""	""	false					false	fuga.ly:154:75	""	T002480:875	31.875	0.0625
-T002480	876	st2	fugaLower	st2:1	ambiguous	32	32	511/16	1/16	15/16	false	false	false	E	0	2	40		""	""	false					false	fuga.ly:154:78	""	T002480:876	31.9375	0.0625
-T002480	877	st1	fugaUpper	st1:1	ambiguous	33	33	32/1	1/16	0/1	true	false	false						""	""	false					false	fuga.ly:58:1	""	T002480:877	32.0	0.0625
-T002480	878	st1	fugaUpper	st1:2	ambiguous	33	33	32/1	1/4	0/1	true	false	false						""	""	false					false	fuga.ly:109:1	""	T002480:878	32.0	0.25
-T002480	879	st2	fugaLower	st2:1	ambiguous	33	33	32/1	1/4	0/1	true	false	false						""	""	false					false	fuga.ly:156:20	""	T002480:879	32.0	0.25
-T002480	880	st2	fugaLower	st2:2	ambiguous	33	33	32/1	1/2	0/1	false	false	false	D	1	2	39		""	""	false					false	fuga.ly:203:1	""	T002480:880	32.0	0.5
-T002480	881	st1	fugaUpper	st1:1	ambiguous	33	33	513/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	fuga.ly:58:5	""	T002480:881	32.0625	0.0625
-T002480	882	st1	fugaUpper	st1:1	ambiguous	33	33	257/8	1/16	1/8	false	false	false	A	0	4	69		""	""	false					false	fuga.ly:58:8	""	T002480:882	32.125	0.0625
-T002480	883	st1	fugaUpper	st1:1	ambiguous	33	33	515/16	1/16	3/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:58:10	""	T002480:883	32.1875	0.0625
-T002480	884	st1	fugaUpper	st1:1	ambiguous	33	33	129/4	1/4	1/4	false	false	false	A	0	4	69	start	""	""	false					false	fuga.ly:58:14	""	T002480:884	32.25	0.25
-T002480	885	st1	fugaUpper	st1:2	ambiguous	33	33	129/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:109:4	""	T002480:885	32.25	0.125
-T002480	886	st2	fugaLower	st2:1	ambiguous	33	33	129/4	1/8	1/4	true	false	false						""	""	false					false	fuga.ly:156:29	""	T002480:886	32.25	0.125
-T002480	887	st1	fugaUpper	st1:2	ambiguous	33	33	259/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	fuga.ly:109:7	""	T002480:887	32.375	0.125
-T002480	888	st2	fugaLower	st2:1	ambiguous	33	33	259/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:156:32	""	T002480:888	32.375	0.125
-T002480	889	st1	fugaUpper	st1:1	ambiguous	33	33	65/2	1/4	1/2	false	false	false	A	0	4	69	continue	""	""	false					false	fuga.ly:58:18	""	T002480:889	32.5	0.25
-T002480	890	st1	fugaUpper	st1:2	ambiguous	33	33	65/2	3/8	1/2	false	false	false	E	0	4	64		""	""	false					false	fuga.ly:109:11	""	T002480:890	32.5	0.375
-T002480	891	st2	fugaLower	st2:1	ambiguous	33	33	65/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false					false	fuga.ly:156:34	""	T002480:891	32.5	0.125
-T002480	892	st2	fugaLower	st2:2	ambiguous	33	33	65/2	1/2	1/2	false	false	false	C	0	2	36		""	""	false					false	fuga.ly:203:9	""	T002480:892	32.5	0.5
-T002480	893	st2	fugaLower	st2:1	ambiguous	33	33	261/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:156:36	""	T002480:893	32.625	0.0625
-T002480	894	st2	fugaLower	st2:1	ambiguous	33	33	523/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:156:40	""	T002480:894	32.6875	0.0625
-T002480	895	st1	fugaUpper	st1:1	ambiguous	33	33	131/4	3/16	3/4	false	false	false	A	0	4	69	stop	""	""	false					false	fuga.ly:58:22	""	T002480:895	32.75	0.1875
-T002480	896	st2	fugaLower	st2:1	ambiguous	33	33	131/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	fuga.ly:156:42	""	T002480:896	32.75	0.25
-T002480	897	st2	fugaLower	st2:3	ambiguous	33	33	131/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false					false	fuga.ly:211:25	""	T002480:897	32.75	0.25
-T002480	898	st1	fugaUpper	st1:2	ambiguous	33	33	263/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	fuga.ly:109:15	""	T002480:898	32.875	0.125
-T002480	899	st1	fugaUpper	st1:1	ambiguous	33	33	527/16	1/16	15/16	false	false	false	G	1	4	68		""	""	false					false	fuga.ly:58:26	""	T002480:899	32.9375	0.0625
-T002480	900	st1	fugaUpper	st1:1	ambiguous	34	34	33/1	1/1	0/1	false	false	false	A	0	4	69		""	""	true					false	fuga.ly:59:1	""	T002480:900	33.0	1.0
-T002480	901	st1	fugaUpper	st1:2	ambiguous	34	34	33/1	1/1	0/1	false	false	false	C	1	4	61		""	""	false					false	fuga.ly:110:1	""	T002480:901	33.0	1.0
-T002480	902	st2	fugaLower	st2:1	ambiguous	34	34	33/1	1/1	0/1	false	false	false	A	0	3	57		""	""	false					false	fuga.ly:157:1	""	T002480:902	33.0	1.0
-T002480	903	st2	fugaLower	st2:2	ambiguous	34	34	33/1	1/1	0/1	false	false	false	E	0	3	52		""	""	true					false	fuga.ly:204:14	""	T002480:903	33.0	1.0
-T002480	904	st2	fugaLower	st2:2	ambiguous	34	34	33/1	1/1	0/1	false	false	false	A	0	2	45		""	""	true					false	fuga.ly:204:17	""	T002480:904	33.0	1.0
+T002480	0	st1	one	st1:1	explicit	1	1	0/1	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:38:2	""	T002480:0	0.0	0.125
+T002480	1	st2	two	st2:2	explicit	1	1	0/1	3/2	0/1	false	false	false	C	1	3	49	start	""	""	false					false	bwv849a.ly:183:2	""	T002480:1	0.0	1.5
+T002480	2	st1	one	st1:1	explicit	1	1	1/8	1/8	1/8	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:38:8	""	T002480:2	0.125	0.125
+T002480	3	st1	one	st1:1	explicit	1	1	1/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:38:12	""	T002480:3	0.25	0.125
+T002480	4	st1	one	st1:1	explicit	1	1	3/8	1/8	3/8	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:38:15	""	T002480:4	0.375	0.125
+T002480	5	st1	one	st1:1	explicit	1	1	1/2	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:38:19	""	T002480:5	0.5	0.125
+T002480	6	st1	one	st1:1	explicit	1	1	5/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:38:22	""	T002480:6	0.625	0.125
+T002480	7	st1	one	st1:1	explicit	1	1	3/4	3/8	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:38:26	""	T002480:7	0.75	0.375
+T002480	8	st1	one	st1:2	explicit	1	1	3/4	1/2	3/4	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:86:7	""	T002480:8	0.75	0.5
+T002480	9	st1	one	st1:2	explicit	1	1	3/4	1/2	3/4	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:86:10	""	T002480:9	0.75	0.5
+T002480	10	st1	one	st1:1	explicit	1	1	9/8	1/8	9/8	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:38:42	""	T002480:10	1.125	0.125
+T002480	11	st1	one	st1:1	explicit	1	1	5/4	1/4	5/4	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:38:46	""	T002480:11	1.25	0.25
+T002480	12	st1	one	st1:2	explicit	1	1	5/4	1/4	5/4	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:86:26	""	T002480:12	1.25	0.25
+T002480	13	st1	one	st1:1	explicit	2	2	3/2	0/1	0/1	false	true	false	A	0	4	69		""	""	false					false	bwv849a.ly:39:16	""	T002480:13	1.5	0.0
+T002480	14	st1	one	st1:1	explicit	2	2	3/2	3/4	0/1	false	false	false	G	1	4	68	start	mordent_upper	""	false					false	bwv849a.ly:39:20	""	T002480:14	1.5	0.75
+T002480	15	st1	one	st1:2	explicit	2	2	3/2	3/4	0/1	false	false	false	E	0	4	64	start	""	""	false					false	bwv849a.ly:87:2	""	T002480:15	1.5	0.75
+T002480	16	st2	two	st2:1	explicit	2	2	3/2	1/8	0/1	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:136:2	""	T002480:16	1.5	0.125
+T002480	17	st2	two	st2:2	explicit	2	2	3/2	3/2	0/1	false	false	false	C	1	3	49	stop	""	""	false					false	bwv849a.ly:184:2	""	T002480:17	1.5	1.5
+T002480	18	st2	two	st2:1	explicit	2	2	13/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv849a.ly:136:8	""	T002480:18	1.625	0.125
+T002480	19	st2	two	st2:1	explicit	2	2	7/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:136:12	""	T002480:19	1.75	0.125
+T002480	20	st2	two	st2:1	explicit	2	2	15/8	1/8	3/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:136:15	""	T002480:20	1.875	0.125
+T002480	21	st2	two	st2:1	explicit	2	2	2/1	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:136:19	""	T002480:21	2.0	0.125
+T002480	22	st2	two	st2:1	explicit	2	2	17/8	1/8	5/8	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:136:22	""	T002480:22	2.125	0.125
+T002480	23	st2	two	st2:1	explicit	2	2	9/4	0/1	3/4	false	true	false	E	0	3	52		""	""	false					false	bwv849a.ly:136:42	""	T002480:23	2.25	0.0
+T002480	24	st2	two	st2:1	explicit	2	2	9/4	0/1	3/4	false	true	false	G	1	3	56		""	""	false					false	bwv849a.ly:136:46	""	T002480:24	2.25	0.0
+T002480	25	st1	one	st1:1	explicit	2	2	9/4	1/2	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	bwv849a.ly:39:35	""	T002480:25	2.25	0.5
+T002480	26	st1	one	st1:2	explicit	2	2	9/4	1/2	3/4	false	false	false	E	0	4	64	stop	""	""	false					false	bwv849a.ly:87:9	""	T002480:26	2.25	0.5
+T002480	27	st2	two	st2:1	explicit	2	2	9/4	3/8	3/4	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:136:54	""	T002480:27	2.25	0.375
+T002480	28	st2	two	st2:1	explicit	2	2	21/8	1/8	9/8	false	false	false	B	0	3	59		""	""	false					false	bwv849a.ly:136:60	""	T002480:28	2.625	0.125
+T002480	29	st1	one	st1:1	explicit	2	2	11/4	1/4	5/4	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:39:41	""	T002480:29	2.75	0.25
+T002480	30	st1	one	st1:2	explicit	2	2	11/4	1/4	5/4	false	false	false	F	1	4	66	start	""	""	false					false	bwv849a.ly:87:13	""	T002480:30	2.75	0.25
+T002480	31	st2	two	st2:1	explicit	2	2	11/4	1/4	5/4	false	false	false	A	0	3	57		""	""	false					false	bwv849a.ly:136:64	""	T002480:31	2.75	0.25
+T002480	32	st1	one	st1:1	explicit	3	3	3/1	1/8	0/1	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:40:2	""	T002480:32	3.0	0.125
+T002480	33	st1	one	st1:2	explicit	3	3	3/1	3/4	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	bwv849a.ly:88:2	""	T002480:33	3.0	0.75
+T002480	34	st2	two	st2:1	explicit	3	3	3/1	3/4	0/1	false	false	false	G	1	3	56	start	""	""	false					false	bwv849a.ly:137:2	""	T002480:34	3.0	0.75
+T002480	35	st2	two	st2:2	explicit	3	3	3/1	3/4	0/1	false	false	false	B	1	2	48	start	""	""	false					false	bwv849a.ly:185:2	""	T002480:35	3.0	0.75
+T002480	36	st1	one	st1:1	explicit	3	3	25/8	1/8	1/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:40:8	""	T002480:36	3.125	0.125
+T002480	37	st1	one	st1:1	explicit	3	3	13/4	1/8	1/4	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:40:12	""	T002480:37	3.25	0.125
+T002480	38	st1	one	st1:1	explicit	3	3	27/8	1/8	3/8	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:40:16	""	T002480:38	3.375	0.125
+T002480	39	st1	one	st1:1	explicit	3	3	7/2	1/8	1/2	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:40:20	""	T002480:39	3.5	0.125
+T002480	40	st1	one	st1:1	explicit	3	3	29/8	1/8	5/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:40:24	""	T002480:40	3.625	0.125
+T002480	41	st1	one	st1:1	explicit	3	3	15/4	3/8	3/4	false	false	false	G	1	5	80		""	""	false					false	bwv849a.ly:40:29	""	T002480:41	3.75	0.375
+T002480	42	st1	one	st1:2	explicit	3	3	15/4	1/2	3/4	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:88:9	""	T002480:42	3.75	0.5
+T002480	43	st1	one	st1:2	explicit	3	3	15/4	1/2	3/4	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:88:14	""	T002480:43	3.75	0.5
+T002480	44	st2	two	st2:1	explicit	3	3	15/4	1/2	3/4	false	false	false	G	1	3	56	stop	""	""	false					false	bwv849a.ly:137:11	""	T002480:44	3.75	0.5
+T002480	45	st2	two	st2:2	explicit	3	3	15/4	1/2	3/4	false	false	false	B	1	2	48	stop	""	""	false					false	bwv849a.ly:185:10	""	T002480:45	3.75	0.5
+T002480	46	st1	one	st1:1	explicit	3	3	33/8	1/8	9/8	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:40:46	""	T002480:46	4.125	0.125
+T002480	47	st1	one	st1:1	explicit	3	3	17/4	1/4	5/4	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:40:51	""	T002480:47	4.25	0.25
+T002480	48	st1	one	st1:2	explicit	3	3	17/4	1/4	5/4	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:88:30	""	T002480:48	4.25	0.25
+T002480	49	st1	one	st1:2	explicit	3	3	17/4	1/4	5/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:88:35	""	T002480:49	4.25	0.25
+T002480	50	st2	two	st2:1	explicit	3	3	17/4	1/4	5/4	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:137:17	""	T002480:50	4.25	0.25
+T002480	51	st2	two	st2:2	explicit	3	3	17/4	1/4	5/4	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:185:15	""	T002480:51	4.25	0.25
+T002480	52	st1	one	st1:1	explicit	4	4	9/2	0/1	0/1	false	true	false	E	0	5	76		""	""	false					false	bwv849a.ly:41:16	""	T002480:52	4.5	0.0
+T002480	53	st1	one	st1:1	explicit	4	4	9/2	3/4	0/1	false	false	false	D	1	5	75	start	""	""	false					false	bwv849a.ly:41:20	""	T002480:53	4.5	0.75
+T002480	54	st1	one	st1:2	explicit	4	4	9/2	3/4	0/1	false	false	false	G	1	4	68	start	""	""	false					false	bwv849a.ly:89:3	""	T002480:54	4.5	0.75
+T002480	55	st1	one	st1:2	explicit	4	4	9/2	3/4	0/1	false	false	false	B	1	4	72	start	""	""	false					false	bwv849a.ly:89:8	""	T002480:55	4.5	0.75
+T002480	56	st2	two	st2:1	explicit	4	4	9/2	1/8	0/1	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:138:2	""	T002480:56	4.5	0.125
+T002480	57	st2	two	st2:2	explicit	4	4	9/2	3/2	0/1	false	false	false	G	1	3	56	start	""	""	false					false	bwv849a.ly:186:2	""	T002480:57	4.5	1.5
+T002480	58	st2	two	st2:1	explicit	4	4	37/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:138:7	""	T002480:58	4.625	0.125
+T002480	59	st2	two	st2:1	explicit	4	4	19/4	1/8	1/4	false	false	false	B	1	3	60		""	""	false					false	bwv849a.ly:138:11	""	T002480:59	4.75	0.125
+T002480	60	st2	two	st2:1	explicit	4	4	39/8	1/8	3/8	false	false	false	A	1	3	58		""	""	false					false	bwv849a.ly:138:15	""	T002480:60	4.875	0.125
+T002480	61	st2	two	st2:1	explicit	4	4	5/1	1/8	1/2	false	false	false	B	1	3	60		""	""	false					false	bwv849a.ly:138:19	""	T002480:61	5.0	0.125
+T002480	62	st2	two	st2:1	explicit	4	4	41/8	1/8	5/8	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:138:23	""	T002480:62	5.125	0.125
+T002480	63	st2	two	st2:1	explicit	4	4	21/4	0/1	3/4	false	true	false	B	1	3	60		""	""	false					false	bwv849a.ly:138:44	""	T002480:63	5.25	0.0
+T002480	64	st2	two	st2:1	explicit	4	4	21/4	0/1	3/4	false	true	false	D	1	4	63		""	""	false					false	bwv849a.ly:138:49	""	T002480:64	5.25	0.0
+T002480	65	st1	one	st1:1	explicit	4	4	21/4	1/2	3/4	false	false	false	D	1	5	75	stop	""	""	false					false	bwv849a.ly:41:28	""	T002480:65	5.25	0.5
+T002480	66	st1	one	st1:2	explicit	4	4	21/4	1/2	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	bwv849a.ly:89:18	""	T002480:66	5.25	0.5
+T002480	67	st1	one	st1:2	explicit	4	4	21/4	1/2	3/4	false	false	false	B	1	4	72	stop	""	""	false					false	bwv849a.ly:89:23	""	T002480:67	5.25	0.5
+T002480	68	st2	two	st2:1	explicit	4	4	21/4	3/8	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:138:56	""	T002480:68	5.25	0.375
+T002480	69	st2	two	st2:1	explicit	4	4	45/8	1/8	9/8	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:138:62	""	T002480:69	5.625	0.125
+T002480	70	st1	one	st1:1	explicit	4	4	23/4	1/4	5/4	false	false	false	G	1	5	80		""	""	false					false	bwv849a.ly:41:33	""	T002480:70	5.75	0.25
+T002480	71	st1	one	st1:2	explicit	4	4	23/4	1/4	5/4	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:89:30	""	T002480:71	5.75	0.25
+T002480	72	st1	one	st1:2	explicit	4	4	23/4	1/4	5/4	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:89:35	""	T002480:72	5.75	0.25
+T002480	73	st2	two	st2:1	explicit	4	4	23/4	1/4	5/4	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:138:66	""	T002480:73	5.75	0.25
+T002480	74	st1	one	st1:1	explicit	5	5	6/1	0/1	0/1	false	true	false	D	1	5	75		""	""	false					false	bwv849a.ly:42:16	""	T002480:74	6.0	0.0
+T002480	75	st1	one	st1:1	explicit	5	5	6/1	1/8	0/1	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:42:21	""	T002480:75	6.0	0.125
+T002480	76	st1	one	st1:2	explicit	5	5	6/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:90:2	""	T002480:76	6.0	0.25
+T002480	77	st2	two	st2:1	explicit	5	5	6/1	3/4	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:139:2	""	T002480:77	6.0	0.75
+T002480	78	st2	two	st2:2	explicit	5	5	6/1	3/4	0/1	false	false	false	G	1	3	56	stop	""	""	false					false	bwv849a.ly:187:2	""	T002480:78	6.0	0.75
+T002480	79	st1	one	st1:1	explicit	5	5	49/8	1/8	1/8	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:42:26	""	T002480:79	6.125	0.125
+T002480	80	st1	one	st1:1	explicit	5	5	25/4	1/8	1/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:42:30	""	T002480:80	6.25	0.125
+T002480	81	st1	one	st1:2	explicit	5	5	25/4	1/4	1/4	true	false	false						""	""	false					false	bwv849a.ly:90:6	""	T002480:81	6.25	0.25
+T002480	82	st1	one	st1:1	explicit	5	5	51/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:42:34	""	T002480:82	6.375	0.125
+T002480	83	st1	one	st1:1	explicit	5	5	13/2	1/4	1/2	false	false	false	A	0	5	81	start	""	""	false					false	bwv849a.ly:42:37	""	T002480:83	6.5	0.25
+T002480	84	st1	one	st1:2	explicit	5	5	13/2	1/4	1/2	true	false	false						""	""	false					false	bwv849a.ly:90:9	""	T002480:84	6.5	0.25
+T002480	85	st1	one	st1:1	explicit	5	5	27/4	1/8	3/4	false	false	false	A	0	5	81	stop	""	""	false					false	bwv849a.ly:42:43	""	T002480:85	6.75	0.125
+T002480	86	st1	one	st1:2	explicit	5	5	27/4	3/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:90:12	""	T002480:86	6.75	0.75
+T002480	87	st2	two	st2:1	explicit	5	5	27/4	3/4	3/4	false	false	false	D	1	4	63	start	""	""	false					false	bwv849a.ly:139:7	""	T002480:87	6.75	0.75
+T002480	88	st2	two	st2:2	explicit	5	5	27/4	3/4	3/4	false	false	false	F	1	3	54	start	""	""	false					false	bwv849a.ly:187:9	""	T002480:88	6.75	0.75
+T002480	89	st1	one	st1:1	explicit	5	5	55/8	1/8	7/8	false	false	false	G	1	5	80		""	""	false					false	bwv849a.ly:42:47	""	T002480:89	6.875	0.125
+T002480	90	st1	one	st1:1	explicit	5	5	7/1	1/8	1/1	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:42:52	""	T002480:90	7.0	0.125
+T002480	91	st1	one	st1:1	explicit	5	5	57/8	1/8	9/8	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:42:56	""	T002480:91	7.125	0.125
+T002480	92	st1	one	st1:1	explicit	5	5	29/4	1/8	5/4	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:42:59	""	T002480:92	7.25	0.125
+T002480	93	st1	one	st1:1	explicit	5	5	59/8	1/8	11/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:42:63	""	T002480:93	7.375	0.125
+T002480	94	st1	one	st1:1	explicit	6	6	15/2	0/1	0/1	false	true	false	C	1	5	73		""	""	false					false	bwv849a.ly:44:16	""	T002480:94	7.5	0.0
+T002480	95	st1	one	st1:1	explicit	6	6	15/2	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:44:20	""	T002480:95	7.5	0.125
+T002480	96	st1	one	st1:2	explicit	6	6	15/2	1/4	0/1	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:92:2	""	T002480:96	7.5	0.25
+T002480	97	st2	two	st2:1	explicit	6	6	15/2	3/4	0/1	false	false	false	D	1	4	63	stop	""	""	false					false	bwv849a.ly:141:2	""	T002480:97	7.5	0.75
+T002480	98	st2	two	st2:2	explicit	6	6	15/2	3/4	0/1	false	false	false	F	1	3	54	stop	""	""	false					false	bwv849a.ly:189:2	""	T002480:98	7.5	0.75
+T002480	99	st1	one	st1:1	explicit	6	6	61/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:44:23	""	T002480:99	7.625	0.125
+T002480	100	st1	one	st1:1	explicit	6	6	31/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:44:26	""	T002480:100	7.75	0.125
+T002480	101	st1	one	st1:2	explicit	6	6	31/4	1/4	1/4	true	false	false						""	""	false					false	bwv849a.ly:92:8	""	T002480:101	7.75	0.25
+T002480	102	st1	one	st1:1	explicit	6	6	63/8	1/8	3/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:44:29	""	T002480:102	7.875	0.125
+T002480	103	st1	one	st1:1	explicit	6	6	8/1	1/4	1/2	false	false	false	G	1	5	80	start	""	""	false					false	bwv849a.ly:44:33	""	T002480:103	8.0	0.25
+T002480	104	st1	one	st1:2	explicit	6	6	8/1	1/4	1/2	true	false	false						""	""	false					false	bwv849a.ly:92:11	""	T002480:104	8.0	0.25
+T002480	105	st1	one	st1:1	explicit	6	6	33/4	1/8	3/4	false	false	false	G	1	5	80	stop	""	""	false					false	bwv849a.ly:44:41	""	T002480:105	8.25	0.125
+T002480	106	st1	one	st1:2	explicit	6	6	33/4	3/4	3/4	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:92:14	""	T002480:106	8.25	0.75
+T002480	107	st2	two	st2:1	explicit	6	6	33/4	3/4	3/4	false	false	false	C	1	4	61	start	""	""	false					false	bwv849a.ly:141:6	""	T002480:107	8.25	0.75
+T002480	108	st2	two	st2:2	explicit	6	6	33/4	3/4	3/4	false	false	false	E	0	3	52	start	""	""	false					false	bwv849a.ly:189:8	""	T002480:108	8.25	0.75
+T002480	109	st1	one	st1:1	explicit	6	6	67/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:44:47	""	T002480:109	8.375	0.125
+T002480	110	st1	one	st1:1	explicit	6	6	17/2	1/8	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:44:51	""	T002480:110	8.5	0.125
+T002480	111	st1	one	st1:1	explicit	6	6	69/8	1/8	9/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:44:54	""	T002480:111	8.625	0.125
+T002480	112	st1	one	st1:1	explicit	6	6	35/4	1/8	5/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:44:58	""	T002480:112	8.75	0.125
+T002480	113	st1	one	st1:1	explicit	6	6	71/8	1/8	11/8	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:44:62	""	T002480:113	8.875	0.125
+T002480	114	st1	one	st1:1	explicit	7	7	9/1	0/1	0/1	false	true	false	B	0	4	71		""	""	false					false	bwv849a.ly:45:16	""	T002480:114	9.0	0.0
+T002480	115	st1	one	st1:1	explicit	7	7	9/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:45:19	""	T002480:115	9.0	0.125
+T002480	116	st1	one	st1:2	explicit	7	7	9/1	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:93:2	""	T002480:116	9.0	0.25
+T002480	117	st2	two	st2:1	explicit	7	7	9/1	3/4	0/1	false	false	false	C	1	4	61	stop	""	""	false					false	bwv849a.ly:142:2	""	T002480:117	9.0	0.75
+T002480	118	st2	two	st2:2	explicit	7	7	9/1	3/4	0/1	false	false	false	E	0	3	52	stop	""	""	false					false	bwv849a.ly:190:2	""	T002480:118	9.0	0.75
+T002480	119	st1	one	st1:1	explicit	7	7	73/8	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:45:22	""	T002480:119	9.125	0.125
+T002480	120	st1	one	st1:1	explicit	7	7	37/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:45:27	""	T002480:120	9.25	0.125
+T002480	121	st1	one	st1:2	explicit	7	7	37/4	1/4	1/4	true	false	false						""	""	false					false	bwv849a.ly:93:7	""	T002480:121	9.25	0.25
+T002480	122	st1	one	st1:1	explicit	7	7	75/8	1/8	3/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:45:30	""	T002480:122	9.375	0.125
+T002480	123	st1	one	st1:1	explicit	7	7	19/2	1/4	1/2	false	false	false	F	1	5	78	start	""	""	false					false	bwv849a.ly:45:34	""	T002480:123	9.5	0.25
+T002480	124	st1	one	st1:2	explicit	7	7	19/2	1/4	1/2	true	false	false						""	""	false					false	bwv849a.ly:93:10	""	T002480:124	9.5	0.25
+T002480	125	st1	one	st1:1	explicit	7	7	39/4	1/8	3/4	false	false	false	F	1	5	78	stop	""	""	false					false	bwv849a.ly:45:41	""	T002480:125	9.75	0.125
+T002480	126	st1	one	st1:2	explicit	7	7	39/4	3/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:93:13	""	T002480:126	9.75	0.75
+T002480	127	st2	two	st2:1	explicit	7	7	39/4	3/4	3/4	false	false	false	B	0	3	59	start	""	""	false					false	bwv849a.ly:142:6	""	T002480:127	9.75	0.75
+T002480	128	st2	two	st2:2	explicit	7	7	39/4	3/4	3/4	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:190:7	""	T002480:128	9.75	0.75
+T002480	129	st1	one	st1:1	explicit	7	7	79/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:45:46	""	T002480:129	9.875	0.125
+T002480	130	st1	one	st1:1	explicit	7	7	10/1	1/8	1/1	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:45:49	""	T002480:130	10.0	0.125
+T002480	131	st1	one	st1:1	explicit	7	7	81/8	1/8	9/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:45:53	""	T002480:131	10.125	0.125
+T002480	132	st1	one	st1:1	explicit	7	7	41/4	1/8	5/4	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:45:57	""	T002480:132	10.25	0.125
+T002480	133	st1	one	st1:1	explicit	7	7	83/8	1/8	11/8	false	false	false	A	0	4	69		""	""	false					false	bwv849a.ly:45:60	""	T002480:133	10.375	0.125
+T002480	134	st1	one	st1:1	explicit	8	8	21/2	3/4	0/1	false	false	false	G	1	4	68	start	mordent_upper	""	false					false	bwv849a.ly:46:2	""	T002480:134	10.5	0.75
+T002480	135	st1	one	st1:2	explicit	8	8	21/2	3/4	0/1	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:94:2	""	T002480:135	10.5	0.75
+T002480	136	st2	two	st2:1	explicit	8	8	21/2	1/8	0/1	false	false	false	B	0	3	59	stop	""	""	false					false	bwv849a.ly:143:2	""	T002480:136	10.5	0.125
+T002480	137	st2	two	st2:2	explicit	8	8	21/2	3/2	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:191:2	""	T002480:137	10.5	1.5
+T002480	138	st2	two	st2:1	explicit	8	8	85/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv849a.ly:143:6	""	T002480:138	10.625	0.125
+T002480	139	st2	two	st2:1	explicit	8	8	43/4	1/8	1/4	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:143:9	""	T002480:139	10.75	0.125
+T002480	140	st2	two	st2:1	explicit	8	8	87/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv849a.ly:143:14	""	T002480:140	10.875	0.125
+T002480	141	st2	two	st2:1	explicit	8	8	11/1	1/8	1/2	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:143:18	""	T002480:141	11.0	0.125
+T002480	142	st2	two	st2:1	explicit	8	8	89/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:143:23	""	T002480:142	11.125	0.125
+T002480	143	st2	two	st2:1	explicit	8	8	45/4	0/1	3/4	false	true	false	G	1	3	56		""	""	false					false	bwv849a.ly:143:42	""	T002480:143	11.25	0.0
+T002480	144	st2	two	st2:1	explicit	8	8	45/4	0/1	3/4	false	true	false	B	0	3	59		""	""	false					false	bwv849a.ly:143:48	""	T002480:144	11.25	0.0
+T002480	145	st1	one	st1:1	explicit	8	8	45/4	3/8	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	bwv849a.ly:46:17	""	T002480:145	11.25	0.375
+T002480	146	st2	two	st2:1	explicit	8	8	45/4	3/8	3/4	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:143:54	""	T002480:146	11.25	0.375
+T002480	147	st1	one	st1:1	explicit	8	8	93/8	1/8	9/8	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:46:24	""	T002480:147	11.625	0.125
+T002480	148	st1	one	st1:2	explicit	8	8	93/8	1/8	9/8	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:94:11	""	T002480:148	11.625	0.125
+T002480	149	st2	two	st2:1	explicit	8	8	93/8	1/8	9/8	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:143:59	""	T002480:149	11.625	0.125
+T002480	150	st1	one	st1:1	explicit	8	8	47/4	1/4	5/4	false	false	false	A	0	4	69	start	mordent	""	false					false	bwv849a.ly:46:29	""	T002480:150	11.75	0.25
+T002480	151	st2	two	st2:1	explicit	8	8	47/4	1/4	5/4	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:143:64	""	T002480:151	11.75	0.25
+T002480	152	st1	one	st1:1	explicit	9	9	12/1	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	bwv849a.ly:47:2	""	T002480:152	12.0	0.125
+T002480	153	st2	two	st2:1	explicit	9	9	12/1	3/2	0/1	false	false	false	B	1	3	60	start	""	""	false					false	bwv849a.ly:144:2	""	T002480:153	12.0	1.5
+T002480	154	st2	two	st2:2	explicit	9	9	12/1	3/4	0/1	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:192:2	""	T002480:154	12.0	0.75
+T002480	155	st1	one	st1:1	explicit	9	9	97/8	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:47:6	""	T002480:155	12.125	0.125
+T002480	156	st1	one	st1:1	explicit	9	9	49/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:47:11	""	T002480:156	12.25	0.125
+T002480	157	st1	one	st1:1	explicit	9	9	99/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv849a.ly:47:15	""	T002480:157	12.375	0.125
+T002480	158	st1	one	st1:1	explicit	9	9	25/2	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv849a.ly:47:18	""	T002480:158	12.5	0.125
+T002480	159	st1	one	st1:1	explicit	9	9	101/8	1/8	5/8	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:47:22	""	T002480:159	12.625	0.125
+T002480	160	st1	one	st1:1	explicit	9	9	51/4	1/8	3/4	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:47:36	""	T002480:160	12.75	0.125
+T002480	161	st2	two	st2:2	explicit	9	9	51/4	3/8	3/4	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:192:8	""	T002480:161	12.75	0.375
+T002480	162	st1	one	st1:1	explicit	9	9	103/8	1/8	7/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:47:41	""	T002480:162	12.875	0.125
+T002480	163	st1	one	st1:1	explicit	9	9	13/1	1/8	1/1	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:47:45	""	T002480:163	13.0	0.125
+T002480	164	st1	one	st1:1	explicit	9	9	105/8	1/8	9/8	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:47:49	""	T002480:164	13.125	0.125
+T002480	165	st2	two	st2:2	explicit	9	9	105/8	1/8	9/8	false	false	false	F	1	3	54		""	""	false					false	bwv849a.ly:192:15	""	T002480:165	13.125	0.125
+T002480	166	st1	one	st1:1	explicit	9	9	53/4	1/8	5/4	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:47:53	""	T002480:166	13.25	0.125
+T002480	167	st2	two	st2:2	explicit	9	9	53/4	1/4	5/4	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:192:20	""	T002480:167	13.25	0.25
+T002480	168	st1	one	st1:1	explicit	9	9	107/8	1/8	11/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:47:57	""	T002480:168	13.375	0.125
+T002480	169	st1	one	st1:1	explicit	10	10	27/2	1/8	0/1	false	false	false	A	0	5	81		""	""	false					false	bwv849a.ly:48:2	""	T002480:169	13.5	0.125
+T002480	170	st2	two	st2:1	explicit	10	10	27/2	3/8	0/1	false	false	false	B	1	3	60	stop	""	""	false					false	bwv849a.ly:145:2	""	T002480:170	13.5	0.375
+T002480	171	st2	two	st2:2	explicit	10	10	27/2	3/4	0/1	false	false	false	C	1	3	49	start	""	""	false					false	bwv849a.ly:193:2	""	T002480:171	13.5	0.75
+T002480	172	st1	one	st1:1	explicit	10	10	109/8	1/8	1/8	false	false	false	G	1	5	80		""	""	false					false	bwv849a.ly:48:6	""	T002480:172	13.625	0.125
+T002480	173	st1	one	st1:1	explicit	10	10	55/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:48:11	""	T002480:173	13.75	0.125
+T002480	174	st1	one	st1:1	explicit	10	10	111/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:48:15	""	T002480:174	13.875	0.125
+T002480	175	st2	two	st2:1	explicit	10	10	111/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:145:8	""	T002480:175	13.875	0.125
+T002480	176	st1	one	st1:1	explicit	10	10	14/1	1/8	1/2	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:48:18	""	T002480:176	14.0	0.125
+T002480	177	st2	two	st2:1	explicit	10	10	14/1	1/4	1/2	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:145:13	""	T002480:177	14.0	0.25
+T002480	178	st1	one	st1:1	explicit	10	10	113/8	1/8	5/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:48:22	""	T002480:178	14.125	0.125
+T002480	179	st1	one	st1:1	explicit	10	10	57/4	3/4	3/4	false	false	false	E	0	5	76	start	""	""	false					false	bwv849a.ly:48:36	""	T002480:179	14.25	0.75
+T002480	180	st1	one	st1:2	explicit	10	10	57/4	1/8	3/4	true	false	false						""	""	false					false	bwv849a.ly:96:6	""	T002480:180	14.25	0.125
+T002480	181	st2	two	st2:1	explicit	10	10	57/4	3/4	3/4	false	false	false	C	1	4	61		""	""	false					false	bwv849a.ly:145:18	""	T002480:181	14.25	0.75
+T002480	182	st2	two	st2:2	explicit	10	10	57/4	3/8	3/4	false	false	false	C	1	3	49	stop	""	""	false					false	bwv849a.ly:193:11	""	T002480:182	14.25	0.375
+T002480	183	st1	one	st1:2	explicit	10	10	115/8	1/8	7/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:96:9	""	T002480:183	14.375	0.125
+T002480	184	st1	one	st1:2	explicit	10	10	29/2	1/8	1/1	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:96:15	""	T002480:184	14.5	0.125
+T002480	185	st1	one	st1:2	explicit	10	10	117/8	1/8	9/8	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:96:19	""	T002480:185	14.625	0.125
+T002480	186	st2	two	st2:2	explicit	10	10	117/8	1/8	9/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:193:17	""	T002480:186	14.625	0.125
+T002480	187	st1	one	st1:2	explicit	10	10	59/4	1/8	5/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:96:22	""	T002480:187	14.75	0.125
+T002480	188	st2	two	st2:2	explicit	10	10	59/4	1/4	5/4	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:193:22	""	T002480:188	14.75	0.25
+T002480	189	st1	one	st1:2	explicit	10	10	119/8	1/8	11/8	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:96:26	""	T002480:189	14.875	0.125
+T002480	190	st1	one	st1:2	explicit	11	11	15/1	0/1	0/1	false	true	false	G	1	4	68		""	""	false					false	bwv849a.ly:98:16	""	T002480:190	15.0	0.0
+T002480	191	st1	one	st1:1	explicit	11	11	15/1	3/8	0/1	false	false	false	E	0	5	76	stop	""	""	false					false	bwv849a.ly:50:2	""	T002480:191	15.0	0.375
+T002480	192	st1	one	st1:2	explicit	11	11	15/1	3/8	0/1	false	false	false	F	2	4	67		""	""	false					false	bwv849a.ly:98:21	""	T002480:192	15.0	0.375
+T002480	193	st2	two	st2:1	explicit	11	11	15/1	1/8	0/1	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:147:2	""	T002480:193	15.0	0.125
+T002480	194	st2	two	st2:1	explicit	11	11	121/8	1/8	1/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:147:8	""	T002480:194	15.125	0.125
+T002480	195	st2	two	st2:1	explicit	11	11	61/4	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:147:12	""	T002480:195	15.25	0.125
+T002480	196	st1	one	st1:1	explicit	11	11	123/8	1/8	3/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:50:7	""	T002480:196	15.375	0.125
+T002480	197	st1	one	st1:2	explicit	11	11	123/8	1/8	3/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:98:28	""	T002480:197	15.375	0.125
+T002480	198	st2	two	st2:1	explicit	11	11	123/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:147:16	""	T002480:198	15.375	0.125
+T002480	199	st1	one	st1:1	explicit	11	11	31/2	1/4	1/2	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:50:12	""	T002480:199	15.5	0.25
+T002480	200	st1	one	st1:2	explicit	11	11	31/2	1/4	1/2	false	false	false	A	1	4	70		mordent	""	false					false	bwv849a.ly:98:34	""	T002480:200	15.5	0.25
+T002480	201	st2	two	st2:1	explicit	11	11	31/2	1/8	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:147:19	""	T002480:201	15.5	0.125
+T002480	202	st2	two	st2:1	explicit	11	11	125/8	1/8	5/8	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:147:23	""	T002480:202	15.625	0.125
+T002480	203	st1	one	st1:1	explicit	11	11	63/4	3/8	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:50:17	""	T002480:203	15.75	0.375
+T002480	204	st1	one	st1:2	explicit	11	11	63/4	3/8	3/4	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:98:48	""	T002480:204	15.75	0.375
+T002480	205	st2	two	st2:1	explicit	11	11	63/4	1/8	3/4	false	false	false	F	2	2	43		""	""	false					false	bwv849a.ly:147:27	""	T002480:205	15.75	0.125
+T002480	206	st2	two	st2:1	explicit	11	11	127/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:147:32	""	T002480:206	15.875	0.125
+T002480	207	st2	two	st2:1	explicit	11	11	16/1	1/8	1/1	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:147:35	""	T002480:207	16.0	0.125
+T002480	208	st1	one	st1:1	explicit	11	11	129/8	1/8	9/8	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:50:23	""	T002480:208	16.125	0.125
+T002480	209	st1	one	st1:2	explicit	11	11	129/8	1/8	9/8	false	false	false	E	1	4	65		""	""	false					false	bwv849a.ly:98:55	""	T002480:209	16.125	0.125
+T002480	210	st2	two	st2:1	explicit	11	11	129/8	1/8	9/8	false	false	false	G	1	2	44		""	""	false					false	bwv849a.ly:147:39	""	T002480:210	16.125	0.125
+T002480	211	st1	one	st1:1	explicit	11	11	65/4	1/4	5/4	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:50:27	""	T002480:211	16.25	0.25
+T002480	212	st1	one	st1:2	explicit	11	11	65/4	1/4	5/4	false	false	false	F	2	4	67	start	mordent	""	false					false	bwv849a.ly:98:60	""	T002480:212	16.25	0.25
+T002480	213	st2	two	st2:1	explicit	11	11	65/4	1/8	5/4	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:147:44	""	T002480:213	16.25	0.125
+T002480	214	st2	two	st2:1	explicit	11	11	131/8	1/8	11/8	false	false	false	F	2	2	43		""	""	false					false	bwv849a.ly:147:48	""	T002480:214	16.375	0.125
+T002480	215	st1	one	st1:1	explicit	12	12	33/2	1/8	0/1	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:51:2	""	T002480:215	16.5	0.125
+T002480	216	st1	one	st1:2	explicit	12	12	33/2	1/8	0/1	false	false	false	F	2	4	67	stop	""	""	false					false	bwv849a.ly:99:2	""	T002480:216	16.5	0.125
+T002480	217	st2	two	st2:1	explicit	12	12	33/2	3/4	0/1	false	false	false	C	1	2	37	start	""	""	false					false	bwv849a.ly:148:2	""	T002480:217	16.5	0.75
+T002480	218	st1	one	st1:1	explicit	12	12	133/8	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:51:7	""	T002480:218	16.625	0.125
+T002480	219	st1	one	st1:1	explicit	12	12	67/4	1/8	1/4	false	false	false	F	2	4	67		""	""	false					false	bwv849a.ly:51:12	""	T002480:219	16.75	0.125
+T002480	220	st1	one	st1:1	explicit	12	12	135/8	1/8	3/8	false	false	false	E	1	4	65		""	""	false					false	bwv849a.ly:51:17	""	T002480:220	16.875	0.125
+T002480	221	st1	one	st1:1	explicit	12	12	17/1	1/8	1/2	false	false	false	F	2	4	67		""	""	false					false	bwv849a.ly:51:21	""	T002480:221	17.0	0.125
+T002480	222	st1	one	st1:1	explicit	12	12	137/8	1/8	5/8	false	false	false	D	1	4	63		""	""	false					false	bwv849a.ly:51:26	""	T002480:222	17.125	0.125
+T002480	223	st1	one	st1:1	explicit	12	12	69/4	3/4	3/4	false	false	false	D	1	5	75	start	""	""	false					false	bwv849a.ly:51:30	""	T002480:223	17.25	0.75
+T002480	224	st1	one	st1:2	explicit	12	12	69/4	1/2	3/4	false	false	false	F	2	4	67		""	""	false					false	bwv849a.ly:99:15	""	T002480:224	17.25	0.5
+T002480	225	st1	one	st1:2	explicit	12	12	69/4	1/2	3/4	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:99:20	""	T002480:225	17.25	0.5
+T002480	226	st2	two	st2:1	explicit	12	12	69/4	1/8	3/4	false	false	false	C	1	2	37	stop	""	""	false					false	bwv849a.ly:148:10	""	T002480:226	17.25	0.125
+T002480	227	st2	two	st2:1	explicit	12	12	139/8	1/8	7/8	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:148:15	""	T002480:227	17.375	0.125
+T002480	228	st2	two	st2:1	explicit	12	12	35/2	1/8	1/1	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:148:20	""	T002480:228	17.5	0.125
+T002480	229	st2	two	st2:1	explicit	12	12	141/8	1/8	9/8	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:148:23	""	T002480:229	17.625	0.125
+T002480	230	st1	one	st1:2	explicit	12	12	71/4	1/4	5/4	false	false	false	G	1	4	68	start	""	""	false					false	bwv849a.ly:99:26	""	T002480:230	17.75	0.25
+T002480	231	st2	two	st2:1	explicit	12	12	71/4	1/8	5/4	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:148:27	""	T002480:231	17.75	0.125
+T002480	232	st2	two	st2:1	explicit	12	12	143/8	1/8	11/8	false	false	false	G	1	2	44		""	""	false					false	bwv849a.ly:148:30	""	T002480:232	17.875	0.125
+T002480	233	st1	one	st1:1	explicit	13	13	18/1	1/8	0/1	false	false	false	D	1	5	75	stop	""	""	false					false	bwv849a.ly:52:2	""	T002480:233	18.0	0.125
+T002480	234	st1	one	st1:2	explicit	13	13	18/1	3/4	0/1	false	false	false	G	1	4	68	continue	""	""	false					false	bwv849a.ly:100:2	""	T002480:234	18.0	0.75
+T002480	235	st2	two	st2:2	explicit	13	13	18/1	3/8	0/1	false	false	false	E	0	3	52		mordent	""	false					false	bwv849a.ly:197:2	""	T002480:235	18.0	0.375
+T002480	236	st1	one	st1:1	explicit	13	13	145/8	1/8	1/8	false	false	false	B	1	4	72		""	""	false					false	bwv849a.ly:52:7	""	T002480:236	18.125	0.125
+T002480	237	st1	one	st1:1	explicit	13	13	73/4	1/8	1/4	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:52:11	""	T002480:237	18.25	0.125
+T002480	238	st1	one	st1:1	explicit	13	13	147/8	1/8	3/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:52:15	""	T002480:238	18.375	0.125
+T002480	239	st2	two	st2:2	explicit	13	13	147/8	1/8	3/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:197:16	""	T002480:239	18.375	0.125
+T002480	240	st1	one	st1:1	explicit	13	13	37/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:52:19	""	T002480:240	18.5	0.125
+T002480	241	st2	two	st2:2	explicit	13	13	37/2	1/4	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:197:21	""	T002480:241	18.5	0.25
+T002480	242	st1	one	st1:1	explicit	13	13	149/8	1/8	5/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:52:22	""	T002480:242	18.625	0.125
+T002480	243	st1	one	st1:1	explicit	13	13	75/4	0/1	3/4	false	true	false	C	1	5	73		""	""	false					false	bwv849a.ly:52:40	""	T002480:243	18.75	0.0
+T002480	244	st1	one	st1:1	explicit	13	13	75/4	3/8	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:52:44	""	T002480:244	18.75	0.375
+T002480	245	st1	one	st1:2	explicit	13	13	75/4	1/2	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	bwv849a.ly:100:11	""	T002480:245	18.75	0.5
+T002480	246	st2	two	st2:1	explicit	13	13	75/4	3/4	3/4	false	false	false	D	1	3	51	start	""	""	false					false	bwv849a.ly:149:6	""	T002480:246	18.75	0.75
+T002480	247	st2	two	st2:2	explicit	13	13	75/4	1/2	3/4	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:197:26	""	T002480:247	18.75	0.5
+T002480	248	st1	one	st1:1	explicit	13	13	153/8	1/8	9/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:52:49	""	T002480:248	19.125	0.125
+T002480	249	st1	one	st1:1	explicit	13	13	77/4	1/4	5/4	false	false	false	A	1	4	70		turn	""	false					false	bwv849a.ly:52:54	""	T002480:249	19.25	0.25
+T002480	250	st1	one	st1:2	explicit	13	13	77/4	1/4	5/4	false	false	false	F	2	4	67		""	""	false					false	bwv849a.ly:100:17	""	T002480:250	19.25	0.25
+T002480	251	st2	two	st2:2	explicit	13	13	77/4	1/4	5/4	false	false	false	D	1	2	39		""	""	false					false	bwv849a.ly:197:31	""	T002480:251	19.25	0.25
+T002480	252	st1	one	st1:1	explicit	14	14	39/2	3/4	0/1	false	false	false	G	1	4	68	start	""	""	false					false	bwv849a.ly:53:13	""	T002480:252	19.5	0.75
+T002480	253	st1	one	st1:1	explicit	14	14	39/2	3/4	0/1	false	false	false	D	1	4	63	start	""	""	false					false	bwv849a.ly:53:18	""	T002480:253	19.5	0.75
+T002480	254	st1	one	st1:1	explicit	14	14	39/2	3/4	0/1	false	false	false	B	0	3	59	start	""	""	false					false	bwv849a.ly:53:22	""	T002480:254	19.5	0.75
+T002480	255	st2	two	st2:1	explicit	14	14	39/2	1/8	0/1	false	false	false	D	1	3	51	stop	""	""	false					false	bwv849a.ly:150:2	""	T002480:255	19.5	0.125
+T002480	256	st2	two	st2:2	explicit	14	14	39/2	3/4	0/1	false	false	false	G	1	2	44	start	""	""	false					false	bwv849a.ly:198:2	""	T002480:256	19.5	0.75
+T002480	257	st2	two	st2:1	explicit	14	14	157/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:150:7	""	T002480:257	19.625	0.125
+T002480	258	st2	two	st2:1	explicit	14	14	79/4	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:150:11	""	T002480:258	19.75	0.125
+T002480	259	st2	two	st2:1	explicit	14	14	159/8	1/8	3/8	false	false	false	A	1	2	46		""	""	false					false	bwv849a.ly:150:14	""	T002480:259	19.875	0.125
+T002480	260	st2	two	st2:1	explicit	14	14	20/1	1/8	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:150:18	""	T002480:260	20.0	0.125
+T002480	261	st2	two	st2:1	explicit	14	14	161/8	1/8	5/8	false	false	false	G	1	2	44		""	""	false					false	bwv849a.ly:150:21	""	T002480:261	20.125	0.125
+T002480	262	st1	one	st1:1	explicit	14	14	81/4	1/2	3/4	false	false	false	G	1	4	68	stop	""	""	false					false	bwv849a.ly:53:40	""	T002480:262	20.25	0.5
+T002480	263	st1	one	st1:1	explicit	14	14	81/4	1/2	3/4	false	false	false	D	1	4	63	stop	""	""	false					false	bwv849a.ly:53:45	""	T002480:263	20.25	0.5
+T002480	264	st1	one	st1:1	explicit	14	14	81/4	1/2	3/4	false	false	false	B	0	3	59	stop	""	""	false					false	bwv849a.ly:53:49	""	T002480:264	20.25	0.5
+T002480	265	st2	two	st2:1	explicit	14	14	81/4	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:150:26	""	T002480:265	20.25	0.125
+T002480	266	st2	two	st2:2	explicit	14	14	81/4	3/4	3/4	false	false	false	G	1	2	44	stop	""	""	false					false	bwv849a.ly:198:11	""	T002480:266	20.25	0.75
+T002480	267	st2	two	st2:1	explicit	14	14	163/8	1/8	7/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:150:29	""	T002480:267	20.375	0.125
+T002480	268	st2	two	st2:1	explicit	14	14	41/2	1/8	1/1	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:150:33	""	T002480:268	20.5	0.125
+T002480	269	st2	two	st2:1	explicit	14	14	165/8	1/8	9/8	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:150:38	""	T002480:269	20.625	0.125
+T002480	270	st1	one	st1:1	explicit	14	14	83/4	1/4	5/4	false	false	false	B	0	4	71	start	mordent	""	false					false	bwv849a.ly:53:54	""	T002480:270	20.75	0.25
+T002480	271	st2	two	st2:1	explicit	14	14	83/4	1/8	5/4	false	false	false	F	1	3	54		""	""	false					false	bwv849a.ly:150:41	""	T002480:271	20.75	0.125
+T002480	272	st2	two	st2:1	explicit	14	14	167/8	1/8	11/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:150:45	""	T002480:272	20.875	0.125
+T002480	273	st1	one	st1:1	explicit	15	15	21/1	1/8	0/1	false	false	false	B	0	4	71	stop	""	""	false					false	bwv849a.ly:54:2	""	T002480:273	21.0	0.125
+T002480	274	st2	two	st2:1	explicit	15	15	21/1	3/4	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv849a.ly:151:2	""	T002480:274	21.0	0.75
+T002480	275	st2	two	st2:2	explicit	15	15	21/1	1/8	0/1	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:199:2	""	T002480:275	21.0	0.125
+T002480	276	st1	one	st1:1	explicit	15	15	169/8	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	bwv849a.ly:54:6	""	T002480:276	21.125	0.125
+T002480	277	st2	two	st2:2	explicit	15	15	169/8	1/8	1/8	false	false	false	D	1	3	51		""	""	false					false	bwv849a.ly:199:7	""	T002480:277	21.125	0.125
+T002480	278	st1	one	st1:1	explicit	15	15	85/4	1/8	1/4	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:54:11	""	T002480:278	21.25	0.125
+T002480	279	st2	two	st2:2	explicit	15	15	85/4	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:199:11	""	T002480:279	21.25	0.125
+T002480	280	st1	one	st1:1	explicit	15	15	171/8	1/8	3/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:54:15	""	T002480:280	21.375	0.125
+T002480	281	st2	two	st2:2	explicit	15	15	171/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	bwv849a.ly:199:15	""	T002480:281	21.375	0.125
+T002480	282	st1	one	st1:1	explicit	15	15	43/2	1/4	1/2	false	false	false	E	0	5	76	start	""	""	false					false	bwv849a.ly:54:19	""	T002480:282	21.5	0.25
+T002480	283	st2	two	st2:2	explicit	15	15	43/2	1/8	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv849a.ly:199:18	""	T002480:283	21.5	0.125
+T002480	284	st2	two	st2:2	explicit	15	15	173/8	1/8	5/8	false	false	false	A	1	2	46	start	""	""	false					false	bwv849a.ly:199:22	""	T002480:284	21.625	0.125
+T002480	285	st1	one	st1:1	explicit	15	15	87/4	1/8	3/4	false	false	false	E	0	5	76	stop	""	""	false					false	bwv849a.ly:54:25	""	T002480:285	21.75	0.125
+T002480	286	st2	two	st2:1	explicit	15	15	87/4	3/8	3/4	false	false	false	F	1	3	54		mordent	""	false					false	bwv849a.ly:151:7	""	T002480:286	21.75	0.375
+T002480	287	st2	two	st2:2	explicit	15	15	87/4	3/4	3/4	false	false	false	A	1	2	46	stop	""	""	false					false	bwv849a.ly:199:28	""	T002480:287	21.75	0.75
+T002480	288	st1	one	st1:1	explicit	15	15	175/8	1/8	7/8	false	false	false	D	1	5	75		""	""	false					false	bwv849a.ly:54:29	""	T002480:288	21.875	0.125
+T002480	289	st1	one	st1:1	explicit	15	15	22/1	1/8	1/1	false	false	false	E	0	5	76		""	""	false					false	bwv849a.ly:54:33	""	T002480:289	22.0	0.125
+T002480	290	st1	one	st1:1	explicit	15	15	177/8	1/8	9/8	false	false	false	G	1	5	80		""	""	false					false	bwv849a.ly:54:36	""	T002480:290	22.125	0.125
+T002480	291	st2	two	st2:1	explicit	15	15	177/8	1/8	9/8	false	false	false	G	1	3	56		""	""	false					false	bwv849a.ly:151:22	""	T002480:291	22.125	0.125
+T002480	292	st1	one	st1:1	explicit	15	15	89/4	1/4	5/4	false	false	false	F	1	5	78		""	""	false					false	bwv849a.ly:54:41	""	T002480:292	22.25	0.25
+T002480	293	st2	two	st2:1	explicit	15	15	89/4	1/4	5/4	false	false	false	A	1	3	58		""	""	false					false	bwv849a.ly:151:28	""	T002480:293	22.25	0.25
+T002480	294	st1	one	st1:1	explicit	16	16	45/2	3/4	0/1	false	false	false	D	1	5	75	start	""	""	false					false	bwv849a.ly:56:26	""	T002480:294	22.5	0.75
+T002480	295	st1	one	st1:2	explicit	16	16	45/2	1/8	0/1	true	false	false						""	""	false					false	bwv849a.ly:104:2	""	T002480:295	22.5	0.125
+T002480	296	st2	two	st2:1	explicit	16	16	45/2	3/4	0/1	false	false	false	B	0	3	59	start	mordent	""	false					false	bwv849a.ly:153:12	""	T002480:296	22.5	0.75
+T002480	297	st1	one	st1:2	explicit	16	16	181/8	1/8	1/8	false	false	false	C	1	5	73		""	""	false					false	bwv849a.ly:104:5	""	T002480:297	22.625	0.125
+T002480	298	st1	one	st1:2	explicit	16	16	91/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:104:10	""	T002480:298	22.75	0.125
+T002480	299	st1	one	st1:2	explicit	16	16	183/8	1/8	3/8	false	false	false	A	1	4	70		""	""	false					false	bwv849a.ly:104:13	""	T002480:299	22.875	0.125
+T002480	300	st1	one	st1:3	ambiguous	16	16	23/1	1/4	1/2	false	false	false	B	0	4	71	start	""	""	false					false	bwv849a.ly:56:75	""	T002480:300	23.0	0.25
+T002480	301	st1	one	st1:2	explicit	16	16	23/1	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv849a.ly:104:17	""	T002480:301	23.0	0.125
+T002480	302	st1	one	st1:2	explicit	16	16	185/8	1/8	5/8	false	false	false	F	1	4	66	start	""	""	false					false	bwv849a.ly:104:20	""	T002480:302	23.125	0.125
+T002480	303	st1	one	st1:1	explicit	16	16	93/4	1/2	3/4	false	false	false	D	1	5	75	stop	""	""	false					false	bwv849a.ly:56:34	""	T002480:303	23.25	0.5
+T002480	304	st1	one	st1:3	ambiguous	16	16	93/4	1/2	3/4	false	false	false	B	0	4	71	stop	""	""	false					false	bwv849a.ly:56:81	""	T002480:304	23.25	0.5

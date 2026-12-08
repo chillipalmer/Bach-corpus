@@ -196,71 +196,20 @@
    "item": "chor-bwv416.krn",
    "bwv": "416",
    "reason": "no unique chorale movement with this BWV"
+  },
+  {
+   "source": "mutopia",
+   "item": "BWV988/bwv-988-guitar",
+   "reason": "no main .ly"
   }
  ],
  "render_failures": [
-  {
-   "file": "BWV1002/partita-1/partita-1-lys/solo-violin-partita-i.ly",
-   "errors": [
-    "header.ly:10:16: error: unknown escaped string: `\\instrument'",
-    "solo-violin-partita-i.ly:8:10: error: syntax error, unexpected '+'",
-    "solo-violin-partita-i.ly:8:12: error: unknown escaped string: `\\instr'"
-   ]
-  },
-  {
-   "file": "BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys/bach-bwv1041-part-violin-solo.ly",
-   "errors": [
-    "common/paper.ily:78:41: error: wrong type for argument 1.  Expecting procedure, found #<unspecified>"
-   ]
-  },
-  {
-   "file": "BWV1047/brandenburg_2/brandenburg_2-lys/score.ly",
-   "errors": [
-    "notes.ly:235:51: error: syntax error, unexpected MUSIC_IDENTIFIER",
-    "notes.ly:261:53: error: syntax error, unexpected MUSIC_IDENTIFIER",
-    "notes.ly:275:53: error: syntax error, unexpected MUSIC_IDENTIFIER"
-   ]
-  },
-  {
-   "file": "BWV1055/bwv1055/bwv1055-lys/bwv1055-conductor.ly",
-   "errors": [
-    "common/conductor-paper.ily:35:21: error: wrong type for argument 1.  Expecting procedure, found #<unspecified>"
-   ]
-  },
   {
    "file": "BWV1056/arioso/arioso.ly",
    "errors": [
     "arioso.ly:184:9: error: syntax error, unexpected \\set",
     "arioso.ly:179:7: error: errors found, ignoring music expression",
     "fatal error: failed files: \"arioso.ly\""
-   ]
-  },
-  {
-   "file": "BWV1080/contrapunctusXVI/contrapunctusXVI-lys/contrapunctusXVI.ly",
-   "errors": [
-    "fatal error: failed files: \"contrapunctusXVI.ly\""
-   ]
-  },
-  {
-   "file": "BWV1080/contrapunctusXVII/contrapunctusXVII-lys/contrapunctusXVII.ly",
-   "errors": [
-    "fatal error: failed files: \"contrapunctusXVII.ly\""
-   ]
-  },
-  {
-   "file": "BWV1080/contrapunctusXVIII/contrapunctusXVIII-lys/contrapunctusXVIII.ly",
-   "errors": []
-  },
-  {
-   "file": "BWV36b/bwv0036b/bwv0036b-lys/bwv0036b_conductor.ly",
-   "errors": [
-    "common/cantataStyle.ily:13:17: error: wrong type for argument 1.  Expecting procedure, found #<unspecified>"
-   ]
-  },
-  {
-   "file": "BWV971/piano/piano-lys/piano.ly",
-   "errors": [
-    "defs.ily:91:17: error: wrong type for argument 1.  Expecting procedure, found #<unspecified>"
    ]
   }
  ],
@@ -352,6 +301,126 @@
    "transcription": "T002082"
   },
   {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/1-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M01",
+   "score": 1.0,
+   "runner_up": 0.283,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M01",
+   "transcription": "T002083"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/2-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M02",
+   "score": 1.0,
+   "runner_up": 0.283,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M02",
+   "transcription": "T002084"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/3-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M03",
+   "score": 1.0,
+   "runner_up": 0.312,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M03",
+   "transcription": "T002085"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/4-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M04",
+   "score": 1.0,
+   "runner_up": 0.267,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M04",
+   "transcription": "T002086"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/5-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M05",
+   "score": 1.0,
+   "runner_up": 0.289,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M05",
+   "transcription": "T002087"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/6-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M06",
+   "score": 1.0,
+   "runner_up": 0.274,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M06",
+   "transcription": "T002088"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/7-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M07",
+   "score": 1.0,
+   "runner_up": 0.267,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M07",
+   "transcription": "T002089"
+  },
+  {
+   "item": "ftp/BachJS/BWV1002/partita-1",
+   "file": "partita-1-lys/8-violin.ly",
+   "score_no": 1,
+   "bwv": "1002",
+   "instrument": null,
+   "licence": null,
+   "best": "W00401.V1.M08",
+   "score": 1.0,
+   "runner_up": 0.32,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00401.V1.M08",
+   "transcription": "T002090"
+  },
+  {
    "item": "ftp/BachJS/BWV1003/bwv-1003_1",
    "file": "bwv-1003_1.ly",
    "score_no": 1,
@@ -364,7 +433,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00402.V1.M01",
-   "transcription": "T002083"
+   "transcription": "T002091"
   },
   {
    "item": "ftp/BachJS/BWV1003/bwv-1003_2",
@@ -379,7 +448,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00402.V1.M02",
-   "transcription": "T002084"
+   "transcription": "T002092"
   },
   {
    "item": "ftp/BachJS/BWV1003/bwv-1003_3",
@@ -394,7 +463,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00402.V1.M03",
-   "transcription": "T002085"
+   "transcription": "T002093"
   },
   {
    "item": "ftp/BachJS/BWV1003/bwv-1003_4",
@@ -409,7 +478,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00402.V1.M04",
-   "transcription": "T002086"
+   "transcription": "T002094"
   },
   {
    "item": "ftp/BachJS/BWV1004/bwv-1004_1",
@@ -424,7 +493,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00403.V1.M01",
-   "transcription": "T002087"
+   "transcription": "T002095"
   },
   {
    "item": "ftp/BachJS/BWV1004/bwv-1004_2",
@@ -439,7 +508,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00403.V1.M02",
-   "transcription": "T002088"
+   "transcription": "T002096"
   },
   {
    "item": "ftp/BachJS/BWV1004/bwv-1004_3_sarabanda",
@@ -454,7 +523,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00403.V1.M03",
-   "transcription": "T002089"
+   "transcription": "T002097"
   },
   {
    "item": "ftp/BachJS/BWV1004/bwv-1004_4_giga",
@@ -469,7 +538,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00403.V1.M04",
-   "transcription": "T002090"
+   "transcription": "T002098"
   },
   {
    "item": "ftp/BachJS/BWV1004/bwv-1004_5",
@@ -484,7 +553,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00403.V1.M05",
-   "transcription": "T002091"
+   "transcription": "T002099"
   },
   {
    "item": "ftp/BachJS/BWV1005/bwv-1005_1",
@@ -499,7 +568,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00404.V1.M01",
-   "transcription": "T002092"
+   "transcription": "T002100"
   },
   {
    "item": "ftp/BachJS/BWV1005/bwv-1005_2",
@@ -514,7 +583,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00404.V1.M02",
-   "transcription": "T002093"
+   "transcription": "T002101"
   },
   {
    "item": "ftp/BachJS/BWV1005/bwv-1005_3",
@@ -529,7 +598,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00404.V1.M03",
-   "transcription": "T002094"
+   "transcription": "T002102"
   },
   {
    "item": "ftp/BachJS/BWV1005/bwv-1005_4",
@@ -544,7 +613,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00404.V1.M04",
-   "transcription": "T002095"
+   "transcription": "T002103"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_1",
@@ -559,7 +628,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00405.V1.M01",
-   "transcription": "T002096"
+   "transcription": "T002104"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_2",
@@ -574,7 +643,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00405.V1.M02",
-   "transcription": "T002097"
+   "transcription": "T002105"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_3",
@@ -589,7 +658,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00405.V1.M03",
-   "transcription": "T002098"
+   "transcription": "T002106"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_4",
@@ -604,7 +673,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00405.V1.M04",
-   "transcription": "T002099"
+   "transcription": "T002107"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_5",
@@ -619,7 +688,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00405.V1.M04",
-   "transcription": "T002100"
+   "transcription": "T002108"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_6",
@@ -634,7 +703,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00405.V1.M05",
-   "transcription": "T002101"
+   "transcription": "T002109"
   },
   {
    "item": "ftp/BachJS/BWV1006/bwv-1006_7",
@@ -649,7 +718,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00405.V1.M06",
-   "transcription": "T002102"
+   "transcription": "T002110"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_1",
@@ -664,7 +733,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M01",
-   "transcription": "T002103"
+   "transcription": "T002111"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_1g",
@@ -679,7 +748,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M01",
-   "transcription": "T002104"
+   "transcription": "T002112"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_2",
@@ -694,7 +763,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M02",
-   "transcription": "T002105"
+   "transcription": "T002113"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_2g",
@@ -709,7 +778,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M02",
-   "transcription": "T002106"
+   "transcription": "T002114"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_3",
@@ -724,7 +793,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M03",
-   "transcription": "T002107"
+   "transcription": "T002115"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_3g",
@@ -739,7 +808,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M03",
-   "transcription": "T002108"
+   "transcription": "T002116"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_4",
@@ -754,7 +823,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M04",
-   "transcription": "T002109"
+   "transcription": "T002117"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_4g",
@@ -769,7 +838,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M04",
-   "transcription": "T002110"
+   "transcription": "T002118"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_5",
@@ -784,7 +853,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M05",
-   "transcription": "T002111"
+   "transcription": "T002119"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_5g",
@@ -799,7 +868,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M05",
-   "transcription": "T002112"
+   "transcription": "T002120"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_6",
@@ -814,7 +883,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M06",
-   "transcription": "T002113"
+   "transcription": "T002121"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_6g",
@@ -829,7 +898,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M06",
-   "transcription": "T002114"
+   "transcription": "T002122"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_7",
@@ -844,7 +913,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00419.V1.M07",
-   "transcription": "T002115"
+   "transcription": "T002123"
   },
   {
    "item": "ftp/BachJS/BWV1006a/bwv-1006a_7g",
@@ -859,7 +928,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00419.V1.M07",
-   "transcription": "T002116"
+   "transcription": "T002124"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -874,7 +943,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M01",
-   "transcription": "T002117"
+   "transcription": "T002125"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -889,7 +958,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M02",
-   "transcription": "T002118"
+   "transcription": "T002126"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -904,7 +973,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M03",
-   "transcription": "T002119"
+   "transcription": "T002127"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -919,7 +988,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M04",
-   "transcription": "T002120"
+   "transcription": "T002128"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -934,7 +1003,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M05",
-   "transcription": "T002121"
+   "transcription": "T002129"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -949,7 +1018,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M06",
-   "transcription": "T002122"
+   "transcription": "T002130"
   },
   {
    "item": "ftp/BachJS/BWV1007/bwv1007",
@@ -964,7 +1033,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00406.V1.M07",
-   "transcription": "T002123"
+   "transcription": "T002131"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -979,7 +1048,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M01",
-   "transcription": "T002124"
+   "transcription": "T002132"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -994,7 +1063,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M02",
-   "transcription": "T002125"
+   "transcription": "T002133"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -1009,7 +1078,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M03",
-   "transcription": "T002126"
+   "transcription": "T002134"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -1024,7 +1093,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M04",
-   "transcription": "T002127"
+   "transcription": "T002135"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -1039,7 +1108,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M05",
-   "transcription": "T002128"
+   "transcription": "T002136"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -1054,7 +1123,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M06",
-   "transcription": "T002129"
+   "transcription": "T002137"
   },
   {
    "item": "ftp/BachJS/BWV1008/bwv1008",
@@ -1069,7 +1138,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00407.V1.M07",
-   "transcription": "T002130"
+   "transcription": "T002138"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1084,7 +1153,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M01",
-   "transcription": "T002131"
+   "transcription": "T002139"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1099,7 +1168,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M02",
-   "transcription": "T002132"
+   "transcription": "T002140"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1114,7 +1183,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M03",
-   "transcription": "T002133"
+   "transcription": "T002141"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1129,7 +1198,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M04",
-   "transcription": "T002134"
+   "transcription": "T002142"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1144,7 +1213,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M05",
-   "transcription": "T002135"
+   "transcription": "T002143"
   },
   {
    "item": "ftp/BachJS/BWV1009/cellosuite3",
@@ -1159,7 +1228,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00408.V1.M07",
-   "transcription": "T002136"
+   "transcription": "T002144"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1174,7 +1243,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M01",
-   "transcription": "T002137"
+   "transcription": "T002145"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1189,7 +1258,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M02",
-   "transcription": "T002138"
+   "transcription": "T002146"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1204,7 +1273,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M03",
-   "transcription": "T002139"
+   "transcription": "T002147"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1219,7 +1288,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M04",
-   "transcription": "T002140"
+   "transcription": "T002148"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1234,7 +1303,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M05",
-   "transcription": "T002141"
+   "transcription": "T002149"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1249,7 +1318,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M06",
-   "transcription": "T002142"
+   "transcription": "T002150"
   },
   {
    "item": "ftp/BachJS/BWV1010/bwv1010",
@@ -1264,7 +1333,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00409.V1.M07",
-   "transcription": "T002143"
+   "transcription": "T002151"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1279,7 +1348,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M01",
-   "transcription": "T002144"
+   "transcription": "T002152"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1294,7 +1363,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M02",
-   "transcription": "T002145"
+   "transcription": "T002153"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1309,7 +1378,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M03",
-   "transcription": "T002146"
+   "transcription": "T002154"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1324,7 +1393,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M04",
-   "transcription": "T002147"
+   "transcription": "T002155"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1339,7 +1408,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00410.V1.M08",
-   "transcription": "T002148"
+   "transcription": "T002156"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1354,7 +1423,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M06",
-   "transcription": "T002149"
+   "transcription": "T002157"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011",
@@ -1369,7 +1438,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M07",
-   "transcription": "T002150"
+   "transcription": "T002158"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1384,7 +1453,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M01",
-   "transcription": "T002151"
+   "transcription": "T002159"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1399,7 +1468,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M02",
-   "transcription": "T002152"
+   "transcription": "T002160"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1414,7 +1483,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M03",
-   "transcription": "T002153"
+   "transcription": "T002161"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1429,7 +1498,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M04",
-   "transcription": "T002154"
+   "transcription": "T002162"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1444,7 +1513,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M05",
-   "transcription": "T002155"
+   "transcription": "T002163"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1459,7 +1528,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M06",
-   "transcription": "T002156"
+   "transcription": "T002164"
   },
   {
    "item": "ftp/BachJS/BWV1011/bwv1011_transposed",
@@ -1474,7 +1543,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00410.V1.M07",
-   "transcription": "T002157"
+   "transcription": "T002165"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-1",
@@ -1489,7 +1558,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M01",
-   "transcription": "T002158"
+   "transcription": "T002166"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-2",
@@ -1504,7 +1573,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M02",
-   "transcription": "T002159"
+   "transcription": "T002167"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-3",
@@ -1519,7 +1588,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M03",
-   "transcription": "T002160"
+   "transcription": "T002168"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-4",
@@ -1534,7 +1603,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M04",
-   "transcription": "T002161"
+   "transcription": "T002169"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-5-1",
@@ -1549,7 +1618,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M05",
-   "transcription": "T002162"
+   "transcription": "T002170"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-5-2",
@@ -1564,7 +1633,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M06",
-   "transcription": "T002163"
+   "transcription": "T002171"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv-1012-6",
@@ -1579,7 +1648,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M07",
-   "transcription": "T002164"
+   "transcription": "T002172"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1594,7 +1663,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M01",
-   "transcription": "T002165"
+   "transcription": "T002173"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1609,7 +1678,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M02",
-   "transcription": "T002166"
+   "transcription": "T002174"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1624,7 +1693,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M03",
-   "transcription": "T002167"
+   "transcription": "T002175"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1639,7 +1708,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M04",
-   "transcription": "T002168"
+   "transcription": "T002176"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1654,7 +1723,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M05",
-   "transcription": "T002169"
+   "transcription": "T002177"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1669,7 +1738,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M06",
-   "transcription": "T002170"
+   "transcription": "T002178"
   },
   {
    "item": "ftp/BachJS/BWV1012/bwv1012_transposed",
@@ -1684,127 +1753,127 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00411.V1.M07",
-   "transcription": "T002171"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013",
-   "file": "bwv1013.ly",
-   "score_no": 1,
-   "bwv": "1013",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00412.V1.M01",
-   "score": 1.0,
-   "runner_up": 0.237,
-   "arrangement": false,
-   "action": "attached",
-   "movement": "W00412.V1.M01",
-   "transcription": "T002172"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013",
-   "file": "bwv1013.ly",
-   "score_no": 2,
-   "bwv": "1013",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00412.V1.M02",
-   "score": 1.0,
-   "runner_up": 0.273,
-   "arrangement": false,
-   "action": "attached",
-   "movement": "W00412.V1.M02",
-   "transcription": "T002173"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013",
-   "file": "bwv1013.ly",
-   "score_no": 3,
-   "bwv": "1013",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00412.V1.M03",
-   "score": 1.0,
-   "runner_up": 0.317,
-   "arrangement": false,
-   "action": "attached",
-   "movement": "W00412.V1.M03",
-   "transcription": "T002174"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013",
-   "file": "bwv1013.ly",
-   "score_no": 4,
-   "bwv": "1013",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00412.V1.M04",
-   "score": 1.0,
-   "runner_up": 0.23,
-   "arrangement": false,
-   "action": "attached",
-   "movement": "W00412.V1.M04",
-   "transcription": "T002175"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
-   "file": "bwv1013_sax.ly",
-   "score_no": 1,
-   "bwv": "1013",
-   "instrument": "Eb Alto Saxophone",
-   "licence": "Public Domain",
-   "best": "W00412.V1.M01",
-   "score": 1.0,
-   "runner_up": 0.237,
-   "arrangement": true,
-   "action": "attached",
-   "movement": "W00412.V1.M01",
-   "transcription": "T002176"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
-   "file": "bwv1013_sax.ly",
-   "score_no": 2,
-   "bwv": "1013",
-   "instrument": "Eb Alto Saxophone",
-   "licence": "Public Domain",
-   "best": "W00412.V1.M02",
-   "score": 1.0,
-   "runner_up": 0.273,
-   "arrangement": true,
-   "action": "attached",
-   "movement": "W00412.V1.M02",
-   "transcription": "T002177"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
-   "file": "bwv1013_sax.ly",
-   "score_no": 3,
-   "bwv": "1013",
-   "instrument": "Eb Alto Saxophone",
-   "licence": "Public Domain",
-   "best": "W00412.V1.M03",
-   "score": 1.0,
-   "runner_up": 0.317,
-   "arrangement": true,
-   "action": "attached",
-   "movement": "W00412.V1.M03",
-   "transcription": "T002178"
-  },
-  {
-   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
-   "file": "bwv1013_sax.ly",
-   "score_no": 4,
-   "bwv": "1013",
-   "instrument": "Eb Alto Saxophone",
-   "licence": "Public Domain",
-   "best": "W00412.V1.M04",
-   "score": 1.0,
-   "runner_up": 0.23,
-   "arrangement": true,
-   "action": "attached",
-   "movement": "W00412.V1.M04",
    "transcription": "T002179"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013",
+   "file": "bwv1013.ly",
+   "score_no": 1,
+   "bwv": "1013",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00412.V1.M01",
+   "score": 1.0,
+   "runner_up": 0.237,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00412.V1.M01",
+   "transcription": "T002180"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013",
+   "file": "bwv1013.ly",
+   "score_no": 2,
+   "bwv": "1013",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00412.V1.M02",
+   "score": 1.0,
+   "runner_up": 0.273,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00412.V1.M02",
+   "transcription": "T002181"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013",
+   "file": "bwv1013.ly",
+   "score_no": 3,
+   "bwv": "1013",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00412.V1.M03",
+   "score": 1.0,
+   "runner_up": 0.317,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00412.V1.M03",
+   "transcription": "T002182"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013",
+   "file": "bwv1013.ly",
+   "score_no": 4,
+   "bwv": "1013",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00412.V1.M04",
+   "score": 1.0,
+   "runner_up": 0.23,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00412.V1.M04",
+   "transcription": "T002183"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
+   "file": "bwv1013_sax.ly",
+   "score_no": 1,
+   "bwv": "1013",
+   "instrument": "Eb Alto Saxophone",
+   "licence": "Public Domain",
+   "best": "W00412.V1.M01",
+   "score": 1.0,
+   "runner_up": 0.237,
+   "arrangement": true,
+   "action": "attached",
+   "movement": "W00412.V1.M01",
+   "transcription": "T002184"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
+   "file": "bwv1013_sax.ly",
+   "score_no": 2,
+   "bwv": "1013",
+   "instrument": "Eb Alto Saxophone",
+   "licence": "Public Domain",
+   "best": "W00412.V1.M02",
+   "score": 1.0,
+   "runner_up": 0.273,
+   "arrangement": true,
+   "action": "attached",
+   "movement": "W00412.V1.M02",
+   "transcription": "T002185"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
+   "file": "bwv1013_sax.ly",
+   "score_no": 3,
+   "bwv": "1013",
+   "instrument": "Eb Alto Saxophone",
+   "licence": "Public Domain",
+   "best": "W00412.V1.M03",
+   "score": 1.0,
+   "runner_up": 0.317,
+   "arrangement": true,
+   "action": "attached",
+   "movement": "W00412.V1.M03",
+   "transcription": "T002186"
+  },
+  {
+   "item": "ftp/BachJS/BWV1013/bwv1013_sax",
+   "file": "bwv1013_sax.ly",
+   "score_no": 4,
+   "bwv": "1013",
+   "instrument": "Eb Alto Saxophone",
+   "licence": "Public Domain",
+   "best": "W00412.V1.M04",
+   "score": 1.0,
+   "runner_up": 0.23,
+   "arrangement": true,
+   "action": "attached",
+   "movement": "W00412.V1.M04",
+   "transcription": "T002187"
   },
   {
    "item": "ftp/BachJS/BWV1017/bwv1017",
@@ -1819,7 +1888,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00420.V1.M01",
-   "transcription": "T002180"
+   "transcription": "T002188"
   },
   {
    "item": "ftp/BachJS/BWV1017/bwv1017",
@@ -1834,7 +1903,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00420.V1.M02",
-   "transcription": "T002181"
+   "transcription": "T002189"
   },
   {
    "item": "ftp/BachJS/BWV1017/bwv1017",
@@ -1849,7 +1918,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00420.V1.M03",
-   "transcription": "T002182"
+   "transcription": "T002190"
   },
   {
    "item": "ftp/BachJS/BWV1017/bwv1017",
@@ -1864,7 +1933,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00420.V1.M04",
-   "transcription": "T002183"
+   "transcription": "T002191"
   },
   {
    "item": "ftp/BachJS/BWV1030/bwv1030",
@@ -1879,7 +1948,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00421.V1.M01",
-   "transcription": "T002184"
+   "transcription": "T002192"
   },
   {
    "item": "ftp/BachJS/BWV1030/bwv1030",
@@ -1894,7 +1963,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00421.V1.M02",
-   "transcription": "T002185"
+   "transcription": "T002193"
   },
   {
    "item": "ftp/BachJS/BWV1030/bwv1030",
@@ -1909,7 +1978,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00421.V1.M03",
-   "transcription": "T002186"
+   "transcription": "T002194"
   },
   {
    "item": "ftp/BachJS/BWV1031/bach_siciliano_bmv_1031",
@@ -1924,58 +1993,43 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00422.V1.M01",
-   "transcription": "T002187"
+   "transcription": "T002195"
   },
   {
-   "item": "ftp/BachJS/BWV1042/concerto-in-e-major",
-   "file": "concerto-in-e-major-lys/score.ly",
+   "item": "ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo",
+   "file": "bach-bwv1041-part-violin-solo-lys/bach-bwv1041-part-violin-solo.ly",
    "score_no": 1,
-   "bwv": "1042",
+   "bwv": "1041",
    "instrument": null,
-   "licence": null,
+   "licence": "Creative Commons Attribution-ShareAlike 4.0",
    "best": null,
    "score": 0.0,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
    "movement": "W00423.V1.M01",
-   "transcription": "T002188"
+   "transcription": "T002196"
   },
   {
-   "item": "ftp/BachJS/BWV1042/concerto-in-e-major",
-   "file": "concerto-in-e-major-lys/score.ly",
+   "item": "ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo",
+   "file": "bach-bwv1041-part-violin-solo-lys/bach-bwv1041-part-violin-solo.ly",
    "score_no": 2,
-   "bwv": "1042",
+   "bwv": "1041",
    "instrument": null,
-   "licence": null,
+   "licence": "Creative Commons Attribution-ShareAlike 4.0",
    "best": "W00423.V1.M01",
-   "score": 0.15,
+   "score": 0.182,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
    "movement": "W00423.V1.M02",
-   "transcription": "T002189"
+   "transcription": "T002197"
   },
   {
    "item": "ftp/BachJS/BWV1042/concerto-in-e-major",
    "file": "concerto-in-e-major-lys/score.ly",
-   "score_no": 3,
-   "bwv": "1042",
-   "instrument": null,
-   "licence": null,
-   "best": "W00423.V1.M01",
-   "score": 0.223,
-   "runner_up": 0.21,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00423.V1.M03",
-   "transcription": "T002190"
-  },
-  {
-   "item": "ftp/BachJS/BWV1043/concerto-in-d-minor",
-   "file": "concerto-in-d-minor-lys/score.ly",
    "score_no": 1,
-   "bwv": "1043",
+   "bwv": "1042",
    "instrument": null,
    "licence": null,
    "best": null,
@@ -1984,7 +2038,52 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00424.V1.M01",
-   "transcription": "T002191"
+   "transcription": "T002198"
+  },
+  {
+   "item": "ftp/BachJS/BWV1042/concerto-in-e-major",
+   "file": "concerto-in-e-major-lys/score.ly",
+   "score_no": 2,
+   "bwv": "1042",
+   "instrument": null,
+   "licence": null,
+   "best": "W00424.V1.M01",
+   "score": 0.15,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00424.V1.M02",
+   "transcription": "T002199"
+  },
+  {
+   "item": "ftp/BachJS/BWV1042/concerto-in-e-major",
+   "file": "concerto-in-e-major-lys/score.ly",
+   "score_no": 3,
+   "bwv": "1042",
+   "instrument": null,
+   "licence": null,
+   "best": "W00424.V1.M01",
+   "score": 0.223,
+   "runner_up": 0.21,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00424.V1.M03",
+   "transcription": "T002200"
+  },
+  {
+   "item": "ftp/BachJS/BWV1043/concerto-in-d-minor",
+   "file": "concerto-in-d-minor-lys/score.ly",
+   "score_no": 1,
+   "bwv": "1043",
+   "instrument": null,
+   "licence": null,
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00425.V1.M01",
+   "transcription": "T002201"
   },
   {
    "item": "ftp/BachJS/BWV1043/concerto-in-d-minor",
@@ -1993,13 +2092,13 @@
    "bwv": "1043",
    "instrument": null,
    "licence": null,
-   "best": "W00424.V1.M01",
+   "best": "W00425.V1.M01",
    "score": 0.267,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00424.V1.M02",
-   "transcription": "T002192"
+   "movement": "W00425.V1.M02",
+   "transcription": "T002202"
   },
   {
    "item": "ftp/BachJS/BWV1043/concerto-in-d-minor",
@@ -2008,13 +2107,13 @@
    "bwv": "1043",
    "instrument": null,
    "licence": null,
-   "best": "W00424.V1.M02",
+   "best": "W00425.V1.M02",
    "score": 0.187,
    "runner_up": 0.125,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00424.V1.M03",
-   "transcription": "T002193"
+   "movement": "W00425.V1.M03",
+   "transcription": "T002203"
   },
   {
    "item": "ftp/BachJS/BWV1046/Brandenburg1-1",
@@ -2024,12 +2123,12 @@
    "instrument": null,
    "licence": null,
    "best": "W00413.V1.M01",
-   "score": 0.703,
-   "runner_up": 0.265,
+   "score": 0.683,
+   "runner_up": 0.241,
    "arrangement": false,
    "action": "attached",
    "movement": "W00413.V1.M01",
-   "transcription": "T002194"
+   "transcription": "T002204"
   },
   {
    "item": "ftp/BachJS/BWV1046/Brandenburg1-2",
@@ -2044,7 +2143,52 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00413.V1.M02",
-   "transcription": "T002195"
+   "transcription": "T002205"
+  },
+  {
+   "item": "ftp/BachJS/BWV1047/brandenburg_2",
+   "file": "brandenburg_2-lys/score.ly",
+   "score_no": 1,
+   "bwv": "1047",
+   "instrument": null,
+   "licence": null,
+   "best": "W00414.V1.M01",
+   "score": 0.747,
+   "runner_up": 0.2,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00414.V1.M01",
+   "transcription": "T002206"
+  },
+  {
+   "item": "ftp/BachJS/BWV1047/brandenburg_2",
+   "file": "brandenburg_2-lys/score.ly",
+   "score_no": 2,
+   "bwv": "1047",
+   "instrument": null,
+   "licence": null,
+   "best": "W00414.V1.M02",
+   "score": 0.987,
+   "runner_up": 0.18,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00414.V1.M02",
+   "transcription": "T002207"
+  },
+  {
+   "item": "ftp/BachJS/BWV1047/brandenburg_2",
+   "file": "brandenburg_2-lys/score.ly",
+   "score_no": 3,
+   "bwv": "1047",
+   "instrument": null,
+   "licence": null,
+   "best": "W00414.V1.M03",
+   "score": 0.69,
+   "runner_up": 0.183,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00414.V1.M03",
+   "transcription": "T002208"
   },
   {
    "item": "ftp/BachJS/BWV1050/brand5-3",
@@ -2059,7 +2203,52 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00417.V1.M03",
-   "transcription": "T002196"
+   "transcription": "T002209"
+  },
+  {
+   "item": "ftp/BachJS/BWV1055/bwv1055",
+   "file": "bwv1055-lys/bwv1055-conductor.ly",
+   "score_no": 1,
+   "bwv": "1055",
+   "instrument": null,
+   "licence": null,
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00426.V1.M01",
+   "transcription": "T002210"
+  },
+  {
+   "item": "ftp/BachJS/BWV1055/bwv1055",
+   "file": "bwv1055-lys/bwv1055-conductor.ly",
+   "score_no": 2,
+   "bwv": "1055",
+   "instrument": null,
+   "licence": null,
+   "best": "W00426.V1.M01",
+   "score": 0.257,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00426.V1.M02",
+   "transcription": "T002211"
+  },
+  {
+   "item": "ftp/BachJS/BWV1055/bwv1055",
+   "file": "bwv1055-lys/bwv1055-conductor.ly",
+   "score_no": 3,
+   "bwv": "1055",
+   "instrument": null,
+   "licence": null,
+   "best": "W00426.V1.M01",
+   "score": 0.18,
+   "runner_up": 0.18,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00426.V1.M03",
+   "transcription": "T002212"
   },
   {
    "item": "ftp/BachJS/BWV1056R/BWV1056R-Schreck",
@@ -2073,8 +2262,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00425.V1.M01",
-   "transcription": "T002197"
+   "movement": "W00427.V1.M01",
+   "transcription": "T002213"
   },
   {
    "item": "ftp/BachJS/BWV1068/air-tromb",
@@ -2088,8 +2277,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00426.V1.M01",
-   "transcription": "T002198"
+   "movement": "W00428.V1.M01",
+   "transcription": "T002214"
   },
   {
    "item": "ftp/BachJS/BWV1068/bach-air",
@@ -2098,13 +2287,13 @@
    "bwv": "1068",
    "instrument": null,
    "licence": null,
-   "best": "W00426.V1.M01",
+   "best": "W00428.V1.M01",
    "score": 0.839,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00426.V1.M01",
-   "transcription": "T002199"
+   "movement": "W00428.V1.M01",
+   "transcription": "T002215"
   },
   {
    "item": "ftp/BachJS/BWV1079/ricercare",
@@ -2119,7 +2308,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00388.V1.M01",
-   "transcription": "T002200"
+   "transcription": "T002216"
   },
   {
    "item": "ftp/BachJS/BWV1079/ricercare6",
@@ -2134,7 +2323,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00388.V1.M02",
-   "transcription": "T002201"
+   "transcription": "T002217"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusI",
@@ -2209,7 +2398,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M09",
-   "transcription": "T002202"
+   "transcription": "T002218"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusV",
@@ -2224,7 +2413,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M05",
-   "transcription": "T002203"
+   "transcription": "T002219"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusVI",
@@ -2239,7 +2428,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M06",
-   "transcription": "T002204"
+   "transcription": "T002220"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusVII",
@@ -2254,7 +2443,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M07",
-   "transcription": "T002205"
+   "transcription": "T002221"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusVIII",
@@ -2269,7 +2458,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M08",
-   "transcription": "T002206"
+   "transcription": "T002222"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusX",
@@ -2284,7 +2473,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M10",
-   "transcription": "T002207"
+   "transcription": "T002223"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXI",
@@ -2299,7 +2488,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M11",
-   "transcription": "T002208"
+   "transcription": "T002224"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXII",
@@ -2314,7 +2503,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M12",
-   "transcription": "T002209"
+   "transcription": "T002225"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXIII",
@@ -2329,7 +2518,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M13",
-   "transcription": "T002210"
+   "transcription": "T002226"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXIV",
@@ -2344,7 +2533,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M14",
-   "transcription": "T002211"
+   "transcription": "T002227"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXIX",
@@ -2359,7 +2548,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M20",
-   "transcription": "T002212"
+   "transcription": "T002228"
   },
   {
    "item": "ftp/BachJS/BWV1080/contrapunctusXV",
@@ -2374,7 +2563,52 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M15",
-   "transcription": "T002213"
+   "transcription": "T002229"
+  },
+  {
+   "item": "ftp/BachJS/BWV1080/contrapunctusXVI",
+   "file": "contrapunctusXVI-lys/score.ly",
+   "score_no": 1,
+   "bwv": "1080",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00062.V1.M17",
+   "score": 0.607,
+   "runner_up": 0.422,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00062.V1.M17",
+   "transcription": "T002230"
+  },
+  {
+   "item": "ftp/BachJS/BWV1080/contrapunctusXVII",
+   "file": "contrapunctusXVII-lys/score.ly",
+   "score_no": 1,
+   "bwv": "1080",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00062.V1.M17",
+   "score": 0.42,
+   "runner_up": 0.243,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00062.V1.M21",
+   "transcription": "T002231"
+  },
+  {
+   "item": "ftp/BachJS/BWV1080/contrapunctusXVIII",
+   "file": "contrapunctusXVIII-lys/score.ly",
+   "score_no": 1,
+   "bwv": "1080",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00062.V1.M19",
+   "score": 0.55,
+   "runner_up": 0.412,
+   "arrangement": false,
+   "action": "attached",
+   "movement": "W00062.V1.M19",
+   "transcription": "T002232"
   },
   {
    "item": "ftp/BachJS/BWV1080/rectus",
@@ -2389,7 +2623,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00062.V1.M16",
-   "transcription": "T002214"
+   "transcription": "T002233"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2403,8 +2637,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002215"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002234"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2413,13 +2647,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 0.387,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M02",
-   "transcription": "T002216"
+   "movement": "W00429.V1.M02",
+   "transcription": "T002235"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2428,13 +2662,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M02",
+   "best": "W00429.V1.M02",
    "score": 0.481,
    "runner_up": 0.444,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M03",
-   "transcription": "T002217"
+   "movement": "W00429.V1.M03",
+   "transcription": "T002236"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2443,13 +2677,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 0.76,
    "runner_up": 0.54,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002218"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002237"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2458,13 +2692,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M02",
+   "best": "W00429.V1.M02",
    "score": 0.248,
    "runner_up": 0.223,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M04",
-   "transcription": "T002219"
+   "movement": "W00429.V1.M04",
+   "transcription": "T002238"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2473,13 +2707,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M03",
+   "best": "W00429.V1.M03",
    "score": 0.304,
    "runner_up": 0.25,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M05",
-   "transcription": "T002220"
+   "movement": "W00429.V1.M05",
+   "transcription": "T002239"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2488,13 +2722,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M05",
+   "best": "W00429.V1.M05",
    "score": 0.324,
    "runner_up": 0.32,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M06",
-   "transcription": "T002221"
+   "movement": "W00429.V1.M06",
+   "transcription": "T002240"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2503,13 +2737,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M03",
+   "best": "W00429.V1.M03",
    "score": 0.459,
    "runner_up": 0.291,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M07",
-   "transcription": "T002222"
+   "movement": "W00429.V1.M07",
+   "transcription": "T002241"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2518,13 +2752,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M04",
+   "best": "W00429.V1.M04",
    "score": 0.268,
    "runner_up": 0.209,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M08",
-   "transcription": "T002223"
+   "movement": "W00429.V1.M08",
+   "transcription": "T002242"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2533,13 +2767,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M04",
+   "best": "W00429.V1.M04",
    "score": 0.318,
    "runner_up": 0.234,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M09",
-   "transcription": "T002224"
+   "movement": "W00429.V1.M09",
+   "transcription": "T002243"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2548,13 +2782,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M05",
+   "best": "W00429.V1.M05",
    "score": 0.392,
    "runner_up": 0.29,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M10",
-   "transcription": "T002225"
+   "movement": "W00429.V1.M10",
+   "transcription": "T002244"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2563,13 +2797,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M04",
+   "best": "W00429.V1.M04",
    "score": 0.34,
    "runner_up": 0.291,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M11",
-   "transcription": "T002226"
+   "movement": "W00429.V1.M11",
+   "transcription": "T002245"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2578,13 +2812,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M06",
+   "best": "W00429.V1.M06",
    "score": 0.329,
    "runner_up": 0.326,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M12",
-   "transcription": "T002227"
+   "movement": "W00429.V1.M12",
+   "transcription": "T002246"
   },
   {
    "item": "ftp/BachJS/BWV1087/14-canons-bwv-1087",
@@ -2593,13 +2827,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00427.V1.M11",
+   "best": "W00429.V1.M11",
    "score": 0.312,
    "runner_up": 0.253,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00427.V1.M13",
-   "transcription": "T002228"
+   "movement": "W00429.V1.M13",
+   "transcription": "T002247"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-01",
@@ -2608,13 +2842,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 1.0,
    "runner_up": 0.444,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002229"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002248"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-01-g",
@@ -2623,13 +2857,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 1.0,
    "runner_up": 0.444,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002230"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002249"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-02",
@@ -2638,13 +2872,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M02",
+   "best": "W00429.V1.M02",
    "score": 1.0,
    "runner_up": 0.481,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M02",
-   "transcription": "T002231"
+   "movement": "W00429.V1.M02",
+   "transcription": "T002250"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-02-g",
@@ -2653,13 +2887,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M02",
+   "best": "W00429.V1.M02",
    "score": 0.806,
    "runner_up": 0.519,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00427.V1.M02",
-   "transcription": "T002232"
+   "movement": "W00429.V1.M02",
+   "transcription": "T002251"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-03",
@@ -2668,13 +2902,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M03",
+   "best": "W00429.V1.M03",
    "score": 1.0,
    "runner_up": 0.481,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M03",
-   "transcription": "T002233"
+   "movement": "W00429.V1.M03",
+   "transcription": "T002252"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-03-g",
@@ -2683,13 +2917,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M03",
+   "best": "W00429.V1.M03",
    "score": 0.978,
    "runner_up": 0.481,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00427.V1.M03",
-   "transcription": "T002234"
+   "movement": "W00429.V1.M03",
+   "transcription": "T002253"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-04",
@@ -2698,13 +2932,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 0.76,
    "runner_up": 0.54,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002235"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002254"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-04-g",
@@ -2713,13 +2947,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M01",
+   "best": "W00429.V1.M01",
    "score": 0.76,
    "runner_up": 0.54,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00427.V1.M01",
-   "transcription": "T002236"
+   "movement": "W00429.V1.M01",
+   "transcription": "T002255"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-05",
@@ -2728,13 +2962,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M04",
+   "best": "W00429.V1.M04",
    "score": 1.0,
    "runner_up": 0.338,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M04",
-   "transcription": "T002237"
+   "movement": "W00429.V1.M04",
+   "transcription": "T002256"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-06",
@@ -2743,13 +2977,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M05",
+   "best": "W00429.V1.M05",
    "score": 1.0,
    "runner_up": 0.392,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M05",
-   "transcription": "T002238"
+   "movement": "W00429.V1.M05",
+   "transcription": "T002257"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-07",
@@ -2758,13 +2992,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M06",
+   "best": "W00429.V1.M06",
    "score": 1.0,
    "runner_up": 0.324,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M06",
-   "transcription": "T002239"
+   "movement": "W00429.V1.M06",
+   "transcription": "T002258"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-08",
@@ -2773,13 +3007,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M07",
+   "best": "W00429.V1.M07",
    "score": 1.0,
    "runner_up": 0.459,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M07",
-   "transcription": "T002240"
+   "movement": "W00429.V1.M07",
+   "transcription": "T002259"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-09",
@@ -2788,13 +3022,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M08",
+   "best": "W00429.V1.M08",
    "score": 1.0,
    "runner_up": 0.268,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M08",
-   "transcription": "T002241"
+   "movement": "W00429.V1.M08",
+   "transcription": "T002260"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-10",
@@ -2803,13 +3037,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M09",
+   "best": "W00429.V1.M09",
    "score": 1.0,
    "runner_up": 0.318,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M09",
-   "transcription": "T002242"
+   "movement": "W00429.V1.M09",
+   "transcription": "T002261"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-11",
@@ -2818,13 +3052,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M10",
+   "best": "W00429.V1.M10",
    "score": 1.0,
    "runner_up": 0.392,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M10",
-   "transcription": "T002243"
+   "movement": "W00429.V1.M10",
+   "transcription": "T002262"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-12",
@@ -2833,13 +3067,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M11",
+   "best": "W00429.V1.M11",
    "score": 0.968,
    "runner_up": 0.34,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M11",
-   "transcription": "T002244"
+   "movement": "W00429.V1.M11",
+   "transcription": "T002263"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-13",
@@ -2848,13 +3082,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M12",
+   "best": "W00429.V1.M12",
    "score": 1.0,
    "runner_up": 0.329,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M12",
-   "transcription": "T002245"
+   "movement": "W00429.V1.M12",
+   "transcription": "T002264"
   },
   {
    "item": "ftp/BachJS/BWV1087/bwv-1087-14",
@@ -2863,13 +3097,13 @@
    "bwv": "1087",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00427.V1.M13",
+   "best": "W00429.V1.M13",
    "score": 1.0,
    "runner_up": 0.312,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00427.V1.M13",
-   "transcription": "T002246"
+   "movement": "W00429.V1.M13",
+   "transcription": "T002265"
   },
   {
    "item": "ftp/BachJS/BWV117a/BWV-117a",
@@ -2883,8 +3117,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00428.V1.M01",
-   "transcription": "T002247"
+   "movement": "W00430.V1.M01",
+   "transcription": "T002266"
   },
   {
    "item": "ftp/BachJS/BWV16/Cantata_16_no_5",
@@ -2899,7 +3133,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00140.V1.M05",
-   "transcription": "T002248"
+   "transcription": "T002267"
   },
   {
    "item": "ftp/BachJS/BWV208/Sheep",
@@ -2926,8 +3160,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00429.V1.M01",
-   "transcription": "T002249"
+   "movement": "W00431.V1.M01",
+   "transcription": "T002268"
   },
   {
    "item": "ftp/BachJS/BWV232/BachBMinorMass",
@@ -2939,8 +3173,10 @@
    "best": null,
    "score": 0.0,
    "runner_up": 0.0,
-   "arrangement": true,
-   "action": "not catalogued (arrangement without a matching movement)"
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00432.V1.M01",
+   "transcription": "T002269"
   },
   {
    "item": "ftp/BachJS/BWV248/Bach_BrichAn",
@@ -2955,7 +3191,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00073.V1.M60",
-   "transcription": "T002250"
+   "transcription": "T002270"
   },
   {
    "item": "ftp/BachJS/BWV259/bwv-259",
@@ -2970,7 +3206,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00098.V1.M02",
-   "transcription": "T002251"
+   "transcription": "T002271"
   },
   {
    "item": "ftp/BachJS/BWV264/bwv-264",
@@ -2985,7 +3221,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00182.V1.M02",
-   "transcription": "T002252"
+   "transcription": "T002272"
   },
   {
    "item": "ftp/BachJS/BWV269/bwv_269",
@@ -3000,7 +3236,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00066.V1.M02",
-   "transcription": "T002253"
+   "transcription": "T002273"
   },
   {
    "item": "ftp/BachJS/BWV277/Bach_ChristLag",
@@ -3015,7 +3251,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00079.V1.M02",
-   "transcription": "T002254"
+   "transcription": "T002274"
   },
   {
    "item": "ftp/BachJS/BWV347/bwv347",
@@ -3030,7 +3266,127 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00067.V1.M02",
-   "transcription": "T002255"
+   "transcription": "T002275"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 1,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M01",
+   "transcription": "T002276"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 2,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M01",
+   "score": 0.078,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M02",
+   "transcription": "T002277"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 3,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M01",
+   "score": 0.27,
+   "runner_up": 0.119,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M03",
+   "transcription": "T002278"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 4,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M02",
+   "score": 0.234,
+   "runner_up": 0.127,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M04",
+   "transcription": "T002279"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 5,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M01",
+   "score": 0.21,
+   "runner_up": 0.167,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M05",
+   "transcription": "T002280"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 6,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M02",
+   "score": 0.404,
+   "runner_up": 0.256,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M06",
+   "transcription": "T002281"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 7,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M03",
+   "score": 0.24,
+   "runner_up": 0.237,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M07",
+   "transcription": "T002282"
+  },
+  {
+   "item": "ftp/BachJS/BWV36b/bwv0036b",
+   "file": "bwv0036b-lys/bwv0036b_conductor.ly",
+   "score_no": 8,
+   "bwv": "36b",
+   "instrument": null,
+   "licence": null,
+   "best": "W00433.V1.M01",
+   "score": 0.22,
+   "runner_up": 0.213,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00433.V1.M08",
+   "transcription": "T002283"
   },
   {
    "item": "ftp/BachJS/BWV454/bwv_454",
@@ -3044,8 +3400,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00430.V1.M01",
-   "transcription": "T002256"
+   "movement": "W00434.V1.M01",
+   "transcription": "T002284"
   },
   {
    "item": "ftp/BachJS/BWV462/bwv_462",
@@ -3059,8 +3415,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00431.V1.M01",
-   "transcription": "T002257"
+   "movement": "W00435.V1.M01",
+   "transcription": "T002285"
   },
   {
    "item": "ftp/BachJS/BWV508/BistDuBeiMir",
@@ -3074,8 +3430,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00432.V1.M01",
-   "transcription": "T002258"
+   "movement": "W00436.V1.M01",
+   "transcription": "T002286"
   },
   {
    "item": "ftp/BachJS/BWV510/BWV-510",
@@ -3089,8 +3445,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00433.V1.M01",
-   "transcription": "T002259"
+   "movement": "W00437.V1.M01",
+   "transcription": "T002287"
   },
   {
    "item": "ftp/BachJS/BWV511/BWV-511",
@@ -3104,8 +3460,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00434.V1.M01",
-   "transcription": "T002260"
+   "movement": "W00438.V1.M01",
+   "transcription": "T002288"
   },
   {
    "item": "ftp/BachJS/BWV512/BWV-512",
@@ -3119,8 +3475,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00435.V1.M01",
-   "transcription": "T002261"
+   "movement": "W00439.V1.M01",
+   "transcription": "T002289"
   },
   {
    "item": "ftp/BachJS/BWV515/anna-magdalena-20a",
@@ -3134,8 +3490,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00436.V1.M01",
-   "transcription": "T002262"
+   "movement": "W00440.V1.M01",
+   "transcription": "T002290"
   },
   {
    "item": "ftp/BachJS/BWV516/BWV-516",
@@ -3149,164 +3505,14 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00437.V1.M01",
-   "transcription": "T002263"
-  },
-  {
-   "item": "ftp/BachJS/BWV528/SonataIV",
-   "file": "SonataIV-lys/SonataIV.ly",
-   "score_no": 1,
-   "bwv": "528",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": null,
-   "score": 0.0,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00438.V1.M01",
-   "transcription": "T002264"
-  },
-  {
-   "item": "ftp/BachJS/BWV528/SonataIV",
-   "file": "SonataIV-lys/SonataIV.ly",
-   "score_no": 2,
-   "bwv": "528",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00438.V1.M01",
-   "score": 0.147,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00438.V1.M02",
-   "transcription": "T002265"
-  },
-  {
-   "item": "ftp/BachJS/BWV528/SonataIV",
-   "file": "SonataIV-lys/SonataIV.ly",
-   "score_no": 3,
-   "bwv": "528",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00438.V1.M02",
-   "score": 0.143,
-   "runner_up": 0.103,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00438.V1.M03",
-   "transcription": "T002266"
-  },
-  {
-   "item": "ftp/BachJS/BWV529/bwv529",
-   "file": "bwv529.ly",
-   "score_no": 1,
-   "bwv": "529",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": null,
-   "score": 0.0,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00439.V1.M01",
-   "transcription": "T002267"
-  },
-  {
-   "item": "ftp/BachJS/BWV529/bwv529",
-   "file": "bwv529.ly",
-   "score_no": 2,
-   "bwv": "529",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00439.V1.M01",
-   "score": 0.115,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00439.V1.M02",
-   "transcription": "T002268"
-  },
-  {
-   "item": "ftp/BachJS/BWV529/bwv529",
-   "file": "bwv529.ly",
-   "score_no": 3,
-   "bwv": "529",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00439.V1.M02",
-   "score": 0.247,
-   "runner_up": 0.197,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00439.V1.M03",
-   "transcription": "T002269"
-  },
-  {
-   "item": "ftp/BachJS/BWV533/BWV533",
-   "file": "BWV533.ly",
-   "score_no": 1,
-   "bwv": "533",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": null,
-   "score": 0.0,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00440.V1.M01",
-   "transcription": "T002270"
-  },
-  {
-   "item": "ftp/BachJS/BWV533/BWV533",
-   "file": "BWV533.ly",
-   "score_no": 2,
-   "bwv": "533",
-   "instrument": null,
-   "licence": "Public Domain",
-   "best": "W00440.V1.M01",
-   "score": 0.155,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00440.V1.M02",
-   "transcription": "T002271"
-  },
-  {
-   "item": "ftp/BachJS/BWV536/Prelude-et-fugue-en-la-majeur",
-   "file": "Prelude-et-fugue-en-la-majeur.ly",
-   "score_no": 1,
-   "bwv": "536",
-   "instrument": "",
-   "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": null,
-   "score": 0.0,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
    "movement": "W00441.V1.M01",
-   "transcription": "T002272"
+   "transcription": "T002291"
   },
   {
-   "item": "ftp/BachJS/BWV536/Prelude-et-fugue-en-la-majeur",
-   "file": "Prelude-et-fugue-en-la-majeur.ly",
-   "score_no": 2,
-   "bwv": "536",
-   "instrument": "",
-   "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00441.V1.M01",
-   "score": 0.157,
-   "runner_up": 0.0,
-   "arrangement": false,
-   "action": "new movement",
-   "movement": "W00441.V1.M02",
-   "transcription": "T002273"
-  },
-  {
-   "item": "ftp/BachJS/BWV542/bwv542",
-   "file": "bwv542.ly",
+   "item": "ftp/BachJS/BWV528/SonataIV",
+   "file": "SonataIV-lys/SonataIV.ly",
    "score_no": 1,
-   "bwv": "542",
+   "bwv": "528",
    "instrument": null,
    "licence": "Public Domain",
    "best": null,
@@ -3315,7 +3521,157 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00442.V1.M01",
-   "transcription": "T002274"
+   "transcription": "T002292"
+  },
+  {
+   "item": "ftp/BachJS/BWV528/SonataIV",
+   "file": "SonataIV-lys/SonataIV.ly",
+   "score_no": 2,
+   "bwv": "528",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00442.V1.M01",
+   "score": 0.147,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00442.V1.M02",
+   "transcription": "T002293"
+  },
+  {
+   "item": "ftp/BachJS/BWV528/SonataIV",
+   "file": "SonataIV-lys/SonataIV.ly",
+   "score_no": 3,
+   "bwv": "528",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00442.V1.M02",
+   "score": 0.143,
+   "runner_up": 0.103,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00442.V1.M03",
+   "transcription": "T002294"
+  },
+  {
+   "item": "ftp/BachJS/BWV529/bwv529",
+   "file": "bwv529.ly",
+   "score_no": 1,
+   "bwv": "529",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00443.V1.M01",
+   "transcription": "T002295"
+  },
+  {
+   "item": "ftp/BachJS/BWV529/bwv529",
+   "file": "bwv529.ly",
+   "score_no": 2,
+   "bwv": "529",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00443.V1.M01",
+   "score": 0.115,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00443.V1.M02",
+   "transcription": "T002296"
+  },
+  {
+   "item": "ftp/BachJS/BWV529/bwv529",
+   "file": "bwv529.ly",
+   "score_no": 3,
+   "bwv": "529",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00443.V1.M02",
+   "score": 0.247,
+   "runner_up": 0.197,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00443.V1.M03",
+   "transcription": "T002297"
+  },
+  {
+   "item": "ftp/BachJS/BWV533/BWV533",
+   "file": "BWV533.ly",
+   "score_no": 1,
+   "bwv": "533",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00444.V1.M01",
+   "transcription": "T002298"
+  },
+  {
+   "item": "ftp/BachJS/BWV533/BWV533",
+   "file": "BWV533.ly",
+   "score_no": 2,
+   "bwv": "533",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": "W00444.V1.M01",
+   "score": 0.155,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00444.V1.M02",
+   "transcription": "T002299"
+  },
+  {
+   "item": "ftp/BachJS/BWV536/Prelude-et-fugue-en-la-majeur",
+   "file": "Prelude-et-fugue-en-la-majeur.ly",
+   "score_no": 1,
+   "bwv": "536",
+   "instrument": "",
+   "licence": "Creative Commons Attribution-ShareAlike 3.0",
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00445.V1.M01",
+   "transcription": "T002300"
+  },
+  {
+   "item": "ftp/BachJS/BWV536/Prelude-et-fugue-en-la-majeur",
+   "file": "Prelude-et-fugue-en-la-majeur.ly",
+   "score_no": 2,
+   "bwv": "536",
+   "instrument": "",
+   "licence": "Creative Commons Attribution-ShareAlike 3.0",
+   "best": "W00445.V1.M01",
+   "score": 0.157,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00445.V1.M02",
+   "transcription": "T002301"
+  },
+  {
+   "item": "ftp/BachJS/BWV542/bwv542",
+   "file": "bwv542.ly",
+   "score_no": 1,
+   "bwv": "542",
+   "instrument": null,
+   "licence": "Public Domain",
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00446.V1.M01",
+   "transcription": "T002302"
   },
   {
    "item": "ftp/BachJS/BWV542/bwv542",
@@ -3324,13 +3680,13 @@
    "bwv": "542",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00442.V1.M01",
+   "best": "W00446.V1.M01",
    "score": 0.23,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00442.V1.M02",
-   "transcription": "T002275"
+   "movement": "W00446.V1.M02",
+   "transcription": "T002303"
   },
   {
    "item": "ftp/BachJS/BWV544/bwv544",
@@ -3344,8 +3700,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00443.V1.M01",
-   "transcription": "T002276"
+   "movement": "W00447.V1.M01",
+   "transcription": "T002304"
   },
   {
    "item": "ftp/BachJS/BWV544/bwv544",
@@ -3354,13 +3710,13 @@
    "bwv": "544",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00443.V1.M01",
+   "best": "W00447.V1.M01",
    "score": 0.188,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00443.V1.M02",
-   "transcription": "T002277"
+   "movement": "W00447.V1.M02",
+   "transcription": "T002305"
   },
   {
    "item": "ftp/BachJS/BWV549/BWV549prelude",
@@ -3374,8 +3730,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00444.V1.M01",
-   "transcription": "T002278"
+   "movement": "W00448.V1.M01",
+   "transcription": "T002306"
   },
   {
    "item": "ftp/BachJS/BWV565/ToccataFugue",
@@ -3389,8 +3745,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00445.V1.M01",
-   "transcription": "T002279"
+   "movement": "W00449.V1.M01",
+   "transcription": "T002307"
   },
   {
    "item": "ftp/BachJS/BWV568/bwv-568",
@@ -3404,8 +3760,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00446.V1.M01",
-   "transcription": "T002280"
+   "movement": "W00450.V1.M01",
+   "transcription": "T002308"
   },
   {
    "item": "ftp/BachJS/BWV582/Passacaglia",
@@ -3420,7 +3776,7 @@
    "arrangement": false,
    "action": "new movement",
    "movement": "W00064.V1.M02",
-   "transcription": "T002281"
+   "transcription": "T002309"
   },
   {
    "item": "ftp/BachJS/BWV582/bwv582",
@@ -3430,11 +3786,11 @@
    "instrument": null,
    "licence": "Public Domain",
    "best": "W00064.V1.M02",
-   "score": 0.477,
+   "score": 0.997,
    "runner_up": 0.0,
    "arrangement": false,
-   "action": "new movement",
-   "movement": "W00064.V1.M03",
+   "action": "attached",
+   "movement": "W00064.V1.M02",
    "transcription": null
   },
   {
@@ -3464,8 +3820,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00447.V1.M01",
-   "transcription": "T002282"
+   "movement": "W00451.V1.M01",
+   "transcription": "T002310"
   },
   {
    "item": "ftp/BachJS/BWV601/bwv601",
@@ -3479,8 +3835,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00448.V1.M01",
-   "transcription": "T002283"
+   "movement": "W00452.V1.M01",
+   "transcription": "T002311"
   },
   {
    "item": "ftp/BachJS/BWV602/bwv602",
@@ -3494,8 +3850,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00449.V1.M01",
-   "transcription": "T002284"
+   "movement": "W00453.V1.M01",
+   "transcription": "T002312"
   },
   {
    "item": "ftp/BachJS/BWV603/Puer_natus_est",
@@ -3509,8 +3865,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00450.V1.M01",
-   "transcription": "T002285"
+   "movement": "W00454.V1.M01",
+   "transcription": "T002313"
   },
   {
    "item": "ftp/BachJS/BWV604/bwv604",
@@ -3524,8 +3880,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00451.V1.M01",
-   "transcription": "T002286"
+   "movement": "W00455.V1.M01",
+   "transcription": "T002314"
   },
   {
    "item": "ftp/BachJS/BWV605/bwv605",
@@ -3539,8 +3895,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00452.V1.M01",
-   "transcription": "T002287"
+   "movement": "W00456.V1.M01",
+   "transcription": "T002315"
   },
   {
    "item": "ftp/BachJS/BWV606/bwv606",
@@ -3554,8 +3910,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00453.V1.M01",
-   "transcription": "T002288"
+   "movement": "W00457.V1.M01",
+   "transcription": "T002316"
   },
   {
    "item": "ftp/BachJS/BWV607/Vom_Himmel_kam_der_Engel_Schaar",
@@ -3569,8 +3925,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00454.V1.M01",
-   "transcription": "T002289"
+   "movement": "W00458.V1.M01",
+   "transcription": "T002317"
   },
   {
    "item": "ftp/BachJS/BWV608/In_dulci_jubilo",
@@ -3584,8 +3940,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00455.V1.M01",
-   "transcription": "T002290"
+   "movement": "W00459.V1.M01",
+   "transcription": "T002318"
   },
   {
    "item": "ftp/BachJS/BWV609/Lobt",
@@ -3599,8 +3955,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00456.V1.M01",
-   "transcription": "T002291"
+   "movement": "W00460.V1.M01",
+   "transcription": "T002319"
   },
   {
    "item": "ftp/BachJS/BWV609/bwv609",
@@ -3609,13 +3965,13 @@
    "bwv": "609",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00456.V1.M01",
+   "best": "W00460.V1.M01",
    "score": 0.987,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00456.V1.M01",
-   "transcription": "T002292"
+   "movement": "W00460.V1.M01",
+   "transcription": "T002320"
   },
   {
    "item": "ftp/BachJS/BWV610/bwv610",
@@ -3629,8 +3985,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00457.V1.M01",
-   "transcription": "T002293"
+   "movement": "W00461.V1.M01",
+   "transcription": "T002321"
   },
   {
    "item": "ftp/BachJS/BWV611/bwv611",
@@ -3644,8 +4000,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00458.V1.M01",
-   "transcription": "T002294"
+   "movement": "W00462.V1.M01",
+   "transcription": "T002322"
   },
   {
    "item": "ftp/BachJS/BWV612/bwv612",
@@ -3659,8 +4015,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00459.V1.M01",
-   "transcription": "T002295"
+   "movement": "W00463.V1.M01",
+   "transcription": "T002323"
   },
   {
    "item": "ftp/BachJS/BWV613/bwv613",
@@ -3674,8 +4030,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00460.V1.M01",
-   "transcription": "T002296"
+   "movement": "W00464.V1.M01",
+   "transcription": "T002324"
   },
   {
    "item": "ftp/BachJS/BWV614/Das_alte_Jahr",
@@ -3689,8 +4045,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00461.V1.M01",
-   "transcription": "T002297"
+   "movement": "W00465.V1.M01",
+   "transcription": "T002325"
   },
   {
    "item": "ftp/BachJS/BWV615/bwv615",
@@ -3704,8 +4060,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00462.V1.M01",
-   "transcription": "T002298"
+   "movement": "W00466.V1.M01",
+   "transcription": "T002326"
   },
   {
    "item": "ftp/BachJS/BWV616/bwv616",
@@ -3719,8 +4075,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00463.V1.M01",
-   "transcription": "T002299"
+   "movement": "W00467.V1.M01",
+   "transcription": "T002327"
   },
   {
    "item": "ftp/BachJS/BWV617/bwv617",
@@ -3734,8 +4090,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00464.V1.M01",
-   "transcription": "T002300"
+   "movement": "W00468.V1.M01",
+   "transcription": "T002328"
   },
   {
    "item": "ftp/BachJS/BWV618/bwv618",
@@ -3749,8 +4105,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00465.V1.M01",
-   "transcription": "T002301"
+   "movement": "W00469.V1.M01",
+   "transcription": "T002329"
   },
   {
    "item": "ftp/BachJS/BWV619/bwv619",
@@ -3764,8 +4120,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00466.V1.M01",
-   "transcription": "T002302"
+   "movement": "W00470.V1.M01",
+   "transcription": "T002330"
   },
   {
    "item": "ftp/BachJS/BWV620/bwv620",
@@ -3779,8 +4135,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00467.V1.M01",
-   "transcription": "T002303"
+   "movement": "W00471.V1.M01",
+   "transcription": "T002331"
   },
   {
    "item": "ftp/BachJS/BWV621/Da_Jesus_an_dem_Kreuze_stund",
@@ -3794,8 +4150,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00468.V1.M01",
-   "transcription": "T002304"
+   "movement": "W00472.V1.M01",
+   "transcription": "T002332"
   },
   {
    "item": "ftp/BachJS/BWV622/OMenschMut",
@@ -3809,8 +4165,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00469.V1.M01",
-   "transcription": "T002305"
+   "movement": "W00473.V1.M01",
+   "transcription": "T002333"
   },
   {
    "item": "ftp/BachJS/BWV623/bwv623",
@@ -3824,8 +4180,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00470.V1.M01",
-   "transcription": "T002306"
+   "movement": "W00474.V1.M01",
+   "transcription": "T002334"
   },
   {
    "item": "ftp/BachJS/BWV624/bwv624",
@@ -3839,8 +4195,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00471.V1.M01",
-   "transcription": "T002307"
+   "movement": "W00475.V1.M01",
+   "transcription": "T002335"
   },
   {
    "item": "ftp/BachJS/BWV625/Christ_lag_in_Todesbanden",
@@ -3854,8 +4210,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00472.V1.M01",
-   "transcription": "T002308"
+   "movement": "W00476.V1.M01",
+   "transcription": "T002336"
   },
   {
    "item": "ftp/BachJS/BWV625/ChristlagMut",
@@ -3864,13 +4220,13 @@
    "bwv": "625",
    "instrument": null,
    "licence": null,
-   "best": "W00472.V1.M01",
+   "best": "W00476.V1.M01",
    "score": 0.964,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00472.V1.M01",
-   "transcription": "T002309"
+   "movement": "W00476.V1.M01",
+   "transcription": "T002337"
   },
   {
    "item": "ftp/BachJS/BWV626/bwv626",
@@ -3884,8 +4240,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00473.V1.M01",
-   "transcription": "T002310"
+   "movement": "W00477.V1.M01",
+   "transcription": "T002338"
   },
   {
    "item": "ftp/BachJS/BWV627/bwv627",
@@ -3899,8 +4255,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00474.V1.M01",
-   "transcription": "T002311"
+   "movement": "W00478.V1.M01",
+   "transcription": "T002339"
   },
   {
    "item": "ftp/BachJS/BWV628/bwv628",
@@ -3914,8 +4270,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00475.V1.M01",
-   "transcription": "T002312"
+   "movement": "W00479.V1.M01",
+   "transcription": "T002340"
   },
   {
    "item": "ftp/BachJS/BWV629/bwv629",
@@ -3929,8 +4285,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00476.V1.M01",
-   "transcription": "T002313"
+   "movement": "W00480.V1.M01",
+   "transcription": "T002341"
   },
   {
    "item": "ftp/BachJS/BWV630/bwv630",
@@ -3944,8 +4300,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00477.V1.M01",
-   "transcription": "T002314"
+   "movement": "W00481.V1.M01",
+   "transcription": "T002342"
   },
   {
    "item": "ftp/BachJS/BWV631a/bwv631a",
@@ -3959,8 +4315,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00478.V1.M01",
-   "transcription": "T002315"
+   "movement": "W00482.V1.M01",
+   "transcription": "T002343"
   },
   {
    "item": "ftp/BachJS/BWV632/bwv632",
@@ -3974,8 +4330,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00479.V1.M01",
-   "transcription": "T002316"
+   "movement": "W00483.V1.M01",
+   "transcription": "T002344"
   },
   {
    "item": "ftp/BachJS/BWV633/bwv633",
@@ -3989,8 +4345,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00480.V1.M01",
-   "transcription": "T002317"
+   "movement": "W00484.V1.M01",
+   "transcription": "T002345"
   },
   {
    "item": "ftp/BachJS/BWV634/bwv634",
@@ -4004,8 +4360,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00481.V1.M01",
-   "transcription": "T002318"
+   "movement": "W00485.V1.M01",
+   "transcription": "T002346"
   },
   {
    "item": "ftp/BachJS/BWV635/bwv635",
@@ -4019,8 +4375,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00482.V1.M01",
-   "transcription": "T002319"
+   "movement": "W00486.V1.M01",
+   "transcription": "T002347"
   },
   {
    "item": "ftp/BachJS/BWV636/bwv636",
@@ -4034,8 +4390,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00483.V1.M01",
-   "transcription": "T002320"
+   "movement": "W00487.V1.M01",
+   "transcription": "T002348"
   },
   {
    "item": "ftp/BachJS/BWV637/Durch_Adams_fall",
@@ -4049,8 +4405,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00484.V1.M01",
-   "transcription": "T002321"
+   "movement": "W00488.V1.M01",
+   "transcription": "T002349"
   },
   {
    "item": "ftp/BachJS/BWV638/bwv638",
@@ -4064,8 +4420,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00485.V1.M01",
-   "transcription": "T002322"
+   "movement": "W00489.V1.M01",
+   "transcription": "T002350"
   },
   {
    "item": "ftp/BachJS/BWV639/Ich_ruf_zu_dir",
@@ -4079,8 +4435,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00486.V1.M01",
-   "transcription": "T002323"
+   "movement": "W00490.V1.M01",
+   "transcription": "T002351"
   },
   {
    "item": "ftp/BachJS/BWV639/Ich_ruf_zu_dir2",
@@ -4089,13 +4445,13 @@
    "bwv": "639",
    "instrument": null,
    "licence": null,
-   "best": "W00486.V1.M01",
+   "best": "W00490.V1.M01",
    "score": 0.972,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00486.V1.M01",
-   "transcription": "T002324"
+   "movement": "W00490.V1.M01",
+   "transcription": "T002352"
   },
   {
    "item": "ftp/BachJS/BWV640/In_dich_habe_ich_gehoffet",
@@ -4109,8 +4465,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00487.V1.M01",
-   "transcription": "T002325"
+   "movement": "W00491.V1.M01",
+   "transcription": "T002353"
   },
   {
    "item": "ftp/BachJS/BWV641/bwv641",
@@ -4124,8 +4480,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00488.V1.M01",
-   "transcription": "T002326"
+   "movement": "W00492.V1.M01",
+   "transcription": "T002354"
   },
   {
    "item": "ftp/BachJS/BWV642/bwv642",
@@ -4139,8 +4495,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00489.V1.M01",
-   "transcription": "T002327"
+   "movement": "W00493.V1.M01",
+   "transcription": "T002355"
   },
   {
    "item": "ftp/BachJS/BWV643/bwv643",
@@ -4154,8 +4510,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00490.V1.M01",
-   "transcription": "T002328"
+   "movement": "W00494.V1.M01",
+   "transcription": "T002356"
   },
   {
    "item": "ftp/BachJS/BWV644/bwv644",
@@ -4169,8 +4525,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00491.V1.M01",
-   "transcription": "T002329"
+   "movement": "W00495.V1.M01",
+   "transcription": "T002357"
   },
   {
    "item": "ftp/BachJS/BWV645/bwv645",
@@ -4184,8 +4540,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00492.V1.M01",
-   "transcription": "T002330"
+   "movement": "W00496.V1.M01",
+   "transcription": "T002358"
   },
   {
    "item": "ftp/BachJS/BWV646/Womut",
@@ -4199,8 +4555,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00493.V1.M01",
-   "transcription": "T002331"
+   "movement": "W00497.V1.M01",
+   "transcription": "T002359"
   },
   {
    "item": "ftp/BachJS/BWV647/bwv647",
@@ -4214,8 +4570,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00494.V1.M01",
-   "transcription": "T002332"
+   "movement": "W00498.V1.M01",
+   "transcription": "T002360"
   },
   {
    "item": "ftp/BachJS/BWV648/bwv648",
@@ -4229,8 +4585,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00495.V1.M01",
-   "transcription": "T002333"
+   "movement": "W00499.V1.M01",
+   "transcription": "T002361"
   },
   {
    "item": "ftp/BachJS/BWV649/bwv649",
@@ -4244,8 +4600,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00496.V1.M01",
-   "transcription": "T002334"
+   "movement": "W00500.V1.M01",
+   "transcription": "T002362"
   },
   {
    "item": "ftp/BachJS/BWV650/bwv650",
@@ -4259,8 +4615,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00497.V1.M01",
-   "transcription": "T002335"
+   "movement": "W00501.V1.M01",
+   "transcription": "T002363"
   },
   {
    "item": "ftp/BachJS/BWV651/bwv651",
@@ -4274,8 +4630,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00498.V1.M01",
-   "transcription": "T002336"
+   "movement": "W00502.V1.M01",
+   "transcription": "T002364"
   },
   {
    "item": "ftp/BachJS/BWV652/bwv652",
@@ -4289,8 +4645,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00499.V1.M01",
-   "transcription": "T002337"
+   "movement": "W00503.V1.M01",
+   "transcription": "T002365"
   },
   {
    "item": "ftp/BachJS/BWV653/bwv653",
@@ -4304,8 +4660,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00500.V1.M01",
-   "transcription": "T002338"
+   "movement": "W00504.V1.M01",
+   "transcription": "T002366"
   },
   {
    "item": "ftp/BachJS/BWV653b/BWV653b",
@@ -4319,8 +4675,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00501.V1.M01",
-   "transcription": "T002339"
+   "movement": "W00505.V1.M01",
+   "transcription": "T002367"
   },
   {
    "item": "ftp/BachJS/BWV654/bwv654",
@@ -4334,8 +4690,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00502.V1.M01",
-   "transcription": "T002340"
+   "movement": "W00506.V1.M01",
+   "transcription": "T002368"
   },
   {
    "item": "ftp/BachJS/BWV655/bwv655",
@@ -4349,8 +4705,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00503.V1.M01",
-   "transcription": "T002341"
+   "movement": "W00507.V1.M01",
+   "transcription": "T002369"
   },
   {
    "item": "ftp/BachJS/BWV656/bwv656",
@@ -4364,8 +4720,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00504.V1.M01",
-   "transcription": "T002342"
+   "movement": "W00508.V1.M01",
+   "transcription": "T002370"
   },
   {
    "item": "ftp/BachJS/BWV657/bwv657",
@@ -4379,8 +4735,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00505.V1.M01",
-   "transcription": "T002343"
+   "movement": "W00509.V1.M01",
+   "transcription": "T002371"
   },
   {
    "item": "ftp/BachJS/BWV658/Von_Gott_will_ich_nicht_lassen",
@@ -4394,8 +4750,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00506.V1.M01",
-   "transcription": "T002344"
+   "movement": "W00510.V1.M01",
+   "transcription": "T002372"
   },
   {
    "item": "ftp/BachJS/BWV659/bwv659",
@@ -4409,8 +4765,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00507.V1.M01",
-   "transcription": "T002345"
+   "movement": "W00511.V1.M01",
+   "transcription": "T002373"
   },
   {
    "item": "ftp/BachJS/BWV660/bwv660",
@@ -4424,8 +4780,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00508.V1.M01",
-   "transcription": "T002346"
+   "movement": "W00512.V1.M01",
+   "transcription": "T002374"
   },
   {
    "item": "ftp/BachJS/BWV661/bwv661",
@@ -4439,8 +4795,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00509.V1.M01",
-   "transcription": "T002347"
+   "movement": "W00513.V1.M01",
+   "transcription": "T002375"
   },
   {
    "item": "ftp/BachJS/BWV662/bwv662",
@@ -4454,8 +4810,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00510.V1.M01",
-   "transcription": "T002348"
+   "movement": "W00514.V1.M01",
+   "transcription": "T002376"
   },
   {
    "item": "ftp/BachJS/BWV663/bwv663",
@@ -4469,8 +4825,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00511.V1.M01",
-   "transcription": "T002349"
+   "movement": "W00515.V1.M01",
+   "transcription": "T002377"
   },
   {
    "item": "ftp/BachJS/BWV664/bwv664",
@@ -4484,8 +4840,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00512.V1.M01",
-   "transcription": "T002350"
+   "movement": "W00516.V1.M01",
+   "transcription": "T002378"
   },
   {
    "item": "ftp/BachJS/BWV665/bwv665",
@@ -4499,8 +4855,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00513.V1.M01",
-   "transcription": "T002351"
+   "movement": "W00517.V1.M01",
+   "transcription": "T002379"
   },
   {
    "item": "ftp/BachJS/BWV666/bwv666",
@@ -4514,8 +4870,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00514.V1.M01",
-   "transcription": "T002352"
+   "movement": "W00518.V1.M01",
+   "transcription": "T002380"
   },
   {
    "item": "ftp/BachJS/BWV667/bwv667",
@@ -4529,8 +4885,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00515.V1.M01",
-   "transcription": "T002353"
+   "movement": "W00519.V1.M01",
+   "transcription": "T002381"
   },
   {
    "item": "ftp/BachJS/BWV668/vordeinenT",
@@ -4544,8 +4900,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00516.V1.M01",
-   "transcription": "T002354"
+   "movement": "W00520.V1.M01",
+   "transcription": "T002382"
   },
   {
    "item": "ftp/BachJS/BWV669/bwv669",
@@ -4559,8 +4915,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00517.V1.M01",
-   "transcription": "T002355"
+   "movement": "W00521.V1.M01",
+   "transcription": "T002383"
   },
   {
    "item": "ftp/BachJS/BWV670/bwv670",
@@ -4574,8 +4930,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00518.V1.M01",
-   "transcription": "T002356"
+   "movement": "W00522.V1.M01",
+   "transcription": "T002384"
   },
   {
    "item": "ftp/BachJS/BWV671/bwv671",
@@ -4589,8 +4945,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00519.V1.M01",
-   "transcription": "T002357"
+   "movement": "W00523.V1.M01",
+   "transcription": "T002385"
   },
   {
    "item": "ftp/BachJS/BWV672/bwv672",
@@ -4604,8 +4960,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00520.V1.M01",
-   "transcription": "T002358"
+   "movement": "W00524.V1.M01",
+   "transcription": "T002386"
   },
   {
    "item": "ftp/BachJS/BWV673/bwv673",
@@ -4619,8 +4975,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00521.V1.M01",
-   "transcription": "T002359"
+   "movement": "W00525.V1.M01",
+   "transcription": "T002387"
   },
   {
    "item": "ftp/BachJS/BWV674/bwv674",
@@ -4634,8 +4990,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00522.V1.M01",
-   "transcription": "T002360"
+   "movement": "W00526.V1.M01",
+   "transcription": "T002388"
   },
   {
    "item": "ftp/BachJS/BWV675/bwv675",
@@ -4649,8 +5005,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00523.V1.M01",
-   "transcription": "T002361"
+   "movement": "W00527.V1.M01",
+   "transcription": "T002389"
   },
   {
    "item": "ftp/BachJS/BWV676/bwv676",
@@ -4664,8 +5020,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00524.V1.M01",
-   "transcription": "T002362"
+   "movement": "W00528.V1.M01",
+   "transcription": "T002390"
   },
   {
    "item": "ftp/BachJS/BWV677/bwv677",
@@ -4679,8 +5035,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00525.V1.M01",
-   "transcription": "T002363"
+   "movement": "W00529.V1.M01",
+   "transcription": "T002391"
   },
   {
    "item": "ftp/BachJS/BWV678/bwv678",
@@ -4694,8 +5050,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00526.V1.M01",
-   "transcription": "T002364"
+   "movement": "W00530.V1.M01",
+   "transcription": "T002392"
   },
   {
    "item": "ftp/BachJS/BWV679/bwv679",
@@ -4709,8 +5065,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00527.V1.M01",
-   "transcription": "T002365"
+   "movement": "W00531.V1.M01",
+   "transcription": "T002393"
   },
   {
    "item": "ftp/BachJS/BWV680/bwv680",
@@ -4724,8 +5080,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00528.V1.M01",
-   "transcription": "T002366"
+   "movement": "W00532.V1.M01",
+   "transcription": "T002394"
   },
   {
    "item": "ftp/BachJS/BWV681/bwv681",
@@ -4739,8 +5095,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00529.V1.M01",
-   "transcription": "T002367"
+   "movement": "W00533.V1.M01",
+   "transcription": "T002395"
   },
   {
    "item": "ftp/BachJS/BWV682/bwv682",
@@ -4754,8 +5110,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00530.V1.M01",
-   "transcription": "T002368"
+   "movement": "W00534.V1.M01",
+   "transcription": "T002396"
   },
   {
    "item": "ftp/BachJS/BWV683/bwv683",
@@ -4769,8 +5125,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00531.V1.M01",
-   "transcription": "T002369"
+   "movement": "W00535.V1.M01",
+   "transcription": "T002397"
   },
   {
    "item": "ftp/BachJS/BWV687/bwv687",
@@ -4784,8 +5140,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00532.V1.M01",
-   "transcription": "T002370"
+   "movement": "W00536.V1.M01",
+   "transcription": "T002398"
   },
   {
    "item": "ftp/BachJS/BWV693/bwv693",
@@ -4799,8 +5155,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00533.V1.M01",
-   "transcription": "T002371"
+   "movement": "W00537.V1.M01",
+   "transcription": "T002399"
   },
   {
    "item": "ftp/BachJS/BWV720/bwv720",
@@ -4814,8 +5170,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00534.V1.M01",
-   "transcription": "T002372"
+   "movement": "W00538.V1.M01",
+   "transcription": "T002400"
   },
   {
    "item": "ftp/BachJS/BWV721/bwv721",
@@ -4829,8 +5185,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00535.V1.M01",
-   "transcription": "T002373"
+   "movement": "W00539.V1.M01",
+   "transcription": "T002401"
   },
   {
    "item": "ftp/BachJS/BWV723/bwv723",
@@ -4844,8 +5200,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00536.V1.M01",
-   "transcription": "T002374"
+   "movement": "W00540.V1.M01",
+   "transcription": "T002402"
   },
   {
    "item": "ftp/BachJS/BWV724/bwv724",
@@ -4859,8 +5215,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00537.V1.M01",
-   "transcription": "T002375"
+   "movement": "W00541.V1.M01",
+   "transcription": "T002403"
   },
   {
    "item": "ftp/BachJS/BWV727/bwv727",
@@ -4874,8 +5230,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00538.V1.M01",
-   "transcription": "T002376"
+   "movement": "W00542.V1.M01",
+   "transcription": "T002404"
   },
   {
    "item": "ftp/BachJS/BWV734/bwv734",
@@ -4889,8 +5245,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00539.V1.M01",
-   "transcription": "T002377"
+   "movement": "W00543.V1.M01",
+   "transcription": "T002405"
   },
   {
    "item": "ftp/BachJS/BWV735/bwv735",
@@ -4904,8 +5260,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00540.V1.M01",
-   "transcription": "T002378"
+   "movement": "W00544.V1.M01",
+   "transcription": "T002406"
   },
   {
    "item": "ftp/BachJS/BWV751/bwv751",
@@ -4919,8 +5275,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00541.V1.M01",
-   "transcription": "T002379"
+   "movement": "W00545.V1.M01",
+   "transcription": "T002407"
   },
   {
    "item": "ftp/BachJS/BWV769/bwv769",
@@ -4934,8 +5290,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00542.V1.M01",
-   "transcription": "T002380"
+   "movement": "W00546.V1.M01",
+   "transcription": "T002408"
   },
   {
    "item": "ftp/BachJS/BWV769/bwv769",
@@ -4944,13 +5300,13 @@
    "bwv": "769",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00542.V1.M01",
+   "best": "W00546.V1.M01",
    "score": 0.283,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00542.V1.M02",
-   "transcription": "T002381"
+   "movement": "W00546.V1.M02",
+   "transcription": "T002409"
   },
   {
    "item": "ftp/BachJS/BWV769/bwv769",
@@ -4959,13 +5315,13 @@
    "bwv": "769",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00542.V1.M01",
+   "best": "W00546.V1.M01",
    "score": 0.257,
    "runner_up": 0.207,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00542.V1.M03",
-   "transcription": "T002382"
+   "movement": "W00546.V1.M03",
+   "transcription": "T002410"
   },
   {
    "item": "ftp/BachJS/BWV769/bwv769",
@@ -4974,13 +5330,13 @@
    "bwv": "769",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00542.V1.M01",
+   "best": "W00546.V1.M01",
    "score": 0.28,
    "runner_up": 0.217,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00542.V1.M04",
-   "transcription": "T002383"
+   "movement": "W00546.V1.M04",
+   "transcription": "T002411"
   },
   {
    "item": "ftp/BachJS/BWV769/bwv769",
@@ -4989,13 +5345,13 @@
    "bwv": "769",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00542.V1.M02",
+   "best": "W00546.V1.M02",
    "score": 0.262,
    "runner_up": 0.247,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00542.V1.M05",
-   "transcription": "T002384"
+   "movement": "W00546.V1.M05",
+   "transcription": "T002412"
   },
   {
    "item": "ftp/BachJS/BWV772/bach-invention-01",
@@ -5459,8 +5815,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00543.V1.M01",
-   "transcription": "T002385"
+   "movement": "W00547.V1.M01",
+   "transcription": "T002413"
   },
   {
    "item": "ftp/BachJS/BWV803/duetto",
@@ -5474,8 +5830,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00544.V1.M01",
-   "transcription": "T002386"
+   "movement": "W00548.V1.M01",
+   "transcription": "T002414"
   },
   {
    "item": "ftp/BachJS/BWV804/Bach-Duet3",
@@ -5489,8 +5845,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00545.V1.M01",
-   "transcription": "T002387"
+   "movement": "W00549.V1.M01",
+   "transcription": "T002415"
   },
   {
    "item": "ftp/BachJS/BWV805/Bach-Duet4",
@@ -5504,8 +5860,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00546.V1.M01",
-   "transcription": "T002388"
+   "movement": "W00550.V1.M01",
+   "transcription": "T002416"
   },
   {
    "item": "ftp/BachJS/BWV806/bach-english-suite-1-bourree-1",
@@ -5520,7 +5876,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00389.V1.M08",
-   "transcription": "T002389"
+   "transcription": "T002417"
   },
   {
    "item": "ftp/BachJS/BWV806/bach-english-suite-1-bourree-2",
@@ -5535,7 +5891,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00389.V1.M09",
-   "transcription": "T002390"
+   "transcription": "T002418"
   },
   {
    "item": "ftp/BachJS/BWV807/bach-english-suite-2-bourree-1",
@@ -5550,7 +5906,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00390.V1.M05",
-   "transcription": "T002391"
+   "transcription": "T002419"
   },
   {
    "item": "ftp/BachJS/BWV807/bach-english-suite-2-bourree-2",
@@ -5565,7 +5921,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00390.V1.M06",
-   "transcription": "T002392"
+   "transcription": "T002420"
   },
   {
    "item": "ftp/BachJS/BWV807/bach-english-suite-2-prelude",
@@ -5580,7 +5936,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00390.V1.M07",
-   "transcription": "T002393"
+   "transcription": "T002421"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5595,7 +5951,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M01",
-   "transcription": "T002394"
+   "transcription": "T002422"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5610,7 +5966,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M02",
-   "transcription": "T002395"
+   "transcription": "T002423"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5625,7 +5981,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M03",
-   "transcription": "T002396"
+   "transcription": "T002424"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5640,7 +5996,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M05",
-   "transcription": "T002397"
+   "transcription": "T002425"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5655,7 +6011,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M06",
-   "transcription": "T002398"
+   "transcription": "T002426"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5670,7 +6026,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M04",
-   "transcription": "T002399"
+   "transcription": "T002427"
   },
   {
    "item": "ftp/BachJS/BWV814/french-suite-3",
@@ -5685,7 +6041,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00397.V1.M07",
-   "transcription": "T002400"
+   "transcription": "T002428"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5700,7 +6056,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M01",
-   "transcription": "T002401"
+   "transcription": "T002429"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5715,7 +6071,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M05",
-   "transcription": "T002402"
+   "transcription": "T002430"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5730,7 +6086,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M02",
-   "transcription": "T002403"
+   "transcription": "T002431"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5745,7 +6101,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M04",
-   "transcription": "T002404"
+   "transcription": "T002432"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5760,7 +6116,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M07",
-   "transcription": "T002405"
+   "transcription": "T002433"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5775,7 +6131,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M06",
-   "transcription": "T002406"
+   "transcription": "T002434"
   },
   {
    "item": "ftp/BachJS/BWV816/french-suite-5",
@@ -5790,7 +6146,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00399.V1.M03",
-   "transcription": "T002407"
+   "transcription": "T002435"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5805,7 +6161,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M01",
-   "transcription": "T002408"
+   "transcription": "T002436"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5820,7 +6176,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M06",
-   "transcription": "T002409"
+   "transcription": "T002437"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5835,7 +6191,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M02",
-   "transcription": "T002410"
+   "transcription": "T002438"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5850,7 +6206,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M04",
-   "transcription": "T002411"
+   "transcription": "T002439"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5865,7 +6221,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M07",
-   "transcription": "T002412"
+   "transcription": "T002440"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5880,7 +6236,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M08",
-   "transcription": "T002413"
+   "transcription": "T002441"
   },
   {
    "item": "ftp/BachJS/BWV817/french-suite-6",
@@ -5895,7 +6251,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00400.V1.M03",
-   "transcription": "T002414"
+   "transcription": "T002442"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5909,8 +6265,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M01",
-   "transcription": "T002415"
+   "movement": "W00551.V1.M01",
+   "transcription": "T002443"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5919,13 +6275,13 @@
    "bwv": "825",
    "instrument": null,
    "licence": null,
-   "best": "W00547.V1.M01",
+   "best": "W00551.V1.M01",
    "score": 0.138,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M02",
-   "transcription": "T002416"
+   "movement": "W00551.V1.M02",
+   "transcription": "T002444"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5934,13 +6290,13 @@
    "bwv": "825",
    "instrument": null,
    "licence": null,
-   "best": "W00547.V1.M02",
+   "best": "W00551.V1.M02",
    "score": 0.157,
    "runner_up": 0.133,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M03",
-   "transcription": "T002417"
+   "movement": "W00551.V1.M03",
+   "transcription": "T002445"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5949,13 +6305,13 @@
    "bwv": "825",
    "instrument": null,
    "licence": null,
-   "best": "W00547.V1.M01",
+   "best": "W00551.V1.M01",
    "score": 0.197,
    "runner_up": 0.167,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M04",
-   "transcription": "T002418"
+   "movement": "W00551.V1.M04",
+   "transcription": "T002446"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5964,13 +6320,13 @@
    "bwv": "825",
    "instrument": null,
    "licence": null,
-   "best": "W00547.V1.M02",
+   "best": "W00551.V1.M02",
    "score": 0.254,
    "runner_up": 0.217,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M05",
-   "transcription": "T002419"
+   "movement": "W00551.V1.M05",
+   "transcription": "T002447"
   },
   {
    "item": "ftp/BachJS/BWV825/1-Partita",
@@ -5979,13 +6335,13 @@
    "bwv": "825",
    "instrument": null,
    "licence": null,
-   "best": "W00547.V1.M03",
+   "best": "W00551.V1.M03",
    "score": 0.158,
    "runner_up": 0.154,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00547.V1.M06",
-   "transcription": "T002420"
+   "movement": "W00551.V1.M06",
+   "transcription": "T002448"
   },
   {
    "item": "ftp/BachJS/BWV826/2-Partita",
@@ -5999,8 +6355,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00548.V1.M01",
-   "transcription": "T002421"
+   "movement": "W00552.V1.M01",
+   "transcription": "T002449"
   },
   {
    "item": "ftp/BachJS/BWV826/2-Partita",
@@ -6009,13 +6365,13 @@
    "bwv": "826",
    "instrument": null,
    "licence": null,
-   "best": "W00548.V1.M01",
-   "score": 0.15,
+   "best": "W00552.V1.M01",
+   "score": 0.153,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00548.V1.M02",
-   "transcription": "T002422"
+   "movement": "W00552.V1.M02",
+   "transcription": "T002450"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6029,8 +6385,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M01",
-   "transcription": "T002423"
+   "movement": "W00553.V1.M01",
+   "transcription": "T002451"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6039,13 +6395,13 @@
    "bwv": "827",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00549.V1.M01",
+   "best": "W00553.V1.M01",
    "score": 0.15,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M02",
-   "transcription": "T002424"
+   "movement": "W00553.V1.M02",
+   "transcription": "T002452"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6054,13 +6410,13 @@
    "bwv": "827",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00549.V1.M02",
+   "best": "W00553.V1.M02",
    "score": 0.19,
    "runner_up": 0.153,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M03",
-   "transcription": "T002425"
+   "movement": "W00553.V1.M03",
+   "transcription": "T002453"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6069,13 +6425,13 @@
    "bwv": "827",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00549.V1.M03",
+   "best": "W00553.V1.M03",
    "score": 0.17,
    "runner_up": 0.168,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M04",
-   "transcription": "T002426"
+   "movement": "W00553.V1.M04",
+   "transcription": "T002454"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6084,13 +6440,13 @@
    "bwv": "827",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00549.V1.M04",
+   "best": "W00553.V1.M04",
    "score": 0.24,
    "runner_up": 0.227,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M05",
-   "transcription": "T002427"
+   "movement": "W00553.V1.M05",
+   "transcription": "T002455"
   },
   {
    "item": "ftp/BachJS/BWV827/BWV-827",
@@ -6099,13 +6455,13 @@
    "bwv": "827",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00549.V1.M05",
+   "best": "W00553.V1.M05",
    "score": 0.21,
    "runner_up": 0.137,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00549.V1.M06",
-   "transcription": "T002428"
+   "movement": "W00553.V1.M06",
+   "transcription": "T002456"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6119,8 +6475,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M01",
-   "transcription": "T002429"
+   "movement": "W00554.V1.M01",
+   "transcription": "T002457"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6129,13 +6485,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M01",
+   "best": "W00554.V1.M01",
    "score": 0.19,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M02",
-   "transcription": "T002430"
+   "movement": "W00554.V1.M02",
+   "transcription": "T002458"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6144,13 +6500,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M01",
+   "best": "W00554.V1.M01",
    "score": 0.093,
    "runner_up": 0.093,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M03",
-   "transcription": "T002431"
+   "movement": "W00554.V1.M03",
+   "transcription": "T002459"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6159,13 +6515,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M01",
+   "best": "W00554.V1.M01",
    "score": 0.357,
    "runner_up": 0.26,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M04",
-   "transcription": "T002432"
+   "movement": "W00554.V1.M04",
+   "transcription": "T002460"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6174,13 +6530,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M04",
+   "best": "W00554.V1.M04",
    "score": 0.247,
    "runner_up": 0.22,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M05",
-   "transcription": "T002433"
+   "movement": "W00554.V1.M05",
+   "transcription": "T002461"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6189,13 +6545,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M01",
+   "best": "W00554.V1.M01",
    "score": 0.306,
    "runner_up": 0.279,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M06",
-   "transcription": "T002434"
+   "movement": "W00554.V1.M06",
+   "transcription": "T002462"
   },
   {
    "item": "ftp/BachJS/BWV828/4-Partita",
@@ -6204,13 +6560,13 @@
    "bwv": "828",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 4.0",
-   "best": "W00550.V1.M04",
+   "best": "W00554.V1.M04",
    "score": 0.207,
    "runner_up": 0.187,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00550.V1.M07",
-   "transcription": "T002435"
+   "movement": "W00554.V1.M07",
+   "transcription": "T002463"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6224,8 +6580,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M01",
-   "transcription": "T002436"
+   "movement": "W00555.V1.M01",
+   "transcription": "T002464"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6234,13 +6590,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M01",
+   "best": "W00555.V1.M01",
    "score": 0.2,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M02",
-   "transcription": "T002437"
+   "movement": "W00555.V1.M02",
+   "transcription": "T002465"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6249,13 +6605,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M02",
+   "best": "W00555.V1.M02",
    "score": 0.223,
    "runner_up": 0.147,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M03",
-   "transcription": "T002438"
+   "movement": "W00555.V1.M03",
+   "transcription": "T002466"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6264,13 +6620,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M01",
+   "best": "W00555.V1.M01",
    "score": 0.268,
    "runner_up": 0.229,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M04",
-   "transcription": "T002439"
+   "movement": "W00555.V1.M04",
+   "transcription": "T002467"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6279,13 +6635,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M03",
+   "best": "W00555.V1.M03",
    "score": 0.139,
    "runner_up": 0.136,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M05",
-   "transcription": "T002440"
+   "movement": "W00555.V1.M05",
+   "transcription": "T002468"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6294,13 +6650,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M02",
+   "best": "W00555.V1.M02",
    "score": 0.226,
    "runner_up": 0.215,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M06",
-   "transcription": "T002441"
+   "movement": "W00555.V1.M06",
+   "transcription": "T002469"
   },
   {
    "item": "ftp/BachJS/BWV829/5-Partita",
@@ -6309,13 +6665,13 @@
    "bwv": "829",
    "instrument": null,
    "licence": null,
-   "best": "W00551.V1.M02",
+   "best": "W00555.V1.M02",
    "score": 0.193,
    "runner_up": 0.178,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00551.V1.M07",
-   "transcription": "T002442"
+   "movement": "W00555.V1.M07",
+   "transcription": "T002470"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6329,8 +6685,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M01",
-   "transcription": "T002443"
+   "movement": "W00556.V1.M01",
+   "transcription": "T002471"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6339,13 +6695,13 @@
    "bwv": "830",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00552.V1.M01",
+   "best": "W00556.V1.M01",
    "score": 0.197,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M02",
-   "transcription": "T002444"
+   "movement": "W00556.V1.M02",
+   "transcription": "T002472"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6354,13 +6710,13 @@
    "bwv": "830",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00552.V1.M02",
+   "best": "W00556.V1.M02",
    "score": 0.183,
    "runner_up": 0.14,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M03",
-   "transcription": "T002445"
+   "movement": "W00556.V1.M03",
+   "transcription": "T002473"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6369,13 +6725,13 @@
    "bwv": "830",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00552.V1.M01",
+   "best": "W00556.V1.M01",
    "score": 0.28,
    "runner_up": 0.263,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M04",
-   "transcription": "T002446"
+   "movement": "W00556.V1.M04",
+   "transcription": "T002474"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6384,13 +6740,13 @@
    "bwv": "830",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00552.V1.M04",
+   "best": "W00556.V1.M04",
    "score": 0.18,
    "runner_up": 0.15,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M05",
-   "transcription": "T002447"
+   "movement": "W00556.V1.M05",
+   "transcription": "T002475"
   },
   {
    "item": "ftp/BachJS/BWV830/BWV-830",
@@ -6399,13 +6755,13 @@
    "bwv": "830",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00552.V1.M02",
+   "best": "W00556.V1.M02",
    "score": 0.213,
    "runner_up": 0.167,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00552.V1.M06",
-   "transcription": "T002448"
+   "movement": "W00556.V1.M06",
+   "transcription": "T002476"
   },
   {
    "item": "ftp/BachJS/BWV846/wtk1-fugue1",
@@ -6435,7 +6791,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00054.V1.M01",
-   "transcription": "T002449"
+   "transcription": "T002477"
   },
   {
    "item": "ftp/BachJS/BWV847/bwv847a",
@@ -6450,7 +6806,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00055.V1.M01",
-   "transcription": "T002450"
+   "transcription": "T002478"
   },
   {
    "item": "ftp/BachJS/BWV847/fuga2",
@@ -6480,7 +6836,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00056.V1.M01",
-   "transcription": "T002451"
+   "transcription": "T002479"
   },
   {
    "item": "ftp/BachJS/BWV848/bwv848b",
@@ -6510,7 +6866,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00057.V1.M01",
-   "transcription": "T002452"
+   "transcription": "T002480"
   },
   {
    "item": "ftp/BachJS/BWV849/bwv849b",
@@ -6540,7 +6896,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00058.V1.M01",
-   "transcription": "T002453"
+   "transcription": "T002481"
   },
   {
    "item": "ftp/BachJS/BWV850/bwv850b",
@@ -6585,7 +6941,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00059.V1.M01",
-   "transcription": "T002454"
+   "transcription": "T002482"
   },
   {
    "item": "ftp/BachJS/BWV853/bwv853a",
@@ -6600,7 +6956,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00349.V1.M01",
-   "transcription": "T002455"
+   "transcription": "T002483"
   },
   {
    "item": "ftp/BachJS/BWV853/bwv853b",
@@ -6615,7 +6971,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00349.V1.M02",
-   "transcription": "T002456"
+   "transcription": "T002484"
   },
   {
    "item": "ftp/BachJS/BWV854/BWV854_Praeludium_IX_rh",
@@ -6630,7 +6986,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00350.V1.M01",
-   "transcription": "T002457"
+   "transcription": "T002485"
   },
   {
    "item": "ftp/BachJS/BWV855/bwv855a",
@@ -6645,7 +7001,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00351.V1.M01",
-   "transcription": "T002458"
+   "transcription": "T002486"
   },
   {
    "item": "ftp/BachJS/BWV855/bwv855b",
@@ -6660,7 +7016,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00351.V1.M02",
-   "transcription": "T002459"
+   "transcription": "T002487"
   },
   {
    "item": "ftp/BachJS/BWV856/BWV856_Fugue11",
@@ -6690,7 +7046,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00060.V1.M01",
-   "transcription": "T002460"
+   "transcription": "T002488"
   },
   {
    "item": "ftp/BachJS/BWV857/BWV857_Fuga12",
@@ -6705,7 +7061,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00352.V1.M02",
-   "transcription": "T002461"
+   "transcription": "T002489"
   },
   {
    "item": "ftp/BachJS/BWV857/BWV857_Praeludium12",
@@ -6720,7 +7076,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00352.V1.M01",
-   "transcription": "T002462"
+   "transcription": "T002490"
   },
   {
    "item": "ftp/BachJS/BWV860/BWV860_Fuga15",
@@ -6735,7 +7091,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00355.V1.M02",
-   "transcription": "T002463"
+   "transcription": "T002491"
   },
   {
    "item": "ftp/BachJS/BWV860/BWV860_Praeludium15",
@@ -6750,7 +7106,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00355.V1.M01",
-   "transcription": "T002464"
+   "transcription": "T002492"
   },
   {
    "item": "ftp/BachJS/BWV861/BWV861_Fuga16",
@@ -6765,7 +7121,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00356.V1.M02",
-   "transcription": "T002465"
+   "transcription": "T002493"
   },
   {
    "item": "ftp/BachJS/BWV861/BWV861_Praeludium16",
@@ -6780,7 +7136,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00356.V1.M01",
-   "transcription": "T002466"
+   "transcription": "T002494"
   },
   {
    "item": "ftp/BachJS/BWV862/bach-fugue17",
@@ -6795,7 +7151,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00357.V1.M02",
-   "transcription": "T002467"
+   "transcription": "T002495"
   },
   {
    "item": "ftp/BachJS/BWV862/bach-prelude17",
@@ -6810,7 +7166,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00357.V1.M01",
-   "transcription": "T002468"
+   "transcription": "T002496"
   },
   {
    "item": "ftp/BachJS/BWV865/BWV865_Fuga20",
@@ -6825,7 +7181,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00360.V1.M02",
-   "transcription": "T002469"
+   "transcription": "T002497"
   },
   {
    "item": "ftp/BachJS/BWV865/BWV865_Praeludium20",
@@ -6840,7 +7196,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00360.V1.M01",
-   "transcription": "T002470"
+   "transcription": "T002498"
   },
   {
    "item": "ftp/BachJS/BWV869/BWV869_Praeludium24",
@@ -6855,7 +7211,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00364.V1.M01",
-   "transcription": "T002471"
+   "transcription": "T002499"
   },
   {
    "item": "ftp/BachJS/BWV869/bwv869b",
@@ -6870,7 +7226,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00364.V1.M02",
-   "transcription": "T002472"
+   "transcription": "T002500"
   },
   {
    "item": "ftp/BachJS/BWV870/wtk2fuga1",
@@ -6900,7 +7256,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00061.V1.M01",
-   "transcription": "T002473"
+   "transcription": "T002501"
   },
   {
    "item": "ftp/BachJS/BWV871/wtk2-fugue2",
@@ -6915,7 +7271,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00365.V1.M02",
-   "transcription": "T002474"
+   "transcription": "T002502"
   },
   {
    "item": "ftp/BachJS/BWV871/wtk2-prelude2",
@@ -6930,7 +7286,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00365.V1.M01",
-   "transcription": "T002475"
+   "transcription": "T002503"
   },
   {
    "item": "ftp/BachJS/BWV875/bwv875a",
@@ -6945,7 +7301,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00369.V1.M01",
-   "transcription": "T002476"
+   "transcription": "T002504"
   },
   {
    "item": "ftp/BachJS/BWV878/f9",
@@ -6960,7 +7316,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00372.V1.M02",
-   "transcription": "T002477"
+   "transcription": "T002505"
   },
   {
    "item": "ftp/BachJS/BWV878/spiritus_domini_bach",
@@ -6975,7 +7331,7 @@
    "arrangement": false,
    "action": "attached",
    "movement": "W00372.V1.M02",
-   "transcription": "T002478"
+   "transcription": "T002506"
   },
   {
    "item": "ftp/BachJS/BWV895/bwv895",
@@ -6989,8 +7345,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00553.V1.M01",
-   "transcription": "T002479"
+   "movement": "W00557.V1.M01",
+   "transcription": "T002507"
   },
   {
    "item": "ftp/BachJS/BWV895/bwv895",
@@ -6999,13 +7355,13 @@
    "bwv": "895",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00553.V1.M01",
+   "best": "W00557.V1.M01",
    "score": 0.234,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00553.V1.M02",
-   "transcription": "T002480"
+   "movement": "W00557.V1.M02",
+   "transcription": "T002508"
   },
   {
    "item": "ftp/BachJS/BWV903/bwv903fan",
@@ -7019,8 +7375,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00554.V1.M01",
-   "transcription": "T002481"
+   "movement": "W00558.V1.M01",
+   "transcription": "T002509"
   },
   {
    "item": "ftp/BachJS/BWV903/bwv903fug",
@@ -7029,13 +7385,13 @@
    "bwv": "903",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00554.V1.M01",
+   "best": "W00558.V1.M01",
    "score": 0.117,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00554.V1.M02",
-   "transcription": "T002482"
+   "movement": "W00558.V1.M02",
+   "transcription": "T002510"
   },
   {
    "item": "ftp/BachJS/BWV910/bwv910",
@@ -7049,8 +7405,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00555.V1.M01",
-   "transcription": "T002483"
+   "movement": "W00559.V1.M01",
+   "transcription": "T002511"
   },
   {
    "item": "ftp/BachJS/BWV924/bwv924_prelude_c_major_mutopia",
@@ -7064,8 +7420,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00556.V1.M01",
-   "transcription": "T002484"
+   "movement": "W00560.V1.M01",
+   "transcription": "T002512"
   },
   {
    "item": "ftp/BachJS/BWV924/bwv924a_prelude_c_major_mutopia",
@@ -7074,13 +7430,13 @@
    "bwv": "924",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00556.V1.M01",
+   "best": "W00560.V1.M01",
    "score": 0.362,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00556.V1.M02",
-   "transcription": "T002485"
+   "movement": "W00560.V1.M02",
+   "transcription": "T002513"
   },
   {
    "item": "ftp/BachJS/BWV924a/bach-prelude-bwv924a",
@@ -7094,8 +7450,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00557.V1.M01",
-   "transcription": "T002486"
+   "movement": "W00561.V1.M01",
+   "transcription": "T002514"
   },
   {
    "item": "ftp/BachJS/BWV926/bach-praeludium-02",
@@ -7109,8 +7465,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00558.V1.M02",
-   "transcription": "T002487"
+   "movement": "W00562.V1.M02",
+   "transcription": "T002515"
   },
   {
    "item": "ftp/BachJS/BWV928/bach-praeludium-10",
@@ -7124,8 +7480,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00559.V1.M10",
-   "transcription": "T002488"
+   "movement": "W00563.V1.M10",
+   "transcription": "T002516"
   },
   {
    "item": "ftp/BachJS/BWV933/bwv933",
@@ -7139,8 +7495,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00560.V1.M01",
-   "transcription": "T002489"
+   "movement": "W00564.V1.M01",
+   "transcription": "T002517"
   },
   {
    "item": "ftp/BachJS/BWV934/bwv-934",
@@ -7154,8 +7510,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00561.V1.M01",
-   "transcription": "T002490"
+   "movement": "W00565.V1.M01",
+   "transcription": "T002518"
   },
   {
    "item": "ftp/BachJS/BWV935/bwv-935",
@@ -7169,8 +7525,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00562.V1.M01",
-   "transcription": "T002491"
+   "movement": "W00566.V1.M01",
+   "transcription": "T002519"
   },
   {
    "item": "ftp/BachJS/BWV936/bwv-936",
@@ -7184,8 +7540,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00563.V1.M01",
-   "transcription": "T002492"
+   "movement": "W00567.V1.M01",
+   "transcription": "T002520"
   },
   {
    "item": "ftp/BachJS/BWV937/bwv-937",
@@ -7199,8 +7555,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00564.V1.M01",
-   "transcription": "T002493"
+   "movement": "W00568.V1.M01",
+   "transcription": "T002521"
   },
   {
    "item": "ftp/BachJS/BWV938/bwv-938",
@@ -7214,8 +7570,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00565.V1.M01",
-   "transcription": "T002494"
+   "movement": "W00569.V1.M01",
+   "transcription": "T002522"
   },
   {
    "item": "ftp/BachJS/BWV939/bwv-939",
@@ -7229,8 +7585,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00566.V1.M01",
-   "transcription": "T002495"
+   "movement": "W00570.V1.M01",
+   "transcription": "T002523"
   },
   {
    "item": "ftp/BachJS/BWV940/bwv-940",
@@ -7244,8 +7600,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00567.V1.M01",
-   "transcription": "T002496"
+   "movement": "W00571.V1.M01",
+   "transcription": "T002524"
   },
   {
    "item": "ftp/BachJS/BWV941/bwv-941",
@@ -7259,8 +7615,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00568.V1.M01",
-   "transcription": "T002497"
+   "movement": "W00572.V1.M01",
+   "transcription": "T002525"
   },
   {
    "item": "ftp/BachJS/BWV942/bwv-942",
@@ -7274,8 +7630,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00569.V1.M01",
-   "transcription": "T002498"
+   "movement": "W00573.V1.M01",
+   "transcription": "T002526"
   },
   {
    "item": "ftp/BachJS/BWV943/bwv-943",
@@ -7289,8 +7645,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00570.V1.M01",
-   "transcription": "T002499"
+   "movement": "W00574.V1.M01",
+   "transcription": "T002527"
   },
   {
    "item": "ftp/BachJS/BWV944/bwv-944-1",
@@ -7304,8 +7660,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00571.V1.M01",
-   "transcription": "T002500"
+   "movement": "W00575.V1.M01",
+   "transcription": "T002528"
   },
   {
    "item": "ftp/BachJS/BWV944/bwv-944-2",
@@ -7314,13 +7670,13 @@
    "bwv": "944",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00571.V1.M01",
+   "best": "W00575.V1.M01",
    "score": 0.044,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00571.V1.M02",
-   "transcription": "T002501"
+   "movement": "W00575.V1.M02",
+   "transcription": "T002529"
   },
   {
    "item": "ftp/BachJS/BWV952/fugue-c-major",
@@ -7334,8 +7690,23 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00572.V1.M01",
-   "transcription": "T002502"
+   "movement": "W00576.V1.M01",
+   "transcription": "T002530"
+  },
+  {
+   "item": "ftp/BachJS/BWV971/piano",
+   "file": "piano-lys/piano.ly",
+   "score_no": 1,
+   "bwv": "971",
+   "instrument": "Piano",
+   "licence": null,
+   "best": null,
+   "score": 0.0,
+   "runner_up": 0.0,
+   "arrangement": false,
+   "action": "new movement",
+   "movement": "W00577.V1.M01",
+   "transcription": "T002531"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-aria",
@@ -7349,21 +7720,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M01",
-   "transcription": "T002503"
-  },
-  {
-   "item": "ftp/BachJS/BWV988/bwv-988-guitar",
-   "file": "bwv-988-guitar-lys/bwv-988-guitar.ly",
-   "score_no": 1,
-   "bwv": "988",
-   "instrument": null,
-   "licence": null,
-   "best": "W00573.V1.M01",
-   "score": 0.127,
-   "runner_up": 0.0,
-   "arrangement": true,
-   "action": "not catalogued (arrangement without a matching movement)"
+   "movement": "W00578.V1.M01",
+   "transcription": "T002532"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v01",
@@ -7372,13 +7730,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M01",
+   "best": "W00578.V1.M01",
    "score": 0.194,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M02",
-   "transcription": "T002504"
+   "movement": "W00578.V1.M02",
+   "transcription": "T002533"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v02",
@@ -7387,13 +7745,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M02",
+   "best": "W00578.V1.M02",
    "score": 0.253,
    "runner_up": 0.18,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M03",
-   "transcription": "T002505"
+   "movement": "W00578.V1.M03",
+   "transcription": "T002534"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v03",
@@ -7402,13 +7760,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M01",
+   "best": "W00578.V1.M01",
    "score": 0.201,
    "runner_up": 0.18,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M04",
-   "transcription": "T002506"
+   "movement": "W00578.V1.M04",
+   "transcription": "T002535"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v04",
@@ -7417,13 +7775,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M04",
+   "best": "W00578.V1.M04",
    "score": 0.178,
    "runner_up": 0.172,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M05",
-   "transcription": "T002507"
+   "movement": "W00578.V1.M05",
+   "transcription": "T002536"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v05",
@@ -7432,13 +7790,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M04",
+   "best": "W00578.V1.M04",
    "score": 0.193,
    "runner_up": 0.183,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M06",
-   "transcription": "T002508"
+   "movement": "W00578.V1.M06",
+   "transcription": "T002537"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v06",
@@ -7447,13 +7805,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M03",
+   "best": "W00578.V1.M03",
    "score": 0.282,
    "runner_up": 0.244,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M07",
-   "transcription": "T002509"
+   "movement": "W00578.V1.M07",
+   "transcription": "T002538"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v07",
@@ -7462,13 +7820,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M02",
+   "best": "W00578.V1.M02",
    "score": 0.246,
    "runner_up": 0.24,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M08",
-   "transcription": "T002510"
+   "movement": "W00578.V1.M08",
+   "transcription": "T002539"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v08",
@@ -7477,13 +7835,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M07",
+   "best": "W00578.V1.M07",
    "score": 0.255,
    "runner_up": 0.253,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M09",
-   "transcription": "T002511"
+   "movement": "W00578.V1.M09",
+   "transcription": "T002540"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v09",
@@ -7492,13 +7850,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M03",
+   "best": "W00578.V1.M03",
    "score": 0.232,
    "runner_up": 0.221,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M10",
-   "transcription": "T002512"
+   "movement": "W00578.V1.M10",
+   "transcription": "T002541"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v10",
@@ -7507,13 +7865,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M08",
+   "best": "W00578.V1.M08",
    "score": 0.219,
    "runner_up": 0.217,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M11",
-   "transcription": "T002513"
+   "movement": "W00578.V1.M11",
+   "transcription": "T002542"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v11",
@@ -7522,13 +7880,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M02",
+   "best": "W00578.V1.M02",
    "score": 0.27,
    "runner_up": 0.255,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M12",
-   "transcription": "T002514"
+   "movement": "W00578.V1.M12",
+   "transcription": "T002543"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v12",
@@ -7537,13 +7895,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M03",
+   "best": "W00578.V1.M03",
    "score": 0.301,
    "runner_up": 0.273,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M13",
-   "transcription": "T002515"
+   "movement": "W00578.V1.M13",
+   "transcription": "T002544"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v13",
@@ -7552,13 +7910,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M08",
+   "best": "W00578.V1.M08",
    "score": 0.28,
    "runner_up": 0.253,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M14",
-   "transcription": "T002516"
+   "movement": "W00578.V1.M14",
+   "transcription": "T002545"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v14",
@@ -7567,13 +7925,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M06",
+   "best": "W00578.V1.M06",
    "score": 0.217,
    "runner_up": 0.213,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M15",
-   "transcription": "T002517"
+   "movement": "W00578.V1.M15",
+   "transcription": "T002546"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v15",
@@ -7582,13 +7940,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M02",
+   "best": "W00578.V1.M02",
    "score": 0.235,
    "runner_up": 0.224,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M16",
-   "transcription": "T002518"
+   "movement": "W00578.V1.M16",
+   "transcription": "T002547"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v16",
@@ -7597,13 +7955,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M13",
+   "best": "W00578.V1.M13",
    "score": 0.293,
    "runner_up": 0.27,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M17",
-   "transcription": "T002519"
+   "movement": "W00578.V1.M17",
+   "transcription": "T002548"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v17",
@@ -7612,13 +7970,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M03",
+   "best": "W00578.V1.M03",
    "score": 0.297,
    "runner_up": 0.19,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M18",
-   "transcription": "T002520"
+   "movement": "W00578.V1.M18",
+   "transcription": "T002549"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v18",
@@ -7627,13 +7985,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M08",
+   "best": "W00578.V1.M08",
    "score": 0.232,
    "runner_up": 0.21,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M19",
-   "transcription": "T002521"
+   "movement": "W00578.V1.M19",
+   "transcription": "T002550"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v19",
@@ -7642,13 +8000,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M12",
+   "best": "W00578.V1.M12",
    "score": 0.244,
    "runner_up": 0.236,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M20",
-   "transcription": "T002522"
+   "movement": "W00578.V1.M20",
+   "transcription": "T002551"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v20",
@@ -7657,13 +8015,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M08",
+   "best": "W00578.V1.M08",
    "score": 0.242,
    "runner_up": 0.222,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M21",
-   "transcription": "T002523"
+   "movement": "W00578.V1.M21",
+   "transcription": "T002552"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v21",
@@ -7672,13 +8030,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M17",
+   "best": "W00578.V1.M17",
    "score": 0.261,
    "runner_up": 0.218,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M22",
-   "transcription": "T002524"
+   "movement": "W00578.V1.M22",
+   "transcription": "T002553"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v22",
@@ -7687,13 +8045,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M14",
+   "best": "W00578.V1.M14",
    "score": 0.238,
    "runner_up": 0.22,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M23",
-   "transcription": "T002525"
+   "movement": "W00578.V1.M23",
+   "transcription": "T002554"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v23",
@@ -7702,13 +8060,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M13",
+   "best": "W00578.V1.M13",
    "score": 0.313,
    "runner_up": 0.283,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M24",
-   "transcription": "T002526"
+   "movement": "W00578.V1.M24",
+   "transcription": "T002555"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v24",
@@ -7717,13 +8075,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M14",
+   "best": "W00578.V1.M14",
    "score": 0.297,
    "runner_up": 0.223,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M25",
-   "transcription": "T002527"
+   "movement": "W00578.V1.M25",
+   "transcription": "T002556"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v25",
@@ -7732,13 +8090,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M01",
+   "best": "W00578.V1.M01",
    "score": 0.269,
    "runner_up": 0.25,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M26",
-   "transcription": "T002528"
+   "movement": "W00578.V1.M26",
+   "transcription": "T002557"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v26",
@@ -7747,13 +8105,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M18",
+   "best": "W00578.V1.M18",
    "score": 0.223,
    "runner_up": 0.204,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M27",
-   "transcription": "T002529"
+   "movement": "W00578.V1.M27",
+   "transcription": "T002558"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v27",
@@ -7762,13 +8120,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M14",
+   "best": "W00578.V1.M14",
    "score": 0.323,
    "runner_up": 0.32,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M28",
-   "transcription": "T002530"
+   "movement": "W00578.V1.M28",
+   "transcription": "T002559"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v28",
@@ -7777,13 +8135,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M27",
+   "best": "W00578.V1.M27",
    "score": 0.28,
    "runner_up": 0.244,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M29",
-   "transcription": "T002531"
+   "movement": "W00578.V1.M29",
+   "transcription": "T002560"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v29",
@@ -7792,13 +8150,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M25",
+   "best": "W00578.V1.M25",
    "score": 0.27,
    "runner_up": 0.248,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M30",
-   "transcription": "T002532"
+   "movement": "W00578.V1.M30",
+   "transcription": "T002561"
   },
   {
    "item": "ftp/BachJS/BWV988/bwv-988-v30",
@@ -7807,13 +8165,13 @@
    "bwv": "988",
    "instrument": null,
    "licence": "Creative Commons Attribution-ShareAlike 3.0",
-   "best": "W00573.V1.M20",
+   "best": "W00578.V1.M20",
    "score": 0.293,
    "runner_up": 0.246,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00573.V1.M31",
-   "transcription": "T002533"
+   "movement": "W00578.V1.M31",
+   "transcription": "T002562"
   },
   {
    "item": "ftp/BachJS/BWV994/bach-applicatio",
@@ -7827,8 +8185,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00574.V1.M01",
-   "transcription": "T002534"
+   "movement": "W00579.V1.M01",
+   "transcription": "T002563"
   },
   {
    "item": "ftp/BachJS/BWV996/bourree",
@@ -7842,8 +8200,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00575.V1.M01",
-   "transcription": "T002535"
+   "movement": "W00580.V1.M01",
+   "transcription": "T002564"
   },
   {
    "item": "ftp/BachJS/BWV997/Bach_Preludio_BWV997",
@@ -7857,8 +8215,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00576.V1.M01",
-   "transcription": "T002536"
+   "movement": "W00581.V1.M01",
+   "transcription": "T002565"
   },
   {
    "item": "ftp/BachJS/BWV997/bwv997-01prelude",
@@ -7867,13 +8225,13 @@
    "bwv": "997",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00576.V1.M01",
+   "best": "W00581.V1.M01",
    "score": 0.955,
    "runner_up": 0.0,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00576.V1.M01",
-   "transcription": "T002537"
+   "movement": "W00581.V1.M01",
+   "transcription": "T002566"
   },
   {
    "item": "ftp/BachJS/BWV997/bwv997-02fuga",
@@ -7882,7 +8240,7 @@
    "bwv": "997",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00576.V1.M01",
+   "best": "W00581.V1.M01",
    "score": 0.198,
    "runner_up": 0.0,
    "arrangement": true,
@@ -7895,7 +8253,7 @@
    "bwv": "997",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00576.V1.M01",
+   "best": "W00581.V1.M01",
    "score": 0.128,
    "runner_up": 0.0,
    "arrangement": true,
@@ -7908,7 +8266,7 @@
    "bwv": "997",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00576.V1.M01",
+   "best": "W00581.V1.M01",
    "score": 0.147,
    "runner_up": 0.0,
    "arrangement": true,
@@ -7921,7 +8279,7 @@
    "bwv": "997",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00576.V1.M01",
+   "best": "W00581.V1.M01",
    "score": 0.22,
    "runner_up": 0.0,
    "arrangement": true,
@@ -7939,8 +8297,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00577.V1.M02",
-   "transcription": "T002538"
+   "movement": "W00582.V1.M02",
+   "transcription": "T002567"
   },
   {
    "item": "ftp/BachJS/BWV999/Bach_Prelude_BWV999",
@@ -7967,8 +8325,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00578.V1.M03",
-   "transcription": "T002539"
+   "movement": "W00583.V1.M03",
+   "transcription": "T002568"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/Minuet-xpose",
@@ -7982,8 +8340,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00579.V1.M01",
-   "transcription": "T002540"
+   "movement": "W00584.V1.M01",
+   "transcription": "T002569"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/anna-magdalena-04",
@@ -7992,13 +8350,13 @@
    "bwv": "Anh.114",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.777,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00579.V1.M01",
-   "transcription": "T002541"
+   "movement": "W00584.V1.M01",
+   "transcription": "T002570"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/anna-magdalena-04-guitar",
@@ -8007,13 +8365,13 @@
    "bwv": "Anh.114",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.784,
    "runner_up": 0.0,
    "arrangement": true,
    "action": "attached",
-   "movement": "W00579.V1.M01",
-   "transcription": "T002542"
+   "movement": "W00584.V1.M01",
+   "transcription": "T002571"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/anna-magdalena-04-guitar-tab",
@@ -8022,7 +8380,7 @@
    "bwv": "Anh.114",
    "instrument": "Guitar",
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.319,
    "runner_up": 0.0,
    "arrangement": true,
@@ -8035,13 +8393,13 @@
    "bwv": "Anh.114",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.886,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "attached",
-   "movement": "W00579.V1.M01",
-   "transcription": "T002543"
+   "movement": "W00584.V1.M01",
+   "transcription": "T002572"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/anna-magdalena-114-115-116",
@@ -8050,13 +8408,13 @@
    "bwv": "Anh.114",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.496,
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00579.V1.M02",
-   "transcription": "T002544"
+   "movement": "W00584.V1.M02",
+   "transcription": "T002573"
   },
   {
    "item": "ftp/BachJS/BWVAnh114/anna-magdalena-114-115-116",
@@ -8065,13 +8423,13 @@
    "bwv": "Anh.114",
    "instrument": null,
    "licence": "Public Domain",
-   "best": "W00579.V1.M01",
+   "best": "W00584.V1.M01",
    "score": 0.242,
    "runner_up": 0.224,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00579.V1.M03",
-   "transcription": "T002545"
+   "movement": "W00584.V1.M03",
+   "transcription": "T002574"
   },
   {
    "item": "ftp/BachJS/BWVAnh115/anna-magdalena-05",
@@ -8085,8 +8443,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00580.V1.M05",
-   "transcription": "T002546"
+   "movement": "W00585.V1.M05",
+   "transcription": "T002575"
   },
   {
    "item": "ftp/BachJS/BWVAnh116/anna-magdalena-07",
@@ -8100,8 +8458,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00581.V1.M07",
-   "transcription": "T002547"
+   "movement": "W00586.V1.M07",
+   "transcription": "T002576"
   },
   {
    "item": "ftp/BachJS/BWVAnh117b/BWV-117b",
@@ -8115,8 +8473,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00582.V1.M01",
-   "transcription": "T002548"
+   "movement": "W00587.V1.M01",
+   "transcription": "T002577"
   },
   {
    "item": "ftp/BachJS/BWVAnh118/BWV-118",
@@ -8130,8 +8488,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00583.V1.M01",
-   "transcription": "T002549"
+   "movement": "W00588.V1.M01",
+   "transcription": "T002578"
   },
   {
    "item": "ftp/BachJS/BWVAnh119/BWV-119",
@@ -8145,8 +8503,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00584.V1.M01",
-   "transcription": "T002550"
+   "movement": "W00589.V1.M01",
+   "transcription": "T002579"
   },
   {
    "item": "ftp/BachJS/BWVAnh120/BWV-120",
@@ -8160,8 +8518,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00585.V1.M01",
-   "transcription": "T002551"
+   "movement": "W00590.V1.M01",
+   "transcription": "T002580"
   },
   {
    "item": "ftp/BachJS/BWVAnh121/BWV-121",
@@ -8175,8 +8533,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00586.V1.M01",
-   "transcription": "T002552"
+   "movement": "W00591.V1.M01",
+   "transcription": "T002581"
   },
   {
    "item": "ftp/BachJS/BWVAnh126/anna-magdalena-22",
@@ -8190,8 +8548,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00587.V1.M22",
-   "transcription": "T002553"
+   "movement": "W00592.V1.M22",
+   "transcription": "T002582"
   },
   {
    "item": "ftp/BachJS/BWVAnh127/BWV-127",
@@ -8205,8 +8563,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00588.V1.M01",
-   "transcription": "T002554"
+   "movement": "W00593.V1.M01",
+   "transcription": "T002583"
   },
   {
    "item": "ftp/BachJS/BWVAnh128/BWV-128",
@@ -8220,8 +8578,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00589.V1.M01",
-   "transcription": "T002555"
+   "movement": "W00594.V1.M01",
+   "transcription": "T002584"
   },
   {
    "item": "ftp/BachJS/BWVAnh131/air",
@@ -8235,8 +8593,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00590.V1.M01",
-   "transcription": "T002556"
+   "movement": "W00595.V1.M01",
+   "transcription": "T002585"
   },
   {
    "item": "ftp/BachJS/BWVAnh691/BWV-691",
@@ -8250,8 +8608,8 @@
    "runner_up": 0.0,
    "arrangement": false,
    "action": "new movement",
-   "movement": "W00591.V1.M01",
-   "transcription": "T002557"
+   "movement": "W00596.V1.M01",
+   "transcription": "T002586"
   }
  ]
 }

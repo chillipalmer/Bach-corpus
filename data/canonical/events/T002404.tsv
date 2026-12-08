@@ -1,334 +1,413 @@
 transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
-T002404	0	st1	Upper	st1:i	explicit	1	1	0/1	1/4	-1/2	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:42:4	""	T002404:0	0.0	0.25
-T002404	1	st1	Upper	st1:ii	explicit	1	1	0/1	1/4	-1/2	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:74:4	""	T002404:1	0.0	0.25
-T002404	2	st2	Lower	st2:iii	explicit	1	1	0/1	1/4	-1/2	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:110:4	""	T002404:2	0.0	0.25
-T002404	3	st1	Upper	st1:i	explicit	1	1	1/4	1/4	-1/4	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:42:7	""	T002404:3	0.25	0.25
-T002404	4	st1	Upper	st1:ii	explicit	1	1	1/4	1/4	-1/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:74:7	""	T002404:4	0.25	0.25
-T002404	5	st2	Lower	st2:iii	explicit	1	1	1/4	1/4	-1/4	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:110:7	""	T002404:5	0.25	0.25
-T002404	6	st1	Upper	st1:i	explicit	1	1	1/2	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:43:4	""	T002404:6	0.5	0.25
-T002404	7	st1	Upper	st1:ii	explicit	1	1	1/2	1/2	0/1	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:75:4	""	T002404:7	0.5	0.5
-T002404	8	st2	Lower	st2:iii	explicit	1	1	1/2	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:111:4	""	T002404:8	0.5	0.25
-T002404	9	st1	Upper	st1:i	explicit	1	1	3/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:43:6	""	T002404:9	0.75	0.125
-T002404	10	st2	Lower	st2:iii	explicit	1	1	3/4	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:111:8	""	T002404:10	0.75	0.25
-T002404	11	st1	Upper	st1:i	explicit	1	1	7/8	1/8	3/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:43:9	""	T002404:11	0.875	0.125
-T002404	12	st1	Upper	st1:i	explicit	1	1	1/1	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:43:13	""	T002404:12	1.0	0.25
-T002404	13	st1	Upper	st1:ii	explicit	1	1	1/1	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:75:7	""	T002404:13	1.0	0.25
-T002404	14	st2	Lower	st2:iii	explicit	1	1	1/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:111:13	""	T002404:14	1.0	0.25
-T002404	15	st1	Upper	st1:i	explicit	1	1	5/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:43:16	""	T002404:15	1.25	0.25
-T002404	16	st1	Upper	st1:ii	explicit	1	1	5/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:75:10	""	T002404:16	1.25	0.25
-T002404	17	st2	Lower	st2:iii	explicit	1	1	5/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	french-suite-5-gavotte.ly:111:15	""	T002404:17	1.25	0.25
-T002404	18	st1	Upper	st1:i	explicit	2	2	3/2	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:44:4	""	T002404:18	1.5	0.5
-T002404	19	st1	Upper	st1:ii	explicit	2	2	3/2	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:76:4	""	T002404:19	1.5	0.5
-T002404	20	st2	Lower	st2:iii	explicit	2	2	3/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:112:4	""	T002404:20	1.5	0.25
-T002404	21	st2	Lower	st2:iii	explicit	2	2	7/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:112:6	""	T002404:21	1.75	0.25
-T002404	22	st1	Upper	st1:i	explicit	2	2	2/1	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:44:7	""	T002404:22	2.0	0.25
-T002404	23	st1	Upper	st1:ii	explicit	2	2	2/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:76:9	""	T002404:23	2.0	0.25
-T002404	24	st2	Lower	st2:iii	explicit	2	2	2/1	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:112:9	""	T002404:24	2.0	0.25
-T002404	25	st1	Upper	st1:i	explicit	2	2	9/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:44:10	""	T002404:25	2.25	0.25
-T002404	26	st1	Upper	st1:ii	explicit	2	2	9/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:76:12	""	T002404:26	2.25	0.25
-T002404	27	st2	Lower	st2:iii	explicit	2	2	9/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:112:11	""	T002404:27	2.25	0.25
-T002404	28	st1	Upper	st1:i	explicit	3	3	5/2	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:45:4	""	T002404:28	2.5	0.25
-T002404	29	st1	Upper	st1:ii	explicit	3	3	5/2	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:77:4	""	T002404:29	2.5	0.25
-T002404	30	st2	Lower	st2:iii	explicit	3	3	5/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:113:4	""	T002404:30	2.5	0.25
-T002404	31	st1	Upper	st1:i	explicit	3	3	11/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:45:7	""	T002404:31	2.75	0.125
-T002404	32	st1	Upper	st1:ii	explicit	3	3	11/4	1/4	1/4	true	false	false						""	""	false					false	french-suite-5-gavotte.ly:77:8	""	T002404:32	2.75	0.25
-T002404	33	st2	Lower	st2:iii	explicit	3	3	11/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:113:6	""	T002404:33	2.75	0.25
-T002404	34	st1	Upper	st1:i	explicit	3	3	23/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:45:10	""	T002404:34	2.875	0.125
-T002404	35	st1	Upper	st1:i	explicit	3	3	3/1	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:45:12	""	T002404:35	3.0	0.125
-T002404	36	st1	Upper	st1:ii	explicit	3	3	3/1	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:77:10	""	T002404:36	3.0	0.25
-T002404	37	st2	Lower	st2:iii	explicit	3	3	3/1	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:113:8	""	T002404:37	3.0	0.25
-T002404	38	st1	Upper	st1:i	explicit	3	3	25/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:45:14	""	T002404:38	3.125	0.125
-T002404	39	st1	Upper	st1:i	explicit	3	3	13/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:45:16	""	T002404:39	3.25	0.125
-T002404	40	st1	Upper	st1:ii	explicit	3	3	13/4	1/4	3/4	true	false	false						""	""	false					false	french-suite-5-gavotte.ly:77:12	""	T002404:40	3.25	0.25
-T002404	41	st2	Lower	st2:iii	explicit	3	3	13/4	1/4	3/4	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:113:12	""	T002404:41	3.25	0.25
-T002404	42	st1	Upper	st1:i	explicit	3	3	27/8	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:45:18	""	T002404:42	3.375	0.125
-T002404	43	st1	Upper	st1:i	explicit	4	4	7/2	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:46:4	""	T002404:43	3.5	0.125
-T002404	44	st1	Upper	st1:ii	explicit	4	4	7/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:78:4	""	T002404:44	3.5	0.25
-T002404	45	st2	Lower	st2:iii	explicit	4	4	7/2	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:114:4	""	T002404:45	3.5	0.25
-T002404	46	st1	Upper	st1:i	explicit	4	4	29/8	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:46:6	""	T002404:46	3.625	0.125
-T002404	47	st1	Upper	st1:i	explicit	4	4	15/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:46:8	""	T002404:47	3.75	0.125
-T002404	48	st1	Upper	st1:ii	explicit	4	4	15/4	1/4	1/4	true	false	false						""	""	false					false	french-suite-5-gavotte.ly:78:6	""	T002404:48	3.75	0.25
-T002404	49	st2	Lower	st2:iii	explicit	4	4	15/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:114:6	""	T002404:49	3.75	0.25
-T002404	50	st1	Upper	st1:i	explicit	4	4	31/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:46:10	""	T002404:50	3.875	0.125
-T002404	51	st1	Upper	st1:i	explicit	4	4	4/1	1/4	1/2	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:46:12	""	T002404:51	4.0	0.25
-T002404	52	st1	Upper	st1:ii	explicit	4	4	4/1	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:78:8	""	T002404:52	4.0	0.25
-T002404	53	st2	Lower	st2:iii	explicit	4	4	4/1	1/8	1/2	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:114:8	""	T002404:53	4.0	0.125
-T002404	54	st2	Lower	st2:iii	explicit	4	4	33/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:114:12	""	T002404:54	4.125	0.125
-T002404	55	st1	Upper	st1:i	explicit	4	4	17/4	1/4	3/4	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:46:16	""	T002404:55	4.25	0.25
-T002404	56	st1	Upper	st1:ii	explicit	4	4	17/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:78:11	""	T002404:56	4.25	0.25
-T002404	57	st2	Lower	st2:iii	explicit	4	4	17/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:114:15	""	T002404:57	4.25	0.125
-T002404	58	st2	Lower	st2:iii	explicit	4	4	35/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:114:17	""	T002404:58	4.375	0.125
-T002404	59	st1	Upper	st1:i	explicit	5	5	9/2	1/4	0/1	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:47:4	""	T002404:59	4.5	0.25
-T002404	60	st1	Upper	st1:ii	explicit	5	5	9/2	1/4	0/1	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:79:4	""	T002404:60	4.5	0.25
-T002404	61	st2	Lower	st2:iii	explicit	5	5	9/2	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:115:4	""	T002404:61	4.5	0.125
-T002404	62	st2	Lower	st2:iii	explicit	5	5	37/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:115:6	""	T002404:62	4.625	0.125
-T002404	63	st1	Upper	st1:i	explicit	5	5	19/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:47:6	""	T002404:63	4.75	0.125
-T002404	64	st1	Upper	st1:ii	explicit	5	5	19/4	1/8	1/4	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:79:8	""	T002404:64	4.75	0.125
-T002404	65	st2	Lower	st2:iii	explicit	5	5	19/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:115:8	""	T002404:65	4.75	0.125
-T002404	66	st1	Upper	st1:i	explicit	5	5	39/8	1/8	3/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:47:9	""	T002404:66	4.875	0.125
-T002404	67	st1	Upper	st1:ii	explicit	5	5	39/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:79:13	""	T002404:67	4.875	0.125
-T002404	68	st2	Lower	st2:iii	explicit	5	5	39/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:115:10	""	T002404:68	4.875	0.125
-T002404	69	st1	Upper	st1:i	explicit	5	5	5/1	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:47:13	""	T002404:69	5.0	0.25
-T002404	70	st1	Upper	st1:ii	explicit	5	5	5/1	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:79:15	""	T002404:70	5.0	0.25
-T002404	71	st2	Lower	st2:iii	explicit	5	5	5/1	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:115:14	""	T002404:71	5.0	0.125
-T002404	72	st2	Lower	st2:iii	explicit	5	5	41/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:115:16	""	T002404:72	5.125	0.125
-T002404	73	st1	Upper	st1:i	explicit	5	5	21/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:47:16	""	T002404:73	5.25	0.25
-T002404	74	st1	Upper	st1:ii	explicit	5	5	21/4	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:79:18	""	T002404:74	5.25	0.25
-T002404	75	st2	Lower	st2:iii	explicit	5	5	21/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:115:18	""	T002404:75	5.25	0.125
-T002404	76	st2	Lower	st2:iii	explicit	5	5	43/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:115:20	""	T002404:76	5.375	0.125
-T002404	77	st1	Upper	st1:i	explicit	6	6	11/2	1/4	0/1	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:48:4	""	T002404:77	5.5	0.25
-T002404	78	st1	Upper	st1:ii	explicit	6	6	11/2	1/1	0/1	false	false	false	A	0	4	69	start	""	""	false					false	french-suite-5-gavotte.ly:80:4	""	T002404:78	5.5	1.0
-T002404	79	st2	Lower	st2:iii	explicit	6	6	11/2	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:116:4	""	T002404:79	5.5	0.125
-T002404	80	st2	Lower	st2:iii	explicit	6	6	45/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:116:6	""	T002404:80	5.625	0.125
-T002404	81	st1	Upper	st1:i	explicit	6	6	23/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:48:8	""	T002404:81	5.75	0.125
-T002404	82	st2	Lower	st2:iii	explicit	6	6	23/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:116:8	""	T002404:82	5.75	0.125
-T002404	83	st1	Upper	st1:i	explicit	6	6	47/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:48:11	""	T002404:83	5.875	0.125
-T002404	84	st2	Lower	st2:iii	explicit	6	6	47/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	french-suite-5-gavotte.ly:116:10	""	T002404:84	5.875	0.125
-T002404	85	st1	Upper	st1:i	explicit	6	6	6/1	1/8	1/2	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:48:13	""	T002404:85	6.0	0.125
-T002404	86	st2	Lower	st2:iii	explicit	6	6	6/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:116:14	""	T002404:86	6.0	0.25
-T002404	87	st1	Upper	st1:i	explicit	6	6	49/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:48:17	""	T002404:87	6.125	0.125
-T002404	88	st1	Upper	st1:i	explicit	6	6	25/4	1/8	3/4	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:48:19	""	T002404:88	6.25	0.125
-T002404	89	st2	Lower	st2:iii	explicit	6	6	25/4	1/4	3/4	false	false	false	C	1	4	61		""	""	false					false	french-suite-5-gavotte.ly:116:17	""	T002404:89	6.25	0.25
-T002404	90	st1	Upper	st1:i	explicit	6	6	51/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:48:21	""	T002404:90	6.375	0.125
-T002404	91	st1	Upper	st1:i	explicit	7	7	13/2	1/8	0/1	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:49:4	""	T002404:91	6.5	0.125
-T002404	92	st1	Upper	st1:ii	explicit	7	7	13/2	1/4	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	french-suite-5-gavotte.ly:81:4	""	T002404:92	6.5	0.25
-T002404	93	st2	Lower	st2:iii	explicit	7	7	13/2	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:117:4	""	T002404:93	6.5	0.25
-T002404	94	st1	Upper	st1:i	explicit	7	7	53/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:49:8	""	T002404:94	6.625	0.125
-T002404	95	st1	Upper	st1:i	explicit	7	7	27/4	1/4	1/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:49:10	""	T002404:95	6.75	0.25
-T002404	96	st1	Upper	st1:ii	explicit	7	7	27/4	1/2	1/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:81:7	""	T002404:96	6.75	0.5
-T002404	97	st2	Lower	st2:iii	explicit	7	7	27/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:117:6	""	T002404:97	6.75	0.125
-T002404	98	st2	Lower	st2:iii	explicit	7	7	55/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:117:12	""	T002404:98	6.875	0.125
-T002404	99	st1	Upper	st1:i	explicit	7	7	7/1	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:49:14	""	T002404:99	7.0	0.125
-T002404	100	st2	Lower	st2:iii	explicit	7	7	7/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:117:14	""	T002404:100	7.0	0.25
-T002404	101	st1	Upper	st1:i	explicit	7	7	57/8	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:49:17	""	T002404:101	7.125	0.125
-T002404	102	st1	Upper	st1:i	explicit	7	7	29/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:49:21	""	T002404:102	7.25	0.125
-T002404	103	st1	Upper	st1:ii	explicit	7	7	29/4	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:81:10	""	T002404:103	7.25	0.25
-T002404	104	st2	Lower	st2:iii	explicit	7	7	29/4	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:117:17	""	T002404:104	7.25	0.25
-T002404	105	st1	Upper	st1:i	explicit	7	7	59/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:49:23	""	T002404:105	7.375	0.125
-T002404	106	st1	Upper	st1:i	explicit	8	8	15/2	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:49:27	""	T002404:106	7.5	0.5
-T002404	107	st1	Upper	st1:ii	explicit	8	8	15/2	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:82:4	""	T002404:107	7.5	0.5
-T002404	108	st2	Lower	st2:iii	explicit	8	8	15/2	1/2	0/1	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:118:4	""	T002404:108	7.5	0.5
-T002404	109	st1	Upper	st1:i	explicit	8	8	8/1	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:52:4	""	T002404:109	8.0	0.25
-T002404	110	st1	Upper	st1:xtra	ambiguous	8	8	8/1	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:148:4	""	T002404:110	8.0	0.25
-T002404	111	st2	Lower	st2:iii	explicit	8	8	8/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:121:4	""	T002404:111	8.0	0.25
-T002404	112	st1	Upper	st1:i	explicit	8	8	33/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:52:7	""	T002404:112	8.25	0.25
-T002404	113	st1	Upper	st1:ii	explicit	8	8	33/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:86:16	""	T002404:113	8.25	0.25
-T002404	114	st1	Upper	st1:xtra	ambiguous	8	8	33/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:148:9	""	T002404:114	8.25	0.25
-T002404	115	st2	Lower	st2:iii	explicit	8	8	33/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:121:8	""	T002404:115	8.25	0.25
-T002404	116	st1	Upper	st1:i	explicit	9	9	17/2	1/2	0/1	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:53:4	""	T002404:116	8.5	0.5
-T002404	117	st1	Upper	st1:ii	explicit	9	9	17/2	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:87:4	""	T002404:117	8.5	0.5
-T002404	118	st1	Upper	st1:xtra	ambiguous	9	9	17/2	1/2	0/1	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:149:4	""	T002404:118	8.5	0.5
-T002404	119	st2	Lower	st2:iii	explicit	9	9	17/2	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:122:4	""	T002404:119	8.5	0.125
-T002404	120	st2	Lower	st2:iii	explicit	9	9	69/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:122:7	""	T002404:120	8.625	0.125
-T002404	121	st2	Lower	st2:iii	explicit	9	9	35/4	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:122:11	""	T002404:121	8.75	0.125
-T002404	122	st2	Lower	st2:iii	explicit	9	9	71/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:122:13	""	T002404:122	8.875	0.125
-T002404	123	st1	Upper	st1:i	explicit	9	9	9/1	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:53:9	""	T002404:123	9.0	0.125
-T002404	124	st2	Lower	st2:iii	explicit	9	9	9/1	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:122:15	""	T002404:124	9.0	0.25
-T002404	125	st1	Upper	st1:i	explicit	9	9	73/8	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:53:12	""	T002404:125	9.125	0.125
-T002404	126	st1	Upper	st1:i	explicit	9	9	37/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:53:16	""	T002404:126	9.25	0.125
-T002404	127	st2	Lower	st2:iii	explicit	9	9	37/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:122:19	""	T002404:127	9.25	0.25
-T002404	128	st1	Upper	st1:i	explicit	9	9	75/8	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:53:18	""	T002404:128	9.375	0.125
-T002404	129	st1	Upper	st1:i	explicit	10	10	19/2	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:54:4	""	T002404:129	9.5	0.25
-T002404	130	st1	Upper	st1:ii	explicit	10	10	19/2	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:88:4	""	T002404:130	9.5	0.25
-T002404	131	st1	Upper	st1:xtra	ambiguous	10	10	19/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:150:4	""	T002404:131	9.5	0.25
-T002404	132	st2	Lower	st2:iii	explicit	10	10	19/2	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:123:4	""	T002404:132	9.5	0.125
-T002404	133	st2	Lower	st2:iii	explicit	10	10	77/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:123:7	""	T002404:133	9.625	0.125
-T002404	134	st1	Upper	st1:i	explicit	10	10	39/4	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:54:16	""	T002404:134	9.75	0.25
-T002404	135	st1	Upper	st1:ii	explicit	10	10	39/4	1/4	1/4	true	false	false						""	""	false					false	french-suite-5-gavotte.ly:88:16	""	T002404:135	9.75	0.25
-T002404	136	st2	Lower	st2:iii	explicit	10	10	39/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:123:9	""	T002404:136	9.75	0.125
-T002404	137	st2	Lower	st2:iii	explicit	10	10	79/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:123:11	""	T002404:137	9.875	0.125
-T002404	138	st1	Upper	st1:i	explicit	10	10	10/1	1/4	1/2	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:54:18	""	T002404:138	10.0	0.25
-T002404	139	st1	Upper	st1:ii	explicit	10	10	10/1	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:88:38	""	T002404:139	10.0	0.25
-T002404	140	st2	Lower	st2:iii	explicit	10	10	10/1	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:123:13	""	T002404:140	10.0	0.125
-T002404	141	st2	Lower	st2:iii	explicit	10	10	81/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:123:15	""	T002404:141	10.125	0.125
-T002404	142	st1	Upper	st1:i	explicit	10	10	41/4	1/4	3/4	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:54:21	""	T002404:142	10.25	0.25
-T002404	143	st1	Upper	st1:ii	explicit	10	10	41/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:88:40	""	T002404:143	10.25	0.25
-T002404	144	st2	Lower	st2:iii	explicit	10	10	41/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:123:17	""	T002404:144	10.25	0.125
-T002404	145	st2	Lower	st2:iii	explicit	10	10	83/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:123:19	""	T002404:145	10.375	0.125
-T002404	146	st1	Upper	st1:i	explicit	11	11	21/2	1/4	0/1	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:55:4	""	T002404:146	10.5	0.25
-T002404	147	st1	Upper	st1:ii	explicit	11	11	21/2	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:89:4	""	T002404:147	10.5	0.25
-T002404	148	st2	Lower	st2:iii	explicit	11	11	21/2	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:124:4	""	T002404:148	10.5	0.125
-T002404	149	st2	Lower	st2:iii	explicit	11	11	85/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:124:6	""	T002404:149	10.625	0.125
-T002404	150	st1	Upper	st1:i	explicit	11	11	43/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:55:6	""	T002404:150	10.75	0.125
-T002404	151	st1	Upper	st1:ii	explicit	11	11	43/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:89:6	""	T002404:151	10.75	0.125
-T002404	152	st2	Lower	st2:iii	explicit	11	11	43/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:124:8	""	T002404:152	10.75	0.125
-T002404	153	st1	Upper	st1:i	explicit	11	11	87/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:55:11	""	T002404:153	10.875	0.125
-T002404	154	st1	Upper	st1:ii	explicit	11	11	87/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:89:9	""	T002404:154	10.875	0.125
-T002404	155	st2	Lower	st2:iii	explicit	11	11	87/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:124:10	""	T002404:155	10.875	0.125
-T002404	156	st1	Upper	st1:i	explicit	11	11	11/1	1/4	1/2	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:55:13	""	T002404:156	11.0	0.25
-T002404	157	st1	Upper	st1:ii	explicit	11	11	11/1	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:89:11	""	T002404:157	11.0	0.25
-T002404	158	st2	Lower	st2:iii	explicit	11	11	11/1	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:124:12	""	T002404:158	11.0	0.125
-T002404	159	st2	Lower	st2:iii	explicit	11	11	89/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:124:14	""	T002404:159	11.125	0.125
-T002404	160	st1	Upper	st1:i	explicit	11	11	45/4	1/4	3/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:55:16	""	T002404:160	11.25	0.25
-T002404	161	st1	Upper	st1:ii	explicit	11	11	45/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:89:14	""	T002404:161	11.25	0.25
-T002404	162	st2	Lower	st2:iii	explicit	11	11	45/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:124:16	""	T002404:162	11.25	0.125
-T002404	163	st2	Lower	st2:iii	explicit	11	11	91/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:124:18	""	T002404:163	11.375	0.125
-T002404	164	st1	Upper	st1:i	explicit	12	12	23/2	1/2	0/1	false	false	false	D	1	5	75		""	""	false					false	french-suite-5-gavotte.ly:56:4	""	T002404:164	11.5	0.5
-T002404	165	st1	Upper	st1:ii	explicit	12	12	23/2	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:90:4	""	T002404:165	11.5	0.5
-T002404	166	st2	Lower	st2:iii	explicit	12	12	23/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:125:4	""	T002404:166	11.5	0.25
-T002404	167	st2	Lower	st2:iii	explicit	12	12	47/4	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:125:7	""	T002404:167	11.75	0.25
-T002404	168	st1	Upper	st1:i	explicit	12	12	12/1	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:56:9	""	T002404:168	12.0	0.125
-T002404	169	st1	Upper	st1:ii	explicit	12	12	12/1	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:90:9	""	T002404:169	12.0	0.25
-T002404	170	st1	Upper	st1:i	explicit	12	12	97/8	1/8	5/8	false	false	false	C	1	5	73		""	""	false					false	french-suite-5-gavotte.ly:56:12	""	T002404:170	12.125	0.125
-T002404	171	st1	Upper	st1:i	explicit	12	12	49/4	1/8	3/4	false	false	false	D	1	5	75		""	""	false					false	french-suite-5-gavotte.ly:56:16	""	T002404:171	12.25	0.125
-T002404	172	st1	Upper	st1:ii	explicit	12	12	49/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:90:12	""	T002404:172	12.25	0.25
-T002404	173	st1	Upper	st1:i	explicit	12	12	99/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:56:20	""	T002404:173	12.375	0.125
-T002404	174	st1	Upper	st1:i	explicit	13	13	25/2	1/8	0/1	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:57:4	""	T002404:174	12.5	0.125
-T002404	175	st1	Upper	st1:ii	explicit	13	13	25/2	1/4	0/1	false	false	false	D	1	4	63		""	""	false					false	french-suite-5-gavotte.ly:91:4	""	T002404:175	12.5	0.25
-T002404	176	st1	Upper	st1:i	explicit	13	13	101/8	1/8	1/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:57:8	""	T002404:176	12.625	0.125
-T002404	177	st1	Upper	st1:i	explicit	13	13	51/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:57:10	""	T002404:177	12.75	0.125
-T002404	178	st1	Upper	st1:ii	explicit	13	13	51/4	1/8	1/4	false	false	false	D	1	4	63		""	""	false					false	french-suite-5-gavotte.ly:91:8	""	T002404:178	12.75	0.125
-T002404	179	st1	Upper	st1:i	explicit	13	13	103/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:57:14	""	T002404:179	12.875	0.125
-T002404	180	st1	Upper	st1:ii	explicit	13	13	103/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	french-suite-5-gavotte.ly:91:13	""	T002404:180	12.875	0.125
-T002404	181	st1	Upper	st1:i	explicit	13	13	13/1	1/8	1/2	false	false	false	D	1	5	75		""	""	false					false	french-suite-5-gavotte.ly:57:16	""	T002404:181	13.0	0.125
-T002404	182	st1	Upper	st1:ii	explicit	13	13	13/1	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:91:15	""	T002404:182	13.0	0.25
-T002404	183	st1	Upper	st1:i	explicit	13	13	105/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:57:20	""	T002404:183	13.125	0.125
-T002404	184	st1	Upper	st1:i	explicit	13	13	53/4	1/8	3/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:57:22	""	T002404:184	13.25	0.125
-T002404	185	st1	Upper	st1:ii	explicit	13	13	53/4	1/4	3/4	false	false	false	D	1	4	63		""	""	false					false	french-suite-5-gavotte.ly:91:20	""	T002404:185	13.25	0.25
-T002404	186	st1	Upper	st1:i	explicit	13	13	107/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:57:26	""	T002404:186	13.375	0.125
-T002404	187	st1	Upper	st1:i	explicit	14	14	27/2	1/8	0/1	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:58:4	""	T002404:187	13.5	0.125
-T002404	188	st2	Lower	st2:ii	ambiguous	14	14	27/2	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:93:4	""	T002404:188	13.5	0.25
-T002404	189	st1	Upper	st1:i	explicit	14	14	109/8	1/8	1/8	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:58:6	""	T002404:189	13.625	0.125
-T002404	190	st1	Upper	st1:i	explicit	14	14	55/4	1/8	1/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:58:8	""	T002404:190	13.75	0.125
-T002404	191	st2	Lower	st2:ii	ambiguous	14	14	55/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:93:6	""	T002404:191	13.75	0.125
-T002404	192	st1	Upper	st1:i	explicit	14	14	111/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:58:10	""	T002404:192	13.875	0.125
-T002404	193	st2	Lower	st2:ii	ambiguous	14	14	111/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	french-suite-5-gavotte.ly:93:9	""	T002404:193	13.875	0.125
-T002404	194	st1	Upper	st1:i	explicit	14	14	14/1	1/8	1/2	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:58:12	""	T002404:194	14.0	0.125
-T002404	195	st2	Lower	st2:ii	ambiguous	14	14	14/1	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:93:13	""	T002404:195	14.0	0.25
-T002404	196	st1	Upper	st1:i	explicit	14	14	113/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:58:16	""	T002404:196	14.125	0.125
-T002404	197	st1	Upper	st1:i	explicit	14	14	57/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:58:18	""	T002404:197	14.25	0.125
-T002404	198	st2	Lower	st2:ii	ambiguous	14	14	57/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:93:16	""	T002404:198	14.25	0.25
-T002404	199	st1	Upper	st1:i	explicit	14	14	115/8	1/8	7/8	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:58:20	""	T002404:199	14.375	0.125
-T002404	200	st1	Upper	st1:i	explicit	15	15	29/2	1/8	0/1	false	false	false	C	0	6	84		""	""	false					false	french-suite-5-gavotte.ly:59:4	""	T002404:200	14.5	0.125
-T002404	201	st2	Lower	st2:iii	explicit	15	15	29/2	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:127:4	""	T002404:201	14.5	0.125
-T002404	202	st1	Upper	st1:i	explicit	15	15	117/8	1/8	1/8	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:59:6	""	T002404:202	14.625	0.125
-T002404	203	st2	Lower	st2:iii	explicit	15	15	117/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:127:8	""	T002404:203	14.625	0.125
-T002404	204	st1	Upper	st1:i	explicit	15	15	59/4	1/4	1/4	false	false	false	B	0	5	83		""	""	false					false	french-suite-5-gavotte.ly:59:8	""	T002404:204	14.75	0.25
-T002404	205	st2	Lower	st2:iii	explicit	15	15	59/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:127:12	""	T002404:205	14.75	0.125
-T002404	206	st2	Lower	st2:iii	explicit	15	15	119/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:127:14	""	T002404:206	14.875	0.125
-T002404	207	st1	Upper	st1:i	explicit	15	15	15/1	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:59:11	""	T002404:207	15.0	0.25
-T002404	208	st1	Upper	st1:ii	explicit	15	15	15/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:96:7	""	T002404:208	15.0	0.25
-T002404	209	st2	Lower	st2:iii	explicit	15	15	15/1	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:127:16	""	T002404:209	15.0	0.25
-T002404	210	st1	Upper	st1:i	explicit	15	15	61/4	1/8	3/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:59:14	""	T002404:210	15.25	0.125
-T002404	211	st1	Upper	st1:ii	explicit	15	15	61/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:96:11	""	T002404:211	15.25	0.25
-T002404	212	st2	Lower	st2:iii	explicit	15	15	61/4	1/4	3/4	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:127:19	""	T002404:212	15.25	0.25
-T002404	213	st1	Upper	st1:i	explicit	15	15	123/8	1/8	7/8	false	false	false	D	1	5	75		""	""	false					false	french-suite-5-gavotte.ly:59:19	""	T002404:213	15.375	0.125
-T002404	214	st1	Upper	st1:i	explicit	16	16	31/2	1/2	0/1	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:60:4	""	T002404:214	15.5	0.5
-T002404	215	st1	Upper	st1:ii	explicit	16	16	31/2	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:97:4	""	T002404:215	15.5	0.5
-T002404	216	st2	Lower	st2:iii	explicit	16	16	31/2	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:128:4	""	T002404:216	15.5	0.25
-T002404	217	st2	Lower	st2:iii	explicit	16	16	63/4	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:128:6	""	T002404:217	15.75	0.25
-T002404	218	st1	Upper	st1:i	explicit	16	16	16/1	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:60:7	""	T002404:218	16.0	0.25
-T002404	219	st1	Upper	st1:ii	explicit	16	16	16/1	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:97:7	""	T002404:219	16.0	0.25
-T002404	220	st2	Lower	st2:iii	explicit	16	16	16/1	1/8	1/2	false	false	false	E	0	2	40		""	""	false					false	french-suite-5-gavotte.ly:128:8	""	T002404:220	16.0	0.125
-T002404	221	st2	Lower	st2:iii	explicit	16	16	129/8	1/8	5/8	false	false	false	F	1	2	42		""	""	false					false	french-suite-5-gavotte.ly:128:12	""	T002404:221	16.125	0.125
-T002404	222	st1	Upper	st1:i	explicit	16	16	65/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:60:10	""	T002404:222	16.25	0.25
-T002404	223	st1	Upper	st1:ii	explicit	16	16	65/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:97:10	""	T002404:223	16.25	0.25
-T002404	224	st2	Lower	st2:iii	explicit	16	16	65/4	1/8	3/4	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:128:16	""	T002404:224	16.25	0.125
-T002404	225	st2	Lower	st2:iii	explicit	16	16	131/8	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:128:18	""	T002404:225	16.375	0.125
-T002404	226	st1	Upper	st1:i	explicit	17	17	33/2	1/2	0/1	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:61:4	""	T002404:226	16.5	0.5
-T002404	227	st1	Upper	st1:ii	explicit	17	17	33/2	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:98:4	""	T002404:227	16.5	0.5
-T002404	228	st2	Lower	st2:iii	explicit	17	17	33/2	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:129:4	""	T002404:228	16.5	0.125
-T002404	229	st2	Lower	st2:iii	explicit	17	17	133/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:129:6	""	T002404:229	16.625	0.125
-T002404	230	st2	Lower	st2:iii	explicit	17	17	67/4	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:129:8	""	T002404:230	16.75	0.125
-T002404	231	st2	Lower	st2:iii	explicit	17	17	135/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:129:10	""	T002404:231	16.875	0.125
-T002404	232	st1	Upper	st1:i	explicit	17	17	17/1	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:61:7	""	T002404:232	17.0	0.125
-T002404	233	st2	Lower	st2:iii	explicit	17	17	17/1	1/8	1/2	false	false	false	F	0	3	53		""	""	false					false	french-suite-5-gavotte.ly:129:12	""	T002404:233	17.0	0.125
-T002404	234	st1	Upper	st1:i	explicit	17	17	137/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:61:11	""	T002404:234	17.125	0.125
-T002404	235	st2	Lower	st2:iii	explicit	17	17	137/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:129:14	""	T002404:235	17.125	0.125
-T002404	236	st1	Upper	st1:i	explicit	17	17	69/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:61:13	""	T002404:236	17.25	0.125
-T002404	237	st2	Lower	st2:iii	explicit	17	17	69/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:129:16	""	T002404:237	17.25	0.125
-T002404	238	st1	Upper	st1:i	explicit	17	17	139/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:61:15	""	T002404:238	17.375	0.125
-T002404	239	st2	Lower	st2:iii	explicit	17	17	139/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:129:18	""	T002404:239	17.375	0.125
-T002404	240	st1	Upper	st1:i	explicit	18	18	35/2	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	french-suite-5-gavotte.ly:62:4	""	T002404:240	17.5	0.125
-T002404	241	st2	Lower	st2:iii	explicit	18	18	35/2	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:130:4	""	T002404:241	17.5	0.125
-T002404	242	st1	Upper	st1:i	explicit	18	18	141/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:62:7	""	T002404:242	17.625	0.125
-T002404	243	st2	Lower	st2:iii	explicit	18	18	141/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	french-suite-5-gavotte.ly:130:6	""	T002404:243	17.625	0.125
-T002404	244	st1	Upper	st1:i	explicit	18	18	71/4	1/4	1/4	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:62:9	""	T002404:244	17.75	0.25
-T002404	245	st2	Lower	st2:iii	explicit	18	18	71/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	french-suite-5-gavotte.ly:130:8	""	T002404:245	17.75	0.125
-T002404	246	st2	Lower	st2:iii	explicit	18	18	143/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	french-suite-5-gavotte.ly:130:10	""	T002404:246	17.875	0.125
-T002404	247	st1	Upper	st1:i	explicit	18	18	18/1	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:62:12	""	T002404:247	18.0	0.125
-T002404	248	st2	Lower	st2:iii	explicit	18	18	18/1	1/8	1/2	false	false	false	A	0	3	57		""	""	false					false	french-suite-5-gavotte.ly:130:12	""	T002404:248	18.0	0.125
-T002404	249	st1	Upper	st1:i	explicit	18	18	145/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	french-suite-5-gavotte.ly:62:19	""	T002404:249	18.125	0.125
-T002404	250	st2	Lower	st2:iii	explicit	18	18	145/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	french-suite-5-gavotte.ly:130:14	""	T002404:250	18.125	0.125
-T002404	251	st1	Upper	st1:i	explicit	18	18	73/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:62:21	""	T002404:251	18.25	0.125
-T002404	252	st2	Lower	st2:iii	explicit	18	18	73/4	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	french-suite-5-gavotte.ly:130:16	""	T002404:252	18.25	0.125
-T002404	253	st1	Upper	st1:i	explicit	18	18	147/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:62:23	""	T002404:253	18.375	0.125
-T002404	254	st2	Lower	st2:iii	explicit	18	18	147/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:130:20	""	T002404:254	18.375	0.125
-T002404	255	st1	Upper	st1:i	explicit	19	19	37/2	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:63:4	""	T002404:255	18.5	0.125
-T002404	256	st2	Lower	st2:iii	explicit	19	19	37/2	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:131:4	""	T002404:256	18.5	0.125
-T002404	257	st1	Upper	st1:i	explicit	19	19	149/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:63:6	""	T002404:257	18.625	0.125
-T002404	258	st2	Lower	st2:iii	explicit	19	19	149/8	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:131:6	""	T002404:258	18.625	0.125
-T002404	259	st1	Upper	st1:i	explicit	19	19	75/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:63:8	""	T002404:259	18.75	0.125
-T002404	260	st2	Lower	st2:iii	explicit	19	19	75/4	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:131:8	""	T002404:260	18.75	0.125
-T002404	261	st1	Upper	st1:i	explicit	19	19	151/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:63:10	""	T002404:261	18.875	0.125
-T002404	262	st2	Lower	st2:iii	explicit	19	19	151/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:131:10	""	T002404:262	18.875	0.125
-T002404	263	st1	Upper	st1:i	explicit	19	19	19/1	1/8	1/2	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:63:12	""	T002404:263	19.0	0.125
-T002404	264	st2	Lower	st2:iii	explicit	19	19	19/1	1/8	1/2	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:131:12	""	T002404:264	19.0	0.125
-T002404	265	st1	Upper	st1:i	explicit	19	19	153/8	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:63:14	""	T002404:265	19.125	0.125
-T002404	266	st2	Lower	st2:iii	explicit	19	19	153/8	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:131:14	""	T002404:266	19.125	0.125
-T002404	267	st1	Upper	st1:i	explicit	19	19	77/4	1/8	3/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:63:16	""	T002404:267	19.25	0.125
-T002404	268	st2	Lower	st2:iii	explicit	19	19	77/4	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:131:16	""	T002404:268	19.25	0.125
-T002404	269	st1	Upper	st1:i	explicit	19	19	155/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:63:18	""	T002404:269	19.375	0.125
-T002404	270	st2	Lower	st2:iii	explicit	19	19	155/8	1/8	7/8	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:131:18	""	T002404:270	19.375	0.125
-T002404	271	st1	Upper	st1:i	explicit	20	20	39/2	1/2	0/1	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:64:4	""	T002404:271	19.5	0.5
-T002404	272	st1	Upper	st1:ii	explicit	20	20	39/2	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:100:4	""	T002404:272	19.5	0.5
-T002404	273	st2	Lower	st2:iii	explicit	20	20	39/2	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:132:4	""	T002404:273	19.5	0.125
-T002404	274	st2	Lower	st2:iii	explicit	20	20	157/8	1/8	1/8	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:132:6	""	T002404:274	19.625	0.125
-T002404	275	st2	Lower	st2:iii	explicit	20	20	79/4	1/8	1/4	false	false	false	F	1	2	42		""	""	false					false	french-suite-5-gavotte.ly:132:8	""	T002404:275	19.75	0.125
-T002404	276	st2	Lower	st2:iii	explicit	20	20	159/8	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:132:12	""	T002404:276	19.875	0.125
-T002404	277	st1	Upper	st1:i	explicit	20	20	20/1	1/4	1/2	false	false	false	C	0	6	84		""	""	false					false	french-suite-5-gavotte.ly:64:8	""	T002404:277	20.0	0.25
-T002404	278	st1	Upper	st1:ii	explicit	20	20	20/1	1/4	1/2	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:100:10	""	T002404:278	20.0	0.25
-T002404	279	st2	Lower	st2:iii	explicit	20	20	20/1	1/8	1/2	false	false	false	D	0	2	38		""	""	false					false	french-suite-5-gavotte.ly:132:14	""	T002404:279	20.0	0.125
-T002404	280	st2	Lower	st2:iii	explicit	20	20	161/8	1/8	5/8	false	false	false	E	0	2	40		""	""	false					false	french-suite-5-gavotte.ly:132:17	""	T002404:280	20.125	0.125
-T002404	281	st1	Upper	st1:i	explicit	20	20	81/4	1/4	3/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:64:12	""	T002404:281	20.25	0.25
-T002404	282	st1	Upper	st1:ii	explicit	20	20	81/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:100:14	""	T002404:282	20.25	0.25
-T002404	283	st2	Lower	st2:iii	explicit	20	20	81/4	1/8	3/4	false	false	false	F	1	2	42		""	""	false					false	french-suite-5-gavotte.ly:132:19	""	T002404:283	20.25	0.125
-T002404	284	st2	Lower	st2:iii	explicit	20	20	163/8	1/8	7/8	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:132:23	""	T002404:284	20.375	0.125
-T002404	285	st1	Upper	st1:i	explicit	21	21	41/2	1/4	0/1	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:65:4	""	T002404:285	20.5	0.25
-T002404	286	st1	Upper	st1:ii	explicit	21	21	41/2	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:101:4	""	T002404:286	20.5	0.5
-T002404	287	st2	Lower	st2:iii	explicit	21	21	41/2	1/8	0/1	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:133:4	""	T002404:287	20.5	0.125
-T002404	288	st2	Lower	st2:iii	explicit	21	21	165/8	1/8	1/8	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:133:6	""	T002404:288	20.625	0.125
-T002404	289	st1	Upper	st1:i	explicit	21	21	83/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:65:8	""	T002404:289	20.75	0.125
-T002404	290	st2	Lower	st2:iii	explicit	21	21	83/4	1/8	1/4	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:133:8	""	T002404:290	20.75	0.125
-T002404	291	st1	Upper	st1:i	explicit	21	21	167/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:65:13	""	T002404:291	20.875	0.125
-T002404	292	st2	Lower	st2:iii	explicit	21	21	167/8	1/8	3/8	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:133:10	""	T002404:292	20.875	0.125
-T002404	293	st1	Upper	st1:i	explicit	21	21	21/1	1/4	1/2	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:65:15	""	T002404:293	21.0	0.25
-T002404	294	st1	Upper	st1:ii	explicit	21	21	21/1	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:101:7	""	T002404:294	21.0	0.25
-T002404	295	st2	Lower	st2:iii	explicit	21	21	21/1	1/8	1/2	false	false	false	F	1	2	42		""	""	false					false	french-suite-5-gavotte.ly:133:12	""	T002404:295	21.0	0.125
-T002404	296	st2	Lower	st2:iii	explicit	21	21	169/8	1/8	5/8	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:133:16	""	T002404:296	21.125	0.125
-T002404	297	st1	Upper	st1:i	explicit	21	21	85/4	1/4	3/4	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:65:18	""	T002404:297	21.25	0.25
-T002404	298	st1	Upper	st1:ii	explicit	21	21	85/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:101:10	""	T002404:298	21.25	0.25
-T002404	299	st2	Lower	st2:iii	explicit	21	21	85/4	1/8	3/4	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:133:18	""	T002404:299	21.25	0.125
-T002404	300	st2	Lower	st2:iii	explicit	21	21	171/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:133:20	""	T002404:300	21.375	0.125
-T002404	301	st1	Upper	st1:i	explicit	22	22	43/2	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:66:4	""	T002404:301	21.5	0.25
-T002404	302	st1	Upper	st1:ii	explicit	22	22	43/2	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	french-suite-5-gavotte.ly:102:4	""	T002404:302	21.5	0.5
-T002404	303	st2	Lower	st2:iii	explicit	22	22	43/2	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:134:4	""	T002404:303	21.5	0.125
-T002404	304	st2	Lower	st2:iii	explicit	22	22	173/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:134:6	""	T002404:304	21.625	0.125
-T002404	305	st1	Upper	st1:i	explicit	22	22	87/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	french-suite-5-gavotte.ly:66:6	""	T002404:305	21.75	0.125
-T002404	306	st2	Lower	st2:iii	explicit	22	22	87/4	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:134:8	""	T002404:306	21.75	0.125
-T002404	307	st1	Upper	st1:i	explicit	22	22	175/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:66:9	""	T002404:307	21.875	0.125
-T002404	308	st2	Lower	st2:iii	explicit	22	22	175/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:134:10	""	T002404:308	21.875	0.125
-T002404	309	st1	Upper	st1:i	explicit	22	22	22/1	1/8	1/2	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:66:11	""	T002404:309	22.0	0.125
-T002404	310	st1	Upper	st1:ii	explicit	22	22	22/1	1/2	1/2	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:102:9	""	T002404:310	22.0	0.5
-T002404	311	st2	Lower	st2:iii	explicit	22	22	22/1	1/8	1/2	false	false	false	A	0	2	45		""	""	false					false	french-suite-5-gavotte.ly:134:12	""	T002404:311	22.0	0.125
-T002404	312	st1	Upper	st1:i	explicit	22	22	177/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:66:15	""	T002404:312	22.125	0.125
-T002404	313	st2	Lower	st2:iii	explicit	22	22	177/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	french-suite-5-gavotte.ly:134:14	""	T002404:313	22.125	0.125
-T002404	314	st1	Upper	st1:i	explicit	22	22	89/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:66:17	""	T002404:314	22.25	0.125
-T002404	315	st2	Lower	st2:iii	explicit	22	22	89/4	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:134:16	""	T002404:315	22.25	0.125
-T002404	316	st1	Upper	st1:i	explicit	22	22	179/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	french-suite-5-gavotte.ly:66:19	""	T002404:316	22.375	0.125
-T002404	317	st2	Lower	st2:iii	explicit	22	22	179/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:134:18	""	T002404:317	22.375	0.125
-T002404	318	st1	Upper	st1:i	explicit	23	23	45/2	1/8	0/1	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:67:4	""	T002404:318	22.5	0.125
-T002404	319	st1	Upper	st1:ii	explicit	23	23	45/2	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:103:4	""	T002404:319	22.5	0.25
-T002404	320	st2	Lower	st2:iii	explicit	23	23	45/2	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	french-suite-5-gavotte.ly:135:4	""	T002404:320	22.5	0.25
-T002404	321	st1	Upper	st1:i	explicit	23	23	181/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	french-suite-5-gavotte.ly:67:6	""	T002404:321	22.625	0.125
-T002404	322	st1	Upper	st1:i	explicit	23	23	91/4	1/4	1/4	false	false	false	A	0	5	81		""	""	false					false	french-suite-5-gavotte.ly:67:8	""	T002404:322	22.75	0.25
-T002404	323	st1	Upper	st1:ii	explicit	23	23	91/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	french-suite-5-gavotte.ly:103:7	""	T002404:323	22.75	0.25
-T002404	324	st2	Lower	st2:iii	explicit	23	23	91/4	1/4	1/4	false	false	false	C	0	3	48		""	""	false					false	french-suite-5-gavotte.ly:135:7	""	T002404:324	22.75	0.25
-T002404	325	st1	Upper	st1:i	explicit	23	23	23/1	3/8	1/2	false	false	false	F	1	5	78		mordent_upper	""	false					false	french-suite-5-gavotte.ly:67:11	""	T002404:325	23.0	0.375
-T002404	326	st1	Upper	st1:ii	explicit	23	23	23/1	1/2	1/2	false	false	false	A	0	4	69		""	""	false					false	french-suite-5-gavotte.ly:103:9	""	T002404:326	23.0	0.5
-T002404	327	st2	Lower	st2:iii	explicit	23	23	23/1	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	french-suite-5-gavotte.ly:135:9	""	T002404:327	23.0	0.25
-T002404	328	st2	Lower	st2:iii	explicit	23	23	93/4	1/4	3/4	false	false	false	D	0	2	38		""	""	false					false	french-suite-5-gavotte.ly:135:11	""	T002404:328	23.25	0.25
-T002404	329	st1	Upper	st1:i	explicit	23	23	187/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:67:23	""	T002404:329	23.375	0.125
-T002404	330	st1	Upper	st1:i	explicit	24	24	47/2	1/2	0/1	false	false	false	G	0	5	79		""	""	false					false	french-suite-5-gavotte.ly:68:4	""	T002404:330	23.5	0.5
-T002404	331	st1	Upper	st1:ii	explicit	24	24	47/2	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	french-suite-5-gavotte.ly:104:4	""	T002404:331	23.5	0.5
-T002404	332	st2	Lower	st2:iii	explicit	24	24	47/2	1/2	0/1	false	false	false	G	0	2	43		""	""	false					false	french-suite-5-gavotte.ly:136:4	""	T002404:332	23.5	0.5
+T002404	0	st1	right	st1:anon1	explicit	1	1	0/1	1/4	-1/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:57:17	""	T002404:0	0.0	0.25
+T002404	1	st2	left	st2:anon2	explicit	1	1	0/1	1/4	-1/4	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:85:17	""	T002404:1	0.0	0.25
+T002404	2	st2	left	st2:anon3	explicit	1	1	0/1	1/4	-1/4	false	false	false	F	1	3	54	start	""	""	false					false	bwv727.ly:118:17	""	T002404:2	0.0	0.25
+T002404	3	st3	pedal	st3:pedal	explicit	1	1	0/1	1/4	-1/4	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:161:17	""	T002404:3	0.0	0.25
+T002404	4	st1	right	st1:anon1	explicit	1	1	1/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:58:6	""	T002404:4	0.25	0.25
+T002404	5	st2	left	st2:anon2	explicit	1	1	1/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:86:6	""	T002404:5	0.25	0.25
+T002404	6	st2	left	st2:anon3	explicit	1	1	1/4	1/8	0/1	false	false	false	F	1	3	54	stop	""	""	false					false	bwv727.ly:119:6	""	T002404:6	0.25	0.125
+T002404	7	st3	pedal	st3:pedal	explicit	1	1	1/4	3/8	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv727.ly:162:6	""	T002404:7	0.25	0.375
+T002404	8	st2	left	st2:anon3	explicit	1	1	3/8	1/4	1/8	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:119:11	""	T002404:8	0.375	0.25
+T002404	9	st1	right	st1:anon1	explicit	1	1	1/2	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:58:9	""	T002404:9	0.5	0.25
+T002404	10	st2	left	st2:anon2	explicit	1	1	1/2	1/8	1/4	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:86:9	""	T002404:10	0.5	0.125
+T002404	11	st2	left	st2:anon2	explicit	1	1	5/8	1/8	3/8	false	false	false	D	0	4	62	start	""	""	false					false	bwv727.ly:86:14	""	T002404:11	0.625	0.125
+T002404	12	st2	left	st2:anon3	explicit	1	1	5/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:119:14	""	T002404:12	0.625	0.125
+T002404	13	st3	pedal	st3:pedal	explicit	1	1	5/8	1/8	3/8	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:162:10	""	T002404:13	0.625	0.125
+T002404	14	st1	right	st1:anon1	explicit	1	1	3/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:58:11	""	T002404:14	0.75	0.25
+T002404	15	st2	left	st2:anon2	explicit	1	1	3/4	1/8	1/2	false	false	false	D	0	4	62	stop	""	""	false					false	bwv727.ly:86:17	""	T002404:15	0.75	0.125
+T002404	16	st2	left	st2:anon3	explicit	1	1	3/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:119:19	""	T002404:16	0.75	0.25
+T002404	17	st3	pedal	st3:pedal	explicit	1	1	3/4	1/4	1/2	false	false	false	E	0	2	40		""	""	false					false	bwv727.ly:162:15	""	T002404:17	0.75	0.25
+T002404	18	st2	left	st2:anon2	explicit	1	1	7/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:86:21	""	T002404:18	0.875	0.125
+T002404	19	st1	right	st1:anon1	explicit	1	1	1/1	1/4	3/4	false	false	false	F	1	4	66	start	""	""	false					false	bwv727.ly:58:13	""	T002404:19	1.0	0.25
+T002404	20	st2	left	st2:anon2	explicit	1	1	1/1	3/16	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:86:26	""	T002404:20	1.0	0.1875
+T002404	21	st2	left	st2:anon3	explicit	1	1	1/1	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:119:22	""	T002404:21	1.0	0.125
+T002404	22	st3	pedal	st3:pedal	explicit	1	1	1/1	1/4	3/4	false	false	false	D	0	2	38		""	""	false					false	bwv727.ly:162:18	""	T002404:22	1.0	0.25
+T002404	23	st2	left	st2:anon3	explicit	1	1	9/8	1/8	7/8	false	false	false	D	0	3	50	start	""	""	false					false	bwv727.ly:119:25	""	T002404:23	1.125	0.125
+T002404	24	st2	left	st2:anon2	explicit	1	1	19/16	1/16	15/16	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:86:31	""	T002404:24	1.1875	0.0625
+T002404	25	st1	right	st1:anon1	explicit	2	2	5/4	1/16	0/1	false	false	false	F	1	4	66	stop	""	""	false					false	bwv727.ly:59:6	""	T002404:25	1.25	0.0625
+T002404	26	st2	left	st2:anon2	explicit	2	2	5/4	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:87:6	""	T002404:26	1.25	0.5
+T002404	27	st2	left	st2:anon3	explicit	2	2	5/4	1/8	0/1	false	false	false	D	0	3	50	stop	""	""	false					false	bwv727.ly:120:6	""	T002404:27	1.25	0.125
+T002404	28	st3	pedal	st3:pedal	explicit	2	2	5/4	1/2	0/1	false	false	false	G	0	2	43		""	""	false					false	bwv727.ly:163:6	""	T002404:28	1.25	0.5
+T002404	29	st1	right	st1:anon1	explicit	2	2	21/16	1/16	1/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:59:12	""	T002404:29	1.3125	0.0625
+T002404	30	st1	right	st1:anon1	explicit	2	2	11/8	1/16	1/8	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:59:16	""	T002404:30	1.375	0.0625
+T002404	31	st2	left	st2:anon3	explicit	2	2	11/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:120:9	""	T002404:31	1.375	0.125
+T002404	32	st1	right	st1:anon1	explicit	2	2	23/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:59:18	""	T002404:32	1.4375	0.0625
+T002404	33	st1	right	st1:anon1	explicit	2	2	3/2	3/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:59:20	""	T002404:33	1.5	0.1875
+T002404	34	st2	left	st2:anon3	explicit	2	2	3/2	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:120:11	""	T002404:34	1.5	0.125
+T002404	35	st2	left	st2:anon3	explicit	2	2	13/8	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:120:15	""	T002404:35	1.625	0.125
+T002404	36	st1	right	st1:anon1	explicit	2	2	27/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:59:24	""	T002404:36	1.6875	0.0625
+T002404	37	st1	right	st1:anon1	explicit	2	2	7/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true					false	bwv727.ly:59:30	""	T002404:37	1.75	0.25
+T002404	38	st2	left	st2:anon2	explicit	2	2	7/4	1/4	1/2	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:87:9	""	T002404:38	1.75	0.25
+T002404	39	st2	left	st2:anon3	explicit	2	2	7/4	1/4	1/2	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:120:17	""	T002404:39	1.75	0.25
+T002404	40	st3	pedal	st3:pedal	explicit	2	2	7/4	1/4	1/2	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:163:9	""	T002404:40	1.75	0.25
+T002404	41	st1	right	st1:anon1	explicit	2	2	2/1	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:59:43	""	T002404:41	2.0	0.25
+T002404	42	st1	right	st1:anon2	explicit	2	2	2/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:87:23	""	T002404:42	2.0	0.25
+T002404	43	st2	left	st2:anon3	explicit	2	2	2/1	1/4	3/4	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:120:22	""	T002404:43	2.0	0.25
+T002404	44	st3	pedal	st3:pedal	explicit	2	2	2/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:163:14	""	T002404:44	2.0	0.125
+T002404	45	st3	pedal	st3:pedal	explicit	2	2	17/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:163:20	""	T002404:45	2.125	0.125
+T002404	46	st1	right	st1:anon1	explicit	3	3	9/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:60:6	""	T002404:46	2.25	0.25
+T002404	47	st1	right	st1:anon2	explicit	3	3	9/4	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:88:6	""	T002404:47	2.25	0.25
+T002404	48	st2	left	st2:anon3	explicit	3	3	9/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:121:6	""	T002404:48	2.25	0.25
+T002404	49	st3	pedal	st3:pedal	explicit	3	3	9/4	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:164:6	""	T002404:49	2.25	0.125
+T002404	50	st3	pedal	st3:pedal	explicit	3	3	19/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:164:10	""	T002404:50	2.375	0.125
+T002404	51	st1	right	st1:anon1	explicit	3	3	5/2	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:60:9	""	T002404:51	2.5	0.25
+T002404	52	st1	right	st1:anon2	explicit	3	3	5/2	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:88:11	""	T002404:52	2.5	0.125
+T002404	53	st2	left	st2:anon3	explicit	3	3	5/2	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:121:9	""	T002404:53	2.5	0.25
+T002404	54	st3	pedal	st3:pedal	explicit	3	3	5/2	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:164:15	""	T002404:54	2.5	0.125
+T002404	55	st1	right	st1:anon2	explicit	3	3	21/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:88:14	""	T002404:55	2.625	0.125
+T002404	56	st3	pedal	st3:pedal	explicit	3	3	21/8	1/16	3/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:164:18	""	T002404:56	2.625	0.0625
+T002404	57	st3	pedal	st3:pedal	explicit	3	3	43/16	1/16	7/16	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:164:24	""	T002404:57	2.6875	0.0625
+T002404	58	st1	right	st1:anon1	explicit	3	3	11/4	1/16	1/2	true	false	false						""	""	false					false	bwv727.ly:60:11	""	T002404:58	2.75	0.0625
+T002404	59	st1	right	st1:anon2	explicit	3	3	11/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:88:16	""	T002404:59	2.75	0.25
+T002404	60	st2	left	st2:anon3	explicit	3	3	11/4	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:121:14	""	T002404:60	2.75	0.125
+T002404	61	st3	pedal	st3:pedal	explicit	3	3	11/4	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:164:27	""	T002404:61	2.75	0.25
+T002404	62	st1	right	st1:anon1	explicit	3	3	45/16	1/16	9/16	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:60:22	""	T002404:62	2.8125	0.0625
+T002404	63	st1	right	st1:anon1	explicit	3	3	23/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:60:26	""	T002404:63	2.875	0.0625
+T002404	64	st2	left	st2:anon3	explicit	3	3	23/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:121:17	""	T002404:64	2.875	0.125
+T002404	65	st1	right	st1:anon1	explicit	3	3	47/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bwv727.ly:60:28	""	T002404:65	2.9375	0.0625
+T002404	66	st1	right	st1:anon1	explicit	3	3	3/1	3/16	3/4	false	false	false	A	1	4	70		""	""	false					false	bwv727.ly:60:30	""	T002404:66	3.0	0.1875
+T002404	67	st1	right	st1:anon2	explicit	3	3	3/1	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:88:19	""	T002404:67	3.0	0.125
+T002404	68	st2	left	st2:anon3	explicit	3	3	3/1	1/8	3/4	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:121:19	""	T002404:68	3.0	0.125
+T002404	69	st3	pedal	st3:pedal	explicit	3	3	3/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:164:30	""	T002404:69	3.0	0.125
+T002404	70	st1	right	st1:anon2	explicit	3	3	25/8	1/8	7/8	false	false	false	E	0	4	64	start	""	""	false					false	bwv727.ly:88:24	""	T002404:70	3.125	0.125
+T002404	71	st2	left	st2:anon3	explicit	3	3	25/8	1/8	7/8	false	false	false	F	1	3	54	start	""	""	false					false	bwv727.ly:121:30	""	T002404:71	3.125	0.125
+T002404	72	st3	pedal	st3:pedal	explicit	3	3	25/8	1/8	7/8	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:164:35	""	T002404:72	3.125	0.125
+T002404	73	st1	right	st1:anon1	explicit	3	3	51/16	1/16	15/16	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:60:37	""	T002404:73	3.1875	0.0625
+T002404	74	st1	right	st1:anon1	explicit	4	4	13/4	3/4	0/1	false	false	false	B	0	4	71		""	""	true					false	bwv727.ly:61:6	""	T002404:74	3.25	0.75
+T002404	75	st1	right	st1:anon2	explicit	4	4	13/4	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	bwv727.ly:89:6	""	T002404:75	3.25	0.125
+T002404	76	st2	left	st2:anon3	explicit	4	4	13/4	1/8	0/1	false	false	false	F	1	3	54	stop	""	""	false					false	bwv727.ly:122:6	""	T002404:76	3.25	0.125
+T002404	77	st3	pedal	st3:pedal	explicit	4	4	13/4	1/2	0/1	false	false	false	B	0	2	47	start	""	""	false					false	bwv727.ly:165:6	""	T002404:77	3.25	0.5
+T002404	78	st1	right	st1:anon2	explicit	4	4	27/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:89:9	""	T002404:78	3.375	0.125
+T002404	79	st2	left	st2:anon3	explicit	4	4	27/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:122:11	""	T002404:79	3.375	0.125
+T002404	80	st1	right	st1:anon2	explicit	4	4	7/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:89:11	""	T002404:80	3.5	0.125
+T002404	81	st2	left	st2:anon3	explicit	4	4	7/2	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:122:13	""	T002404:81	3.5	0.125
+T002404	82	st1	right	st1:anon2	explicit	4	4	29/8	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:89:13	""	T002404:82	3.625	0.125
+T002404	83	st2	left	st2:anon3	explicit	4	4	29/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:122:17	""	T002404:83	3.625	0.125
+T002404	84	st1	right	st1:anon2	explicit	4	4	15/4	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:89:17	""	T002404:84	3.75	0.25
+T002404	85	st2	left	st2:anon3	explicit	4	4	15/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:122:19	""	T002404:85	3.75	0.25
+T002404	86	st3	pedal	st3:pedal	explicit	4	4	15/4	1/8	1/2	false	false	false	B	0	2	47	stop	""	""	false					false	bwv727.ly:165:10	""	T002404:86	3.75	0.125
+T002404	87	st3	pedal	st3:pedal	explicit	4	4	31/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:165:13	""	T002404:87	3.875	0.125
+T002404	88	st1	right	st1:anon1	explicit	4	4	4/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:61:18	""	T002404:88	4.0	0.25
+T002404	89	st1	right	st1:anon2	explicit	4	4	4/1	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:89:20	""	T002404:89	4.0	0.25
+T002404	90	st2	left	st2:anon3	explicit	4	4	4/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:122:24	""	T002404:90	4.0	0.25
+T002404	91	st3	pedal	st3:pedal	explicit	4	4	4/1	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:165:15	""	T002404:91	4.0	0.125
+T002404	92	st3	pedal	st3:pedal	explicit	4	4	33/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:165:18	""	T002404:92	4.125	0.125
+T002404	93	st1	right	st1:anon1	explicit	5	5	17/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:63:6	""	T002404:93	4.25	0.25
+T002404	94	st1	right	st1:anon2	explicit	5	5	17/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:91:6	""	T002404:94	4.25	0.25
+T002404	95	st2	left	st2:anon3	explicit	5	5	17/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:124:6	""	T002404:95	4.25	0.25
+T002404	96	st3	pedal	st3:pedal	explicit	5	5	17/4	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:167:6	""	T002404:96	4.25	0.125
+T002404	97	st3	pedal	st3:pedal	explicit	5	5	35/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:167:9	""	T002404:97	4.375	0.0625
+T002404	98	st3	pedal	st3:pedal	explicit	5	5	71/16	1/16	3/16	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:167:13	""	T002404:98	4.4375	0.0625
+T002404	99	st1	right	st1:anon1	explicit	5	5	9/2	1/16	1/4	true	false	false						""	""	false					false	bwv727.ly:63:9	""	T002404:99	4.5	0.0625
+T002404	100	st1	right	st1:anon2	explicit	5	5	9/2	1/8	1/4	true	false	false						""	""	false					false	bwv727.ly:91:9	""	T002404:100	4.5	0.125
+T002404	101	st2	left	st2:anon3	explicit	5	5	9/2	1/8	1/4	true	false	false						""	""	false					false	bwv727.ly:124:9	""	T002404:101	4.5	0.125
+T002404	102	st3	pedal	st3:pedal	explicit	5	5	9/2	1/4	1/4	false	false	false	D	1	3	51		""	""	false					false	bwv727.ly:167:15	""	T002404:102	4.5	0.25
+T002404	103	st1	right	st1:anon1	explicit	5	5	73/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	bwv727.ly:63:21	""	T002404:103	4.5625	0.0625
+T002404	104	st1	right	st1:anon1	explicit	5	5	37/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:63:23	""	T002404:104	4.625	0.0625
+T002404	105	st1	right	st1:anon2	explicit	5	5	37/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:91:17	""	T002404:105	4.625	0.125
+T002404	106	st2	left	st2:anon3	explicit	5	5	37/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:124:12	""	T002404:106	4.625	0.125
+T002404	107	st1	right	st1:anon1	explicit	5	5	75/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:63:25	""	T002404:107	4.6875	0.0625
+T002404	108	st1	right	st1:anon1	explicit	5	5	19/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:63:27	""	T002404:108	4.75	0.25
+T002404	109	st1	right	st1:anon2	explicit	5	5	19/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:91:21	""	T002404:109	4.75	0.25
+T002404	110	st2	left	st2:anon3	explicit	5	5	19/4	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:124:14	""	T002404:110	4.75	0.25
+T002404	111	st3	pedal	st3:pedal	explicit	5	5	19/4	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:167:21	""	T002404:111	4.75	0.125
+T002404	112	st3	pedal	st3:pedal	explicit	5	5	39/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:167:24	""	T002404:112	4.875	0.0625
+T002404	113	st3	pedal	st3:pedal	explicit	5	5	79/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:167:30	""	T002404:113	4.9375	0.0625
+T002404	114	st1	right	st1:anon1	explicit	5	5	5/1	1/16	3/4	true	false	false						""	""	false					false	bwv727.ly:63:30	""	T002404:114	5.0	0.0625
+T002404	115	st1	right	st1:anon2	explicit	5	5	5/1	1/8	3/4	true	false	false						""	""	false					false	bwv727.ly:91:24	""	T002404:115	5.0	0.125
+T002404	116	st2	left	st2:anon3	explicit	5	5	5/1	1/8	3/4	true	false	false						""	""	false					false	bwv727.ly:124:17	""	T002404:116	5.0	0.125
+T002404	117	st3	pedal	st3:pedal	explicit	5	5	5/1	1/4	3/4	false	false	false	A	1	2	46		""	""	false					false	bwv727.ly:167:32	""	T002404:117	5.0	0.25
+T002404	118	st1	right	st1:anon1	explicit	5	5	81/16	1/16	13/16	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:63:39	""	T002404:118	5.0625	0.0625
+T002404	119	st1	right	st1:anon1	explicit	5	5	41/8	1/16	7/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:63:41	""	T002404:119	5.125	0.0625
+T002404	120	st1	right	st1:anon2	explicit	5	5	41/8	1/8	7/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:91:34	""	T002404:120	5.125	0.125
+T002404	121	st2	left	st2:anon3	explicit	5	5	41/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:124:20	""	T002404:121	5.125	0.125
+T002404	122	st1	right	st1:anon1	explicit	5	5	83/16	1/16	15/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:63:45	""	T002404:122	5.1875	0.0625
+T002404	123	st1	right	st1:anon1	explicit	6	6	21/4	1/16	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:64:6	""	T002404:123	5.25	0.0625
+T002404	124	st2	left	st2:anon2	explicit	6	6	21/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:92:17	""	T002404:124	5.25	0.25
+T002404	125	st2	left	st2:anon3	explicit	6	6	21/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:125:6	""	T002404:125	5.25	0.25
+T002404	126	st3	pedal	st3:pedal	explicit	6	6	21/4	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:168:6	""	T002404:126	5.25	0.125
+T002404	127	st1	right	st1:anon1	explicit	6	6	85/16	1/16	1/16	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:64:10	""	T002404:127	5.3125	0.0625
+T002404	128	st1	right	st1:anon1	explicit	6	6	43/8	1/16	1/8	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:64:14	""	T002404:128	5.375	0.0625
+T002404	129	st3	pedal	st3:pedal	explicit	6	6	43/8	1/8	1/8	false	false	false	A	0	2	45		""	""	false					false	bwv727.ly:168:9	""	T002404:129	5.375	0.125
+T002404	130	st1	right	st1:anon1	explicit	6	6	87/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:64:16	""	T002404:130	5.4375	0.0625
+T002404	131	st1	right	st1:anon1	explicit	6	6	11/2	3/16	1/4	false	false	false	E	0	4	64		mordent_upper	""	false					false	bwv727.ly:64:18	""	T002404:131	5.5	0.1875
+T002404	132	st2	left	st2:anon2	explicit	6	6	11/2	1/16	1/4	true	false	false						""	""	false					false	bwv727.ly:92:20	""	T002404:132	5.5	0.0625
+T002404	133	st2	left	st2:anon3	explicit	6	6	11/2	1/4	1/4	false	false	false	E	0	3	52	start	""	""	false					false	bwv727.ly:125:20	""	T002404:133	5.5	0.25
+T002404	134	st3	pedal	st3:pedal	explicit	6	6	11/2	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	bwv727.ly:168:12	""	T002404:134	5.5	0.25
+T002404	135	st2	left	st2:anon2	explicit	6	6	89/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:92:29	""	T002404:135	5.5625	0.0625
+T002404	136	st2	left	st2:anon2	explicit	6	6	45/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:92:31	""	T002404:136	5.625	0.0625
+T002404	137	st1	right	st1:anon1	explicit	6	6	91/16	1/16	7/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:64:28	""	T002404:137	5.6875	0.0625
+T002404	138	st2	left	st2:anon2	explicit	6	6	91/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:92:35	""	T002404:138	5.6875	0.0625
+T002404	139	st1	right	st1:anon1	explicit	6	6	23/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true					false	bwv727.ly:64:34	""	T002404:139	5.75	0.25
+T002404	140	st2	left	st2:anon2	explicit	6	6	23/4	1/16	1/2	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:92:37	""	T002404:140	5.75	0.0625
+T002404	141	st2	left	st2:anon3	explicit	6	6	23/4	3/16	1/2	false	false	false	E	0	3	52	stop	""	""	false					false	bwv727.ly:125:23	""	T002404:141	5.75	0.1875
+T002404	142	st3	pedal	st3:pedal	explicit	6	6	23/4	3/8	1/2	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:168:15	""	T002404:142	5.75	0.375
+T002404	143	st2	left	st2:anon2	explicit	6	6	93/16	1/16	9/16	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:92:41	""	T002404:143	5.8125	0.0625
+T002404	144	st2	left	st2:anon2	explicit	6	6	47/8	1/8	5/8	false	false	false	B	0	3	59	start	""	""	false					false	bwv727.ly:92:45	""	T002404:144	5.875	0.125
+T002404	145	st2	left	st2:anon3	explicit	6	6	95/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:125:27	""	T002404:145	5.9375	0.0625
+T002404	146	st1	right	st1:anon1	explicit	6	6	6/1	1/16	3/4	true	false	false						""	""	false					false	bwv727.ly:64:47	""	T002404:146	6.0	0.0625
+T002404	147	st2	left	st2:anon2	explicit	6	6	6/1	1/16	3/4	false	false	false	B	0	3	59	stop	""	""	false					false	bwv727.ly:92:49	""	T002404:147	6.0	0.0625
+T002404	148	st2	left	st2:anon3	explicit	6	6	6/1	1/8	3/4	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:125:31	""	T002404:148	6.0	0.125
+T002404	149	st1	right	st1:anon1	explicit	6	6	97/16	1/16	13/16	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:64:51	""	T002404:149	6.0625	0.0625
+T002404	150	st2	left	st2:anon2	explicit	6	6	97/16	1/16	13/16	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:92:53	""	T002404:150	6.0625	0.0625
+T002404	151	st1	right	st1:anon1	explicit	6	6	49/8	1/16	7/8	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:64:56	""	T002404:151	6.125	0.0625
+T002404	152	st2	left	st2:anon2	explicit	6	6	49/8	1/8	7/8	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:92:55	""	T002404:152	6.125	0.125
+T002404	153	st2	left	st2:anon3	explicit	6	6	49/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:125:36	""	T002404:153	6.125	0.125
+T002404	154	st3	pedal	st3:pedal	explicit	6	6	49/8	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:168:21	""	T002404:154	6.125	0.125
+T002404	155	st1	right	st1:anon1	explicit	6	6	99/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	bwv727.ly:64:58	""	T002404:155	6.1875	0.0625
+T002404	156	st1	right	st1:anon1	explicit	7	7	25/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:65:6	""	T002404:156	6.25	0.25
+T002404	157	st2	left	st2:anon2	explicit	7	7	25/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:93:6	""	T002404:157	6.25	0.25
+T002404	158	st2	left	st2:anon3	explicit	7	7	25/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:126:6	""	T002404:158	6.25	0.25
+T002404	159	st3	pedal	st3:pedal	explicit	7	7	25/4	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:169:6	""	T002404:159	6.25	0.125
+T002404	160	st3	pedal	st3:pedal	explicit	7	7	51/8	1/16	1/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:169:10	""	T002404:160	6.375	0.0625
+T002404	161	st3	pedal	st3:pedal	explicit	7	7	103/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:169:16	""	T002404:161	6.4375	0.0625
+T002404	162	st1	right	st1:anon1	explicit	7	7	13/2	1/16	1/4	true	false	false						""	""	false					false	bwv727.ly:65:9	""	T002404:162	6.5	0.0625
+T002404	163	st1	right	st1:anon2	explicit	7	7	13/2	1/8	1/4	true	false	false						""	""	false					false	bwv727.ly:93:18	""	T002404:163	6.5	0.125
+T002404	164	st2	left	st2:anon3	explicit	7	7	13/2	1/8	1/4	true	false	false						""	""	false					false	bwv727.ly:126:11	""	T002404:164	6.5	0.125
+T002404	165	st3	pedal	st3:pedal	explicit	7	7	13/2	1/8	1/4	false	false	false	D	0	2	38		""	""	false					false	bwv727.ly:169:18	""	T002404:165	6.5	0.125
+T002404	166	st1	right	st1:anon1	explicit	7	7	105/16	1/16	5/16	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:65:20	""	T002404:166	6.5625	0.0625
+T002404	167	st1	right	st1:anon1	explicit	7	7	53/8	1/16	3/8	false	false	false	E	0	5	76		""	""	false					false	bwv727.ly:65:22	""	T002404:167	6.625	0.0625
+T002404	168	st1	right	st1:anon2	explicit	7	7	53/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:93:26	""	T002404:168	6.625	0.125
+T002404	169	st2	left	st2:anon3	explicit	7	7	53/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:126:14	""	T002404:169	6.625	0.125
+T002404	170	st3	pedal	st3:pedal	explicit	7	7	53/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:169:22	""	T002404:170	6.625	0.125
+T002404	171	st1	right	st1:anon1	explicit	7	7	107/16	1/16	7/16	false	false	false	F	1	5	78		""	""	false					false	bwv727.ly:65:24	""	T002404:171	6.6875	0.0625
+T002404	172	st1	right	st1:anon1	explicit	7	7	27/4	1/16	1/2	false	false	false	G	0	5	79		""	""	false					false	bwv727.ly:65:28	""	T002404:172	6.75	0.0625
+T002404	173	st1	right	st1:anon2	explicit	7	7	27/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:93:30	""	T002404:173	6.75	0.25
+T002404	174	st2	left	st2:anon3	explicit	7	7	27/4	3/8	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:126:16	""	T002404:174	6.75	0.375
+T002404	175	st3	pedal	st3:pedal	explicit	7	7	27/4	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:169:25	""	T002404:175	6.75	0.125
+T002404	176	st1	right	st1:anon1	explicit	7	7	109/16	1/16	9/16	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:65:30	""	T002404:176	6.8125	0.0625
+T002404	177	st1	right	st1:anon1	explicit	7	7	55/8	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:65:35	""	T002404:177	6.875	0.0625
+T002404	178	st3	pedal	st3:pedal	explicit	7	7	55/8	1/16	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:169:28	""	T002404:178	6.875	0.0625
+T002404	179	st1	right	st1:anon1	explicit	7	7	111/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	bwv727.ly:65:37	""	T002404:179	6.9375	0.0625
+T002404	180	st3	pedal	st3:pedal	explicit	7	7	111/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:169:34	""	T002404:180	6.9375	0.0625
+T002404	181	st1	right	st1:anon1	explicit	7	7	7/1	3/16	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:65:39	""	T002404:181	7.0	0.1875
+T002404	182	st1	right	st1:anon2	explicit	7	7	7/1	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:93:33	""	T002404:182	7.0	0.125
+T002404	183	st3	pedal	st3:pedal	explicit	7	7	7/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:169:36	""	T002404:183	7.0	0.125
+T002404	184	st1	right	st1:anon2	explicit	7	7	57/8	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:93:38	""	T002404:184	7.125	0.125
+T002404	185	st2	left	st2:anon3	explicit	7	7	57/8	1/8	7/8	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:126:20	""	T002404:185	7.125	0.125
+T002404	186	st3	pedal	st3:pedal	explicit	7	7	57/8	1/8	7/8	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:169:41	""	T002404:186	7.125	0.125
+T002404	187	st1	right	st1:anon1	explicit	7	7	115/16	1/16	15/16	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:65:43	""	T002404:187	7.1875	0.0625
+T002404	188	st1	right	st1:anon1	explicit	8	8	29/4	3/4	0/1	false	false	false	B	0	4	71		""	""	true					false	bwv727.ly:66:6	""	T002404:188	7.25	0.75
+T002404	189	st1	right	st1:anon2	explicit	8	8	29/4	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:94:6	""	T002404:189	7.25	0.125
+T002404	190	st2	left	st2:anon3	explicit	8	8	29/4	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:127:6	""	T002404:190	7.25	0.125
+T002404	191	st3	pedal	st3:pedal	explicit	8	8	29/4	3/4	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:170:6	""	T002404:191	7.25	0.75
+T002404	192	st1	right	st1:anon2	explicit	8	8	59/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:94:9	""	T002404:192	7.375	0.125
+T002404	193	st2	left	st2:anon3	explicit	8	8	59/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:127:9	""	T002404:193	7.375	0.125
+T002404	194	st1	right	st1:anon2	explicit	8	8	15/2	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:94:11	""	T002404:194	7.5	0.125
+T002404	195	st2	left	st2:anon3	explicit	8	8	15/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:127:13	""	T002404:195	7.5	0.125
+T002404	196	st1	right	st1:anon2	explicit	8	8	61/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:94:15	""	T002404:196	7.625	0.125
+T002404	197	st2	left	st2:anon3	explicit	8	8	61/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:127:15	""	T002404:197	7.625	0.125
+T002404	198	st1	right	st1:anon2	explicit	8	8	31/4	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:94:17	""	T002404:198	7.75	0.25
+T002404	199	st2	left	st2:anon3	explicit	8	8	31/4	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:127:17	""	T002404:199	7.75	0.125
+T002404	200	st2	left	st2:anon3	explicit	8	8	63/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:127:19	""	T002404:200	7.875	0.125
+T002404	201	st1	right	st1:anon1	explicit	8	8	8/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:66:18	""	T002404:201	8.0	0.25
+T002404	202	st1	right	st1:anon2	explicit	8	8	8/1	3/16	3/4	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:94:22	""	T002404:202	8.0	0.1875
+T002404	203	st2	left	st2:anon3	explicit	8	8	8/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:127:23	""	T002404:203	8.0	0.25
+T002404	204	st3	pedal	st3:pedal	explicit	8	8	8/1	1/8	3/4	true	false	false						""	""	false					false	bwv727.ly:170:10	""	T002404:204	8.0	0.125
+T002404	205	st3	pedal	st3:pedal	explicit	8	8	65/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:170:13	""	T002404:205	8.125	0.125
+T002404	206	st1	right	st1:anon2	explicit	8	8	131/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:94:26	""	T002404:206	8.1875	0.0625
+T002404	207	st1	right	st1:anon1	explicit	9	9	33/4	3/16	0/1	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:67:6	""	T002404:207	8.25	0.1875
+T002404	208	st1	right	st1:anon2	explicit	9	9	33/4	1/8	0/1	false	false	false	G	1	4	68		""	""	false					false	bwv727.ly:95:6	""	T002404:208	8.25	0.125
+T002404	209	st2	left	st2:anon3	explicit	9	9	33/4	1/8	0/1	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:128:6	""	T002404:209	8.25	0.125
+T002404	210	st3	pedal	st3:pedal	explicit	9	9	33/4	1/8	0/1	false	false	false	E	1	3	53		""	""	false					false	bwv727.ly:171:6	""	T002404:210	8.25	0.125
+T002404	211	st1	right	st1:anon2	explicit	9	9	67/8	1/8	1/8	false	false	false	E	1	4	65		""	""	false					false	bwv727.ly:95:11	""	T002404:211	8.375	0.125
+T002404	212	st2	left	st2:anon3	explicit	9	9	67/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:128:11	""	T002404:212	8.375	0.125
+T002404	213	st3	pedal	st3:pedal	explicit	9	9	67/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:171:12	""	T002404:213	8.375	0.125
+T002404	214	st1	right	st1:anon1	explicit	9	9	135/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:67:12	""	T002404:214	8.4375	0.0625
+T002404	215	st1	right	st1:anon1	explicit	9	9	17/2	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:67:16	""	T002404:215	8.5	0.25
+T002404	216	st1	right	st1:anon2	explicit	9	9	17/2	3/16	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:95:15	""	T002404:216	8.5	0.1875
+T002404	217	st2	left	st2:anon3	explicit	9	9	17/2	1/4	1/4	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:128:15	""	T002404:217	8.5	0.25
+T002404	218	st3	pedal	st3:pedal	explicit	9	9	17/2	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:171:16	""	T002404:218	8.5	0.125
+T002404	219	st3	pedal	st3:pedal	explicit	9	9	69/8	1/8	3/8	false	false	false	F	1	2	42		""	""	false					false	bwv727.ly:171:20	""	T002404:219	8.625	0.125
+T002404	220	st1	right	st1:anon2	explicit	9	9	139/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:95:22	""	T002404:220	8.6875	0.0625
+T002404	221	st1	right	st1:anon1	explicit	9	9	35/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:67:19	""	T002404:221	8.75	0.25
+T002404	222	st1	right	st1:anon2	explicit	9	9	35/4	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:95:27	""	T002404:222	8.75	0.25
+T002404	223	st2	left	st2:anon3	explicit	9	9	35/4	3/16	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:128:20	""	T002404:223	8.75	0.1875
+T002404	224	st3	pedal	st3:pedal	explicit	9	9	35/4	1/8	1/2	true	false	false						""	""	false					false	bwv727.ly:171:25	""	T002404:224	8.75	0.125
+T002404	225	st3	pedal	st3:pedal	explicit	9	9	71/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:171:27	""	T002404:225	8.875	0.125
+T002404	226	st2	left	st2:anon3	explicit	9	9	143/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:128:24	""	T002404:226	8.9375	0.0625
+T002404	227	st1	right	st1:anon1	explicit	9	9	9/1	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:67:21	""	T002404:227	9.0	0.25
+T002404	228	st1	right	st1:anon2	explicit	9	9	9/1	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:95:30	""	T002404:228	9.0	0.125
+T002404	229	st2	left	st2:anon3	explicit	9	9	9/1	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:128:28	""	T002404:229	9.0	0.125
+T002404	230	st3	pedal	st3:pedal	explicit	9	9	9/1	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:171:31	""	T002404:230	9.0	0.125
+T002404	231	st1	right	st1:anon2	explicit	9	9	73/8	1/16	7/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:95:33	""	T002404:231	9.125	0.0625
+T002404	232	st2	left	st2:anon3	explicit	9	9	73/8	1/8	7/8	false	false	false	A	0	3	57	start	""	""	false					false	bwv727.ly:128:41	""	T002404:232	9.125	0.125
+T002404	233	st3	pedal	st3:pedal	explicit	9	9	73/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:171:34	""	T002404:233	9.125	0.125
+T002404	234	st1	right	st1:anon2	explicit	9	9	147/16	1/16	15/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:95:39	""	T002404:234	9.1875	0.0625
+T002404	235	st1	right	st1:anon1	explicit	10	10	37/4	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:69:6	""	T002404:235	9.25	0.5
+T002404	236	st1	right	st1:anon2	explicit	10	10	37/4	1/8	0/1	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:97:6	""	T002404:236	9.25	0.125
+T002404	237	st2	left	st2:anon3	explicit	10	10	37/4	1/8	0/1	false	false	false	A	0	3	57	stop	""	""	false					false	bwv727.ly:130:6	""	T002404:237	9.25	0.125
+T002404	238	st3	pedal	st3:pedal	explicit	10	10	37/4	1/2	0/1	false	false	false	D	0	3	50	start	""	""	false					false	bwv727.ly:173:6	""	T002404:238	9.25	0.5
+T002404	239	st2	left	st2:anon2	explicit	10	10	75/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:97:22	""	T002404:239	9.375	0.125
+T002404	240	st2	left	st2:anon3	explicit	10	10	75/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:130:9	""	T002404:240	9.375	0.125
+T002404	241	st2	left	st2:anon2	explicit	10	10	19/2	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:97:25	""	T002404:241	9.5	0.125
+T002404	242	st2	left	st2:anon3	explicit	10	10	19/2	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:130:13	""	T002404:242	9.5	0.125
+T002404	243	st2	left	st2:anon2	explicit	10	10	77/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:97:28	""	T002404:243	9.625	0.0625
+T002404	244	st2	left	st2:anon3	explicit	10	10	77/8	1/16	3/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:130:16	""	T002404:244	9.625	0.0625
+T002404	245	st2	left	st2:anon2	explicit	10	10	155/16	1/16	7/16	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:97:32	""	T002404:245	9.6875	0.0625
+T002404	246	st2	left	st2:anon3	explicit	10	10	155/16	1/16	7/16	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:130:22	""	T002404:246	9.6875	0.0625
+T002404	247	st1	right	st1:anon1	explicit	10	10	39/4	1/4	1/2	false	false	false	D	0	5	74		""	""	true					false	bwv727.ly:69:9	""	T002404:247	9.75	0.25
+T002404	248	st2	left	st2:anon2	explicit	10	10	39/4	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:97:35	""	T002404:248	9.75	0.25
+T002404	249	st2	left	st2:anon3	explicit	10	10	39/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:130:25	""	T002404:249	9.75	0.25
+T002404	250	st3	pedal	st3:pedal	explicit	10	10	39/4	1/8	1/2	false	false	false	D	0	3	50	stop	""	""	false					false	bwv727.ly:173:11	""	T002404:250	9.75	0.125
+T002404	251	st3	pedal	st3:pedal	explicit	10	10	79/8	1/8	5/8	false	false	false	D	0	2	38		""	""	false					false	bwv727.ly:173:14	""	T002404:251	9.875	0.125
+T002404	252	st1	right	st1:anon1	explicit	10	10	10/1	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:69:20	""	T002404:252	10.0	0.25
+T002404	253	st1	right	st1:anon2	explicit	10	10	10/1	1/16	3/4	true	false	false						""	""	false					false	bwv727.ly:97:47	""	T002404:253	10.0	0.0625
+T002404	254	st2	left	st2:anon3	explicit	10	10	10/1	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:130:30	""	T002404:254	10.0	0.25
+T002404	255	st3	pedal	st3:pedal	explicit	10	10	10/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:173:17	""	T002404:255	10.0	0.125
+T002404	256	st1	right	st1:anon2	explicit	10	10	161/16	1/16	13/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:97:57	""	T002404:256	10.0625	0.0625
+T002404	257	st1	right	st1:anon2	explicit	10	10	81/8	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:97:61	""	T002404:257	10.125	0.0625
+T002404	258	st3	pedal	st3:pedal	explicit	10	10	81/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:173:22	""	T002404:258	10.125	0.125
+T002404	259	st1	right	st1:anon2	explicit	10	10	163/16	1/16	15/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:97:63	""	T002404:259	10.1875	0.0625
+T002404	260	st1	right	st1:anon1	explicit	11	11	41/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:70:6	""	T002404:260	10.25	0.25
+T002404	261	st1	right	st1:anon2	explicit	11	11	41/4	3/16	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:98:6	""	T002404:261	10.25	0.1875
+T002404	262	st2	left	st2:anon3	explicit	11	11	41/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:131:6	""	T002404:262	10.25	0.25
+T002404	263	st3	pedal	st3:pedal	explicit	11	11	41/4	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:174:6	""	T002404:263	10.25	0.125
+T002404	264	st3	pedal	st3:pedal	explicit	11	11	83/8	1/8	1/8	false	false	false	G	0	2	43		""	""	false					false	bwv727.ly:174:9	""	T002404:264	10.375	0.125
+T002404	265	st1	right	st1:anon2	explicit	11	11	167/16	1/16	3/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:98:10	""	T002404:265	10.4375	0.0625
+T002404	266	st1	right	st1:anon1	explicit	11	11	21/2	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:70:9	""	T002404:266	10.5	0.25
+T002404	267	st1	right	st1:anon2	explicit	11	11	21/2	1/16	1/4	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:98:16	""	T002404:267	10.5	0.0625
+T002404	268	st2	left	st2:anon3	explicit	11	11	21/2	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	bwv727.ly:131:9	""	T002404:268	10.5	0.25
+T002404	269	st3	pedal	st3:pedal	explicit	11	11	21/2	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	bwv727.ly:174:12	""	T002404:269	10.5	0.125
+T002404	270	st1	right	st1:anon2	explicit	11	11	169/16	1/16	5/16	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:98:18	""	T002404:270	10.5625	0.0625
+T002404	271	st1	right	st1:anon2	explicit	11	11	85/8	1/16	3/8	false	false	false	D	1	4	63		""	""	false					false	bwv727.ly:98:22	""	T002404:271	10.625	0.0625
+T002404	272	st3	pedal	st3:pedal	explicit	11	11	85/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	bwv727.ly:174:14	""	T002404:272	10.625	0.125
+T002404	273	st1	right	st1:anon2	explicit	11	11	171/16	1/16	7/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:98:26	""	T002404:273	10.6875	0.0625
+T002404	274	st1	right	st1:anon1	explicit	11	11	43/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:70:11	""	T002404:274	10.75	0.25
+T002404	275	st1	right	st1:anon2	explicit	11	11	43/4	3/8	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:98:28	""	T002404:275	10.75	0.375
+T002404	276	st2	left	st2:anon3	explicit	11	11	43/4	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:131:11	""	T002404:276	10.75	0.25
+T002404	277	st3	pedal	st3:pedal	explicit	11	11	43/4	1/8	1/2	false	false	false	D	1	3	51		""	""	false					false	bwv727.ly:174:17	""	T002404:277	10.75	0.125
+T002404	278	st3	pedal	st3:pedal	explicit	11	11	87/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:174:22	""	T002404:278	10.875	0.125
+T002404	279	st1	right	st1:anon1	explicit	11	11	11/1	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:70:13	""	T002404:279	11.0	0.25
+T002404	280	st2	left	st2:anon3	explicit	11	11	11/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:131:13	""	T002404:280	11.0	0.25
+T002404	281	st3	pedal	st3:pedal	explicit	11	11	11/1	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:174:24	""	T002404:281	11.0	0.125
+T002404	282	st1	right	st1:anon2	explicit	11	11	89/8	1/8	7/8	false	false	false	E	0	4	64	start	""	""	false					false	bwv727.ly:98:34	""	T002404:282	11.125	0.125
+T002404	283	st3	pedal	st3:pedal	explicit	11	11	89/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:174:26	""	T002404:283	11.125	0.125
+T002404	284	st1	right	st1:anon1	explicit	12	12	45/4	3/4	0/1	false	false	false	F	1	4	66		""	""	true					false	bwv727.ly:71:6	""	T002404:284	11.25	0.75
+T002404	285	st1	right	st1:anon2	explicit	12	12	45/4	1/4	0/1	false	false	false	E	0	4	64	continue	""	""	false					false	bwv727.ly:99:15	""	T002404:285	11.25	0.25
+T002404	286	st2	left	st2:anon3	explicit	12	12	45/4	1/8	0/1	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:132:13	""	T002404:286	11.25	0.125
+T002404	287	st3	pedal	st3:pedal	explicit	12	12	45/4	1/2	0/1	false	false	false	A	1	2	46		""	""	false					false	bwv727.ly:175:6	""	T002404:287	11.25	0.5
+T002404	288	st2	left	st2:anon3	explicit	12	12	91/8	1/8	1/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:132:19	""	T002404:288	11.375	0.125
+T002404	289	st1	right	st1:anon2	explicit	12	12	23/2	1/16	1/4	false	false	false	E	0	4	64	stop	""	""	false					false	bwv727.ly:99:19	""	T002404:289	11.5	0.0625
+T002404	290	st2	left	st2:anon3	explicit	12	12	23/2	1/4	1/4	false	false	false	F	1	3	54	start	""	""	false					false	bwv727.ly:132:24	""	T002404:290	11.5	0.25
+T002404	291	st1	right	st1:anon2	explicit	12	12	185/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:99:23	""	T002404:291	11.5625	0.0625
+T002404	292	st1	right	st1:anon2	explicit	12	12	93/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:99:25	""	T002404:292	11.625	0.0625
+T002404	293	st1	right	st1:anon2	explicit	12	12	187/16	1/16	7/16	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:99:27	""	T002404:293	11.6875	0.0625
+T002404	294	st1	right	st1:anon2	explicit	12	12	47/4	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:99:31	""	T002404:294	11.75	0.25
+T002404	295	st2	left	st2:anon3	explicit	12	12	47/4	1/8	1/2	false	false	false	F	1	3	54	stop	""	""	false					false	bwv727.ly:132:30	""	T002404:295	11.75	0.125
+T002404	296	st3	pedal	st3:pedal	explicit	12	12	47/4	3/8	1/2	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:175:12	""	T002404:296	11.75	0.375
+T002404	297	st2	left	st2:anon3	explicit	12	12	95/8	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:132:35	""	T002404:297	11.875	0.125
+T002404	298	st1	right	st1:anon1	explicit	12	12	12/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:71:20	""	T002404:298	12.0	0.25
+T002404	299	st1	right	st1:anon2	explicit	12	12	12/1	1/8	3/4	true	false	false						""	""	false					false	bwv727.ly:99:34	""	T002404:299	12.0	0.125
+T002404	300	st2	left	st2:anon3	explicit	12	12	12/1	1/4	3/4	false	false	false	B	0	3	59	start	""	""	false					false	bwv727.ly:132:39	""	T002404:300	12.0	0.25
+T002404	301	st1	right	st1:anon2	explicit	12	12	97/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:99:42	""	T002404:301	12.125	0.125
+T002404	302	st3	pedal	st3:pedal	explicit	12	12	97/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:175:16	""	T002404:302	12.125	0.125
+T002404	303	st1	right	st1:anon1	explicit	13	13	49/4	1/4	0/1	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:72:6	""	T002404:303	12.25	0.25
+T002404	304	st1	right	st1:anon2	explicit	13	13	49/4	1/4	0/1	false	false	false	E	0	4	64	start	""	""	false					false	bwv727.ly:100:6	""	T002404:304	12.25	0.25
+T002404	305	st2	left	st2:anon3	explicit	13	13	49/4	1/8	0/1	false	false	false	B	0	3	59	stop	""	""	false					false	bwv727.ly:133:6	""	T002404:305	12.25	0.125
+T002404	306	st3	pedal	st3:pedal	explicit	13	13	49/4	3/8	0/1	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:176:6	""	T002404:306	12.25	0.375
+T002404	307	st2	left	st2:anon3	explicit	13	13	99/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:133:9	""	T002404:307	12.375	0.125
+T002404	308	st1	right	st1:anon1	explicit	13	13	25/2	1/4	1/4	false	false	false	E	0	5	76		""	""	false					false	bwv727.ly:72:11	""	T002404:308	12.5	0.25
+T002404	309	st1	right	st1:anon2	explicit	13	13	25/2	1/16	1/4	false	false	false	E	0	4	64	stop	""	""	false					false	bwv727.ly:100:10	""	T002404:309	12.5	0.0625
+T002404	310	st2	left	st2:anon3	explicit	13	13	25/2	1/4	1/4	false	false	false	A	0	3	57	start	""	""	false					false	bwv727.ly:133:11	""	T002404:310	12.5	0.25
+T002404	311	st1	right	st1:anon2	explicit	13	13	201/16	1/16	5/16	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:100:14	""	T002404:311	12.5625	0.0625
+T002404	312	st1	right	st1:anon2	explicit	13	13	101/8	1/16	3/8	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:100:16	""	T002404:312	12.625	0.0625
+T002404	313	st3	pedal	st3:pedal	explicit	13	13	101/8	1/8	3/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:176:12	""	T002404:313	12.625	0.125
+T002404	314	st1	right	st1:anon2	explicit	13	13	203/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:100:20	""	T002404:314	12.6875	0.0625
+T002404	315	st1	right	st1:anon1	explicit	13	13	51/4	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:72:13	""	T002404:315	12.75	0.25
+T002404	316	st1	right	st1:anon2	explicit	13	13	51/4	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:100:22	""	T002404:316	12.75	0.125
+T002404	317	st2	left	st2:anon3	explicit	13	13	51/4	1/4	1/2	false	false	false	A	0	3	57	stop	""	""	false					false	bwv727.ly:133:15	""	T002404:317	12.75	0.25
+T002404	318	st3	pedal	st3:pedal	explicit	13	13	51/4	3/8	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:176:17	""	T002404:318	12.75	0.375
+T002404	319	st1	right	st1:anon2	explicit	13	13	103/8	1/8	5/8	false	false	false	G	1	4	68		""	""	false					false	bwv727.ly:100:27	""	T002404:319	12.875	0.125
+T002404	320	st1	right	st1:anon1	explicit	13	13	13/1	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:72:15	""	T002404:320	13.0	0.25
+T002404	321	st1	right	st1:anon2	explicit	13	13	13/1	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:100:31	""	T002404:321	13.0	0.25
+T002404	322	st2	left	st2:anon3	explicit	13	13	13/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:133:17	""	T002404:322	13.0	0.25
+T002404	323	st3	pedal	st3:pedal	explicit	13	13	105/8	1/8	7/8	false	false	false	D	1	3	51		""	""	false					false	bwv727.ly:176:21	""	T002404:323	13.125	0.125
+T002404	324	st1	right	st1:anon1	explicit	14	14	53/4	1/16	0/1	true	false	false						""	""	false					false	bwv727.ly:73:6	""	T002404:324	13.25	0.0625
+T002404	325	st1	right	st1:anon2	explicit	14	14	53/4	1/8	0/1	true	false	false						""	""	false					false	bwv727.ly:101:6	""	T002404:325	13.25	0.125
+T002404	326	st2	left	st2:anon3	explicit	14	14	53/4	1/8	0/1	true	false	false						""	""	false					false	bwv727.ly:134:6	""	T002404:326	13.25	0.125
+T002404	327	st3	pedal	st3:pedal	explicit	14	14	53/4	3/8	0/1	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:177:6	""	T002404:327	13.25	0.375
+T002404	328	st1	right	st1:anon1	explicit	14	14	213/16	1/16	1/16	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:73:15	""	T002404:328	13.3125	0.0625
+T002404	329	st1	right	st1:anon1	explicit	14	14	107/8	1/16	1/8	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:73:17	""	T002404:329	13.375	0.0625
+T002404	330	st1	right	st1:anon2	explicit	14	14	107/8	1/8	1/8	false	false	false	A	0	4	69	start	""	""	false					false	bwv727.ly:101:14	""	T002404:330	13.375	0.125
+T002404	331	st2	left	st2:anon3	explicit	14	14	107/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:134:9	""	T002404:331	13.375	0.125
+T002404	332	st1	right	st1:anon1	explicit	14	14	215/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	bwv727.ly:73:21	""	T002404:332	13.4375	0.0625
+T002404	333	st1	right	st1:anon1	explicit	14	14	27/2	3/16	1/4	false	false	false	B	0	4	71		""	""	false					false	bwv727.ly:73:23	""	T002404:333	13.5	0.1875
+T002404	334	st1	right	st1:anon2	explicit	14	14	27/2	1/8	1/4	false	false	false	A	0	4	69	stop	""	""	false					false	bwv727.ly:101:17	""	T002404:334	13.5	0.125
+T002404	335	st2	left	st2:anon3	explicit	14	14	27/2	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:134:13	""	T002404:335	13.5	0.25
+T002404	336	st1	right	st1:anon2	explicit	14	14	109/8	1/8	3/8	false	false	false	G	1	4	68		""	""	false					false	bwv727.ly:101:19	""	T002404:336	13.625	0.125
+T002404	337	st3	pedal	st3:pedal	explicit	14	14	109/8	1/8	3/8	false	false	false	E	0	2	40		""	""	false					false	bwv727.ly:177:10	""	T002404:337	13.625	0.125
+T002404	338	st1	right	st1:anon1	explicit	14	14	219/16	1/16	7/16	false	false	false	C	1	5	73		""	""	false					false	bwv727.ly:73:27	""	T002404:338	13.6875	0.0625
+T002404	339	st1	right	st1:anon1	explicit	14	14	55/4	1/4	1/2	false	false	false	C	1	5	73		""	""	true					false	bwv727.ly:73:33	""	T002404:339	13.75	0.25
+T002404	340	st1	right	st1:anon2	explicit	14	14	55/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:101:23	""	T002404:340	13.75	0.25
+T002404	341	st2	left	st2:anon3	explicit	14	14	55/4	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:134:16	""	T002404:341	13.75	0.25
+T002404	342	st3	pedal	st3:pedal	explicit	14	14	55/4	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	bwv727.ly:177:14	""	T002404:342	13.75	0.25
+T002404	343	st1	right	st1:anon1	explicit	14	14	14/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:73:46	""	T002404:343	14.0	0.25
+T002404	344	st2	left	st2:anon2	explicit	14	14	14/1	1/16	3/4	true	false	false						""	""	false					false	bwv727.ly:101:37	""	T002404:344	14.0	0.0625
+T002404	345	st2	left	st2:anon3	explicit	14	14	14/1	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:134:18	""	T002404:345	14.0	0.25
+T002404	346	st3	pedal	st3:pedal	explicit	14	14	14/1	1/4	3/4	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:177:17	""	T002404:346	14.0	0.25
+T002404	347	st2	left	st2:anon2	explicit	14	14	225/16	1/16	13/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:101:46	""	T002404:347	14.0625	0.0625
+T002404	348	st2	left	st2:anon2	explicit	14	14	113/8	1/16	7/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:101:48	""	T002404:348	14.125	0.0625
+T002404	349	st2	left	st2:anon2	explicit	14	14	227/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:101:52	""	T002404:349	14.1875	0.0625
+T002404	350	st1	right	st1:anon1	explicit	15	15	57/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:75:6	""	T002404:350	14.25	0.25
+T002404	351	st2	left	st2:anon2	explicit	15	15	57/4	1/16	0/1	true	false	false						""	""	false					false	bwv727.ly:103:6	""	T002404:351	14.25	0.0625
+T002404	352	st2	left	st2:anon3	explicit	15	15	57/4	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	bwv727.ly:136:6	""	T002404:352	14.25	0.25
+T002404	353	st3	pedal	st3:pedal	explicit	15	15	57/4	1/4	0/1	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:179:6	""	T002404:353	14.25	0.25
+T002404	354	st2	left	st2:anon2	explicit	15	15	229/16	1/16	1/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:15	""	T002404:354	14.3125	0.0625
+T002404	355	st2	left	st2:anon2	explicit	15	15	115/8	1/16	1/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:103:17	""	T002404:355	14.375	0.0625
+T002404	356	st2	left	st2:anon2	explicit	15	15	231/16	1/16	3/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:21	""	T002404:356	14.4375	0.0625
+T002404	357	st1	right	st1:anon1	explicit	15	15	29/2	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	bwv727.ly:75:9	""	T002404:357	14.5	0.25
+T002404	358	st2	left	st2:anon2	explicit	15	15	29/2	1/16	1/4	true	false	false						""	""	false					false	bwv727.ly:103:23	""	T002404:358	14.5	0.0625
+T002404	359	st2	left	st2:anon3	explicit	15	15	29/2	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	bwv727.ly:136:9	""	T002404:359	14.5	0.25
+T002404	360	st3	pedal	st3:pedal	explicit	15	15	29/2	1/4	1/4	false	false	false	A	0	2	45		""	""	false					false	bwv727.ly:179:9	""	T002404:360	14.5	0.25
+T002404	361	st2	left	st2:anon2	explicit	15	15	233/16	1/16	5/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:30	""	T002404:361	14.5625	0.0625
+T002404	362	st2	left	st2:anon2	explicit	15	15	117/8	1/16	3/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:103:32	""	T002404:362	14.625	0.0625
+T002404	363	st2	left	st2:anon2	explicit	15	15	235/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:36	""	T002404:363	14.6875	0.0625
+T002404	364	st1	right	st1:anon1	explicit	15	15	59/4	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:75:13	""	T002404:364	14.75	0.25
+T002404	365	st2	left	st2:anon2	explicit	15	15	59/4	1/16	1/2	true	false	false						""	""	false					false	bwv727.ly:103:38	""	T002404:365	14.75	0.0625
+T002404	366	st2	left	st2:anon3	explicit	15	15	59/4	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:136:11	""	T002404:366	14.75	0.25
+T002404	367	st3	pedal	st3:pedal	explicit	15	15	59/4	1/4	1/2	false	false	false	G	1	2	44		""	""	false					false	bwv727.ly:179:11	""	T002404:367	14.75	0.25
+T002404	368	st2	left	st2:anon2	explicit	15	15	237/16	1/16	9/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:45	""	T002404:368	14.8125	0.0625
+T002404	369	st2	left	st2:anon2	explicit	15	15	119/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false					false	bwv727.ly:103:47	""	T002404:369	14.875	0.0625
+T002404	370	st2	left	st2:anon2	explicit	15	15	239/16	1/16	11/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:103:49	""	T002404:370	14.9375	0.0625
+T002404	371	st1	right	st1:anon1	explicit	15	15	15/1	1/16	3/4	true	false	false						""	""	false					false	bwv727.ly:75:15	""	T002404:371	15.0	0.0625
+T002404	372	st2	left	st2:anon2	explicit	15	15	15/1	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	bwv727.ly:103:51	""	T002404:372	15.0	0.25
+T002404	373	st2	left	st2:anon3	explicit	15	15	15/1	1/4	3/4	false	false	false	E	0	3	52	start	""	""	false					false	bwv727.ly:136:22	""	T002404:373	15.0	0.25
+T002404	374	st3	pedal	st3:pedal	explicit	15	15	15/1	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	bwv727.ly:179:15	""	T002404:374	15.0	0.25
+T002404	375	st1	right	st1:anon1	explicit	15	15	241/16	1/16	13/16	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:75:19	""	T002404:375	15.0625	0.0625
+T002404	376	st1	right	st1:anon1	explicit	15	15	121/8	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	bwv727.ly:75:21	""	T002404:376	15.125	0.0625
+T002404	377	st1	right	st1:anon1	explicit	15	15	243/16	1/16	15/16	false	false	false	A	0	4	69		""	""	false					false	bwv727.ly:75:23	""	T002404:377	15.1875	0.0625
+T002404	378	st1	right	st1:anon1	explicit	16	16	61/4	1/1	0/1	false	false	false	F	1	4	66	start	""	""	false					false	bwv727.ly:76:13	""	T002404:378	15.25	1.0
+T002404	379	st2	left	st2:anon2	explicit	16	16	61/4	1/4	0/1	false	false	false	C	1	4	61	start	""	""	false					false	bwv727.ly:104:6	""	T002404:379	15.25	0.25
+T002404	380	st2	left	st2:anon3	explicit	16	16	61/4	1/16	0/1	false	false	false	E	0	3	52	stop	""	""	false					false	bwv727.ly:137:6	""	T002404:380	15.25	0.0625
+T002404	381	st3	pedal	st3:pedal	explicit	16	16	61/4	1/4	0/1	false	false	false	A	1	2	46		""	""	false					false	bwv727.ly:180:6	""	T002404:381	15.25	0.25
+T002404	382	st2	left	st2:anon3	explicit	16	16	245/16	1/16	1/16	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:137:10	""	T002404:382	15.3125	0.0625
+T002404	383	st2	left	st2:anon3	explicit	16	16	123/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:137:12	""	T002404:383	15.375	0.0625
+T002404	384	st2	left	st2:anon3	explicit	16	16	247/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:137:16	""	T002404:384	15.4375	0.0625
+T002404	385	st2	left	st2:anon2	explicit	16	16	31/2	1/16	1/4	false	false	false	C	1	4	61	stop	""	""	false					false	bwv727.ly:104:13	""	T002404:385	15.5	0.0625
+T002404	386	st2	left	st2:anon3	explicit	16	16	31/2	1/8	1/4	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:137:18	""	T002404:386	15.5	0.125
+T002404	387	st3	pedal	st3:pedal	explicit	16	16	31/2	1/8	1/4	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:180:11	""	T002404:387	15.5	0.125
+T002404	388	st2	left	st2:anon2	explicit	16	16	249/16	1/8	5/16	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:104:19	""	T002404:388	15.5625	0.125
+T002404	389	st2	left	st2:anon3	explicit	16	16	125/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	bwv727.ly:137:21	""	T002404:389	15.625	0.125
+T002404	390	st3	pedal	st3:pedal	explicit	16	16	125/8	1/8	3/8	false	false	false	C	1	3	49		""	""	false					false	bwv727.ly:180:14	""	T002404:390	15.625	0.125
+T002404	391	st2	left	st2:anon2	explicit	16	16	251/16	1/16	7/16	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:104:22	""	T002404:391	15.6875	0.0625
+T002404	392	st2	left	st2:anon2	explicit	16	16	63/4	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:104:28	""	T002404:392	15.75	0.125
+T002404	393	st2	left	st2:anon3	explicit	16	16	63/4	1/16	1/2	true	false	false						""	""	false					false	bwv727.ly:137:23	""	T002404:393	15.75	0.0625
+T002404	394	st3	pedal	st3:pedal	explicit	16	16	63/4	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	bwv727.ly:180:18	""	T002404:394	15.75	0.125
+T002404	395	st2	left	st2:anon3	explicit	16	16	253/16	1/8	9/16	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:137:27	""	T002404:395	15.8125	0.125
+T002404	396	st2	left	st2:anon2	explicit	16	16	127/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	bwv727.ly:104:31	""	T002404:396	15.875	0.125
+T002404	397	st3	pedal	st3:pedal	explicit	16	16	127/8	1/8	5/8	false	false	false	A	1	2	46		""	""	false					false	bwv727.ly:180:20	""	T002404:397	15.875	0.125
+T002404	398	st2	left	st2:anon3	explicit	16	16	255/16	1/16	11/16	false	false	false	F	1	3	54	start	""	""	false					false	bwv727.ly:137:32	""	T002404:398	15.9375	0.0625
+T002404	399	st2	left	st2:anon4	ambiguous	16	16	16/1	3/16	3/4	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:104:59	""	T002404:399	16.0	0.1875
+T002404	400	st2	left	st2:anon3	explicit	16	16	16/1	1/16	3/4	false	false	false	F	1	3	54	stop	""	""	false					false	bwv727.ly:137:39	""	T002404:400	16.0	0.0625
+T002404	401	st3	pedal	st3:pedal	explicit	16	16	16/1	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	bwv727.ly:180:24	""	T002404:401	16.0	0.125
+T002404	402	st2	left	st2:anon3	explicit	16	16	257/16	1/16	13/16	false	false	false	F	1	3	54		""	""	false					false	bwv727.ly:137:43	""	T002404:402	16.0625	0.0625
+T002404	403	st2	left	st2:anon3	explicit	16	16	129/8	1/8	7/8	false	false	false	G	1	3	56		""	""	false					false	bwv727.ly:137:47	""	T002404:403	16.125	0.125
+T002404	404	st3	pedal	st3:pedal	explicit	16	16	129/8	1/8	7/8	false	false	false	E	1	2	41		""	""	false					false	bwv727.ly:180:26	""	T002404:404	16.125	0.125
+T002404	405	st2	left	st2:anon4	ambiguous	16	16	259/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	bwv727.ly:104:63	""	T002404:405	16.1875	0.0625
+T002404	406	st2	left	st2:anon5	ambiguous	16	16	259/16	1/16	15/16	false	false	false	B	0	3	59		""	""	false					false	bwv727.ly:107:71	""	T002404:406	16.1875	0.0625
+T002404	407	st1	right	st1:anon1	explicit	17	17	65/4	1/1	0/1	false	false	false	F	1	4	66	stop	""	""	true					false	bwv727.ly:77:6	""	T002404:407	16.25	1.0
+T002404	408	st2	left	st2:anon4	ambiguous	17	17	65/4	1/1	0/1	false	false	false	C	1	4	61		""	""	true					false	bwv727.ly:105:50	""	T002404:408	16.25	1.0
+T002404	409	st2	left	st2:anon5	ambiguous	17	17	65/4	1/1	0/1	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:108:50	""	T002404:409	16.25	1.0
+T002404	410	st2	left	st2:anon3	explicit	17	17	65/4	1/1	0/1	false	false	false	A	1	3	58		""	""	false					false	bwv727.ly:138:6	""	T002404:410	16.25	1.0
+T002404	411	st3	pedal	st3:pedal	explicit	17	17	65/4	1/1	0/1	false	false	false	F	1	2	42		""	""	true					false	bwv727.ly:181:6	""	T002404:411	16.25	1.0

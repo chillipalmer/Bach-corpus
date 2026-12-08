@@ -75,18 +75,31 @@ separated fugue voices stay voice grade C until a better method is evaluated. 34
   length, a pickup counted differently). Comparison now aligns onset sequences when exact matching fails,
   reports both numbers, and caps such transcriptions at quality B so the discrepancy stays visible.
 
-## Known gaps and problems
+## Gap fixes (2026-12-08, Noah: "Fix the gaps")
 
-1. Vocal works beyond chorales (cantatas, Passions, masses, motets as full scores) are almost absent:
-   only chorale movements are catalogued. No open machine-readable full-score source has been found yet.
-2. No complete BWV work list is machine-readable here (Bach Digital / BWV3 unreachable from this
-   environment), so coverage is reported per BWV range, not against a definitive list.
-3. 35 Mutopia pieces have no licence in their header and are held in the restricted tier until checked.
-4. 10 Mutopia files fail to render with LilyPond 2.24 (old syntax): Art of Fugue XVI-XVIII (mirror
-   fugues), BWV 36b, 971, 1041, 1047, 1055, 1056 arioso, and one partita file.
-5. Brandenburg: Mutopia vs MuseData never reaches agreement (transposing instruments and part layout need
-   handling).
-6. Two Mutopia files of the same piece may come from the same engraver, so their agreement is not
-   independent evidence (BWV 1087 canons, Goldberg guitar version). Independence is not yet modelled.
-7. Movement order for works catalogued only from Mutopia is provisional and must be checked against
-   BWV3 before IDs are frozen.
+Re-run after the fixes: 596 works, 991 movements, 2,586 transcriptions (913 open, 1,673 restricted),
+3,791 comparisons, 0 conversion failures. Tables above are from the first run; current numbers are in
+`reports/bulk/summary.md` and `reports/bulk/coverage_bwv.md`. Transcription IDs minted in the bulk run
+(T000169 onwards) were re-minted in this run and are now treated as stable.
+
+| Gap | What was done | Result |
+|---|---|---|
+| 35 "unmarked" Mutopia transcriptions | Licence reader now also reads included header files (.ily) and prefers the `license` field | All 6 pieces declare Public Domain or CC BY-SA; moved to the open tier |
+| 10 Mutopia files failing to render | Compatibility shims for page-header functions removed in LilyPond 2.24; convert-ly on included files; main-file choice fixed (Art of Fugue XVI-XVIII, Partita 1) | 9 of 10 render; BWV 1056 arioso (an arrangement) still fails on old syntax |
+| Brandenburg cross-checks | `\transposition` is now applied, so transposing instruments (horns) are logged at concert pitch | Horn parts now match; remaining differences are real: part layout (MuseData has separate violone/continuo), the violino piccolo encoding, and dotted-vs-triplet notation in No. 5/iii |
+| Source independence | Each transcription has an encoding lineage (Sapp Humdrum, CCARH/MuseData, Huron, DCML, music21, or the Mutopia engraver). Only agreement across lineages counts as verification | Conservative: DCML's two chorale corpora count as one lineage; music21's chorale provenance is undocumented and is its own lineage |
+| No BWV list | `scripts/reporting/coverage_vs_bwv.py` compares against albertms10/bachproject (1,263 works without lost works and fragments; no licence stated, so used as reference only, nothing copied but BWV numbers) | 477 works full with open text, 45 full but restricted only, 123 partial (mostly cantatas with chorales only), 618 missing. Gaps listed in `reports/bulk/missing_bwv.csv` |
+| Vocal works | Searched GitHub (the only reachable host) for open cantata/Passion/mass encodings | None found beyond Mutopia. Options put to Noah: CPDL via his computer, KernScores if Sapp agrees, OMR from BGA scans, or defer |
+
+Priority 1 after the fixes (movements with open text verified A/B by an independent lineage):
+chorales and other vocal movements 311 of 373, Inventions and Sinfonias 28 of 30, WTC I 23 of 48,
+WTC II 5 of 48, Art of Fugue 15 of 21, Musical Offering 2 of 6. Solo violin went from 23 to 31 movements
+with open text (licence fix), cello suites from 15 to 42.
+
+## Remaining problems
+
+1. Vocal works beyond chorales: waiting on Noah's choice of source.
+2. WTC II and the Musical Offering canons have little or no open text anywhere reachable.
+3. Movement order and titles for works catalogued only from Mutopia are provisional (the BWV list has
+   no movement lists); 15 catalogued keys (mostly Anhang) are not in the reference list.
+4. Goldberg and organ works have a single open source, so they stay Unverified however clean they are.
