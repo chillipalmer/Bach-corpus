@@ -4,8 +4,9 @@ sources:
   sapp370:
     url: https://github.com/craigsapp/bach-370-chorales
     commit: 5010adee06e7ca977f25d1ab48d61e76e5065d29
-    licence: CC BY-NC-SA 4.0
-    tier: restricted_local
+    licence: Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution
+      not required)
+    tier: open_core
     lineage: sapp-humdrum
   cc389:
     url: https://github.com/johentsch/389_chorale_settings
@@ -40,8 +41,9 @@ sources:
   sapp_aof:
     url: https://github.com/craigsapp/art-of-the-fugue
     commit: c970eb9e723a81832dc049986a05a1c7421dba1e
-    licence: No licence stated
-    tier: restricted_local
+    licence: Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution
+      not required)
+    tier: open_core
     lineage: sapp-humdrum
   mutopia:
     url: https://github.com/MutopiaProject/MutopiaProject
@@ -57,8 +59,9 @@ sources:
   sapp_mo:
     url: https://github.com/craigsapp/bach-musical-offering
     commit: 2487a50d62be23d0bfc2ce48406f28c0550622bd
-    licence: No licence stated
-    tier: restricted_local
+    licence: Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution
+      not required)
+    tier: open_core
     lineage: sapp-humdrum
   musedata_chorales:
     url: https://github.com/musedata/humdrum-bach-chorales-185

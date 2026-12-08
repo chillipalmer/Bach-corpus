@@ -1,16 +1,16 @@
 # Phase 1 bulk run: summary
 
-Movements: 991. Transcriptions: 2586 (913 open, 1673 restricted, 0 failed to convert).
+Movements: 991. Transcriptions: 2586 (1309 open, 1277 restricted, 0 failed to convert).
 Comparisons: 3791.
 
 ## Coverage by BWV range
 
 | Group | Works | Movements | With open text | Open quality A/B | Open voice A | Verified A/B (any tier) |
 |---|---|---|---|---|---|---|
-| Cantatas | 111 | 135 | 128 | 105 | 125 | 118 |
+| Cantatas | 111 | 135 | 135 | 118 | 133 | 118 |
 | Motets | 3 | 4 | 4 | 3 | 4 | 3 |
-| Masses, Passions, Oratorios | 4 | 34 | 32 | 29 | 32 | 32 |
-| Chorales and songs | 195 | 200 | 196 | 174 | 196 | 185 |
+| Masses, Passions, Oratorios | 4 | 34 | 34 | 32 | 34 | 32 |
+| Chorales and songs | 195 | 200 | 200 | 184 | 200 | 185 |
 | Organ works | 107 | 121 | 120 | 0 | 63 | 0 |
 | Keyboard works | 124 | 311 | 189 | 79 | 80 | 85 |
 | Lute works | 3 | 3 | 3 | 0 | 3 | 0 |
@@ -18,7 +18,7 @@ Comparisons: 3791.
 | Chamber music | 3 | 8 | 8 | 0 | 5 | 0 |
 | Concertos | 11 | 33 | 18 | 0 | 10 | 0 |
 | Orchestral suites | 1 | 1 | 1 | 0 | 0 | 0 |
-| Musical Offering, Art of Fugue | 2 | 27 | 22 | 17 | 16 | 18 |
+| Musical Offering, Art of Fugue | 2 | 27 | 27 | 18 | 27 | 18 |
 | Later additions (BWV 1081+) | 1 | 13 | 13 | 12 | 13 | 12 |
 | BWV Anhang | 14 | 16 | 16 | 0 | 12 | 0 |
 
@@ -29,8 +29,8 @@ movements with a single source stay Unverified however clean they are.
 
 | Tier | Quality A | B | C | D | Unverified | Voice A | B | C |
 |---|---|---|---|---|---|---|---|---|
-| open_core | 349 | 176 | 115 | 37 | 236 | 665 | 134 | 114 |
-| restricted_local | 883 | 427 | 133 | 127 | 103 | 1561 | 61 | 51 |
+| open_core | 620 | 277 | 129 | 40 | 243 | 1059 | 136 | 114 |
+| restricted_local | 612 | 326 | 119 | 124 | 96 | 1167 | 59 | 51 |
 
 ## Transcriptions per source
 

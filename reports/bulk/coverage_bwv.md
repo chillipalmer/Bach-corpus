@@ -7,7 +7,7 @@ within 'full' works is not yet checked against a movement list.
 
 | Genre | Listed | Full, open | Full, restricted only | Partial, open | Partial, restricted only | Missing |
 |---|---|---|---|---|---|---|
-| Cantatas | 258 | 11 | 0 | 107 | 4 | 136 |
+| Cantatas | 258 | 11 | 0 | 111 | 0 | 136 |
 | Organ preludes and fugues | 62 | 11 | 0 | 0 | 0 | 51 |
 | Organ trios | 4 | 0 | 0 | 0 | 0 | 4 |
 | Other organ works | 5 | 0 | 0 | 0 | 0 | 5 |
@@ -39,9 +39,9 @@ within 'full' works is not yet checked against a movement list.
 | Musical Offering, Art of Fugue | 2 | 2 | 0 | 0 | 0 | 0 |
 | Later additions (BWV 1081+) | 48 | 1 | 0 | 0 | 0 | 47 |
 | Passions and oratorios | 18 | 0 | 0 | 12 | 0 | 6 |
-| Chorales | 190 | 184 | 4 | 0 | 0 | 2 |
+| Chorales | 190 | 188 | 0 | 0 | 0 | 2 |
 | Arias | 82 | 9 | 0 | 0 | 0 | 73 |
 | Sacred songs | 5 | 0 | 0 | 0 | 0 | 5 |
 | Quodlibet | 1 | 0 | 0 | 0 | 0 | 1 |
 | Organ sonatas | 6 | 2 | 0 | 0 | 0 | 4 |
-| **Total** | 1263 | 477 | 45 | 119 | 4 | 618 |
+| **Total** | 1263 | 481 | 41 | 123 | 0 | 618 |

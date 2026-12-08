@@ -103,3 +103,15 @@ with open text (licence fix), cello suites from 15 to 42.
 3. Movement order and titles for works catalogued only from Mutopia are provisional (the BWV list has
    no movement lists); 15 catalogued keys (mostly Anhang) are not in the reference list.
 4. Goldberg and organ works have a single open source, so they stay Unverified however clean they are.
+
+## Licence update: Sapp encodings opened (2026-12-08)
+
+Craig Sapp agreed to reuse of his encodings and regards them as public domain, attribution not required
+(record: `sources/permissions/2026-12-08-sapp.md`). Moved to the open tier: the 370 chorales, Art of
+Fugue and Musical Offering kern files (396 files). Not covered, still restricted: WTC and Inventions
+(Copyright David Huron) and the MuseData chorales and Brandenburgs (Copyright CCARH).
+
+After the re-run: 1,309 open and 1,277 restricted transcriptions. Every chorale and every Art of Fugue
+and Musical Offering movement now has open text; open text verified A/B by an independent lineage:
+chorales and other vocal movements 337 of 373, Art of Fugue 16 of 21, Musical Offering 2 of 6. Open
+voice grade A: 371 of 373 chorale movements, all 21 Art of Fugue and all 6 Musical Offering movements.
