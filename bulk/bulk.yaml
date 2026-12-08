@@ -29,14 +29,16 @@ sources:
   kern_inventions:
     url: https://github.com/humdrum-tools/inventions
     commit: 93183f6fdb9ab7aa1fa601e3aa200b40763469cf
-    licence: Copyright 1994 David Huron; derivative rights reserved
-    tier: restricted_local
+    licence: Public Domain (permission via C. S. Sapp, 2026-12-08; attribution not
+      required)
+    tier: open_core
     lineage: huron-humdrum
   kern_wtc:
     url: https://github.com/humdrum-tools/bach-wtc
     commit: 0b4f4d84b90b254615e7ac09730ec473c9611cb6
-    licence: Copyright CCARH / David Huron; derivative rights reserved
-    tier: restricted_local
+    licence: Public Domain (permission via C. S. Sapp, 2026-12-08; attribution not
+      required)
+    tier: open_core
     lineage: ccarh-musedata
   sapp_aof:
     url: https://github.com/craigsapp/art-of-the-fugue
@@ -66,14 +68,16 @@ sources:
   musedata_chorales:
     url: https://github.com/musedata/humdrum-bach-chorales-185
     commit: 1ffbbe6e7b9d17bec711160300355fa364ea799e
-    licence: CCARH MuseData licence (research use; no redistribution)
-    tier: restricted_local
+    licence: Public Domain (permission via C. S. Sapp, 2026-12-08; attribution not
+      required)
+    tier: open_core
     lineage: ccarh-musedata
   musedata_brandenburg:
     url: https://github.com/musedata/humdrum-bach-brandenburg
     commit: ec7aa22c9f2748351a9fc2e3015a62a89f157d87
-    licence: CCARH MuseData licence (research use; no redistribution)
-    tier: restricted_local
+    licence: Public Domain (permission via C. S. Sapp, 2026-12-08; attribution not
+      required)
+    tier: open_core
     lineage: ccarh-musedata
   dcml_suites:
     url: https://github.com/DCMLab/bach_en_fr_suites

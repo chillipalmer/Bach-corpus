@@ -59,13 +59,15 @@ SOURCES.update({
                         commit="9cd6d362ed8246ed8edfc425944862ed88ddf1a5", licence="CC BY-NC-SA 4.0",
                         tier="restricted_local"),
 })
-# Encoder permission (2026-12-08): Craig Stuart Sapp agreed to reuse of his own encodings and considers
-# them public domain, no attribution required. Covers files he encoded (!!!ENC/!!!EED Sapp, no third-party
-# !!!YEC): the 370 chorales, Art of Fugue, Musical Offering. Huron (WTC, inventions) and CCARH/MuseData
-# copyrights are separate and stay restricted. Evidence: sources/permissions/2026-12-08-sapp.md
+# Permission (2026-12-08): Craig Stuart Sapp agreed to reuse of these encodings and considers them public
+# domain, no attribution required. Record: sources/permissions/2026-12-08-sapp.md
 SAPP_PD = "Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution not required)"
 for _sid in ("sapp370", "sapp_aof", "sapp_mo"):
     SOURCES[_sid] = {**SOURCES[_sid], "licence": SAPP_PD, "tier": "open_core"}
+# Same permission, scope confirmed 2026-12-08 to include the other KernScores/MuseData files.
+CCARH_PD = "Public Domain (permission via C. S. Sapp, 2026-12-08; attribution not required)"
+for _sid in ("musedata_chorales", "musedata_brandenburg", "kern_wtc", "kern_inventions"):
+    SOURCES[_sid] = {**SOURCES[_sid], "licence": CCARH_PD, "tier": "open_core"}
 
 # Encoding lineage: agreement between two transcriptions only counts as verification when they come
 # from different lineages. Conservative where provenance is undocumented (see 07-bulk-report.md).

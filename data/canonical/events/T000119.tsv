@@ -1,0 +1,633 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T000119	0	k1	3	k1	explicit	1	1	0/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 12 col 1	""	T000119:0	0.0	0.0625
+T000119	1	k2	2	k2	explicit	1	1	0/1	3/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 12 col 2	""	T000119:1	0.0	0.75
+T000119	2	k3	1	k3	explicit	1	1	0/1	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 12 col 3	""	T000119:2	0.0	0.25
+T000119	3	k1	3	k1	explicit	1	1	1/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 13 col 1	""	T000119:3	0.0625	0.0625
+T000119	4	k1	3	k1	explicit	1	1	1/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 14 col 1	""	T000119:4	0.125	0.0625
+T000119	5	k1	3	k1	explicit	1	1	3/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 15 col 1	""	T000119:5	0.1875	0.0625
+T000119	6	k1	3	k1	explicit	1	1	1/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	F4	false	line 16 col 1	""	T000119:6	0.25	0.25
+T000119	7	k3	1	k3	explicit	1	1	1/4	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 16 col 3	""	T000119:7	0.25	0.125
+T000119	8	k3	1	k3	explicit	1	1	3/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 17 col 3	""	T000119:8	0.375	0.0625
+T000119	9	k3	1	k3	explicit	1	1	7/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 18 col 3	""	T000119:9	0.4375	0.0625
+T000119	10	k1	3	k1	explicit	1	1	1/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 19 col 1	""	T000119:10	0.5	0.25
+T000119	11	k3	1	k3	explicit	1	1	1/2	3/16	1/2	false	false	false	E	-1	5	75		mordent_half,turn	""	false		[b-e-a-]	3/4	G2	false	line 19 col 3	""	T000119:11	0.5	0.1875
+T000119	12	k3	1	k3	explicit	1	1	11/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 20 col 3	""	T000119:12	0.6875	0.0625
+T000119	13	k3	1	k3	explicit	2	2	3/4	0/1	0/1	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 22 col 3	""	T000119:13	0.75	0.0
+T000119	14	k1	3	k1	explicit	2	2	3/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 23 col 1	""	T000119:14	0.75	0.0625
+T000119	15	k2	2	k2	explicit	2	2	3/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 23 col 2	""	T000119:15	0.75	0.25
+T000119	16	k3	1	k3	explicit	2	2	3/4	1/4	0/1	false	false	false	D	0	5	74	start	""	""	false		[b-e-a-]	3/4	G2	false	line 23 col 3	""	T000119:16	0.75	0.25
+T000119	17	k1	3	k1	explicit	2	2	13/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 24 col 1	""	T000119:17	0.8125	0.0625
+T000119	18	k1	3	k1	explicit	2	2	7/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 25 col 1	""	T000119:18	0.875	0.0625
+T000119	19	k1	3	k1	explicit	2	2	15/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 26 col 1	""	T000119:19	0.9375	0.0625
+T000119	20	k1	3	k1	explicit	2	2	1/1	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 27 col 1	""	T000119:20	1.0	0.25
+T000119	21	k2	2	k2	explicit	2	2	1/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 27 col 2	""	T000119:21	1.0	0.125
+T000119	22	k3	1	k3	explicit	2	2	1/1	3/16	1/4	false	false	false	D	0	5	74	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 27 col 3	""	T000119:22	1.0	0.1875
+T000119	23	k2	2	k2	explicit	2	2	9/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 28 col 2	""	T000119:23	1.125	0.0625
+T000119	24	k2	2	k2	explicit	2	2	19/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 29 col 2	""	T000119:24	1.1875	0.0625
+T000119	25	k3	1	k3	explicit	2	2	19/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 29 col 3	""	T000119:25	1.1875	0.0625
+T000119	26	k1	3	k1	explicit	2	2	5/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 30 col 1	""	T000119:26	1.25	0.25
+T000119	27	k2	2	k2	explicit	2	2	5/4	3/16	1/2	false	false	false	B	-1	4	70		mordent,turn	""	false		[b-e-a-]	3/4	G2	false	line 30 col 2	""	T000119:27	1.25	0.1875
+T000119	28	k3	1	k3	explicit	2	2	5/4	3/16	1/2	false	false	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 30 col 3	""	T000119:28	1.25	0.1875
+T000119	29	k2	2	k2	explicit	2	2	23/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 31 col 2	""	T000119:29	1.4375	0.0625
+T000119	30	k3	1	k3	explicit	2	2	23/16	1/16	11/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 31 col 3	""	T000119:30	1.4375	0.0625
+T000119	31	k2	2	k2	explicit	3	3	3/2	0/1	0/1	false	true	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 33 col 2	""	T000119:31	1.5	0.0
+T000119	32	k3	1	k3	explicit	3	3	3/2	0/1	0/1	false	true	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 33 col 3	""	T000119:32	1.5	0.0
+T000119	33	k1	3	k1	explicit	3	3	3/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 34 col 1	""	T000119:33	1.5	0.0625
+T000119	34	k2	2	k2	explicit	3	3	3/2	1/4	0/1	false	false	false	A	-1	4	68	start	""	""	false		[b-e-a-]	3/4	G2	false	line 34 col 2	""	T000119:34	1.5	0.25
+T000119	35	k3	1	k3	explicit	3	3	3/2	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false		[b-e-a-]	3/4	G2	false	line 34 col 3	""	T000119:35	1.5	0.25
+T000119	36	k1	3	k1	explicit	3	3	25/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 35 col 1	""	T000119:36	1.5625	0.0625
+T000119	37	k1	3	k1	explicit	3	3	13/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 36 col 1	""	T000119:37	1.625	0.0625
+T000119	38	k1	3	k1	explicit	3	3	27/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 37 col 1	""	T000119:38	1.6875	0.0625
+T000119	39	k1	3	k1	explicit	3	3	7/4	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 38 col 1	""	T000119:39	1.75	0.25
+T000119	40	k2	2	k2	explicit	3	3	7/4	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 38 col 2	""	T000119:40	1.75	0.1875
+T000119	41	k3	1	k3	explicit	3	3	7/4	3/16	1/4	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 38 col 3	""	T000119:41	1.75	0.1875
+T000119	42	k2	2	k2	explicit	3	3	31/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 39 col 2	""	T000119:42	1.9375	0.0625
+T000119	43	k3	1	k3	explicit	3	3	31/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 39 col 3	""	T000119:43	1.9375	0.0625
+T000119	44	k2	2	k2	explicit	3	3	2/1	0/1	1/2	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 40 col 2	""	T000119:44	2.0	0.0
+T000119	45	k3	1	k3	explicit	3	3	2/1	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 40 col 3	""	T000119:45	2.0	0.0
+T000119	46	k1	3	k1	explicit	3	3	2/1	1/4	1/2	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 41 col 1	""	T000119:46	2.0	0.25
+T000119	47	k2	2	k2	explicit	3	3	2/1	3/16	1/2	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 41 col 2	""	T000119:47	2.0	0.1875
+T000119	48	k3	1	k3	explicit	3	3	2/1	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 41 col 3	""	T000119:48	2.0	0.1875
+T000119	49	k2	2	k2	explicit	3	3	35/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 42 col 2	""	T000119:49	2.1875	0.0625
+T000119	50	k3	1	k3	explicit	3	3	35/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 42 col 3	""	T000119:50	2.1875	0.0625
+T000119	51	k2	2	k2	explicit	4	4	9/4	0/1	0/1	false	true	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 44 col 2	""	T000119:51	2.25	0.0
+T000119	52	k3	1	k3	explicit	4	4	9/4	0/1	0/1	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 44 col 3	""	T000119:52	2.25	0.0
+T000119	53	k1	3	k1	explicit	4	4	9/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 45 col 1	""	T000119:53	2.25	0.0625
+T000119	54	k2	2	k2	explicit	4	4	9/4	1/4	0/1	false	false	false	G	0	4	67	start	""	""	false		[b-e-a-]	3/4	G2	false	line 45 col 2	""	T000119:54	2.25	0.25
+T000119	55	k3	1	k3	explicit	4	4	9/4	1/4	0/1	false	false	false	E	-1	5	75	start	""	""	false		[b-e-a-]	3/4	G2	false	line 45 col 3	""	T000119:55	2.25	0.25
+T000119	56	k1	3	k1	explicit	4	4	37/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 46 col 1	""	T000119:56	2.3125	0.0625
+T000119	57	k1	3	k1	explicit	4	4	19/8	1/16	1/8	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 47 col 1	""	T000119:57	2.375	0.0625
+T000119	58	k1	3	k1	explicit	4	4	39/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 48 col 1	""	T000119:58	2.4375	0.0625
+T000119	59	k1	3	k1	explicit	4	4	5/2	1/4	1/4	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 49 col 1	""	T000119:59	2.5	0.25
+T000119	60	k2	2	k2	explicit	4	4	5/2	3/16	1/4	false	false	false	G	0	4	67	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 49 col 2	""	T000119:60	2.5	0.1875
+T000119	61	k3	1	k3	explicit	4	4	5/2	3/16	1/4	false	false	false	E	-1	5	75	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 49 col 3	""	T000119:61	2.5	0.1875
+T000119	62	k2	2	k2	explicit	4	4	43/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 50 col 2	""	T000119:62	2.6875	0.0625
+T000119	63	k3	1	k3	explicit	4	4	43/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 50 col 3	""	T000119:63	2.6875	0.0625
+T000119	64	k3	1	k3	explicit	4	4	11/4	0/1	1/2	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 51 col 3	""	T000119:64	2.75	0.0
+T000119	65	k1	3	k1	explicit	4	4	11/4	1/4	1/2	false	false	false	A	0	3	57		""	""	false		[b-e-a-]	3/4	F4	false	line 52 col 1	""	T000119:65	2.75	0.25
+T000119	66	k2	2	k2	explicit	4	4	11/4	3/16	1/2	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 52 col 2	""	T000119:66	2.75	0.1875
+T000119	67	k3	1	k3	explicit	4	4	11/4	3/16	1/2	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 52 col 3	""	T000119:67	2.75	0.1875
+T000119	68	k2	2	k2	explicit	4	4	47/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 53 col 2	""	T000119:68	2.9375	0.0625
+T000119	69	k3	1	k3	explicit	4	4	47/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 53 col 3	""	T000119:69	2.9375	0.0625
+T000119	70	k2	2	k2	explicit	5	5	3/1	0/1	0/1	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 56 col 2	""	T000119:70	3.0	0.0
+T000119	71	k3	1	k3	explicit	5	5	3/1	0/1	0/1	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 56 col 3	""	T000119:71	3.0	0.0
+T000119	72	k1	3	k1	explicit	5	5	3/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 57 col 1	""	T000119:72	3.0	0.0625
+T000119	73	k2	2	k2	explicit	5	5	3/1	3/4	0/1	false	false	false	B	-1	4	70	start	""	""	false		[b-e-a-]	3/4	G2	false	line 57 col 2	""	T000119:73	3.0	0.75
+T000119	74	k3	1	k3	explicit	5	5	3/1	1/4	0/1	false	false	false	D	0	5	74	start	""	""	false		[b-e-a-]	3/4	G2	false	line 57 col 3	""	T000119:74	3.0	0.25
+T000119	75	k1	3	k1	explicit	5	5	49/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 58 col 1	""	T000119:75	3.0625	0.0625
+T000119	76	k1	3	k1	explicit	5	5	25/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 59 col 1	""	T000119:76	3.125	0.0625
+T000119	77	k1	3	k1	explicit	5	5	51/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 60 col 1	""	T000119:77	3.1875	0.0625
+T000119	78	k1	3	k1	explicit	5	5	13/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 61 col 1	""	T000119:78	3.25	0.25
+T000119	79	k3	1	k3	explicit	5	5	13/4	3/16	1/4	false	false	false	D	0	5	74	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 61 col 3	""	T000119:79	3.25	0.1875
+T000119	80	k3	1	k3	explicit	5	5	55/16	1/16	7/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 62 col 3	""	T000119:80	3.4375	0.0625
+T000119	81	k3	1	k3	explicit	5	5	7/2	0/1	1/2	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 63 col 3	""	T000119:81	3.5	0.0
+T000119	82	k1	3	k1	explicit	5	5	7/2	1/4	1/2	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 64 col 1	""	T000119:82	3.5	0.25
+T000119	83	k3	1	k3	explicit	5	5	7/2	3/16	1/2	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 64 col 3	""	T000119:83	3.5	0.1875
+T000119	84	k3	1	k3	explicit	5	5	59/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 65 col 3	""	T000119:84	3.6875	0.0625
+T000119	85	k3	1	k3	explicit	6	6	15/4	0/1	0/1	false	true	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 67 col 3	""	T000119:85	3.75	0.0
+T000119	86	k1	3	k1	explicit	6	6	15/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 68 col 1	""	T000119:86	3.75	0.0625
+T000119	87	k2	2	k2	explicit	6	6	15/4	1/4	0/1	false	false	false	B	-1	4	70	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 68 col 2	""	T000119:87	3.75	0.25
+T000119	88	k3	1	k3	explicit	6	6	15/4	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false		[b-e-a-]	3/4	G2	false	line 68 col 3	""	T000119:88	3.75	0.25
+T000119	89	k1	3	k1	explicit	6	6	61/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 69 col 1	""	T000119:89	3.8125	0.0625
+T000119	90	k1	3	k1	explicit	6	6	31/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 70 col 1	""	T000119:90	3.875	0.0625
+T000119	91	k1	3	k1	explicit	6	6	63/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 71 col 1	""	T000119:91	3.9375	0.0625
+T000119	92	k1	3	k1	explicit	6	6	4/1	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 72 col 1	""	T000119:92	4.0	0.25
+T000119	93	k2	2	k2	explicit	6	6	4/1	1/2	1/4	false	false	false	A	-1	4	68	start	turn	""	false		[b-e-a-]	3/4	G2	false	line 72 col 2	""	T000119:93	4.0	0.5
+T000119	94	k3	1	k3	explicit	6	6	4/1	3/16	1/4	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 72 col 3	""	T000119:94	4.0	0.1875
+T000119	95	k3	1	k3	explicit	6	6	67/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 73 col 3	""	T000119:95	4.1875	0.0625
+T000119	96	k3	1	k3	explicit	6	6	17/4	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 74 col 3	""	T000119:96	4.25	0.0
+T000119	97	k1	3	k1	explicit	6	6	17/4	1/4	1/2	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 75 col 1	""	T000119:97	4.25	0.25
+T000119	98	k3	1	k3	explicit	6	6	17/4	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 75 col 3	""	T000119:98	4.25	0.1875
+T000119	99	k3	1	k3	explicit	6	6	71/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 76 col 3	""	T000119:99	4.4375	0.0625
+T000119	100	k3	1	k3	explicit	7	7	9/2	0/1	0/1	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 78 col 3	""	T000119:100	4.5	0.0
+T000119	101	k1	3	k1	explicit	7	7	9/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 79 col 1	""	T000119:101	4.5	0.0625
+T000119	102	k2	2	k2	explicit	7	7	9/2	1/4	0/1	false	false	false	A	-1	4	68	continue	""	""	false		[b-e-a-]	3/4	G2	false	line 79 col 2	""	T000119:102	4.5	0.25
+T000119	103	k3	1	k3	explicit	7	7	9/2	1/4	0/1	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 79 col 3	""	T000119:103	4.5	0.25
+T000119	104	k1	3	k1	explicit	7	7	73/16	1/16	1/16	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 80 col 1	""	T000119:104	4.5625	0.0625
+T000119	105	k1	3	k1	explicit	7	7	37/8	1/16	1/8	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 81 col 1	""	T000119:105	4.625	0.0625
+T000119	106	k1	3	k1	explicit	7	7	75/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 82 col 1	""	T000119:106	4.6875	0.0625
+T000119	107	k1	3	k1	explicit	7	7	19/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 83 col 1	""	T000119:107	4.75	0.25
+T000119	108	k2	2	k2	explicit	7	7	19/4	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 83 col 2	""	T000119:108	4.75	0.1875
+T000119	109	k3	1	k3	explicit	7	7	19/4	1/2	1/4	false	false	false	E	-1	5	75	start	mordent_half	""	false		[b-e-a-]	3/4	G2	false	line 83 col 3	""	T000119:109	4.75	0.5
+T000119	110	k2	2	k2	explicit	7	7	79/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 84 col 2	""	T000119:110	4.9375	0.0625
+T000119	111	k2	2	k2	explicit	7	7	5/1	0/1	1/2	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 85 col 2	""	T000119:111	5.0	0.0
+T000119	112	k1	3	k1	explicit	7	7	5/1	1/4	1/2	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 86 col 1	""	T000119:112	5.0	0.25
+T000119	113	k2	2	k2	explicit	7	7	5/1	3/16	1/2	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 86 col 2	""	T000119:113	5.0	0.1875
+T000119	114	k2	2	k2	explicit	7	7	83/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 87 col 2	""	T000119:114	5.1875	0.0625
+T000119	115	k2	2	k2	explicit	8	8	21/4	0/1	0/1	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 89 col 2	""	T000119:115	5.25	0.0
+T000119	116	k1	3	k1	explicit	8	8	21/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 90 col 1	""	T000119:116	5.25	0.0625
+T000119	117	k2	2	k2	explicit	8	8	21/4	1/4	0/1	false	false	false	F	0	4	65	start	""	""	false		[b-e-a-]	3/4	G2	false	line 90 col 2	""	T000119:117	5.25	0.25
+T000119	118	k3	1	k3	explicit	8	8	21/4	1/4	0/1	false	false	false	E	-1	5	75	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 90 col 3	""	T000119:118	5.25	0.25
+T000119	119	k1	3	k1	explicit	8	8	85/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 91 col 1	""	T000119:119	5.3125	0.0625
+T000119	120	k1	3	k1	explicit	8	8	43/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 92 col 1	""	T000119:120	5.375	0.0625
+T000119	121	k1	3	k1	explicit	8	8	87/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 93 col 1	""	T000119:121	5.4375	0.0625
+T000119	122	k1	3	k1	explicit	8	8	11/2	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 94 col 1	""	T000119:122	5.5	0.25
+T000119	123	k2	2	k2	explicit	8	8	11/2	3/16	1/4	false	false	false	F	0	4	65	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 94 col 2	""	T000119:123	5.5	0.1875
+T000119	124	k3	1	k3	explicit	8	8	11/2	1/2	1/4	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 94 col 3	""	T000119:124	5.5	0.5
+T000119	125	k2	2	k2	explicit	8	8	91/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 95 col 2	""	T000119:125	5.6875	0.0625
+T000119	126	k1	3	k1	explicit	8	8	23/4	1/4	1/2	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 96 col 1	""	T000119:126	5.75	0.25
+T000119	127	k2	2	k2	explicit	8	8	23/4	3/16	1/2	false	false	false	B	-1	4	70		mordent,turn	""	false		[b-e-a-]	3/4	G2	false	line 96 col 2	""	T000119:127	5.75	0.1875
+T000119	128	k2	2	k2	explicit	8	8	95/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 97 col 2	""	T000119:128	5.9375	0.0625
+T000119	129	k2	2	k2	explicit	9	9	6/1	0/1	0/1	false	true	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 100 col 2	""	T000119:129	6.0	0.0
+T000119	130	k3	1	k3	explicit	9	9	6/1	0/1	0/1	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 100 col 3	""	T000119:130	6.0	0.0
+T000119	131	k1	3	k1	explicit	9	9	6/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 101 col 1	""	T000119:131	6.0	0.0625
+T000119	132	k2	2	k2	explicit	9	9	6/1	1/4	0/1	false	false	false	G	0	4	67	start	""	""	false		[b-e-a-]	3/4	G2	false	line 101 col 2	""	T000119:132	6.0	0.25
+T000119	133	k3	1	k3	explicit	9	9	6/1	1/4	0/1	false	false	false	E	-1	5	75	start	""	""	false		[b-e-a-]	3/4	G2	false	line 101 col 3	""	T000119:133	6.0	0.25
+T000119	134	k1	3	k1	explicit	9	9	97/16	1/16	1/16	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 102 col 1	""	T000119:134	6.0625	0.0625
+T000119	135	k1	3	k1	explicit	9	9	49/8	1/16	1/8	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 103 col 1	""	T000119:135	6.125	0.0625
+T000119	136	k1	3	k1	explicit	9	9	99/16	1/16	3/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 104 col 1	""	T000119:136	6.1875	0.0625
+T000119	137	k1	3	k1	explicit	9	9	25/4	1/4	1/4	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 105 col 1	""	T000119:137	6.25	0.25
+T000119	138	k2	2	k2	explicit	9	9	25/4	3/16	1/4	false	false	false	G	0	4	67	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 105 col 2	""	T000119:138	6.25	0.1875
+T000119	139	k3	1	k3	explicit	9	9	25/4	3/16	1/4	false	false	false	E	-1	5	75	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 105 col 3	""	T000119:139	6.25	0.1875
+T000119	140	k2	2	k2	explicit	9	9	103/16	1/48	7/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 107 col 2	""	T000119:140	6.4375	0.020833333333333332
+T000119	141	k3	1	k3	explicit	9	9	103/16	1/16	7/16	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 107 col 3	""	T000119:141	6.4375	0.0625
+T000119	142	k2	2	k2	explicit	9	9	155/24	1/48	11/24	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 108 col 2	""	T000119:142	6.458333333333333	0.020833333333333332
+T000119	143	k2	2	k2	explicit	9	9	311/48	1/48	23/48	false	false	false	B	0	4	71		""	""	false		[b-e-a-]	3/4	G2	false	line 109 col 2	""	T000119:143	6.479166666666667	0.020833333333333332
+T000119	144	k1	3	k1	explicit	9	9	13/2	1/4	1/2	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 110 col 1	""	T000119:144	6.5	0.25
+T000119	145	k2	2	k2	explicit	9	9	13/2	3/16	1/2	false	false	false	C	0	5	72		mordent_half	""	false		[b-e-a-]	3/4	G2	false	line 110 col 2	""	T000119:145	6.5	0.1875
+T000119	146	k3	1	k3	explicit	9	9	13/2	1/4	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 110 col 3	""	T000119:146	6.5	0.25
+T000119	147	k2	2	k2	explicit	9	9	107/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 111 col 2	""	T000119:147	6.6875	0.0625
+T000119	148	k1	3	k1	explicit	10	10	27/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 113 col 1	""	T000119:148	6.75	0.0625
+T000119	149	k2	2	k2	explicit	10	10	27/4	3/4	0/1	false	false	false	C	0	5	72	start	turn	""	false		[b-e-a-]	3/4	G2	false	line 113 col 2	""	T000119:149	6.75	0.75
+T000119	150	k3	1	k3	explicit	10	10	27/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 113 col 3	""	T000119:150	6.75	0.25
+T000119	151	k1	3	k1	explicit	10	10	109/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 114 col 1	""	T000119:151	6.8125	0.0625
+T000119	152	k1	3	k1	explicit	10	10	55/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 115 col 1	""	T000119:152	6.875	0.0625
+T000119	153	k1	3	k1	explicit	10	10	111/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 116 col 1	""	T000119:153	6.9375	0.0625
+T000119	154	k1	3	k1	explicit	10	10	7/1	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 117 col 1	""	T000119:154	7.0	0.25
+T000119	155	k3	1	k3	explicit	10	10	7/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 117 col 3	""	T000119:155	7.0	0.125
+T000119	156	k3	1	k3	explicit	10	10	57/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 118 col 3	""	T000119:156	7.125	0.0625
+T000119	157	k3	1	k3	explicit	10	10	115/16	1/48	7/16	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 120 col 3	""	T000119:157	7.1875	0.020833333333333332
+T000119	158	k3	1	k3	explicit	10	10	173/24	1/48	11/24	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 121 col 3	""	T000119:158	7.208333333333333	0.020833333333333332
+T000119	159	k3	1	k3	explicit	10	10	347/48	1/48	23/48	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 122 col 3	""	T000119:159	7.229166666666667	0.020833333333333332
+T000119	160	k1	3	k1	explicit	10	10	29/4	1/4	1/2	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 123 col 1	""	T000119:160	7.25	0.25
+T000119	161	k3	1	k3	explicit	10	10	29/4	3/16	1/2	false	false	false	D	0	5	74		mordent	""	false		[b-e-a-]	3/4	G2	false	line 123 col 3	""	T000119:161	7.25	0.1875
+T000119	162	k3	1	k3	explicit	10	10	119/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 124 col 3	""	T000119:162	7.4375	0.0625
+T000119	163	k1	3	k1	explicit	11	11	15/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 126 col 1	""	T000119:163	7.5	0.0625
+T000119	164	k2	2	k2	explicit	11	11	15/2	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 126 col 2	""	T000119:164	7.5	0.25
+T000119	165	k3	1	k3	explicit	11	11	15/2	1/4	0/1	false	false	false	D	0	5	74	start	turn	""	false		[b-e-a-]	3/4	G2	false	line 126 col 3	""	T000119:165	7.5	0.25
+T000119	166	k1	3	k1	explicit	11	11	121/16	1/16	1/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 127 col 1	""	T000119:166	7.5625	0.0625
+T000119	167	k1	3	k1	explicit	11	11	61/8	1/16	1/8	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 128 col 1	""	T000119:167	7.625	0.0625
+T000119	168	k1	3	k1	explicit	11	11	123/16	1/16	3/16	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 129 col 1	""	T000119:168	7.6875	0.0625
+T000119	169	k2	2	k2	explicit	11	11	31/4	0/1	1/4	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 130 col 2	""	T000119:169	7.75	0.0
+T000119	170	k1	3	k1	explicit	11	11	31/4	1/4	1/4	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	F4	false	line 131 col 1	""	T000119:170	7.75	0.25
+T000119	171	k2	2	k2	explicit	11	11	31/4	3/16	1/4	false	false	false	B	0	4	71		""	""	false		[b-e-a-]	3/4	G2	false	line 131 col 2	""	T000119:171	7.75	0.1875
+T000119	172	k3	1	k3	explicit	11	11	31/4	3/16	1/4	false	false	false	D	0	5	74	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 131 col 3	""	T000119:172	7.75	0.1875
+T000119	173	k2	2	k2	explicit	11	11	127/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 132 col 2	""	T000119:173	7.9375	0.0625
+T000119	174	k3	1	k3	explicit	11	11	127/16	1/16	7/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 132 col 3	""	T000119:174	7.9375	0.0625
+T000119	175	k2	2	k2	explicit	11	11	8/1	0/1	1/2	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 133 col 2	""	T000119:175	8.0	0.0
+T000119	176	k3	1	k3	explicit	11	11	8/1	0/1	1/2	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 133 col 3	""	T000119:176	8.0	0.0
+T000119	177	k1	3	k1	explicit	11	11	8/1	1/16	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 134 col 1	""	T000119:177	8.0	0.0625
+T000119	178	k2	2	k2	explicit	11	11	8/1	1/4	1/2	false	false	false	D	0	5	74	start	""	""	false		[b-e-a-]	3/4	G2	false	line 134 col 2	""	T000119:178	8.0	0.25
+T000119	179	k3	1	k3	explicit	11	11	8/1	1/4	1/2	false	false	false	F	0	5	77	start	""	""	false		[b-e-a-]	3/4	G2	false	line 134 col 3	""	T000119:179	8.0	0.25
+T000119	180	k1	3	k1	explicit	11	11	129/16	1/16	9/16	false	false	false	B	0	3	59		""	""	false		[b-e-a-]	3/4	F4	false	line 135 col 1	""	T000119:180	8.0625	0.0625
+T000119	181	k1	3	k1	explicit	11	11	65/8	1/16	5/8	false	false	false	A	0	3	57		""	""	false		[b-e-a-]	3/4	F4	false	line 136 col 1	""	T000119:181	8.125	0.0625
+T000119	182	k1	3	k1	explicit	11	11	131/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 137 col 1	""	T000119:182	8.1875	0.0625
+T000119	183	k1	3	k1	explicit	12	12	33/4	1/16	0/1	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 139 col 1	""	T000119:183	8.25	0.0625
+T000119	184	k2	2	k2	explicit	12	12	33/4	3/16	0/1	false	false	false	D	0	5	74	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 139 col 2	""	T000119:184	8.25	0.1875
+T000119	185	k3	1	k3	explicit	12	12	33/4	3/16	0/1	false	false	false	F	0	5	77	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 139 col 3	""	T000119:185	8.25	0.1875
+T000119	186	k1	3	k1	explicit	12	12	133/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 140 col 1	""	T000119:186	8.3125	0.0625
+T000119	187	k1	3	k1	explicit	12	12	67/8	1/16	1/8	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 141 col 1	""	T000119:187	8.375	0.0625
+T000119	188	k1	3	k1	explicit	12	12	135/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 142 col 1	""	T000119:188	8.4375	0.0625
+T000119	189	k2	2	k2	explicit	12	12	135/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 142 col 2	""	T000119:189	8.4375	0.0625
+T000119	190	k3	1	k3	explicit	12	12	135/16	1/16	3/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 142 col 3	""	T000119:190	8.4375	0.0625
+T000119	191	k1	3	k1	explicit	12	12	17/2	1/4	1/4	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 143 col 1	""	T000119:191	8.5	0.25
+T000119	192	k2	2	k2	explicit	12	12	17/2	1/4	1/4	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 143 col 2	""	T000119:192	8.5	0.25
+T000119	193	k3	1	k3	explicit	12	12	17/2	1/4	1/4	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 143 col 3	""	T000119:193	8.5	0.25
+T000119	194	k3	1	k3	explicit	12	12	35/4	0/1	1/2	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 144 col 3	""	T000119:194	8.75	0.0
+T000119	195	k3	1	k3	explicit	12	12	35/4	0/1	1/2	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 145 col 3	""	T000119:195	8.75	0.0
+T000119	196	k3	1	k3	explicit	12	12	35/4	0/1	1/2	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 146 col 3	""	T000119:196	8.75	0.0
+T000119	197	k3	1	k3	explicit	12	12	35/4	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 147 col 3	""	T000119:197	8.75	0.0
+T000119	198	k3	1	k3	explicit	12	12	35/4	0/1	1/2	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 148 col 3	""	T000119:198	8.75	0.0
+T000119	199	k1	3	k1	explicit	12	12	35/4	1/4	1/2	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 149 col 1	""	T000119:199	8.75	0.25
+T000119	200	k2	2	k2	explicit	12	12	35/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false		[b-e-a-]	3/4	G2	false	line 149 col 2	""	T000119:200	8.75	0.25
+T000119	201	k3	1	k3	explicit	12	12	35/4	3/16	1/2	false	false	false	D	0	5	74		ornament	""	false		[b-e-a-]	3/4	G2	false	line 149 col 3	""	T000119:201	8.75	0.1875
+T000119	202	k3	1	k3	explicit	12	12	143/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 150 col 3	""	T000119:202	8.9375	0.0625
+T000119	203	k1	3	k1	explicit	13	13	9/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 153 col 1	""	T000119:203	9.0	0.0625
+T000119	204	k2	2	k2	explicit	13	13	9/1	1/4	0/1	false	false	false	C	0	5	72		mordent	""	false		[b-e-a-]	3/4	G2	false	line 153 col 2	""	T000119:204	9.0	0.25
+T000119	205	k3	1	k3	explicit	13	13	9/1	1/4	0/1	false	false	false	C	0	5	72		mordent	""	false		[b-e-a-]	3/4	G2	false	line 153 col 3	""	T000119:205	9.0	0.25
+T000119	206	k1	3	k1	explicit	13	13	145/16	1/16	1/16	false	false	false	C	0	2	36		""	""	false		[b-e-a-]	3/4	F4	false	line 154 col 1	""	T000119:206	9.0625	0.0625
+T000119	207	k1	3	k1	explicit	13	13	73/8	1/16	1/8	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 155 col 1	""	T000119:207	9.125	0.0625
+T000119	208	k1	3	k1	explicit	13	13	147/16	1/16	3/16	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 156 col 1	""	T000119:208	9.1875	0.0625
+T000119	209	k1	3	k1	explicit	13	13	37/4	1/4	1/4	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 157 col 1	""	T000119:209	9.25	0.25
+T000119	210	k2	2	k2	explicit	13	13	37/4	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 157 col 2	""	T000119:210	9.25	0.125
+T000119	211	k3	1	k3	explicit	13	13	37/4	1/4	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 157 col 3	""	T000119:211	9.25	0.25
+T000119	212	k2	2	k2	explicit	13	13	75/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 158 col 2	""	T000119:212	9.375	0.0625
+T000119	213	k2	2	k2	explicit	13	13	151/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 159 col 2	""	T000119:213	9.4375	0.0625
+T000119	214	k1	3	k1	explicit	13	13	19/2	1/4	1/2	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 160 col 1	""	T000119:214	9.5	0.25
+T000119	215	k2	2	k2	explicit	13	13	19/2	3/16	1/2	false	false	false	C	0	5	72		mordent,turn	""	false		[b-e-a-]	3/4	G2	false	line 160 col 2	""	T000119:215	9.5	0.1875
+T000119	216	k3	1	k3	explicit	13	13	19/2	1/4	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 160 col 3	""	T000119:216	9.5	0.25
+T000119	217	k2	2	k2	explicit	13	13	155/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 161 col 2	""	T000119:217	9.6875	0.0625
+T000119	218	k2	2	k2	explicit	14	14	39/4	0/1	0/1	false	true	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 163 col 2	""	T000119:218	9.75	0.0
+T000119	219	k1	3	k1	explicit	14	14	39/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 164 col 1	""	T000119:219	9.75	0.0625
+T000119	220	k2	2	k2	explicit	14	14	39/4	1/4	0/1	false	false	false	A	0	4	69	start	""	""	false		[b-e-a-]	3/4	G2	false	line 164 col 2	""	T000119:220	9.75	0.25
+T000119	221	k3	1	k3	explicit	14	14	39/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 164 col 3	""	T000119:221	9.75	0.25
+T000119	222	k1	3	k1	explicit	14	14	157/16	1/16	1/16	false	false	false	F	0	2	41		""	""	false		[b-e-a-]	3/4	F4	false	line 165 col 1	""	T000119:222	9.8125	0.0625
+T000119	223	k1	3	k1	explicit	14	14	79/8	1/16	1/8	false	false	false	A	0	2	45		""	""	false		[b-e-a-]	3/4	F4	false	line 166 col 1	""	T000119:223	9.875	0.0625
+T000119	224	k1	3	k1	explicit	14	14	159/16	1/16	3/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 167 col 1	""	T000119:224	9.9375	0.0625
+T000119	225	k1	3	k1	explicit	14	14	10/1	1/4	1/4	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 168 col 1	""	T000119:225	10.0	0.25
+T000119	226	k2	2	k2	explicit	14	14	10/1	3/16	1/4	false	false	false	A	0	4	69	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 168 col 2	""	T000119:226	10.0	0.1875
+T000119	227	k3	1	k3	explicit	14	14	10/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 168 col 3	""	T000119:227	10.0	0.125
+T000119	228	k3	1	k3	explicit	14	14	81/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 169 col 3	""	T000119:228	10.125	0.0625
+T000119	229	k2	2	k2	explicit	14	14	163/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 170 col 2	""	T000119:229	10.1875	0.0625
+T000119	230	k3	1	k3	explicit	14	14	163/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 170 col 3	""	T000119:230	10.1875	0.0625
+T000119	231	k1	3	k1	explicit	14	14	41/4	1/4	1/2	false	false	false	A	0	2	45		""	""	false		[b-e-a-]	3/4	F4	false	line 171 col 1	""	T000119:231	10.25	0.25
+T000119	232	k2	2	k2	explicit	14	14	41/4	1/4	1/2	false	false	false	C	0	5	72	start	""	""	false		[b-e-a-]	3/4	G2	false	line 171 col 2	""	T000119:232	10.25	0.25
+T000119	233	k3	1	k3	explicit	14	14	41/4	3/16	1/2	false	false	false	F	0	5	77		mordent,turn	""	false		[b-e-a-]	3/4	G2	false	line 171 col 3	""	T000119:233	10.25	0.1875
+T000119	234	k3	1	k3	explicit	14	14	167/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 172 col 3	""	T000119:234	10.4375	0.0625
+T000119	235	k3	1	k3	explicit	15	15	21/2	0/1	0/1	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 174 col 3	""	T000119:235	10.5	0.0
+T000119	236	k1	3	k1	explicit	15	15	21/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 175 col 1	""	T000119:236	10.5	0.0625
+T000119	237	k2	2	k2	explicit	15	15	21/2	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 175 col 2	""	T000119:237	10.5	0.25
+T000119	238	k3	1	k3	explicit	15	15	21/2	1/4	0/1	false	false	false	D	0	5	74	start	""	""	false		[b-e-a-]	3/4	G2	false	line 175 col 3	""	T000119:238	10.5	0.25
+T000119	239	k1	3	k1	explicit	15	15	169/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 176 col 1	""	T000119:239	10.5625	0.0625
+T000119	240	k1	3	k1	explicit	15	15	85/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 177 col 1	""	T000119:240	10.625	0.0625
+T000119	241	k1	3	k1	explicit	15	15	171/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 178 col 1	""	T000119:241	10.6875	0.0625
+T000119	242	k1	3	k1	explicit	15	15	43/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 179 col 1	""	T000119:242	10.75	0.25
+T000119	243	k2	2	k2	explicit	15	15	43/4	3/16	1/4	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 179 col 2	""	T000119:243	10.75	0.1875
+T000119	244	k3	1	k3	explicit	15	15	43/4	3/16	1/4	false	false	false	D	0	5	74	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 179 col 3	""	T000119:244	10.75	0.1875
+T000119	245	k2	2	k2	explicit	15	15	175/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 180 col 2	""	T000119:245	10.9375	0.0625
+T000119	246	k3	1	k3	explicit	15	15	175/16	1/16	7/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 180 col 3	""	T000119:246	10.9375	0.0625
+T000119	247	k2	2	k2	explicit	15	15	11/1	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 181 col 2	""	T000119:247	11.0	0.0
+T000119	248	k3	1	k3	explicit	15	15	11/1	0/1	1/2	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 181 col 3	""	T000119:248	11.0	0.0
+T000119	249	k1	3	k1	explicit	15	15	11/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 182 col 1	""	T000119:249	11.0	0.25
+T000119	250	k2	2	k2	explicit	15	15	11/1	3/16	1/2	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 182 col 2	""	T000119:250	11.0	0.1875
+T000119	251	k3	1	k3	explicit	15	15	11/1	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 182 col 3	""	T000119:251	11.0	0.1875
+T000119	252	k2	2	k2	explicit	15	15	179/16	1/16	11/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 183 col 2	""	T000119:252	11.1875	0.0625
+T000119	253	k3	1	k3	explicit	15	15	179/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 183 col 3	""	T000119:253	11.1875	0.0625
+T000119	254	k2	2	k2	explicit	16	16	45/4	0/1	0/1	false	true	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 185 col 2	""	T000119:254	11.25	0.0
+T000119	255	k3	1	k3	explicit	16	16	45/4	0/1	0/1	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 185 col 3	""	T000119:255	11.25	0.0
+T000119	256	k1	3	k1	explicit	16	16	45/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 186 col 1	""	T000119:256	11.25	0.0625
+T000119	257	k2	2	k2	explicit	16	16	45/4	3/16	0/1	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 186 col 2	""	T000119:257	11.25	0.1875
+T000119	258	k3	1	k3	explicit	16	16	45/4	3/16	0/1	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 186 col 3	""	T000119:258	11.25	0.1875
+T000119	259	k1	3	k1	explicit	16	16	181/16	1/16	1/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 187 col 1	""	T000119:259	11.3125	0.0625
+T000119	260	k1	3	k1	explicit	16	16	91/8	1/16	1/8	false	false	false	A	0	3	57		""	""	false		[b-e-a-]	3/4	F4	false	line 188 col 1	""	T000119:260	11.375	0.0625
+T000119	261	k1	3	k1	explicit	16	16	183/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 189 col 1	""	T000119:261	11.4375	0.0625
+T000119	262	k2	2	k2	explicit	16	16	183/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 189 col 2	""	T000119:262	11.4375	0.0625
+T000119	263	k3	1	k3	explicit	16	16	183/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 189 col 3	""	T000119:263	11.4375	0.0625
+T000119	264	k1	3	k1	explicit	16	16	23/2	1/4	1/4	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 190 col 1	""	T000119:264	11.5	0.25
+T000119	265	k2	2	k2	explicit	16	16	23/2	1/4	1/4	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 190 col 2	""	T000119:265	11.5	0.25
+T000119	266	k3	1	k3	explicit	16	16	23/2	1/4	1/4	false	false	false	D	0	5	74		""	""	false		[b-e-a-]	3/4	G2	false	line 190 col 3	""	T000119:266	11.5	0.25
+T000119	267	k1	3	k1	explicit	16	16	47/4	1/4	1/2	false	false	false	F	0	2	41		""	""	false		[b-e-a-]	3/4	F4	false	line 191 col 1	""	T000119:267	11.75	0.25
+T000119	268	k2	2	k2	explicit	16	16	47/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false		[b-e-a-]	3/4	G2	false	line 191 col 2	""	T000119:268	11.75	0.25
+T000119	269	k3	1	k3	explicit	16	16	47/4	3/16	1/2	false	false	false	C	0	5	72		ornament	""	false		[b-e-a-]	3/4	G2	false	line 191 col 3	""	T000119:269	11.75	0.1875
+T000119	270	k3	1	k3	explicit	16	16	191/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 192 col 3	""	T000119:270	11.9375	0.0625
+T000119	271	k1	3	k1	explicit	17	17	12/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 195 col 1	""	T000119:271	12.0	0.0625
+T000119	272	k2	2	k2	explicit	17	17	12/1	1/4	0/1	false	false	false	B	-1	4	70		mordent	""	false		[b-e-a-]	3/4	G2	false	line 195 col 2	""	T000119:272	12.0	0.25
+T000119	273	k3	1	k3	explicit	17	17	12/1	1/4	0/1	false	false	false	B	-1	4	70		mordent	""	false		[b-e-a-]	3/4	G2	false	line 195 col 3	""	T000119:273	12.0	0.25
+T000119	274	k1	3	k1	explicit	17	17	193/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 196 col 1	""	T000119:274	12.0625	0.0625
+T000119	275	k1	3	k1	explicit	17	17	97/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 197 col 1	""	T000119:275	12.125	0.0625
+T000119	276	k1	3	k1	explicit	17	17	195/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 198 col 1	""	T000119:276	12.1875	0.0625
+T000119	277	k1	3	k1	explicit	17	17	49/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 199 col 1	""	T000119:277	12.25	0.25
+T000119	278	k2	2	k2	explicit	17	17	49/4	1/4	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 199 col 2	""	T000119:278	12.25	0.25
+T000119	279	k3	1	k3	explicit	17	17	49/4	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 199 col 3	""	T000119:279	12.25	0.125
+T000119	280	k3	1	k3	explicit	17	17	99/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 200 col 3	""	T000119:280	12.375	0.0625
+T000119	281	k3	1	k3	explicit	17	17	199/16	1/16	7/16	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 201 col 3	""	T000119:281	12.4375	0.0625
+T000119	282	k1	3	k1	explicit	17	17	25/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 202 col 1	""	T000119:282	12.5	0.25
+T000119	283	k2	2	k2	explicit	17	17	25/2	1/4	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 202 col 2	""	T000119:283	12.5	0.25
+T000119	284	k3	1	k3	explicit	17	17	25/2	3/16	1/2	false	false	false	A	-1	5	80		ornament	""	false		[b-e-a-]	3/4	G2	false	line 202 col 3	""	T000119:284	12.5	0.1875
+T000119	285	k3	1	k3	explicit	17	17	203/16	1/16	11/16	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 203 col 3	""	T000119:285	12.6875	0.0625
+T000119	286	k3	1	k3	explicit	18	18	51/4	0/1	0/1	false	true	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 205 col 3	""	T000119:286	12.75	0.0
+T000119	287	k1	3	k1	explicit	18	18	51/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 206 col 1	""	T000119:287	12.75	0.0625
+T000119	288	k2	2	k2	explicit	18	18	51/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 206 col 2	""	T000119:288	12.75	0.25
+T000119	289	k3	1	k3	explicit	18	18	51/4	1/4	0/1	false	false	false	G	0	5	79	start	""	""	false		[b-e-a-]	3/4	G2	false	line 206 col 3	""	T000119:289	12.75	0.25
+T000119	290	k1	3	k1	explicit	18	18	205/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 207 col 1	""	T000119:290	12.8125	0.0625
+T000119	291	k1	3	k1	explicit	18	18	103/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 208 col 1	""	T000119:291	12.875	0.0625
+T000119	292	k1	3	k1	explicit	18	18	207/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 209 col 1	""	T000119:292	12.9375	0.0625
+T000119	293	k1	3	k1	explicit	18	18	13/1	1/4	1/4	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	F4	false	line 210 col 1	""	T000119:293	13.0	0.25
+T000119	294	k2	2	k2	explicit	18	18	13/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 210 col 2	""	T000119:294	13.0	0.125
+T000119	295	k3	1	k3	explicit	18	18	13/1	3/16	1/4	false	false	false	G	0	5	79	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 210 col 3	""	T000119:295	13.0	0.1875
+T000119	296	k2	2	k2	explicit	18	18	105/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 211 col 2	""	T000119:296	13.125	0.0625
+T000119	297	k2	2	k2	explicit	18	18	211/16	1/16	7/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 212 col 2	""	T000119:297	13.1875	0.0625
+T000119	298	k3	1	k3	explicit	18	18	211/16	1/16	7/16	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 212 col 3	""	T000119:298	13.1875	0.0625
+T000119	299	k1	3	k1	explicit	18	18	53/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 213 col 1	""	T000119:299	13.25	0.25
+T000119	300	k2	2	k2	explicit	18	18	53/4	3/16	1/2	false	false	false	D	-1	5	73		ornament	""	false		[b-e-a-]	3/4	G2	false	line 213 col 2	""	T000119:300	13.25	0.1875
+T000119	301	k3	1	k3	explicit	18	18	53/4	1/4	1/2	false	false	false	B	-1	5	82	start	""	""	false		[b-e-a-]	3/4	G2	false	line 213 col 3	""	T000119:301	13.25	0.25
+T000119	302	k2	2	k2	explicit	18	18	215/16	1/16	11/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 214 col 2	""	T000119:302	13.4375	0.0625
+T000119	303	k2	2	k2	explicit	19	19	27/2	0/1	0/1	false	true	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 216 col 2	""	T000119:303	13.5	0.0
+T000119	304	k1	3	k1	explicit	19	19	27/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 217 col 1	""	T000119:304	13.5	0.0625
+T000119	305	k2	2	k2	explicit	19	19	27/2	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false		[b-e-a-]	3/4	G2	false	line 217 col 2	""	T000119:305	13.5	0.25
+T000119	306	k3	1	k3	explicit	19	19	27/2	3/16	0/1	false	false	false	B	-1	5	82	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 217 col 3	""	T000119:306	13.5	0.1875
+T000119	307	k1	3	k1	explicit	19	19	217/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 218 col 1	""	T000119:307	13.5625	0.0625
+T000119	308	k1	3	k1	explicit	19	19	109/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 219 col 1	""	T000119:308	13.625	0.0625
+T000119	309	k1	3	k1	explicit	19	19	219/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 220 col 1	""	T000119:309	13.6875	0.0625
+T000119	310	k3	1	k3	explicit	19	19	219/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 220 col 3	""	T000119:310	13.6875	0.0625
+T000119	311	k3	1	k3	explicit	19	19	55/4	0/1	1/4	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 221 col 3	""	T000119:311	13.75	0.0
+T000119	312	k1	3	k1	explicit	19	19	55/4	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 222 col 1	""	T000119:312	13.75	0.25
+T000119	313	k2	2	k2	explicit	19	19	55/4	3/16	1/4	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 222 col 2	""	T000119:313	13.75	0.1875
+T000119	314	k3	1	k3	explicit	19	19	55/4	3/16	1/4	false	false	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 222 col 3	""	T000119:314	13.75	0.1875
+T000119	315	k2	2	k2	explicit	19	19	223/16	1/16	7/16	false	false	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 223 col 2	""	T000119:315	13.9375	0.0625
+T000119	316	k3	1	k3	explicit	19	19	223/16	1/16	7/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 223 col 3	""	T000119:316	13.9375	0.0625
+T000119	317	k2	2	k2	explicit	19	19	14/1	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 224 col 2	""	T000119:317	14.0	0.0
+T000119	318	k1	3	k1	explicit	19	19	14/1	1/4	1/2	false	false	false	E	0	3	52		""	""	false		[b-e-a-]	3/4	F4	false	line 225 col 1	""	T000119:318	14.0	0.25
+T000119	319	k2	2	k2	explicit	19	19	14/1	3/16	1/2	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 225 col 2	""	T000119:319	14.0	0.1875
+T000119	320	k3	1	k3	explicit	19	19	14/1	1/4	1/2	false	false	false	G	0	5	79	start	""	""	false		[b-e-a-]	3/4	G2	false	line 225 col 3	""	T000119:320	14.0	0.25
+T000119	321	k2	2	k2	explicit	19	19	227/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 226 col 2	""	T000119:321	14.1875	0.0625
+T000119	322	k2	2	k2	explicit	20	20	57/4	0/1	0/1	false	true	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 228 col 2	""	T000119:322	14.25	0.0
+T000119	323	k1	3	k1	explicit	20	20	57/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 229 col 1	""	T000119:323	14.25	0.0625
+T000119	324	k2	2	k2	explicit	20	20	57/4	1/4	0/1	false	false	false	A	-1	4	68	start	""	""	false		[b-e-a-]	3/4	G2	false	line 229 col 2	""	T000119:324	14.25	0.25
+T000119	325	k3	1	k3	explicit	20	20	57/4	3/16	0/1	false	false	false	G	0	5	79	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 229 col 3	""	T000119:325	14.25	0.1875
+T000119	326	k1	3	k1	explicit	20	20	229/16	1/16	1/16	false	false	false	F	0	2	41		""	""	false		[b-e-a-]	3/4	F4	false	line 230 col 1	""	T000119:326	14.3125	0.0625
+T000119	327	k1	3	k1	explicit	20	20	115/8	1/16	1/8	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 231 col 1	""	T000119:327	14.375	0.0625
+T000119	328	k1	3	k1	explicit	20	20	231/16	1/16	3/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 232 col 1	""	T000119:328	14.4375	0.0625
+T000119	329	k3	1	k3	explicit	20	20	231/16	1/16	3/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 232 col 3	""	T000119:329	14.4375	0.0625
+T000119	330	k3	1	k3	explicit	20	20	29/2	0/1	1/4	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 233 col 3	""	T000119:330	14.5	0.0
+T000119	331	k1	3	k1	explicit	20	20	29/2	1/4	1/4	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 234 col 1	""	T000119:331	14.5	0.25
+T000119	332	k2	2	k2	explicit	20	20	29/2	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 234 col 2	""	T000119:332	14.5	0.1875
+T000119	333	k3	1	k3	explicit	20	20	29/2	3/16	1/4	false	false	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 234 col 3	""	T000119:333	14.5	0.1875
+T000119	334	k2	2	k2	explicit	20	20	235/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 235 col 2	""	T000119:334	14.6875	0.0625
+T000119	335	k3	1	k3	explicit	20	20	235/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 235 col 3	""	T000119:335	14.6875	0.0625
+T000119	336	k2	2	k2	explicit	20	20	59/4	0/1	1/2	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 236 col 2	""	T000119:336	14.75	0.0
+T000119	337	k3	1	k3	explicit	20	20	59/4	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 236 col 3	""	T000119:337	14.75	0.0
+T000119	338	k1	3	k1	explicit	20	20	59/4	1/4	1/2	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 237 col 1	""	T000119:338	14.75	0.25
+T000119	339	k2	2	k2	explicit	20	20	59/4	3/16	1/2	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 237 col 2	""	T000119:339	14.75	0.1875
+T000119	340	k3	1	k3	explicit	20	20	59/4	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 237 col 3	""	T000119:340	14.75	0.1875
+T000119	341	k2	2	k2	explicit	20	20	239/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 238 col 2	""	T000119:341	14.9375	0.0625
+T000119	342	k3	1	k3	explicit	20	20	239/16	1/16	11/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 238 col 3	""	T000119:342	14.9375	0.0625
+T000119	343	k3	1	k3	explicit	21	21	15/1	0/1	0/1	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 241 col 3	""	T000119:343	15.0	0.0
+T000119	344	k1	3	k1	explicit	21	21	15/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 242 col 1	""	T000119:344	15.0	0.0625
+T000119	345	k2	2	k2	explicit	21	21	15/1	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false		[b-e-a-]	3/4	G2	false	line 242 col 2	""	T000119:345	15.0	0.25
+T000119	346	k3	1	k3	explicit	21	21	15/1	1/4	0/1	false	false	false	E	0	5	76	start	""	""	false		[b-e-a-]	3/4	G2	false	line 242 col 3	""	T000119:346	15.0	0.25
+T000119	347	k1	3	k1	explicit	21	21	241/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 243 col 1	""	T000119:347	15.0625	0.0625
+T000119	348	k1	3	k1	explicit	21	21	121/8	1/16	1/8	false	false	false	E	0	3	52		""	""	false		[b-e-a-]	3/4	F4	false	line 244 col 1	""	T000119:348	15.125	0.0625
+T000119	349	k1	3	k1	explicit	21	21	243/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 245 col 1	""	T000119:349	15.1875	0.0625
+T000119	350	k1	3	k1	explicit	21	21	61/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 246 col 1	""	T000119:350	15.25	0.25
+T000119	351	k2	2	k2	explicit	21	21	61/4	3/16	1/4	false	false	false	C	0	5	72	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 246 col 2	""	T000119:351	15.25	0.1875
+T000119	352	k3	1	k3	explicit	21	21	61/4	3/16	1/4	false	false	false	E	0	5	76	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 246 col 3	""	T000119:352	15.25	0.1875
+T000119	353	k2	2	k2	explicit	21	21	247/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 247 col 2	""	T000119:353	15.4375	0.0625
+T000119	354	k3	1	k3	explicit	21	21	247/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 247 col 3	""	T000119:354	15.4375	0.0625
+T000119	355	k1	3	k1	explicit	21	21	31/2	1/4	1/2	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 248 col 1	""	T000119:355	15.5	0.25
+T000119	356	k2	2	k2	explicit	21	21	31/2	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 248 col 2	""	T000119:356	15.5	0.1875
+T000119	357	k3	1	k3	explicit	21	21	31/2	3/16	1/2	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 248 col 3	""	T000119:357	15.5	0.1875
+T000119	358	k2	2	k2	explicit	21	21	251/16	1/16	11/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 249 col 2	""	T000119:358	15.6875	0.0625
+T000119	359	k3	1	k3	explicit	21	21	251/16	1/16	11/16	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 249 col 3	""	T000119:359	15.6875	0.0625
+T000119	360	k1	3	k1	explicit	22	22	63/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 251 col 1	""	T000119:360	15.75	0.0625
+T000119	361	k2	2	k2	explicit	22	22	63/4	3/4	0/1	false	false	false	D	-1	5	73	start	""	""	false		[b-e-a-]	3/4	G2	false	line 251 col 2	""	T000119:361	15.75	0.75
+T000119	362	k3	1	k3	explicit	22	22	63/4	1/4	0/1	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 251 col 3	""	T000119:362	15.75	0.25
+T000119	363	k1	3	k1	explicit	22	22	253/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 252 col 1	""	T000119:363	15.8125	0.0625
+T000119	364	k1	3	k1	explicit	22	22	127/8	1/16	1/8	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 253 col 1	""	T000119:364	15.875	0.0625
+T000119	365	k1	3	k1	explicit	22	22	255/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 254 col 1	""	T000119:365	15.9375	0.0625
+T000119	366	k1	3	k1	explicit	22	22	16/1	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 255 col 1	""	T000119:366	16.0	0.25
+T000119	367	k3	1	k3	explicit	22	22	16/1	3/16	1/4	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 255 col 3	""	T000119:367	16.0	0.1875
+T000119	368	k3	1	k3	explicit	22	22	259/16	1/48	7/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 256 col 3	""	T000119:368	16.1875	0.020833333333333332
+T000119	369	k3	1	k3	explicit	22	22	389/24	1/48	11/24	false	false	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 257 col 3	""	T000119:369	16.208333333333332	0.020833333333333332
+T000119	370	k3	1	k3	explicit	22	22	779/48	1/48	23/48	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 258 col 3	""	T000119:370	16.229166666666668	0.020833333333333332
+T000119	371	k3	1	k3	explicit	22	22	65/4	0/1	1/2	false	true	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 259 col 3	""	T000119:371	16.25	0.0
+T000119	372	k1	3	k1	explicit	22	22	65/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 260 col 1	""	T000119:372	16.25	0.25
+T000119	373	k3	1	k3	explicit	22	22	65/4	3/16	1/2	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 260 col 3	""	T000119:373	16.25	0.1875
+T000119	374	k3	1	k3	explicit	22	22	263/16	1/16	11/16	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 261 col 3	""	T000119:374	16.4375	0.0625
+T000119	375	k1	3	k1	explicit	23	23	33/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 263 col 1	""	T000119:375	16.5	0.0625
+T000119	376	k2	2	k2	explicit	23	23	33/2	1/4	0/1	false	false	false	D	-1	5	73	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 263 col 2	""	T000119:376	16.5	0.25
+T000119	377	k3	1	k3	explicit	23	23	33/2	1/4	0/1	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 263 col 3	""	T000119:377	16.5	0.25
+T000119	378	k1	3	k1	explicit	23	23	265/16	1/16	1/16	false	false	false	C	0	2	36		""	""	false		[b-e-a-]	3/4	F4	false	line 264 col 1	""	T000119:378	16.5625	0.0625
+T000119	379	k1	3	k1	explicit	23	23	133/8	1/16	1/8	false	false	false	E	0	2	40		""	""	false		[b-e-a-]	3/4	F4	false	line 265 col 1	""	T000119:379	16.625	0.0625
+T000119	380	k1	3	k1	explicit	23	23	267/16	1/16	3/16	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 266 col 1	""	T000119:380	16.6875	0.0625
+T000119	381	k1	3	k1	explicit	23	23	67/4	1/4	1/4	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 267 col 1	""	T000119:381	16.75	0.25
+T000119	382	k2	2	k2	explicit	23	23	67/4	3/16	1/4	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 267 col 2	""	T000119:382	16.75	0.1875
+T000119	383	k3	1	k3	explicit	23	23	67/4	3/16	1/4	false	false	false	E	0	5	76		ornament	""	false		[b-e-a-]	3/4	G2	false	line 267 col 3	""	T000119:383	16.75	0.1875
+T000119	384	k2	2	k2	explicit	23	23	271/16	1/16	7/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 268 col 2	""	T000119:384	16.9375	0.0625
+T000119	385	k3	1	k3	explicit	23	23	271/16	1/16	7/16	false	false	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 268 col 3	""	T000119:385	16.9375	0.0625
+T000119	386	k2	2	k2	explicit	23	23	17/1	0/1	1/2	false	true	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 269 col 2	""	T000119:386	17.0	0.0
+T000119	387	k3	1	k3	explicit	23	23	17/1	0/1	1/2	false	true	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 269 col 3	""	T000119:387	17.0	0.0
+T000119	388	k1	3	k1	explicit	23	23	17/1	1/4	1/2	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 270 col 1	""	T000119:388	17.0	0.25
+T000119	389	k2	2	k2	explicit	23	23	17/1	3/16	1/2	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 270 col 2	""	T000119:389	17.0	0.1875
+T000119	390	k3	1	k3	explicit	23	23	17/1	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 270 col 3	""	T000119:390	17.0	0.1875
+T000119	391	k2	2	k2	explicit	23	23	275/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 271 col 2	""	T000119:391	17.1875	0.0625
+T000119	392	k3	1	k3	explicit	23	23	275/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 271 col 3	""	T000119:392	17.1875	0.0625
+T000119	393	k2	2	k2	explicit	24	24	69/4	0/1	0/1	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 273 col 2	""	T000119:393	17.25	0.0
+T000119	394	k3	1	k3	explicit	24	24	69/4	0/1	0/1	false	true	false	E	0	5	76		""	""	false		[b-e-a-]	3/4	G2	false	line 273 col 3	""	T000119:394	17.25	0.0
+T000119	395	k1	3	k1	explicit	24	24	69/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 274 col 1	""	T000119:395	17.25	0.0625
+T000119	396	k2	2	k2	explicit	24	24	69/4	3/16	0/1	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 274 col 2	""	T000119:396	17.25	0.1875
+T000119	397	k3	1	k3	explicit	24	24	69/4	3/16	0/1	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 274 col 3	""	T000119:397	17.25	0.1875
+T000119	398	k1	3	k1	explicit	24	24	277/16	1/16	1/16	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 275 col 1	""	T000119:398	17.3125	0.0625
+T000119	399	k1	3	k1	explicit	24	24	139/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 276 col 1	""	T000119:399	17.375	0.0625
+T000119	400	k1	3	k1	explicit	24	24	279/16	1/16	3/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 277 col 1	""	T000119:400	17.4375	0.0625
+T000119	401	k2	2	k2	explicit	24	24	279/16	1/16	3/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 277 col 2	""	T000119:401	17.4375	0.0625
+T000119	402	k3	1	k3	explicit	24	24	279/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 277 col 3	""	T000119:402	17.4375	0.0625
+T000119	403	k1	3	k1	explicit	24	24	35/2	1/4	1/4	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 278 col 1	""	T000119:403	17.5	0.25
+T000119	404	k2	2	k2	explicit	24	24	35/2	1/4	1/4	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 278 col 2	""	T000119:404	17.5	0.25
+T000119	405	k3	1	k3	explicit	24	24	35/2	1/4	1/4	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 278 col 3	""	T000119:405	17.5	0.25
+T000119	406	k1	3	k1	explicit	24	24	71/4	1/4	1/2	false	false	false	C	0	2	36		""	""	false		[b-e-a-]	3/4	F4	false	line 279 col 1	""	T000119:406	17.75	0.25
+T000119	407	k2	2	k2	explicit	24	24	71/4	3/16	1/2	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 279 col 2	""	T000119:407	17.75	0.1875
+T000119	408	k3	1	k3	explicit	24	24	71/4	3/16	1/2	false	false	false	E	0	5	76		ornament	""	false		[b-e-a-]	3/4	G2	false	line 279 col 3	""	T000119:408	17.75	0.1875
+T000119	409	k2	2	k2	explicit	24	24	287/16	1/16	11/16	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 280 col 2	""	T000119:409	17.9375	0.0625
+T000119	410	k3	1	k3	explicit	24	24	287/16	1/16	11/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 280 col 3	""	T000119:410	17.9375	0.0625
+T000119	411	k1	3	k1	explicit	25	25	18/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 283 col 1	""	T000119:411	18.0	0.0625
+T000119	412	k2	2	k2	explicit	25	25	18/1	1/4	0/1	false	false	false	A	-1	4	68	start	mordent_half	""	false		[b-e-a-]	3/4	G2	false	line 283 col 2	""	T000119:412	18.0	0.25
+T000119	413	k3	1	k3	explicit	25	25	18/1	1/4	0/1	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 283 col 3	""	T000119:413	18.0	0.25
+T000119	414	k1	3	k1	explicit	25	25	289/16	1/16	1/16	false	false	false	F	0	2	41		""	""	false		[b-e-a-]	3/4	F4	false	line 284 col 1	""	T000119:414	18.0625	0.0625
+T000119	415	k1	3	k1	explicit	25	25	145/8	1/16	1/8	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 285 col 1	""	T000119:415	18.125	0.0625
+T000119	416	k1	3	k1	explicit	25	25	291/16	1/16	3/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 286 col 1	""	T000119:416	18.1875	0.0625
+T000119	417	k1	3	k1	explicit	25	25	73/4	1/4	1/4	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 287 col 1	""	T000119:417	18.25	0.25
+T000119	418	k2	2	k2	explicit	25	25	73/4	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 287 col 2	""	T000119:418	18.25	0.1875
+T000119	419	k3	1	k3	explicit	25	25	73/4	1/4	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 287 col 3	""	T000119:419	18.25	0.25
+T000119	420	k2	2	k2	explicit	25	25	295/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 288 col 2	""	T000119:420	18.4375	0.0625
+T000119	421	k2	2	k2	explicit	25	25	37/2	0/1	1/2	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 289 col 2	""	T000119:421	18.5	0.0
+T000119	422	k1	3	k1	explicit	25	25	37/2	1/4	1/2	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 290 col 1	""	T000119:422	18.5	0.25
+T000119	423	k2	2	k2	explicit	25	25	37/2	3/16	1/2	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 290 col 2	""	T000119:423	18.5	0.1875
+T000119	424	k3	1	k3	explicit	25	25	37/2	1/4	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 290 col 3	""	T000119:424	18.5	0.25
+T000119	425	k2	2	k2	explicit	25	25	299/16	1/48	11/16	false	false	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 291 col 2	""	T000119:425	18.6875	0.020833333333333332
+T000119	426	k2	2	k2	explicit	25	25	449/24	1/48	17/24	false	false	false	D	-1	5	73		""	""	false		[b-e-a-]	3/4	G2	false	line 292 col 2	""	T000119:426	18.708333333333332	0.020833333333333332
+T000119	427	k2	2	k2	explicit	25	25	899/48	1/48	35/48	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 293 col 2	""	T000119:427	18.729166666666668	0.020833333333333332
+T000119	428	k2	2	k2	explicit	26	26	75/4	0/1	0/1	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 295 col 2	""	T000119:428	18.75	0.0
+T000119	429	k1	3	k1	explicit	26	26	75/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 296 col 1	""	T000119:429	18.75	0.0625
+T000119	430	k2	2	k2	explicit	26	26	75/4	3/4	0/1	false	false	false	D	-1	5	73	start	""	""	false		[b-e-a-]	3/4	G2	false	line 296 col 2	""	T000119:430	18.75	0.75
+T000119	431	k3	1	k3	explicit	26	26	75/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 296 col 3	""	T000119:431	18.75	0.25
+T000119	432	k1	3	k1	explicit	26	26	301/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 297 col 1	""	T000119:432	18.8125	0.0625
+T000119	433	k1	3	k1	explicit	26	26	151/8	1/16	1/8	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 298 col 1	""	T000119:433	18.875	0.0625
+T000119	434	k1	3	k1	explicit	26	26	303/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 299 col 1	""	T000119:434	18.9375	0.0625
+T000119	435	k1	3	k1	explicit	26	26	19/1	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 300 col 1	""	T000119:435	19.0	0.25
+T000119	436	k3	1	k3	explicit	26	26	19/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 300 col 3	""	T000119:436	19.0	0.125
+T000119	437	k3	1	k3	explicit	26	26	153/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 301 col 3	""	T000119:437	19.125	0.0625
+T000119	438	k3	1	k3	explicit	26	26	307/16	1/16	7/16	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 302 col 3	""	T000119:438	19.1875	0.0625
+T000119	439	k1	3	k1	explicit	26	26	77/4	1/4	1/2	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 303 col 1	""	T000119:439	19.25	0.25
+T000119	440	k3	1	k3	explicit	26	26	77/4	3/16	1/2	false	false	false	B	-1	5	82		""	""	false		[b-e-a-]	3/4	G2	false	line 303 col 3	""	T000119:440	19.25	0.1875
+T000119	441	k3	1	k3	explicit	26	26	311/16	1/48	11/16	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 304 col 3	""	T000119:441	19.4375	0.020833333333333332
+T000119	442	k3	1	k3	explicit	26	26	467/24	1/48	17/24	false	false	false	G	0	5	79		""	""	false		[b-e-a-]	3/4	G2	false	line 305 col 3	""	T000119:442	19.458333333333332	0.020833333333333332
+T000119	443	k3	1	k3	explicit	26	26	935/48	1/48	35/48	false	false	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 306 col 3	""	T000119:443	19.479166666666668	0.020833333333333332
+T000119	444	k3	1	k3	explicit	27	27	39/2	0/1	0/1	false	true	false	F	0	5	77		""	""	false		[b-e-a-]	3/4	G2	false	line 308 col 3	""	T000119:444	19.5	0.0
+T000119	445	k1	3	k1	explicit	27	27	39/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 309 col 1	""	T000119:445	19.5	0.0625
+T000119	446	k2	2	k2	explicit	27	27	39/2	1/4	0/1	false	false	false	D	-1	5	73	continue	""	""	false		[b-e-a-]	3/4	G2	false	line 309 col 2	""	T000119:446	19.5	0.25
+T000119	447	k3	1	k3	explicit	27	27	39/2	1/4	0/1	false	false	false	G	0	5	79	start	""	""	false		[b-e-a-]	3/4	G2	false	line 309 col 3	""	T000119:447	19.5	0.25
+T000119	448	k1	3	k1	explicit	27	27	313/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 310 col 1	""	T000119:448	19.5625	0.0625
+T000119	449	k1	3	k1	explicit	27	27	157/8	1/16	1/8	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 311 col 1	""	T000119:449	19.625	0.0625
+T000119	450	k1	3	k1	explicit	27	27	315/16	1/16	3/16	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 312 col 1	""	T000119:450	19.6875	0.0625
+T000119	451	k1	3	k1	explicit	27	27	79/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	F4	false	line 313 col 1	""	T000119:451	19.75	0.25
+T000119	452	k2	2	k2	explicit	27	27	79/4	3/16	1/4	false	false	false	D	-1	5	73	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 313 col 2	""	T000119:452	19.75	0.1875
+T000119	453	k3	1	k3	explicit	27	27	79/4	3/16	1/4	false	false	false	G	0	5	79	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 313 col 3	""	T000119:453	19.75	0.1875
+T000119	454	k2	2	k2	explicit	27	27	319/16	1/16	7/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 314 col 2	""	T000119:454	19.9375	0.0625
+T000119	455	k3	1	k3	explicit	27	27	319/16	1/16	7/16	false	false	false	A	-1	5	80		""	""	false		[b-e-a-]	3/4	G2	false	line 314 col 3	""	T000119:455	19.9375	0.0625
+T000119	456	k3	1	k3	explicit	27	27	20/1	0/1	1/2	false	true	false	E	-1	5	75		""	""	false		[b-e-a-]	3/4	G2	false	line 315 col 3	""	T000119:456	20.0	0.0
+T000119	457	k1	3	k1	explicit	27	27	20/1	1/16	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 316 col 1	""	T000119:457	20.0	0.0625
+T000119	458	k2	2	k2	explicit	27	27	20/1	1/4	1/2	false	false	false	B	-1	4	70	start	""	""	false		[b-e-a-]	3/4	G2	false	line 316 col 2	""	T000119:458	20.0	0.25
+T000119	459	k3	1	k3	explicit	27	27	20/1	1/4	1/2	false	false	false	D	-1	5	73	start	""	""	false		[b-e-a-]	3/4	G2	false	line 316 col 3	""	T000119:459	20.0	0.25
+T000119	460	k1	3	k1	explicit	27	27	321/16	1/16	9/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 317 col 1	""	T000119:460	20.0625	0.0625
+T000119	461	k1	3	k1	explicit	27	27	161/8	1/16	5/8	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 318 col 1	""	T000119:461	20.125	0.0625
+T000119	462	k1	3	k1	explicit	27	27	323/16	1/16	11/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 319 col 1	""	T000119:462	20.1875	0.0625
+T000119	463	k1	3	k1	explicit	28	28	81/4	1/16	0/1	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 321 col 1	""	T000119:463	20.25	0.0625
+T000119	464	k2	2	k2	explicit	28	28	81/4	3/16	0/1	false	false	false	B	-1	4	70	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 321 col 2	""	T000119:464	20.25	0.1875
+T000119	465	k3	1	k3	explicit	28	28	81/4	3/16	0/1	false	false	false	D	-1	5	73	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 321 col 3	""	T000119:465	20.25	0.1875
+T000119	466	k1	3	k1	explicit	28	28	325/16	1/16	1/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 322 col 1	""	T000119:466	20.3125	0.0625
+T000119	467	k1	3	k1	explicit	28	28	163/8	1/16	1/8	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 323 col 1	""	T000119:467	20.375	0.0625
+T000119	468	k1	3	k1	explicit	28	28	327/16	1/16	3/16	false	false	false	D	-1	3	49		""	""	false		[b-e-a-]	3/4	F4	false	line 324 col 1	""	T000119:468	20.4375	0.0625
+T000119	469	k2	2	k2	explicit	28	28	327/16	1/16	3/16	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 324 col 2	""	T000119:469	20.4375	0.0625
+T000119	470	k3	1	k3	explicit	28	28	327/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 324 col 3	""	T000119:470	20.4375	0.0625
+T000119	471	k1	3	k1	explicit	28	28	41/2	1/4	1/4	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 325 col 1	""	T000119:471	20.5	0.25
+T000119	472	k2	2	k2	explicit	28	28	41/2	1/4	1/4	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 325 col 2	""	T000119:472	20.5	0.25
+T000119	473	k3	1	k3	explicit	28	28	41/2	1/4	1/4	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 325 col 3	""	T000119:473	20.5	0.25
+T000119	474	k1	3	k1	explicit	28	28	83/4	1/4	1/2	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 326 col 1	""	T000119:474	20.75	0.25
+T000119	475	k2	2	k2	explicit	28	28	83/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 326 col 2	""	T000119:475	20.75	0.25
+T000119	476	k3	1	k3	explicit	28	28	83/4	3/16	1/2	false	false	false	B	-1	4	70		ornament	""	false		[b-e-a-]	3/4	G2	false	line 326 col 3	""	T000119:476	20.75	0.1875
+T000119	477	k3	1	k3	explicit	28	28	335/16	1/16	11/16	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 327 col 3	""	T000119:477	20.9375	0.0625
+T000119	478	k1	3	k1	explicit	29	29	21/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 329 col 1	""	T000119:478	21.0	0.0625
+T000119	479	k2	2	k2	explicit	29	29	21/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 329 col 2	""	T000119:479	21.0	0.25
+T000119	480	k3	1	k3	explicit	29	29	21/1	1/4	0/1	false	false	false	A	-1	4	68	start	""	""	false		[b-e-a-]	3/4	G2	false	line 329 col 3	""	T000119:480	21.0	0.25
+T000119	481	k1	3	k1	explicit	29	29	337/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 330 col 1	""	T000119:481	21.0625	0.0625
+T000119	482	k1	3	k1	explicit	29	29	169/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 331 col 1	""	T000119:482	21.125	0.0625
+T000119	483	k1	3	k1	explicit	29	29	339/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 332 col 1	""	T000119:483	21.1875	0.0625
+T000119	484	k1	3	k1	explicit	29	29	85/4	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 333 col 1	""	T000119:484	21.25	0.25
+T000119	485	k2	2	k2	explicit	29	29	85/4	1/4	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 333 col 2	""	T000119:485	21.25	0.25
+T000119	486	k3	1	k3	explicit	29	29	85/4	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 333 col 3	""	T000119:486	21.25	0.1875
+T000119	487	k3	1	k3	explicit	29	29	343/16	1/16	7/16	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 334 col 3	""	T000119:487	21.4375	0.0625
+T000119	488	k1	3	k1	explicit	29	29	43/2	1/4	1/2	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 335 col 1	""	T000119:488	21.5	0.25
+T000119	489	k2	2	k2	explicit	29	29	43/2	1/4	1/2	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 335 col 2	""	T000119:489	21.5	0.25
+T000119	490	k3	1	k3	explicit	29	29	43/2	3/16	1/2	false	false	false	A	-1	4	68		mordent_half,turn	""	false		[b-e-a-]	3/4	G2	false	line 335 col 3	""	T000119:490	21.5	0.1875
+T000119	491	k3	1	k3	explicit	29	29	347/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 336 col 3	""	T000119:491	21.6875	0.0625
+T000119	492	k3	1	k3	explicit	30	30	87/4	0/1	0/1	false	true	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 339 col 3	""	T000119:492	21.75	0.0
+T000119	493	k1	3	k1	explicit	30	30	87/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 340 col 1	""	T000119:493	21.75	0.0625
+T000119	494	k2	2	k2	explicit	30	30	87/4	1/4	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 340 col 2	""	T000119:494	21.75	0.25
+T000119	495	k3	1	k3	explicit	30	30	87/4	1/4	0/1	false	false	false	G	0	4	67	start	""	""	false		[b-e-a-]	3/4	G2	false	line 340 col 3	""	T000119:495	21.75	0.25
+T000119	496	k1	3	k1	explicit	30	30	349/16	1/16	1/16	false	false	false	E	-1	2	39		""	""	false		[b-e-a-]	3/4	F4	false	line 341 col 1	""	T000119:496	21.8125	0.0625
+T000119	497	k1	3	k1	explicit	30	30	175/8	1/16	1/8	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 342 col 1	""	T000119:497	21.875	0.0625
+T000119	498	k1	3	k1	explicit	30	30	351/16	1/16	3/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 343 col 1	""	T000119:498	21.9375	0.0625
+T000119	499	k1	3	k1	explicit	30	30	22/1	1/4	1/4	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 344 col 1	""	T000119:499	22.0	0.25
+T000119	500	k2	2	k2	explicit	30	30	22/1	1/8	1/4	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 344 col 2	""	T000119:500	22.0	0.125
+T000119	501	k3	1	k3	explicit	30	30	22/1	3/16	1/4	false	false	false	G	0	4	67	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 344 col 3	""	T000119:501	22.0	0.1875
+T000119	502	k2	2	k2	explicit	30	30	177/8	1/16	3/8	true	false	false						""	""	false		[b-e-a-]	3/4	G2	false	line 345 col 2	""	T000119:502	22.125	0.0625
+T000119	503	k2	2	k2	explicit	30	30	355/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	G2	false	line 346 col 2	""	T000119:503	22.1875	0.0625
+T000119	504	k3	1	k3	explicit	30	30	355/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 346 col 3	""	T000119:504	22.1875	0.0625
+T000119	505	k1	3	k1	explicit	30	30	89/4	1/4	1/2	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 347 col 1	""	T000119:505	22.25	0.25
+T000119	506	k2	2	k2	explicit	30	30	89/4	3/16	1/2	false	false	false	E	-1	4	63		mordent_half,turn	""	false		[b-e-a-]	3/4	G2	false	line 347 col 2	""	T000119:506	22.25	0.1875
+T000119	507	k3	1	k3	explicit	30	30	89/4	3/16	1/2	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 347 col 3	""	T000119:507	22.25	0.1875
+T000119	508	k2	2	k2	explicit	30	30	359/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 348 col 2	""	T000119:508	22.4375	0.0625
+T000119	509	k3	1	k3	explicit	30	30	359/16	1/16	11/16	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 348 col 3	""	T000119:509	22.4375	0.0625
+T000119	510	k2	2	k2	explicit	31	31	45/2	0/1	0/1	false	true	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 350 col 2	""	T000119:510	22.5	0.0
+T000119	511	k1	3	k1	explicit	31	31	45/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 351 col 1	""	T000119:511	22.5	0.0625
+T000119	512	k2	2	k2	explicit	31	31	45/2	1/4	0/1	false	false	false	D	0	4	62	start	""	""	false		[b-e-a-]	3/4	G2	false	line 351 col 2	""	T000119:512	22.5	0.25
+T000119	513	k3	1	k3	explicit	31	31	45/2	1/4	0/1	false	false	false	B	-1	4	70	start	""	""	false		[b-e-a-]	3/4	G2	false	line 351 col 3	""	T000119:513	22.5	0.25
+T000119	514	k1	3	k1	explicit	31	31	361/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 352 col 1	""	T000119:514	22.5625	0.0625
+T000119	515	k1	3	k1	explicit	31	31	181/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 353 col 1	""	T000119:515	22.625	0.0625
+T000119	516	k1	3	k1	explicit	31	31	363/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 354 col 1	""	T000119:516	22.6875	0.0625
+T000119	517	k1	3	k1	explicit	31	31	91/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 355 col 1	""	T000119:517	22.75	0.25
+T000119	518	k2	2	k2	explicit	31	31	91/4	3/16	1/4	false	false	false	D	0	4	62	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 355 col 2	""	T000119:518	22.75	0.1875
+T000119	519	k3	1	k3	explicit	31	31	91/4	3/16	1/4	false	false	false	B	-1	4	70	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 355 col 3	""	T000119:519	22.75	0.1875
+T000119	520	k2	2	k2	explicit	31	31	367/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	G2	false	line 356 col 2	""	T000119:520	22.9375	0.0625
+T000119	521	k3	1	k3	explicit	31	31	367/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 356 col 3	""	T000119:521	22.9375	0.0625
+T000119	522	k2	2	k2	explicit	31	31	23/1	0/1	1/2	false	true	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	G2	false	line 357 col 2	""	T000119:522	23.0	0.0
+T000119	523	k3	1	k3	explicit	31	31	23/1	0/1	1/2	false	true	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 357 col 3	""	T000119:523	23.0	0.0
+T000119	524	k1	3	k1	explicit	31	31	23/1	1/4	1/2	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 358 col 1	""	T000119:524	23.0	0.25
+T000119	525	k2	2	k2	explicit	31	31	23/1	3/16	1/2	false	false	false	D	-1	4	61		""	""	false		[b-e-a-]	3/4	G2	false	line 358 col 2	""	T000119:525	23.0	0.1875
+T000119	526	k3	1	k3	explicit	31	31	23/1	3/16	1/2	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 358 col 3	""	T000119:526	23.0	0.1875
+T000119	527	k2	2	k2	explicit	31	31	371/16	1/16	11/16	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 359 col 2	""	T000119:527	23.1875	0.0625
+T000119	528	k3	1	k3	explicit	31	31	371/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 359 col 3	""	T000119:528	23.1875	0.0625
+T000119	529	k2	2	k2	explicit	32	32	93/4	0/1	0/1	false	true	false	D	-1	4	61		""	""	false		[b-e-a-]	3/4	G2	false	line 361 col 2	""	T000119:529	23.25	0.0
+T000119	530	k3	1	k3	explicit	32	32	93/4	0/1	0/1	false	true	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 361 col 3	""	T000119:530	23.25	0.0
+T000119	531	k1	3	k1	explicit	32	32	93/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 362 col 1	""	T000119:531	23.25	0.0625
+T000119	532	k2	2	k2	explicit	32	32	93/4	1/4	0/1	false	false	false	C	0	4	60	start	""	""	false		[b-e-a-]	3/4	G2	false	line 362 col 2	""	T000119:532	23.25	0.25
+T000119	533	k3	1	k3	explicit	32	32	93/4	1/4	0/1	false	false	false	A	-1	4	68	start	""	""	false		[b-e-a-]	3/4	G2	false	line 362 col 3	""	T000119:533	23.25	0.25
+T000119	534	k1	3	k1	explicit	32	32	373/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 363 col 1	""	T000119:534	23.3125	0.0625
+T000119	535	k1	3	k1	explicit	32	32	187/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 364 col 1	""	T000119:535	23.375	0.0625
+T000119	536	k1	3	k1	explicit	32	32	375/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 365 col 1	""	T000119:536	23.4375	0.0625
+T000119	537	k1	3	k1	explicit	32	32	47/2	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 366 col 1	""	T000119:537	23.5	0.25
+T000119	538	k2	2	k2	explicit	32	32	47/2	3/16	1/4	false	false	false	C	0	4	60	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 366 col 2	""	T000119:538	23.5	0.1875
+T000119	539	k3	1	k3	explicit	32	32	47/2	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 366 col 3	""	T000119:539	23.5	0.1875
+T000119	540	k2	2	k2	explicit	32	32	379/16	1/16	7/16	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	G2	false	line 367 col 2	""	T000119:540	23.6875	0.0625
+T000119	541	k3	1	k3	explicit	32	32	379/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 367 col 3	""	T000119:541	23.6875	0.0625
+T000119	542	k2	2	k2	explicit	32	32	95/4	0/1	1/2	false	true	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	G2	false	line 368 col 2	""	T000119:542	23.75	0.0
+T000119	543	k3	1	k3	explicit	32	32	95/4	0/1	1/2	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 368 col 3	""	T000119:543	23.75	0.0
+T000119	544	k1	3	k1	explicit	32	32	95/4	1/4	1/2	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 369 col 1	""	T000119:544	23.75	0.25
+T000119	545	k2	2	k2	explicit	32	32	95/4	3/16	1/2	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 369 col 2	""	T000119:545	23.75	0.1875
+T000119	546	k3	1	k3	explicit	32	32	95/4	3/16	1/2	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 369 col 3	""	T000119:546	23.75	0.1875
+T000119	547	k2	2	k2	explicit	32	32	383/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 370 col 2	""	T000119:547	23.9375	0.0625
+T000119	548	k3	1	k3	explicit	32	32	383/16	1/16	11/16	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 370 col 3	""	T000119:548	23.9375	0.0625
+T000119	549	k2	2	k2	explicit	33	33	24/1	0/1	0/1	false	true	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 372 col 2	""	T000119:549	24.0	0.0
+T000119	550	k3	1	k3	explicit	33	33	24/1	0/1	0/1	false	true	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 372 col 3	""	T000119:550	24.0	0.0
+T000119	551	k1	3	k1	explicit	33	33	24/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 373 col 1	""	T000119:551	24.0	0.0625
+T000119	552	k2	2	k2	explicit	33	33	24/1	1/4	0/1	false	false	false	E	-1	4	63	start	""	""	false		[b-e-a-]	3/4	G2	false	line 373 col 2	""	T000119:552	24.0	0.25
+T000119	553	k3	1	k3	explicit	33	33	24/1	1/4	0/1	false	false	false	G	0	4	67	start	""	""	false		[b-e-a-]	3/4	G2	false	line 373 col 3	""	T000119:553	24.0	0.25
+T000119	554	k1	3	k1	explicit	33	33	385/16	1/16	1/16	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 374 col 1	""	T000119:554	24.0625	0.0625
+T000119	555	k1	3	k1	explicit	33	33	193/8	1/16	1/8	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 375 col 1	""	T000119:555	24.125	0.0625
+T000119	556	k1	3	k1	explicit	33	33	387/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 376 col 1	""	T000119:556	24.1875	0.0625
+T000119	557	k1	3	k1	explicit	33	33	97/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	F4	false	line 377 col 1	""	T000119:557	24.25	0.25
+T000119	558	k2	2	k2	explicit	33	33	97/4	3/16	1/4	false	false	false	E	-1	4	63	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 377 col 2	""	T000119:558	24.25	0.1875
+T000119	559	k3	1	k3	explicit	33	33	97/4	3/16	1/4	false	false	false	G	0	4	67	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 377 col 3	""	T000119:559	24.25	0.1875
+T000119	560	k2	2	k2	explicit	33	33	391/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false		[b-e-a-]	3/4	G2	false	line 378 col 2	""	T000119:560	24.4375	0.0625
+T000119	561	k3	1	k3	explicit	33	33	391/16	1/16	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 378 col 3	""	T000119:561	24.4375	0.0625
+T000119	562	k2	2	k2	explicit	33	33	49/2	0/1	1/2	false	true	false	D	0	4	62		""	""	false		[b-e-a-]	3/4	G2	false	line 379 col 2	""	T000119:562	24.5	0.0
+T000119	563	k1	3	k1	explicit	33	33	49/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false		[b-e-a-]	3/4	F4	false	line 380 col 1	""	T000119:563	24.5	0.25
+T000119	564	k2	2	k2	explicit	33	33	49/2	3/16	1/2	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 380 col 2	""	T000119:564	24.5	0.1875
+T000119	565	k3	1	k3	explicit	33	33	49/2	3/16	1/2	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 380 col 3	""	T000119:565	24.5	0.1875
+T000119	566	k2	2	k2	explicit	33	33	395/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 381 col 2	""	T000119:566	24.6875	0.0625
+T000119	567	k3	1	k3	explicit	33	33	395/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 381 col 3	""	T000119:567	24.6875	0.0625
+T000119	568	k2	2	k2	explicit	34	34	99/4	0/1	0/1	false	true	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 384 col 2	""	T000119:568	24.75	0.0
+T000119	569	k1	3	k1	explicit	34	34	99/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 385 col 1	""	T000119:569	24.75	0.0625
+T000119	570	k2	2	k2	explicit	34	34	99/4	1/4	0/1	false	false	false	D	0	4	62	start	""	""	false		[b-e-a-]	3/4	G2	false	line 385 col 2	""	T000119:570	24.75	0.25
+T000119	571	k3	1	k3	explicit	34	34	99/4	1/4	0/1	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 385 col 3	""	T000119:571	24.75	0.25
+T000119	572	k1	3	k1	explicit	34	34	397/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 386 col 1	""	T000119:572	24.8125	0.0625
+T000119	573	k1	3	k1	explicit	34	34	199/8	1/16	1/8	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 387 col 1	""	T000119:573	24.875	0.0625
+T000119	574	k1	3	k1	explicit	34	34	399/16	1/16	3/16	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 388 col 1	""	T000119:574	24.9375	0.0625
+T000119	575	k1	3	k1	explicit	34	34	25/1	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 389 col 1	""	T000119:575	25.0	0.25
+T000119	576	k2	2	k2	explicit	34	34	25/1	3/16	1/4	false	false	false	D	0	4	62	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 389 col 2	""	T000119:576	25.0	0.1875
+T000119	577	k3	1	k3	explicit	34	34	25/1	1/2	1/4	false	false	false	B	-1	4	70	start	turn	""	false		[b-e-a-]	3/4	G2	false	line 389 col 3	""	T000119:577	25.0	0.5
+T000119	578	k2	2	k2	explicit	34	34	403/16	1/16	7/16	false	false	false	D	0	4	62		""	""	false		[b-e-a-]	3/4	G2	false	line 390 col 2	""	T000119:578	25.1875	0.0625
+T000119	579	k1	3	k1	explicit	34	34	101/4	1/4	1/2	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 391 col 1	""	T000119:579	25.25	0.25
+T000119	580	k2	2	k2	explicit	34	34	101/4	3/16	1/2	false	false	false	G	0	4	67		mordent	""	false		[b-e-a-]	3/4	G2	false	line 391 col 2	""	T000119:580	25.25	0.1875
+T000119	581	k2	2	k2	explicit	34	34	407/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 392 col 2	""	T000119:581	25.4375	0.0625
+T000119	582	k2	2	k2	explicit	35	35	51/2	0/1	0/1	false	true	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 394 col 2	""	T000119:582	25.5	0.0
+T000119	583	k1	3	k1	explicit	35	35	51/2	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 395 col 1	""	T000119:583	25.5	0.0625
+T000119	584	k2	2	k2	explicit	35	35	51/2	1/4	0/1	false	false	false	C	0	4	60	start	""	""	false		[b-e-a-]	3/4	G2	false	line 395 col 2	""	T000119:584	25.5	0.25
+T000119	585	k3	1	k3	explicit	35	35	51/2	1/4	0/1	false	false	false	B	-1	4	70	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 395 col 3	""	T000119:585	25.5	0.25
+T000119	586	k1	3	k1	explicit	35	35	409/16	1/16	1/16	false	false	false	A	-1	2	44		""	""	false		[b-e-a-]	3/4	F4	false	line 396 col 1	""	T000119:586	25.5625	0.0625
+T000119	587	k1	3	k1	explicit	35	35	205/8	1/16	1/8	false	false	false	C	0	3	48		""	""	false		[b-e-a-]	3/4	F4	false	line 397 col 1	""	T000119:587	25.625	0.0625
+T000119	588	k1	3	k1	explicit	35	35	411/16	1/16	3/16	false	false	false	E	-1	3	51		""	""	false		[b-e-a-]	3/4	F4	false	line 398 col 1	""	T000119:588	25.6875	0.0625
+T000119	589	k1	3	k1	explicit	35	35	103/4	1/4	1/4	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 399 col 1	""	T000119:589	25.75	0.25
+T000119	590	k2	2	k2	explicit	35	35	103/4	3/16	1/4	false	false	false	C	0	4	60	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 399 col 2	""	T000119:590	25.75	0.1875
+T000119	591	k3	1	k3	explicit	35	35	103/4	1/2	1/4	false	false	false	A	-1	4	68	start	turn	""	false		[b-e-a-]	3/4	G2	false	line 399 col 3	""	T000119:591	25.75	0.5
+T000119	592	k2	2	k2	explicit	35	35	415/16	1/48	7/16	false	false	false	C	0	4	60		""	""	false		[b-e-a-]	3/4	G2	false	line 400 col 2	""	T000119:592	25.9375	0.020833333333333332
+T000119	593	k2	2	k2	explicit	35	35	623/24	1/48	11/24	false	false	false	D	0	4	62		""	""	false		[b-e-a-]	3/4	G2	false	line 401 col 2	""	T000119:593	25.958333333333332	0.020833333333333332
+T000119	594	k2	2	k2	explicit	35	35	1247/48	1/48	23/48	false	false	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 402 col 2	""	T000119:594	25.979166666666668	0.020833333333333332
+T000119	595	k1	3	k1	explicit	35	35	26/1	1/4	1/2	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 403 col 1	""	T000119:595	26.0	0.25
+T000119	596	k2	2	k2	explicit	35	35	26/1	3/16	1/2	false	false	false	F	0	4	65		mordent	""	false		[b-e-a-]	3/4	G2	false	line 403 col 2	""	T000119:596	26.0	0.1875
+T000119	597	k2	2	k2	explicit	35	35	419/16	1/16	11/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 404 col 2	""	T000119:597	26.1875	0.0625
+T000119	598	k2	2	k2	explicit	36	36	105/4	0/1	0/1	false	true	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 406 col 2	""	T000119:598	26.25	0.0
+T000119	599	k1	3	k1	explicit	36	36	105/4	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 407 col 1	""	T000119:599	26.25	0.0625
+T000119	600	k2	2	k2	explicit	36	36	105/4	1/4	0/1	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	G2	false	line 407 col 2	""	T000119:600	26.25	0.25
+T000119	601	k3	1	k3	explicit	36	36	105/4	1/4	0/1	false	false	false	A	-1	4	68	continue	""	""	false		[b-e-a-]	3/4	G2	false	line 407 col 3	""	T000119:601	26.25	0.25
+T000119	602	k1	3	k1	explicit	36	36	421/16	1/16	1/16	false	false	false	G	0	2	43		""	""	false		[b-e-a-]	3/4	F4	false	line 408 col 1	""	T000119:602	26.3125	0.0625
+T000119	603	k1	3	k1	explicit	36	36	211/8	1/16	1/8	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 409 col 1	""	T000119:603	26.375	0.0625
+T000119	604	k1	3	k1	explicit	36	36	423/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false		[b-e-a-]	3/4	F4	false	line 410 col 1	""	T000119:604	26.4375	0.0625
+T000119	605	k1	3	k1	explicit	36	36	53/2	1/4	1/4	false	false	false	G	0	3	55		""	""	false		[b-e-a-]	3/4	F4	false	line 411 col 1	""	T000119:605	26.5	0.25
+T000119	606	k2	2	k2	explicit	36	36	53/2	1/2	1/4	false	false	false	E	-1	4	63	start	""	""	false		[b-e-a-]	3/4	G2	false	line 411 col 2	""	T000119:606	26.5	0.5
+T000119	607	k3	1	k3	explicit	36	36	53/2	3/16	1/4	false	false	false	A	-1	4	68	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 411 col 3	""	T000119:607	26.5	0.1875
+T000119	608	k3	1	k3	explicit	36	36	427/16	1/48	7/16	false	false	false	G	0	4	67		""	""	false		[b-e-a-]	3/4	G2	false	line 412 col 3	""	T000119:608	26.6875	0.020833333333333332
+T000119	609	k3	1	k3	explicit	36	36	641/24	1/48	11/24	false	false	false	A	-1	4	68		""	""	false		[b-e-a-]	3/4	G2	false	line 413 col 3	""	T000119:609	26.708333333333332	0.020833333333333332
+T000119	610	k3	1	k3	explicit	36	36	1283/48	1/48	23/48	false	false	false	B	-1	4	70		""	""	false		[b-e-a-]	3/4	G2	false	line 414 col 3	""	T000119:610	26.729166666666668	0.020833333333333332
+T000119	611	k1	3	k1	explicit	36	36	107/4	1/4	1/2	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 415 col 1	""	T000119:611	26.75	0.25
+T000119	612	k3	1	k3	explicit	36	36	107/4	3/16	1/2	false	false	false	C	0	5	72		mordent_upper	""	false		[b-e-a-]	3/4	G2	false	line 415 col 3	""	T000119:612	26.75	0.1875
+T000119	613	k3	1	k3	explicit	36	36	431/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 416 col 3	""	T000119:613	26.9375	0.0625
+T000119	614	k3	1	k3	explicit	37	37	27/1	0/1	0/1	false	true	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 418 col 3	""	T000119:614	27.0	0.0
+T000119	615	k1	3	k1	explicit	37	37	27/1	1/16	0/1	true	false	false						""	""	false		[b-e-a-]	3/4	F4	false	line 419 col 1	""	T000119:615	27.0	0.0625
+T000119	616	k2	2	k2	explicit	37	37	27/1	1/4	0/1	false	false	false	E	-1	4	63	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 419 col 2	""	T000119:616	27.0	0.25
+T000119	617	k3	1	k3	explicit	37	37	27/1	1/4	0/1	false	false	false	F	0	4	65	start	""	""	false		[b-e-a-]	3/4	G2	false	line 419 col 3	""	T000119:617	27.0	0.25
+T000119	618	k1	3	k1	explicit	37	37	433/16	1/16	1/16	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 420 col 1	""	T000119:618	27.0625	0.0625
+T000119	619	k1	3	k1	explicit	37	37	217/8	1/16	1/8	false	false	false	F	0	3	53		""	""	false		[b-e-a-]	3/4	F4	false	line 421 col 1	""	T000119:619	27.125	0.0625
+T000119	620	k1	3	k1	explicit	37	37	435/16	1/16	3/16	false	false	false	A	-1	3	56		""	""	false		[b-e-a-]	3/4	F4	false	line 422 col 1	""	T000119:620	27.1875	0.0625
+T000119	621	k2	2	k2	explicit	37	37	109/4	0/1	1/4	false	true	false	E	-1	4	63		""	""	false		[b-e-a-]	3/4	G2	false	line 423 col 2	""	T000119:621	27.25	0.0
+T000119	622	k1	3	k1	explicit	37	37	109/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false		[b-e-a-]	3/4	F4	false	line 424 col 1	""	T000119:622	27.25	0.25
+T000119	623	k2	2	k2	explicit	37	37	109/4	1/2	1/4	false	false	false	D	0	4	62		""	""	false		[b-e-a-]	3/4	G2	false	line 424 col 2	""	T000119:623	27.25	0.5
+T000119	624	k3	1	k3	explicit	37	37	109/4	3/16	1/4	false	false	false	F	0	4	65	stop	""	""	false		[b-e-a-]	3/4	G2	false	line 424 col 3	""	T000119:624	27.25	0.1875
+T000119	625	k3	1	k3	explicit	37	37	439/16	1/16	7/16	false	false	false	F	0	4	65		""	""	false		[b-e-a-]	3/4	G2	false	line 425 col 3	""	T000119:625	27.4375	0.0625
+T000119	626	k1	3	k1	explicit	37	37	55/2	1/4	1/2	false	false	false	B	-1	2	46		""	""	false		[b-e-a-]	3/4	F4	false	line 426 col 1	""	T000119:626	27.5	0.25
+T000119	627	k3	1	k3	explicit	37	37	55/2	3/16	1/2	false	false	false	B	-1	4	70		mordent,turn	""	false		[b-e-a-]	3/4	G2	false	line 426 col 3	""	T000119:627	27.5	0.1875
+T000119	628	k3	1	k3	explicit	37	37	443/16	1/16	11/16	false	false	false	C	0	5	72		""	""	false		[b-e-a-]	3/4	G2	false	line 427 col 3	""	T000119:628	27.6875	0.0625
+T000119	629	k1	3	k1	explicit	38	38	111/4	3/4	0/1	false	false	false	E	-1	2	39		""	""	true		[b-e-a-]	3/4	F4	false	line 429 col 1	""	T000119:629	27.75	0.75
+T000119	630	k2	2	k2	explicit	38	38	111/4	3/4	0/1	false	false	false	E	-1	4	63		""	""	true		[b-e-a-]	3/4	G2	false	line 429 col 2	""	T000119:630	27.75	0.75
+T000119	631	k3	1	k3	explicit	38	38	111/4	3/4	0/1	false	false	false	G	0	4	67		""	""	true		[b-e-a-]	3/4	G2	false	line 429 col 3	""	T000119:631	27.75	0.75

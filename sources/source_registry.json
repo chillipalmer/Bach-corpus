@@ -48,16 +48,18 @@
         "chorale"
       ],
       "editorial_basis": "Bach-Gesellschaft Ausgabe (vol. xxxix)",
-      "licence": "CCARH MuseData licence: academic research, single-user, no derivative editions for distribution",
+      "licence": "Public Domain by permission via C. S. Sapp (2026-12-08), attribution not required",
       "ml_reuse": "Not granted; academic research only",
-      "tier": "restricted_local",
+      "tier": "open_core",
       "version": "1ffbbe6e7b9d (2024-08-19)",
       "voice_identity": "A (spine per voice)",
       "verified_by": "git clone + LICENSE.txt",
       "download": "git clone",
       "id": "musedata-chorales-185",
       "name": "MuseData/Humdrum Bach chorales 185 (cantata chorales)",
-      "access_date": "2026-12-07"
+      "access_date": "2026-12-07",
+      "licence_as_published": "CCARH MuseData licence: academic research, single-user, no derivative editions for distribution",
+      "permission": "sources/permissions/2026-12-08-sapp.md"
     },
     {
       "maintainer": "CCARH",
@@ -72,16 +74,18 @@
         "concerto"
       ],
       "editorial_basis": "Bach-Gesellschaft xix",
-      "licence": "CCARH MuseData licence (restrictive, see above)",
+      "licence": "Public Domain by permission via C. S. Sapp (2026-12-08), attribution not required",
       "ml_reuse": "Not granted",
-      "tier": "restricted_local",
+      "tier": "open_core",
       "version": "ec7aa22c9f27 (2014-06-04)",
       "voice_identity": "A for instrumental parts (13 spines in BWV 1046a)",
       "verified_by": "git clone + LICENSE.txt",
       "download": "git clone",
       "id": "musedata-brandenburg",
       "name": "MuseData/Humdrum Brandenburg Concertos",
-      "access_date": "2026-12-07"
+      "access_date": "2026-12-07",
+      "licence_as_published": "CCARH MuseData licence (restrictive, see above)",
+      "permission": "sources/permissions/2026-12-08-sapp.md"
     },
     {
       "maintainer": "humdrum-tools (encoders: W. Hewlett/CCARH; D. Huron)",
@@ -97,16 +101,18 @@
         "fugue"
       ],
       "editorial_basis": "Bach-Gesellschaft xiv",
-      "licence": "No repo licence; per-file !!!YEC: Copyright 1994/2000 CCARH or David Huron, 'Rights to all derivative editions reserved'",
+      "licence": "Public Domain by permission via C. S. Sapp (2026-12-08), attribution not required",
       "ml_reuse": "Not granted; treat as restricted",
-      "tier": "restricted_local",
+      "tier": "open_core",
       "version": "0b4f4d84b90b (2023-12-10)",
       "voice_identity": "A for fugues: one spine per fugal voice (e.g. C-major fugue 4, C-sharp-minor 5)",
       "verified_by": "git clone + header tally",
       "download": "git clone",
       "id": "humdrum-wtc",
       "name": "Well-Tempered Clavier I & II (KernScores)",
-      "access_date": "2026-12-07"
+      "access_date": "2026-12-07",
+      "licence_as_published": "No repo licence; per-file !!!YEC: Copyright 1994/2000 CCARH or David Huron, 'Rights to all derivative editions reserved'",
+      "permission": "sources/permissions/2026-12-08-sapp.md"
     },
     {
       "maintainer": "humdrum-tools (encoder D. Huron)",
@@ -122,16 +128,18 @@
         "sinfonia"
       ],
       "editorial_basis": "Bach-Gesellschaft",
-      "licence": "Per-file: Copyright 1994 David Huron, rights reserved",
+      "licence": "Public Domain by permission via C. S. Sapp (2026-12-08), attribution not required",
       "ml_reuse": "Not granted",
-      "tier": "restricted_local",
+      "tier": "open_core",
       "version": "93183f6fdb9a (2024-04-01)",
       "voice_identity": "A: 2 spines (inventions), 3 spines (sinfonias)",
       "verified_by": "git clone",
       "download": "git clone",
       "id": "humdrum-inventions",
       "name": "Inventions and Sinfonias (KernScores)",
-      "access_date": "2026-12-07"
+      "access_date": "2026-12-07",
+      "licence_as_published": "Per-file: Copyright 1994 David Huron, rights reserved",
+      "permission": "sources/permissions/2026-12-08-sapp.md"
     },
     {
       "maintainer": "Craig Stuart Sapp",

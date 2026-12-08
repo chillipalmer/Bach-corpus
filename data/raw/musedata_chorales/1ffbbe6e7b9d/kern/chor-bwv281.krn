@@ -1,0 +1,80 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Joh. Seb. Bachs vierstimmige Choralgesänge
+!!!XEN: Four-part Chorales
+!!!OTL: Chorale 28. Christus, der ist mein Leben
+!!!SCT: BWV 281
+!!!SCA: Thematisch-systematisches Verzeichnis der musikalischen Werke Johann Sebastian Bach: Bach-Werke-Verzeichnis (Schmieder)
+!!!YOR: Bach Gesellschaft Edition xxxix
+!!!ENC: Steven Rasmussen
+!!!CDT: 1685/3//-1750/7/28/
+!!!OCY: Deutschland
+!!!YEC: Copyright (c) 1994, 2000 Center for Computer Assisted Research in the Humanities
+!!!YEM: Rights to all derivative editions reserved
+!!!YEN: United States of America
+**kern	**kern	**kern	**kern	**silbe
+*I"[BASSO]	*I"[TENORE]	*I"[ALTO]	*I"[SOPRANO]	*I"[SOPRANO]
+*clefF4	*clefGv2	*clefG2	*clefG2	*
+*k[b-]	*k[b-]	*k[b-]	*k[b-]	*
+*F:	*F:	*F:	*F:	*
+*M4/4	*M4/4	*M4/4	*M4/4	*
+4FF	4A	4c	4f	Chri-
+=1	=1	=1	=1	=1
+4F	4c	4f	4a	-stus,
+4E	4c	4g	4g	der
+4E-	4c	4f	4a	ist
+4D	4d	4f	4b-	mein
+=2	=2	=2	=2	=2
+8CL	4G	8eL	2cc	Le-
+8D	.	8f	.	.
+8E	4c	8g	.	.
+8CJ	.	8eJ	.	.
+4F;	4c;	4f;	4a;	-ben
+4BB-	4B-	4f	4dd	und
+=3	=3	=3	=3	=3
+4AA	4c	4.f	4cc	Ster-
+4GG	8dL	.	4b-	-ben
+.	8B-J	8e	.	.
+8FFL	4c	4.f	4a	mein
+8AAJ	.	.	.	.
+4C	4c	.	4g	Ge-
+.	.	8e	.	.
+=4	=4	=4	=4	=4
+2FF;	2c;	2f;	2a;	-winn;
+4r	4r	4r	4r	.
+4F	4f	4a	4cc	dem
+=5	=5	=5	=5	=5
+4BBn	4f	8aL	4dd	tu'
+.	.	8gJ	.	.
+4C	4e	8gL	4ee	ich
+.	.	16ccL	.	.
+.	.	16b-JJ	.	.
+8DL	8eL	4a	4ff	mich
+8FJ	8dJ	.	.	.
+8AL	4c	4a	4ee	er-
+8GJ	.	.	.	.
+=6	=6	=6	=6	=6
+8FL	4c	4a	2dd	-ge-
+8DJ	.	.	.	.
+4G	4Bn	4g	.	.
+4C;	4e;	4g;	4cc;	-ben,
+4FF	4c	4f	4a	mit
+=7	=7	=7	=7	=7
+4GG	4B-	8fL	4b-	Freud'
+.	.	8eJ	.	.
+4AA	4c	4f	4a	fahr'
+4BB-	4d	4f	4g	ich
+4C	8.cL	4e	4g	da-
+.	16B-Jk	.	.	.
+=8	=8	=8	=8	=8
+2.FF;	2.A;	2.c;	2.f;	-hin.
+==|!	==|!	==|!	==|!	==|!
+*-	*-	*-	*-	*-
+!!!RWG: Key is interpreted using the Humdrum key tool.
+!!!URL-pdf: https://s9.imslp.org/files/imglnks/usimg/6/6b/IMSLP24489-PMLP09471-CCARH_Bach_Chorales.pdf#page=20 Musedata edition
+!!!URL-pdf: https://s9.imslp.org/files/imglnks/usimg/7/7a/IMSLP04155-Bach_-_BGA_253-438.pdf#page=17 	Bach-Gesellschaft Ausgabe, Band 39 (pp.175-276) Leipzig: Breitkopf und Härtel, 1892. Plate B.W. XXXIX.
+!!!END: 1994/05/11
+!!!EMD: Converted from MuseData to Humdrum Dec 19, 2000, by Andreas Kornstaedt using muse2kern.
+!!!EED: Craig Stuart Sapp
+!!!EEV: 2024/03/31
+!!!filter-keyboard: extract -i kern | satb2gs
+!!!title: @{OTL} (@{SCT})

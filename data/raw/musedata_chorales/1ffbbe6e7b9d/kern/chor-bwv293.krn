@@ -1,0 +1,96 @@
+!!!COM: Bach, Johann Sebastian
+!!!OPR: Joh. Seb. Bachs vierstimmige Choralgesänge
+!!!XEN: Four-part Chorales
+!!!OTL: Chorale 40. Der du bist drei in Einigkeit
+!!!SCT: BWV 293
+!!!SCA: Thematisch-systematisches Verzeichnis der musikalischen Werke Johann Sebastian Bach: Bach-Werke-Verzeichnis (Schmieder)
+!!!YOR: Bach Gesellschaft Edition xxxix
+!!!ENC: Steven Rasmussen
+!!!CDT: 1685/3//-1750/7/28/
+!!!OCY: Deutschland
+!!!YEC: Copyright (c) 1994, 2000 Center for Computer Assisted Research in the Humanities
+!!!YEM: Rights to all derivative editions reserved
+!!!YEN: United States of America
+**kern	**kern	**kern	**kern	**silbe
+*I"[BASSO]	*I"[TENORE]	*I"[ALTO]	*I"[SOPRANO]	*I"[SOPRANO]
+*clefF4	*clefGv2	*clefG2	*clefG2	*
+*k[]	*k[]	*k[]	*k[]	*
+*C:	*C:	*C:	*C:	*
+*M4/4	*M4/4	*M4/4	*M4/4	*
+4D	4F	4d	4a	Der
+=1	=1	=1	=1	=1
+4E	4G	(8d	4g	du
+.	.	4c)	.	.
+4G	4G	.	4d	bist
+.	.	16BLL	.	.
+.	.	16c#JJ	.	.
+4D	4A	8dL	4f	drei
+.	.	8cnJ	.	.
+8EL	4G	4B	4g	in
+8DJ	.	.	.	.
+=2	=2	=2	=2	=2
+4C	4G	4e	4a	Ei-
+4D	4F#	8dL	4a	-nig-
+.	.	8cJ	.	.
+4GG;	4D;	4B;	4g;	-keit,
+4D	4Fn	4d	4a	ein
+=3	=3	=3	=3	=3
+4E	4G	(8d	4g	wah-
+.	.	4c)	.	.
+4G	4G	.	4d	-rer
+.	.	16BLL	.	.
+.	.	16c#JJ	.	.
+4D	4A	8dL	4f	Gott
+.	.	8cnJ	.	.
+8EL	4G	4B	4g	von
+8DJ	.	.	.	.
+=4	=4	=4	=4	=4
+4C	4G	4e	4a	E-
+4D	8F#L	4d	4a	-wig-
+.	8cJ	.	.	.
+4GG;	4B;	4d;	4g;	-keit,
+8FL	4c	4f	4a	die
+8EJ	.	.	.	.
+=5	=5	=5	=5	=5
+4D	4d	4f	4b	Sonn'
+4C	4G	8fL	4cc	mit
+.	.	8eJ	.	.
+8FL	16ALL	8eL	4a	dem
+.	16BJJ	.	.	.
+8F#J	(4c	8dJ	.	.
+4G	.	4d	4g	Tag
+.	8B)	.	.	.
+=6	=6	=6	=6	=6
+8CL	8cL	4.e	4g	von
+8C#J	8B-J	.	.	.
+4D	4A	.	4f	uns
+.	.	8d	.	.
+4AA;	4A;	4c#;	4e;	weicht,
+4D	4A	8dL	4f	lass
+.	.	8cnJ	.	.
+=7	=7	=7	=7	=7
+4E	4G	8B	4g	uns
+.	.	(4c	.	.
+4G	4G	.	4d	leuch-
+.	.	16BLL	.	.
+.	.	16c#JJ)	.	.
+4D	4A	8dL	4f	-ten
+.	.	8cnJ	.	.
+8EL	4G	4B	4g	dein
+8DJ	.	.	.	.
+=8	=8	=8	=8	=8
+4C	4G	4e	4a	gött-
+4D	4F#	8dL	4a	-lich
+.	.	8cJ	.	.
+4GG;	4D;	4B;	4g;	Licht.
+==|!	==|!	==|!	==|!	==|!
+*-	*-	*-	*-	*-
+!!!RWG: Key is interpreted using the Humdrum key tool.
+!!!URL-pdf: https://s9.imslp.org/files/imglnks/usimg/6/6b/IMSLP24489-PMLP09471-CCARH_Bach_Chorales.pdf#page=28 Musedata edition
+!!!URL-pdf: https://s9.imslp.org/files/imglnks/usimg/7/7a/IMSLP04155-Bach_-_BGA_253-438.pdf#page=22 	Bach-Gesellschaft Ausgabe, Band 39 (pp.175-276) Leipzig: Breitkopf und Härtel, 1892. Plate B.W. XXXIX.
+!!!END: 1994/05/16
+!!!EMD: Converted from MuseData to Humdrum Dec 19, 2000, by Andreas Kornstaedt using muse2kern.
+!!!EED: Craig Stuart Sapp
+!!!EEV: 2024/03/31
+!!!filter-keyboard: extract -i kern | satb2gs
+!!!title: @{OTL} (@{SCT})

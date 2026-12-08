@@ -1,6 +1,6 @@
 # Phase 1 bulk run: summary
 
-Movements: 991. Transcriptions: 2586 (1309 open, 1277 restricted, 0 failed to convert).
+Movements: 991. Transcriptions: 2586 (1632 open, 954 restricted, 0 failed to convert).
 Comparisons: 3791.
 
 ## Coverage by BWV range
@@ -10,13 +10,13 @@ Comparisons: 3791.
 | Cantatas | 111 | 135 | 135 | 118 | 133 | 118 |
 | Motets | 3 | 4 | 4 | 3 | 4 | 3 |
 | Masses, Passions, Oratorios | 4 | 34 | 34 | 32 | 34 | 32 |
-| Chorales and songs | 195 | 200 | 200 | 184 | 200 | 185 |
+| Chorales and songs | 195 | 200 | 200 | 185 | 200 | 185 |
 | Organ works | 107 | 121 | 120 | 0 | 63 | 0 |
-| Keyboard works | 124 | 311 | 189 | 79 | 80 | 85 |
+| Keyboard works | 124 | 311 | 248 | 84 | 177 | 85 |
 | Lute works | 3 | 3 | 3 | 0 | 3 | 0 |
 | Solo violin, cello, flute | 14 | 85 | 84 | 58 | 43 | 62 |
 | Chamber music | 3 | 8 | 8 | 0 | 5 | 0 |
-| Concertos | 11 | 33 | 18 | 0 | 10 | 0 |
+| Concertos | 11 | 33 | 33 | 0 | 26 | 0 |
 | Orchestral suites | 1 | 1 | 1 | 0 | 0 | 0 |
 | Musical Offering, Art of Fugue | 2 | 27 | 27 | 18 | 27 | 18 |
 | Later additions (BWV 1081+) | 1 | 13 | 13 | 12 | 13 | 12 |
@@ -29,8 +29,8 @@ movements with a single source stay Unverified however clean they are.
 
 | Tier | Quality A | B | C | D | Unverified | Voice A | B | C |
 |---|---|---|---|---|---|---|---|---|
-| open_core | 620 | 277 | 129 | 40 | 243 | 1059 | 136 | 114 |
-| restricted_local | 612 | 326 | 119 | 124 | 96 | 1167 | 59 | 51 |
+| open_core | 821 | 311 | 149 | 47 | 304 | 1374 | 143 | 115 |
+| restricted_local | 411 | 292 | 99 | 117 | 35 | 852 | 52 | 50 |
 
 ## Transcriptions per source
 

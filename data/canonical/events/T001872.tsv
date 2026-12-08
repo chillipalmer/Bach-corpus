@@ -1,0 +1,870 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T001872	0	k1	2	k1	explicit	1	1	0/1	1/4	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 18 col 1	""	T001872:0	0.0	0.25
+T001872	1	k2	1	k2	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 18 col 2	""	T001872:1	0.0	1.0
+T001872	2	k3	1	k3	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 18 col 3	""	T001872:2	0.0	1.0
+T001872	3	k1	2	k1	explicit	1	1	1/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 19 col 1	""	T001872:3	0.25	0.25
+T001872	4	k1	2	k1	explicit	1	1	1/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 20 col 1	""	T001872:4	0.5	0.25
+T001872	5	k1	2	k1	explicit	1	1	3/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false		[]	4/4	F4	false	line 21 col 1	""	T001872:5	0.75	0.25
+T001872	6	k1	2	k1	explicit	2	2	1/1	1/4	0/1	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 23 col 1	""	T001872:6	1.0	0.25
+T001872	7	k2	1	k2	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 23 col 2	""	T001872:7	1.0	1.0
+T001872	8	k3	1	k3	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 23 col 3	""	T001872:8	1.0	1.0
+T001872	9	k1	2	k1	explicit	2	2	5/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	F4	false	line 24 col 1	""	T001872:9	1.25	0.25
+T001872	10	k1	2	k1	explicit	2	2	3/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	F4	false	line 25 col 1	""	T001872:10	1.5	0.125
+T001872	11	k1	2	k1	explicit	2	2	13/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 26 col 1	""	T001872:11	1.625	0.125
+T001872	12	k1	2	k1	explicit	2	2	7/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 27 col 1	""	T001872:12	1.75	0.125
+T001872	13	k1	2	k1	explicit	2	2	15/8	1/8	7/8	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 28 col 1	""	T001872:13	1.875	0.125
+T001872	14	k1	2	k1	explicit	3	3	2/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 30 col 1	""	T001872:14	2.0	0.125
+T001872	15	k2	1	k2	explicit	3	3	2/1	1/4	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 30 col 2	""	T001872:15	2.0	0.25
+T001872	16	k3	1	k3	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 30 col 3	""	T001872:16	2.0	1.0
+T001872	17	k1	2	k1	explicit	3	3	17/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 31 col 1	""	T001872:17	2.125	0.125
+T001872	18	k1	2	k1	explicit	3	3	9/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 32 col 1	""	T001872:18	2.25	0.125
+T001872	19	k2	1	k2	explicit	3	3	9/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 32 col 2	""	T001872:19	2.25	0.25
+T001872	20	k1	2	k1	explicit	3	3	19/8	1/8	3/8	false	false	false	D	1	4	63		""	""	false		[]	4/4	F4	false	line 33 col 1	""	T001872:20	2.375	0.125
+T001872	21	k1	2	k1	explicit	3	3	5/2	1/8	1/2	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 34 col 1	""	T001872:21	2.5	0.125
+T001872	22	k2	1	k2	explicit	3	3	5/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 34 col 2	""	T001872:22	2.5	0.25
+T001872	23	k1	2	k1	explicit	3	3	21/8	1/32	5/8	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 35 col 1	""	T001872:23	2.625	0.03125
+T001872	24	k1	2	k1	explicit	3	3	85/32	1/32	21/32	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 36 col 1	""	T001872:24	2.65625	0.03125
+T001872	25	k1	2	k1	explicit	3	3	43/16	1/32	11/16	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 37 col 1	""	T001872:25	2.6875	0.03125
+T001872	26	k1	2	k1	explicit	3	3	87/32	1/32	23/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 38 col 1	""	T001872:26	2.71875	0.03125
+T001872	27	k1	2	k1	explicit	3	3	11/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 39 col 1	""	T001872:27	2.75	0.125
+T001872	28	k2	1	k2	explicit	3	3	11/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 39 col 2	""	T001872:28	2.75	0.25
+T001872	29	k1	2	k1	explicit	3	3	23/8	1/32	7/8	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 40 col 1	""	T001872:29	2.875	0.03125
+T001872	30	k1	2	k1	explicit	3	3	93/32	1/32	29/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 41 col 1	""	T001872:30	2.90625	0.03125
+T001872	31	k1	2	k1	explicit	3	3	47/16	1/32	15/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 42 col 1	""	T001872:31	2.9375	0.03125
+T001872	32	k1	2	k1	explicit	3	3	95/32	1/32	31/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 43 col 1	""	T001872:32	2.96875	0.03125
+T001872	33	k1	2	k1	explicit	4	4	3/1	1/32	0/1	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 45 col 1	""	T001872:33	3.0	0.03125
+T001872	34	k2	1	k2	explicit	4	4	3/1	1/4	0/1	false	false	false	D	1	4	63		""	""	false		[]	4/4	G2	false	line 45 col 2	""	T001872:34	3.0	0.25
+T001872	35	k3	1	k3	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 45 col 3	""	T001872:35	3.0	1.0
+T001872	36	k1	2	k1	explicit	4	4	97/32	1/32	1/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 46 col 1	""	T001872:36	3.03125	0.03125
+T001872	37	k1	2	k1	explicit	4	4	49/16	1/16	1/16	false	false	false	A	0	3	57	start	""	""	false		[]	4/4	F4	false	line 47 col 1	""	T001872:37	3.0625	0.0625
+T001872	38	k1	2	k1	explicit	4	4	25/8	1/32	1/8	false	false	false	A	0	3	57	stop	""	""	false		[]	4/4	F4	false	line 48 col 1	""	T001872:38	3.125	0.03125
+T001872	39	k1	2	k1	explicit	4	4	101/32	1/32	5/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 49 col 1	""	T001872:39	3.15625	0.03125
+T001872	40	k1	2	k1	explicit	4	4	51/16	1/32	3/16	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 50 col 1	""	T001872:40	3.1875	0.03125
+T001872	41	k1	2	k1	explicit	4	4	103/32	1/32	7/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 51 col 1	""	T001872:41	3.21875	0.03125
+T001872	42	k1	2	k1	explicit	4	4	13/4	1/32	1/4	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 52 col 1	""	T001872:42	3.25	0.03125
+T001872	43	k2	1	k2	explicit	4	4	13/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 52 col 2	""	T001872:43	3.25	0.25
+T001872	44	k1	2	k1	explicit	4	4	105/32	1/32	9/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 53 col 1	""	T001872:44	3.28125	0.03125
+T001872	45	k1	2	k1	explicit	4	4	53/16	1/16	5/16	false	false	false	F	1	3	54	start	""	""	false		[]	4/4	F4	false	line 54 col 1	""	T001872:45	3.3125	0.0625
+T001872	46	k1	2	k1	explicit	4	4	27/8	1/32	3/8	false	false	false	F	1	3	54	stop	""	""	false		[]	4/4	F4	false	line 55 col 1	""	T001872:46	3.375	0.03125
+T001872	47	k1	2	k1	explicit	4	4	109/32	1/32	13/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 56 col 1	""	T001872:47	3.40625	0.03125
+T001872	48	k1	2	k1	explicit	4	4	55/16	1/32	7/16	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 57 col 1	""	T001872:48	3.4375	0.03125
+T001872	49	k1	2	k1	explicit	4	4	111/32	1/32	15/32	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 58 col 1	""	T001872:49	3.46875	0.03125
+T001872	50	k1	2	k1	explicit	4	4	7/2	3/16	1/2	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 59 col 1	""	T001872:50	3.5	0.1875
+T001872	51	k2	1	k2	explicit	4	4	7/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 59 col 2	""	T001872:51	3.5	0.125
+T001872	52	k2	1	k2	explicit	4	4	29/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 60 col 2	""	T001872:52	3.625	0.125
+T001872	53	k1	2	k1	explicit	4	4	59/16	1/32	11/16	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 61 col 1	""	T001872:53	3.6875	0.03125
+T001872	54	k1	2	k1	explicit	4	4	119/32	1/32	23/32	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 62 col 1	""	T001872:54	3.71875	0.03125
+T001872	55	k1	2	k1	explicit	4	4	15/4	3/16	3/4	false	false	false	D	1	3	51		trill	""	false		[]	4/4	F4	false	line 63 col 1	""	T001872:55	3.75	0.1875
+T001872	56	k2	1	k2	explicit	4	4	15/4	1/8	3/4	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 63 col 2	""	T001872:56	3.75	0.125
+T001872	57	k2	1	k2	explicit	4	4	31/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 64 col 2	""	T001872:57	3.875	0.125
+T001872	58	k1	2	k1	explicit	4	4	63/16	1/32	15/16	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 65 col 1	""	T001872:58	3.9375	0.03125
+T001872	59	k1	2	k1	explicit	4	4	127/32	1/32	31/32	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 66 col 1	""	T001872:59	3.96875	0.03125
+T001872	60	k1	2	k1	explicit	5	5	4/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 68 col 1	""	T001872:60	4.0	0.125
+T001872	61	k2	1	k2	explicit	5	5	4/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 68 col 2	""	T001872:61	4.0	0.125
+T001872	62	k3	1	k3	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 68 col 3	""	T001872:62	4.0	1.0
+T001872	63	k1	2	k1	explicit	5	5	33/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	F4	false	line 69 col 1	""	T001872:63	4.125	0.03125
+T001872	64	k2	1	k2	explicit	5	5	33/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 69 col 2	""	T001872:64	4.125	0.125
+T001872	65	k1	2	k1	explicit	5	5	133/32	1/32	5/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 70 col 1	""	T001872:65	4.15625	0.03125
+T001872	66	k1	2	k1	explicit	5	5	67/16	1/32	3/16	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 71 col 1	""	T001872:66	4.1875	0.03125
+T001872	67	k1	2	k1	explicit	5	5	135/32	1/32	7/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 72 col 1	""	T001872:67	4.21875	0.03125
+T001872	68	k1	2	k1	explicit	5	5	17/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 73 col 1	""	T001872:68	4.25	0.125
+T001872	69	k2	1	k2	explicit	5	5	17/4	1/8	1/4	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 73 col 2	""	T001872:69	4.25	0.125
+T001872	70	k1	2	k1	explicit	5	5	35/8	1/32	3/8	true	false	false						""	""	false		[]	4/4	F4	false	line 74 col 1	""	T001872:70	4.375	0.03125
+T001872	71	k2	1	k2	explicit	5	5	35/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 74 col 2	""	T001872:71	4.375	0.125
+T001872	72	k1	2	k1	explicit	5	5	141/32	1/32	13/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 75 col 1	""	T001872:72	4.40625	0.03125
+T001872	73	k1	2	k1	explicit	5	5	71/16	1/32	7/16	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 76 col 1	""	T001872:73	4.4375	0.03125
+T001872	74	k1	2	k1	explicit	5	5	143/32	1/32	15/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 77 col 1	""	T001872:74	4.46875	0.03125
+T001872	75	k1	2	k1	explicit	5	5	9/2	1/8	1/2	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 78 col 1	""	T001872:75	4.5	0.125
+T001872	76	k2	1	k2	explicit	5	5	9/2	1/8	1/2	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 78 col 2	""	T001872:76	4.5	0.125
+T001872	77	k1	2	k1	explicit	5	5	37/8	1/32	5/8	true	false	false						""	""	false		[]	4/4	F4	false	line 79 col 1	""	T001872:77	4.625	0.03125
+T001872	78	k2	1	k2	explicit	5	5	37/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 79 col 2	""	T001872:78	4.625	0.125
+T001872	79	k1	2	k1	explicit	5	5	149/32	1/32	21/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 80 col 1	""	T001872:79	4.65625	0.03125
+T001872	80	k1	2	k1	explicit	5	5	75/16	1/32	11/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 81 col 1	""	T001872:80	4.6875	0.03125
+T001872	81	k1	2	k1	explicit	5	5	151/32	1/32	23/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 82 col 1	""	T001872:81	4.71875	0.03125
+T001872	82	k1	2	k1	explicit	5	5	19/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 83 col 1	""	T001872:82	4.75	0.125
+T001872	83	k2	1	k2	explicit	5	5	19/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 83 col 2	""	T001872:83	4.75	0.125
+T001872	84	k1	2	k1	explicit	5	5	39/8	1/32	7/8	true	false	false						""	""	false		[]	4/4	F4	false	line 84 col 1	""	T001872:84	4.875	0.03125
+T001872	85	k2	1	k2	explicit	5	5	39/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 84 col 2	""	T001872:85	4.875	0.125
+T001872	86	k1	2	k1	explicit	5	5	157/32	1/32	29/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 85 col 1	""	T001872:86	4.90625	0.03125
+T001872	87	k1	2	k1	explicit	5	5	79/16	1/32	15/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 86 col 1	""	T001872:87	4.9375	0.03125
+T001872	88	k1	2	k1	explicit	5	5	159/32	1/32	31/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 87 col 1	""	T001872:88	4.96875	0.03125
+T001872	89	k1	2	k1	explicit	6	6	5/1	3/16	0/1	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 92 col 1	""	T001872:89	5.0	0.1875
+T001872	90	k2	1	k2	explicit	6	6	5/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 92 col 2	""	T001872:90	5.0	0.125
+T001872	91	k2	1	k2.1	explicit	6	6	5/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 92 col 3	""	T001872:91	5.0	0.125
+T001872	92	k3	1	k3	explicit	6	6	5/1	1/4	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 92 col 4	""	T001872:92	5.0	0.25
+T001872	93	k2	1	k2	explicit	6	6	41/8	1/4	1/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 93 col 2	""	T001872:93	5.125	0.25
+T001872	94	k2	1	k2.1	explicit	6	6	41/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 93 col 3	""	T001872:94	5.125	0.125
+T001872	95	k1	2	k1	explicit	6	6	83/16	1/16	3/16	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 94 col 1	""	T001872:95	5.1875	0.0625
+T001872	96	k1	2	k1	explicit	6	6	21/4	1/16	1/4	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 95 col 1	""	T001872:96	5.25	0.0625
+T001872	97	k2	1	k2.1	explicit	6	6	21/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 95 col 3	""	T001872:97	5.25	0.125
+T001872	98	k3	1	k3	explicit	6	6	21/4	1/4	1/4	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 95 col 4	""	T001872:98	5.25	0.25
+T001872	99	k1	2	k1	explicit	6	6	85/16	1/32	5/16	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 96 col 1	""	T001872:99	5.3125	0.03125
+T001872	100	k1	2	k1	explicit	6	6	171/32	1/32	11/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 97 col 1	""	T001872:100	5.34375	0.03125
+T001872	101	k1	2	k1	explicit	6	6	43/8	1/16	3/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 101 col 1	""	T001872:101	5.375	0.0625
+T001872	102	k2	1	k2	explicit	6	6	43/8	1/8	3/8	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 101 col 2	""	T001872:102	5.375	0.125
+T001872	103	k1	2	k1	explicit	6	6	87/16	1/16	7/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 102 col 1	""	T001872:103	5.4375	0.0625
+T001872	104	k1	2	k1	explicit	6	6	11/2	1/4	1/2	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 103 col 1	""	T001872:104	5.5	0.25
+T001872	105	k2	1	k2	explicit	6	6	11/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 103 col 2	""	T001872:105	5.5	0.125
+T001872	106	k3	1	k3	explicit	6	6	11/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 103 col 3	""	T001872:106	5.5	0.25
+T001872	107	k2	1	k2	explicit	6	6	45/8	1/32	5/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 104 col 2	""	T001872:107	5.625	0.03125
+T001872	108	k2	1	k2	explicit	6	6	181/32	1/32	21/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 105 col 2	""	T001872:108	5.65625	0.03125
+T001872	109	k2	1	k2	explicit	6	6	91/16	1/32	11/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 106 col 2	""	T001872:109	5.6875	0.03125
+T001872	110	k2	1	k2	explicit	6	6	183/32	1/32	23/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 107 col 2	""	T001872:110	5.71875	0.03125
+T001872	111	k1	2	k1	explicit	6	6	23/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 108 col 1	""	T001872:111	5.75	0.25
+T001872	112	k2	1	k2	explicit	6	6	23/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 108 col 2	""	T001872:112	5.75	0.125
+T001872	113	k3	1	k3	explicit	6	6	23/4	1/4	3/4	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 108 col 3	""	T001872:113	5.75	0.25
+T001872	114	k2	1	k2	explicit	6	6	47/8	1/32	7/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 109 col 2	""	T001872:114	5.875	0.03125
+T001872	115	k2	1	k2	explicit	6	6	189/32	1/32	29/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 110 col 2	""	T001872:115	5.90625	0.03125
+T001872	116	k2	1	k2	explicit	6	6	95/16	1/32	15/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 111 col 2	""	T001872:116	5.9375	0.03125
+T001872	117	k2	1	k2	explicit	6	6	191/32	1/32	31/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 112 col 2	""	T001872:117	5.96875	0.03125
+T001872	118	k1	2	k1	explicit	7	7	6/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 114 col 1	""	T001872:118	6.0	0.125
+T001872	119	k2	1	k2	explicit	7	7	6/1	1/32	0/1	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 114 col 2	""	T001872:119	6.0	0.03125
+T001872	120	k3	1	k3	explicit	7	7	6/1	1/4	0/1	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 114 col 3	""	T001872:120	6.0	0.25
+T001872	121	k2	1	k2	explicit	7	7	193/32	1/32	1/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 115 col 2	""	T001872:121	6.03125	0.03125
+T001872	122	k2	1	k2	explicit	7	7	97/16	1/16	1/16	false	false	false	D	0	4	62	start	""	""	false		[]	4/4	G2	false	line 116 col 2	""	T001872:122	6.0625	0.0625
+T001872	123	k1	2	k1	explicit	7	7	49/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 117 col 1	""	T001872:123	6.125	0.125
+T001872	124	k2	1	k2	explicit	7	7	49/8	1/32	1/8	false	false	false	D	0	4	62	stop	""	""	false		[]	4/4	G2	false	line 117 col 2	""	T001872:124	6.125	0.03125
+T001872	125	k2	1	k2	explicit	7	7	197/32	1/32	5/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 118 col 2	""	T001872:125	6.15625	0.03125
+T001872	126	k2	1	k2	explicit	7	7	99/16	1/32	3/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 119 col 2	""	T001872:126	6.1875	0.03125
+T001872	127	k2	1	k2	explicit	7	7	199/32	1/32	7/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 120 col 2	""	T001872:127	6.21875	0.03125
+T001872	128	k1	2	k1	explicit	7	7	25/4	1/8	1/4	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 121 col 1	""	T001872:128	6.25	0.125
+T001872	129	k2	1	k2	explicit	7	7	25/4	1/32	1/4	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 121 col 2	""	T001872:129	6.25	0.03125
+T001872	130	k3	1	k3	explicit	7	7	25/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 121 col 3	""	T001872:130	6.25	0.25
+T001872	131	k2	1	k2	explicit	7	7	201/32	1/32	9/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 122 col 2	""	T001872:131	6.28125	0.03125
+T001872	132	k2	1	k2	explicit	7	7	101/16	1/16	5/16	false	false	false	B	0	3	59	start	""	""	false		[]	4/4	G2	false	line 123 col 2	""	T001872:132	6.3125	0.0625
+T001872	133	k1	2	k1	explicit	7	7	51/8	1/8	3/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 124 col 1	""	T001872:133	6.375	0.125
+T001872	134	k2	1	k2	explicit	7	7	51/8	1/32	3/8	false	false	false	B	0	3	59	stop	""	""	false		[]	4/4	G2	false	line 124 col 2	""	T001872:134	6.375	0.03125
+T001872	135	k2	1	k2	explicit	7	7	205/32	1/32	13/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 125 col 2	""	T001872:135	6.40625	0.03125
+T001872	136	k2	1	k2	explicit	7	7	103/16	1/32	7/16	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 126 col 2	""	T001872:136	6.4375	0.03125
+T001872	137	k2	1	k2	explicit	7	7	207/32	1/32	15/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	G2	false	line 127 col 2	""	T001872:137	6.46875	0.03125
+T001872	138	k1	2	k1	explicit	7	7	13/2	1/8	1/2	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 128 col 1	""	T001872:138	6.5	0.125
+T001872	139	k2	1	k2	explicit	7	7	13/2	3/16	1/2	false	false	false	E	0	3	52		""	""	false		[]	4/4	G2	false	line 128 col 2	""	T001872:139	6.5	0.1875
+T001872	140	k3	1	k3	explicit	7	7	13/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 128 col 3	""	T001872:140	6.5	0.125
+T001872	141	k1	2	k1	explicit	7	7	53/8	1/8	5/8	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 129 col 1	""	T001872:141	6.625	0.125
+T001872	142	k3	1	k3	explicit	7	7	53/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 129 col 3	""	T001872:142	6.625	0.125
+T001872	143	k2	1	k2	explicit	7	7	107/16	1/32	11/16	false	false	false	F	1	3	54		""	""	false		[]	4/4	G2	false	line 130 col 2	""	T001872:143	6.6875	0.03125
+T001872	144	k2	1	k2	explicit	7	7	215/32	1/32	23/32	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 131 col 2	""	T001872:144	6.71875	0.03125
+T001872	145	k1	2	k1	explicit	7	7	27/4	1/4	3/4	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 132 col 1	""	T001872:145	6.75	0.25
+T001872	146	k2	1	k2	explicit	7	7	27/4	3/16	3/4	false	false	false	G	1	3	56		trill	""	false		[]	4/4	G2	false	line 132 col 2	""	T001872:146	6.75	0.1875
+T001872	147	k3	1	k3	explicit	7	7	27/4	1/8	3/4	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 132 col 3	""	T001872:147	6.75	0.125
+T001872	148	k3	1	k3	explicit	7	7	55/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 133 col 3	""	T001872:148	6.875	0.125
+T001872	149	k2	1	k2	explicit	7	7	111/16	1/32	15/16	false	false	false	F	1	3	54		""	""	false		[]	4/4	G2	false	line 134 col 2	""	T001872:149	6.9375	0.03125
+T001872	150	k2	1	k2	explicit	7	7	223/32	1/32	31/32	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 135 col 2	""	T001872:150	6.96875	0.03125
+T001872	151	k1	2	k1	explicit	8	8	7/1	1/8	0/1	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 137 col 1	""	T001872:151	7.0	0.125
+T001872	152	k2	1	k2	explicit	8	8	7/1	1/8	0/1	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 137 col 2	""	T001872:152	7.0	0.125
+T001872	153	k3	1	k3	explicit	8	8	7/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 137 col 3	""	T001872:153	7.0	0.125
+T001872	154	k1	2	k1	explicit	8	8	57/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	F4	false	line 138 col 1	""	T001872:154	7.125	0.125
+T001872	155	k2	1	k2	explicit	8	8	57/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 138 col 2	""	T001872:155	7.125	0.03125
+T001872	156	k3	1	k3	explicit	8	8	57/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 138 col 3	""	T001872:156	7.125	0.125
+T001872	157	k2	1	k2	explicit	8	8	229/32	1/32	5/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 139 col 2	""	T001872:157	7.15625	0.03125
+T001872	158	k2	1	k2	explicit	8	8	115/16	1/32	3/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 140 col 2	""	T001872:158	7.1875	0.03125
+T001872	159	k2	1	k2	explicit	8	8	231/32	1/32	7/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 141 col 2	""	T001872:159	7.21875	0.03125
+T001872	160	k1	2	k1	explicit	8	8	29/4	1/8	1/4	true	false	false						""	""	false		[]	4/4	F4	false	line 142 col 1	""	T001872:160	7.25	0.125
+T001872	161	k2	1	k2	explicit	8	8	29/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 142 col 2	""	T001872:161	7.25	0.125
+T001872	162	k3	1	k3	explicit	8	8	29/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 142 col 3	""	T001872:162	7.25	0.125
+T001872	163	k1	2	k1	explicit	8	8	59/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 143 col 1	""	T001872:163	7.375	0.125
+T001872	164	k2	1	k2	explicit	8	8	59/8	1/32	3/8	true	false	false						""	""	false		[]	4/4	G2	false	line 143 col 2	""	T001872:164	7.375	0.03125
+T001872	165	k3	1	k3	explicit	8	8	59/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 143 col 3	""	T001872:165	7.375	0.125
+T001872	166	k2	1	k2	explicit	8	8	237/32	1/32	13/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 144 col 2	""	T001872:166	7.40625	0.03125
+T001872	167	k2	1	k2	explicit	8	8	119/16	1/32	7/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 145 col 2	""	T001872:167	7.4375	0.03125
+T001872	168	k2	1	k2	explicit	8	8	239/32	1/32	15/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 146 col 2	""	T001872:168	7.46875	0.03125
+T001872	169	k1	2	k1	explicit	8	8	15/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 147 col 1	""	T001872:169	7.5	0.125
+T001872	170	k2	1	k2	explicit	8	8	15/2	1/8	1/2	false	false	false	G	0	3	55		""	""	false		[]	4/4	G2	false	line 147 col 2	""	T001872:170	7.5	0.125
+T001872	171	k3	1	k3	explicit	8	8	15/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 147 col 3	""	T001872:171	7.5	0.125
+T001872	172	k1	2	k1	explicit	8	8	61/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	F4	false	line 148 col 1	""	T001872:172	7.625	0.125
+T001872	173	k2	1	k2	explicit	8	8	61/8	1/32	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 148 col 2	""	T001872:173	7.625	0.03125
+T001872	174	k3	1	k3	explicit	8	8	61/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 148 col 3	""	T001872:174	7.625	0.125
+T001872	175	k2	1	k2	explicit	8	8	245/32	1/32	21/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	G2	false	line 149 col 2	""	T001872:175	7.65625	0.03125
+T001872	176	k2	1	k2	explicit	8	8	123/16	1/32	11/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 150 col 2	""	T001872:176	7.6875	0.03125
+T001872	177	k2	1	k2	explicit	8	8	247/32	1/32	23/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 151 col 2	""	T001872:177	7.71875	0.03125
+T001872	178	k1	2	k1	explicit	8	8	31/4	1/8	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 152 col 1	""	T001872:178	7.75	0.125
+T001872	179	k2	1	k2	explicit	8	8	31/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 152 col 2	""	T001872:179	7.75	0.125
+T001872	180	k3	1	k3	explicit	8	8	31/4	1/8	3/4	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 152 col 3	""	T001872:180	7.75	0.125
+T001872	181	k1	2	k1	explicit	8	8	63/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 153 col 1	""	T001872:181	7.875	0.125
+T001872	182	k2	1	k2	explicit	8	8	63/8	1/32	7/8	true	false	false						""	""	false		[]	4/4	G2	false	line 153 col 2	""	T001872:182	7.875	0.03125
+T001872	183	k3	1	k3	explicit	8	8	63/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 153 col 3	""	T001872:183	7.875	0.125
+T001872	184	k2	1	k2	explicit	8	8	253/32	1/32	29/32	false	false	false	B	-1	3	58		""	""	false		[]	4/4	G2	false	line 154 col 2	""	T001872:184	7.90625	0.03125
+T001872	185	k2	1	k2	explicit	8	8	127/16	1/32	15/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 155 col 2	""	T001872:185	7.9375	0.03125
+T001872	186	k2	1	k2	explicit	8	8	255/32	1/32	31/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	G2	false	line 156 col 2	""	T001872:186	7.96875	0.03125
+T001872	187	k1	2	k1	explicit	9	9	8/1	1/8	0/1	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 158 col 1	""	T001872:187	8.0	0.125
+T001872	188	k2	1	k2	explicit	9	9	8/1	1/16	0/1	false	false	false	F	0	3	53		""	""	false		[]	4/4	G2	false	line 158 col 2	""	T001872:188	8.0	0.0625
+T001872	189	k3	1	k3	explicit	9	9	8/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 158 col 3	""	T001872:189	8.0	0.125
+T001872	190	k2	1	k2	explicit	9	9	129/16	1/8	1/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 159 col 2	""	T001872:190	8.0625	0.125
+T001872	191	k1	2	k1	explicit	9	9	65/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 160 col 1	""	T001872:191	8.125	0.125
+T001872	192	k3	1	k3	explicit	9	9	65/8	1/8	1/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 160 col 3	""	T001872:192	8.125	0.125
+T001872	193	k2	1	k2	explicit	9	9	131/16	1/16	3/16	false	false	false	F	0	4	65	start	""	""	false		[]	4/4	G2	false	line 161 col 2	""	T001872:193	8.1875	0.0625
+T001872	194	k1	2	k1	explicit	9	9	33/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 162 col 1	""	T001872:194	8.25	0.125
+T001872	195	k2	1	k2	explicit	9	9	33/4	1/32	1/4	false	false	false	F	0	4	65	stop	""	""	false		[]	4/4	G2	false	line 162 col 2	""	T001872:195	8.25	0.03125
+T001872	196	k3	1	k3	explicit	9	9	33/4	1/4	1/4	false	false	false	C	0	5	72	start	""	""	false		[]	4/4	G2	false	line 162 col 3	""	T001872:196	8.25	0.25
+T001872	197	k2	1	k2	explicit	9	9	265/32	1/32	9/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 163 col 2	""	T001872:197	8.28125	0.03125
+T001872	198	k2	1	k2	explicit	9	9	133/16	1/32	5/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 164 col 2	""	T001872:198	8.3125	0.03125
+T001872	199	k2	1	k2	explicit	9	9	267/32	1/32	11/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 165 col 2	""	T001872:199	8.34375	0.03125
+T001872	200	k1	2	k1	explicit	9	9	67/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 166 col 1	""	T001872:200	8.375	0.125
+T001872	201	k2	1	k2	explicit	9	9	67/8	1/32	3/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 166 col 2	""	T001872:201	8.375	0.03125
+T001872	202	k2	1	k2	explicit	9	9	269/32	1/32	13/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 167 col 2	""	T001872:202	8.40625	0.03125
+T001872	203	k2	1	k2	explicit	9	9	135/16	1/32	7/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 168 col 2	""	T001872:203	8.4375	0.03125
+T001872	204	k2	1	k2	explicit	9	9	271/32	1/32	15/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 169 col 2	""	T001872:204	8.46875	0.03125
+T001872	205	k1	2	k1	explicit	9	9	17/2	1/8	1/2	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 170 col 1	""	T001872:205	8.5	0.125
+T001872	206	k2	1	k2	explicit	9	9	17/2	1/4	1/2	false	false	false	D	0	4	62	start	""	""	false		[]	4/4	G2	false	line 170 col 2	""	T001872:206	8.5	0.25
+T001872	207	k3	1	k3	explicit	9	9	17/2	1/32	1/2	false	false	false	C	0	5	72	stop	""	""	false		[]	4/4	G2	false	line 170 col 3	""	T001872:207	8.5	0.03125
+T001872	208	k3	1	k3	explicit	9	9	273/32	1/32	17/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 171 col 3	""	T001872:208	8.53125	0.03125
+T001872	209	k3	1	k3	explicit	9	9	137/16	1/32	9/16	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 172 col 3	""	T001872:209	8.5625	0.03125
+T001872	210	k3	1	k3	explicit	9	9	275/32	1/32	19/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 173 col 3	""	T001872:210	8.59375	0.03125
+T001872	211	k1	2	k1	explicit	9	9	69/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 174 col 1	""	T001872:211	8.625	0.125
+T001872	212	k3	1	k3	explicit	9	9	69/8	1/32	5/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 174 col 3	""	T001872:212	8.625	0.03125
+T001872	213	k3	1	k3	explicit	9	9	277/32	1/32	21/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 175 col 3	""	T001872:213	8.65625	0.03125
+T001872	214	k3	1	k3	explicit	9	9	139/16	1/32	11/16	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 176 col 3	""	T001872:214	8.6875	0.03125
+T001872	215	k3	1	k3	explicit	9	9	279/32	1/32	23/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 177 col 3	""	T001872:215	8.71875	0.03125
+T001872	216	k1	2	k1	explicit	9	9	35/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 178 col 1	""	T001872:216	8.75	0.125
+T001872	217	k2	1	k2	explicit	9	9	35/4	1/32	3/4	false	false	false	D	0	4	62	stop	""	""	false		[]	4/4	G2	false	line 178 col 2	""	T001872:217	8.75	0.03125
+T001872	218	k3	1	k3	explicit	9	9	35/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 178 col 3	""	T001872:218	8.75	0.25
+T001872	219	k2	1	k2	explicit	9	9	281/32	1/32	25/32	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 179 col 2	""	T001872:219	8.78125	0.03125
+T001872	220	k2	1	k2	explicit	9	9	141/16	1/32	13/16	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 180 col 2	""	T001872:220	8.8125	0.03125
+T001872	221	k2	1	k2	explicit	9	9	283/32	1/32	27/32	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 181 col 2	""	T001872:221	8.84375	0.03125
+T001872	222	k1	2	k1	explicit	9	9	71/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 182 col 1	""	T001872:222	8.875	0.125
+T001872	223	k2	1	k2	explicit	9	9	71/8	1/32	7/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 182 col 2	""	T001872:223	8.875	0.03125
+T001872	224	k2	1	k2	explicit	9	9	285/32	1/32	29/32	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 183 col 2	""	T001872:224	8.90625	0.03125
+T001872	225	k2	1	k2	explicit	9	9	143/16	1/32	15/16	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 184 col 2	""	T001872:225	8.9375	0.03125
+T001872	226	k2	1	k2	explicit	9	9	287/32	1/32	31/32	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 185 col 2	""	T001872:226	8.96875	0.03125
+T001872	227	k1	2	k1	explicit	10	10	9/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 187 col 1	""	T001872:227	9.0	0.25
+T001872	228	k2	1	k2	explicit	10	10	9/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 187 col 2	""	T001872:228	9.0	0.125
+T001872	229	k3	1	k3	explicit	10	10	9/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 187 col 3	""	T001872:229	9.0	0.125
+T001872	230	k2	1	k2	explicit	10	10	73/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false		[]	4/4	G2	false	line 188 col 2	""	T001872:230	9.125	0.125
+T001872	231	k3	1	k3	explicit	10	10	73/8	1/32	1/8	false	false	false	C	0	6	84		""	""	false		[]	4/4	G2	false	line 188 col 3	""	T001872:231	9.125	0.03125
+T001872	232	k3	1	k3	explicit	10	10	293/32	1/32	5/32	false	false	false	B	0	5	83		""	""	false		[]	4/4	G2	false	line 189 col 3	""	T001872:232	9.15625	0.03125
+T001872	233	k3	1	k3	explicit	10	10	147/16	1/32	3/16	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 190 col 3	""	T001872:233	9.1875	0.03125
+T001872	234	k3	1	k3	explicit	10	10	295/32	1/32	7/32	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 191 col 3	""	T001872:234	9.21875	0.03125
+T001872	235	k1	2	k1	explicit	10	10	37/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 192 col 1	""	T001872:235	9.25	0.25
+T001872	236	k2	1	k2	explicit	10	10	37/4	1/8	1/4	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 192 col 2	""	T001872:236	9.25	0.125
+T001872	237	k3	1	k3	explicit	10	10	37/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 192 col 3	""	T001872:237	9.25	0.125
+T001872	238	k2	1	k2	explicit	10	10	75/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 193 col 2	""	T001872:238	9.375	0.125
+T001872	239	k3	1	k3	explicit	10	10	75/8	1/32	3/8	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 193 col 3	""	T001872:239	9.375	0.03125
+T001872	240	k3	1	k3	explicit	10	10	301/32	1/32	13/32	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 194 col 3	""	T001872:240	9.40625	0.03125
+T001872	241	k3	1	k3	explicit	10	10	151/16	1/32	7/16	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 195 col 3	""	T001872:241	9.4375	0.03125
+T001872	242	k3	1	k3	explicit	10	10	303/32	1/32	15/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 196 col 3	""	T001872:242	9.46875	0.03125
+T001872	243	k1	2	k1	explicit	10	10	19/2	1/4	1/2	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 197 col 1	""	T001872:243	9.5	0.25
+T001872	244	k2	1	k2	explicit	10	10	19/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 197 col 2	""	T001872:244	9.5	0.125
+T001872	245	k3	1	k3	explicit	10	10	19/2	1/32	1/2	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 197 col 3	""	T001872:245	9.5	0.03125
+T001872	246	k3	1	k3	explicit	10	10	305/32	1/32	17/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 198 col 3	""	T001872:246	9.53125	0.03125
+T001872	247	k3	1	k3	explicit	10	10	153/16	1/16	9/16	false	false	false	F	0	5	77	start	""	""	false		[]	4/4	G2	false	line 199 col 3	""	T001872:247	9.5625	0.0625
+T001872	248	k2	1	k2	explicit	10	10	77/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 200 col 2	""	T001872:248	9.625	0.125
+T001872	249	k3	1	k3	explicit	10	10	77/8	1/32	5/8	false	false	false	F	0	5	77	stop	""	""	false		[]	4/4	G2	false	line 200 col 3	""	T001872:249	9.625	0.03125
+T001872	250	k3	1	k3	explicit	10	10	309/32	1/32	21/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 201 col 3	""	T001872:250	9.65625	0.03125
+T001872	251	k3	1	k3	explicit	10	10	155/16	1/32	11/16	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 202 col 3	""	T001872:251	9.6875	0.03125
+T001872	252	k3	1	k3	explicit	10	10	311/32	1/32	23/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 203 col 3	""	T001872:252	9.71875	0.03125
+T001872	253	k1	2	k1	explicit	10	10	39/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 204 col 1	""	T001872:253	9.75	0.25
+T001872	254	k2	1	k2	explicit	10	10	39/4	1/8	3/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 204 col 2	""	T001872:254	9.75	0.125
+T001872	255	k3	1	k3	explicit	10	10	39/4	1/32	3/4	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 204 col 3	""	T001872:255	9.75	0.03125
+T001872	256	k3	1	k3	explicit	10	10	313/32	1/32	25/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 205 col 3	""	T001872:256	9.78125	0.03125
+T001872	257	k3	1	k3	explicit	10	10	157/16	1/16	13/16	false	false	false	D	0	5	74	start	""	""	false		[]	4/4	G2	false	line 206 col 3	""	T001872:257	9.8125	0.0625
+T001872	258	k2	1	k2	explicit	10	10	79/8	1/8	7/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 207 col 2	""	T001872:258	9.875	0.125
+T001872	259	k3	1	k3	explicit	10	10	79/8	1/32	7/8	false	false	false	D	0	5	74	stop	""	""	false		[]	4/4	G2	false	line 207 col 3	""	T001872:259	9.875	0.03125
+T001872	260	k3	1	k3	explicit	10	10	317/32	1/32	29/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 208 col 3	""	T001872:260	9.90625	0.03125
+T001872	261	k3	1	k3	explicit	10	10	159/16	1/32	15/16	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 209 col 3	""	T001872:261	9.9375	0.03125
+T001872	262	k3	1	k3	explicit	10	10	319/32	1/32	31/32	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 210 col 3	""	T001872:262	9.96875	0.03125
+T001872	263	k1	2	k1	explicit	11	11	10/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 212 col 1	""	T001872:263	10.0	0.125
+T001872	264	k2	1	k2	explicit	11	11	10/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 212 col 2	""	T001872:264	10.0	0.125
+T001872	265	k3	1	k3	explicit	11	11	10/1	3/16	0/1	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 212 col 3	""	T001872:265	10.0	0.1875
+T001872	266	k1	2	k1	explicit	11	11	81/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 213 col 1	""	T001872:266	10.125	0.125
+T001872	267	k2	1	k2	explicit	11	11	81/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 213 col 2	""	T001872:267	10.125	0.125
+T001872	268	k3	1	k3	explicit	11	11	163/16	1/32	3/16	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 214 col 3	""	T001872:268	10.1875	0.03125
+T001872	269	k3	1	k3	explicit	11	11	327/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 215 col 3	""	T001872:269	10.21875	0.03125
+T001872	270	k1	2	k1	explicit	11	11	41/4	1/8	1/4	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 216 col 1	""	T001872:270	10.25	0.125
+T001872	271	k2	1	k2	explicit	11	11	41/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 216 col 2	""	T001872:271	10.25	0.125
+T001872	272	k3	1	k3	explicit	11	11	41/4	3/16	1/4	false	false	false	B	0	4	71		trill	""	false		[]	4/4	G2	false	line 216 col 3	""	T001872:272	10.25	0.1875
+T001872	273	k1	2	k1	explicit	11	11	83/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 217 col 1	""	T001872:273	10.375	0.125
+T001872	274	k2	1	k2	explicit	11	11	83/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 217 col 2	""	T001872:274	10.375	0.125
+T001872	275	k3	1	k3	explicit	11	11	167/16	1/32	7/16	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 218 col 3	""	T001872:275	10.4375	0.03125
+T001872	276	k3	1	k3	explicit	11	11	335/32	1/32	15/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 219 col 3	""	T001872:276	10.46875	0.03125
+T001872	277	k1	2	k1	explicit	11	11	21/2	3/16	1/2	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 220 col 1	""	T001872:277	10.5	0.1875
+T001872	278	k2	1	k2	explicit	11	11	21/2	1/8	1/2	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 220 col 2	""	T001872:278	10.5	0.125
+T001872	279	k3	1	k3	explicit	11	11	21/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 220 col 3	""	T001872:279	10.5	0.25
+T001872	280	k2	1	k2	explicit	11	11	85/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 221 col 2	""	T001872:280	10.625	0.125
+T001872	281	k1	2	k1	explicit	11	11	171/16	1/32	11/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 222 col 1	""	T001872:281	10.6875	0.03125
+T001872	282	k1	2	k1	explicit	11	11	343/32	1/32	23/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 223 col 1	""	T001872:282	10.71875	0.03125
+T001872	283	k1	2	k1	explicit	11	11	43/4	3/16	3/4	false	false	false	F	1	3	54		trill	""	false		[]	4/4	F4	false	line 224 col 1	""	T001872:283	10.75	0.1875
+T001872	284	k2	1	k2	explicit	11	11	43/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 224 col 2	""	T001872:284	10.75	0.125
+T001872	285	k3	1	k3	explicit	11	11	43/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 224 col 3	""	T001872:285	10.75	0.25
+T001872	286	k2	1	k2	explicit	11	11	87/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 225 col 2	""	T001872:286	10.875	0.125
+T001872	287	k1	2	k1	explicit	11	11	175/16	1/32	15/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 226 col 1	""	T001872:287	10.9375	0.03125
+T001872	288	k1	2	k1	explicit	11	11	351/32	1/32	31/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 227 col 1	""	T001872:288	10.96875	0.03125
+T001872	289	k1	2	k1	explicit	12	12	11/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 229 col 1	""	T001872:289	11.0	0.125
+T001872	290	k2	1	k2	explicit	12	12	11/1	3/16	0/1	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 229 col 2	""	T001872:290	11.0	0.1875
+T001872	291	k3	1	k3	explicit	12	12	11/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 229 col 3	""	T001872:291	11.0	0.125
+T001872	292	k1	2	k1	explicit	12	12	89/8	1/8	1/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 230 col 1	""	T001872:292	11.125	0.125
+T001872	293	k3	1	k3	explicit	12	12	89/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 230 col 3	""	T001872:293	11.125	0.125
+T001872	294	k2	1	k2	explicit	12	12	179/16	1/32	3/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 231 col 2	""	T001872:294	11.1875	0.03125
+T001872	295	k2	1	k2	explicit	12	12	359/32	1/32	7/32	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 232 col 2	""	T001872:295	11.21875	0.03125
+T001872	296	k1	2	k1	explicit	12	12	45/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 233 col 1	""	T001872:296	11.25	0.25
+T001872	297	k2	1	k2	explicit	12	12	45/4	3/16	1/4	false	false	false	C	1	4	61		trill	""	false		[]	4/4	G2	false	line 233 col 2	""	T001872:297	11.25	0.1875
+T001872	298	k3	1	k3	explicit	12	12	45/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 233 col 3	""	T001872:298	11.25	0.125
+T001872	299	k3	1	k3	explicit	12	12	91/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 234 col 3	""	T001872:299	11.375	0.125
+T001872	300	k2	1	k2	explicit	12	12	183/16	1/32	7/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 235 col 2	""	T001872:300	11.4375	0.03125
+T001872	301	k2	1	k2	explicit	12	12	367/32	1/32	15/32	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 236 col 2	""	T001872:301	11.46875	0.03125
+T001872	302	k1	2	k1	explicit	12	12	23/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	F4	false	line 237 col 1	""	T001872:302	11.5	0.125
+T001872	303	k2	1	k2	explicit	12	12	23/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 237 col 2	""	T001872:303	11.5	0.25
+T001872	304	k3	1	k3	explicit	12	12	23/2	3/16	1/2	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 237 col 3	""	T001872:304	11.5	0.1875
+T001872	305	k1	2	k1	explicit	12	12	93/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 238 col 1	""	T001872:305	11.625	0.125
+T001872	306	k3	1	k3	explicit	12	12	187/16	1/32	11/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 239 col 3	""	T001872:306	11.6875	0.03125
+T001872	307	k3	1	k3	explicit	12	12	375/32	1/32	23/32	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 240 col 3	""	T001872:307	11.71875	0.03125
+T001872	308	k1	2	k1	explicit	12	12	47/4	1/8	3/4	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 241 col 1	""	T001872:308	11.75	0.125
+T001872	309	k2	1	k2	explicit	12	12	47/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 241 col 2	""	T001872:309	11.75	0.25
+T001872	310	k3	1	k3	explicit	12	12	47/4	3/16	3/4	false	false	false	G	1	4	68		trill	""	false		[]	4/4	G2	false	line 241 col 3	""	T001872:310	11.75	0.1875
+T001872	311	k1	2	k1	explicit	12	12	95/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 242 col 1	""	T001872:311	11.875	0.125
+T001872	312	k3	1	k3	explicit	12	12	191/16	1/32	15/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 243 col 3	""	T001872:312	11.9375	0.03125
+T001872	313	k3	1	k3	explicit	12	12	383/32	1/32	31/32	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 244 col 3	""	T001872:313	11.96875	0.03125
+T001872	314	k1	2	k1	explicit	13	13	12/1	1/8	0/1	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 246 col 1	""	T001872:314	12.0	0.125
+T001872	315	k2	1	k2	explicit	13	13	12/1	1/4	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 246 col 2	""	T001872:315	12.0	0.25
+T001872	316	k3	1	k3	explicit	13	13	12/1	1/16	0/1	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 246 col 3	""	T001872:316	12.0	0.0625
+T001872	317	k3	1	k3	explicit	13	13	193/16	1/32	1/16	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 247 col 3	""	T001872:317	12.0625	0.03125
+T001872	318	k3	1	k3	explicit	13	13	387/32	1/32	3/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 248 col 3	""	T001872:318	12.09375	0.03125
+T001872	319	k1	2	k1	explicit	13	13	97/8	1/8	1/8	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 249 col 1	""	T001872:319	12.125	0.125
+T001872	320	k3	1	k3	explicit	13	13	97/8	1/32	1/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 249 col 3	""	T001872:320	12.125	0.03125
+T001872	321	k3	1	k3	explicit	13	13	389/32	1/32	5/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 250 col 3	""	T001872:321	12.15625	0.03125
+T001872	322	k3	1	k3	explicit	13	13	195/16	1/32	3/16	false	false	false	F	1	5	78		""	""	false		[]	4/4	G2	false	line 251 col 3	""	T001872:322	12.1875	0.03125
+T001872	323	k3	1	k3	explicit	13	13	391/32	1/32	7/32	false	false	false	G	1	5	80		""	""	false		[]	4/4	G2	false	line 252 col 3	""	T001872:323	12.21875	0.03125
+T001872	324	k1	2	k1	explicit	13	13	49/4	1/8	1/4	false	false	false	F	1	2	42		""	""	false		[]	4/4	F4	false	line 253 col 1	""	T001872:324	12.25	0.125
+T001872	325	k2	1	k2	explicit	13	13	49/4	1/16	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 253 col 2	""	T001872:325	12.25	0.0625
+T001872	326	k3	1	k3	explicit	13	13	49/4	1/4	1/4	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 253 col 3	""	T001872:326	12.25	0.25
+T001872	327	k2	1	k2	explicit	13	13	197/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 254 col 2	""	T001872:327	12.3125	0.0625
+T001872	328	k1	2	k1	explicit	13	13	99/8	1/8	3/8	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 255 col 1	""	T001872:328	12.375	0.125
+T001872	329	k2	1	k2	explicit	13	13	99/8	1/16	3/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 255 col 2	""	T001872:329	12.375	0.0625
+T001872	330	k2	1	k2	explicit	13	13	199/16	1/16	7/16	false	false	false	F	1	5	78	start	""	""	false		[]	4/4	G2	false	line 256 col 2	""	T001872:330	12.4375	0.0625
+T001872	331	k1	2	k1	explicit	13	13	25/2	1/8	1/2	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 257 col 1	""	T001872:331	12.5	0.125
+T001872	332	k2	1	k2	explicit	13	13	25/2	1/16	1/2	false	false	false	F	1	5	78	stop	""	""	false		[]	4/4	G2	false	line 257 col 2	""	T001872:332	12.5	0.0625
+T001872	333	k3	1	k3	explicit	13	13	25/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 257 col 3	""	T001872:333	12.5	0.25
+T001872	334	k2	1	k2	explicit	13	13	201/16	1/16	9/16	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 258 col 2	""	T001872:334	12.5625	0.0625
+T001872	335	k1	2	k1	explicit	13	13	101/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	F4	false	line 259 col 1	""	T001872:335	12.625	0.125
+T001872	336	k2	1	k2	explicit	13	13	101/8	1/32	5/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 259 col 2	""	T001872:336	12.625	0.03125
+T001872	337	k2	1	k2	explicit	13	13	405/32	1/32	21/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 260 col 2	""	T001872:337	12.65625	0.03125
+T001872	338	k2	1	k2	explicit	13	13	203/16	1/32	11/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 261 col 2	""	T001872:338	12.6875	0.03125
+T001872	339	k2	1	k2	explicit	13	13	407/32	1/32	23/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 262 col 2	""	T001872:339	12.71875	0.03125
+T001872	340	k1	2	k1	explicit	13	13	51/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 263 col 1	""	T001872:340	12.75	0.25
+T001872	341	k2	1	k2	explicit	13	13	51/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 263 col 2	""	T001872:341	12.75	0.125
+T001872	342	k3	1	k3	explicit	13	13	51/4	1/4	3/4	false	false	false	C	0	6	84		""	""	false		[]	4/4	G2	false	line 263 col 3	""	T001872:342	12.75	0.25
+T001872	343	k2	1	k2	explicit	13	13	103/8	1/32	7/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 264 col 2	""	T001872:343	12.875	0.03125
+T001872	344	k2	1	k2	explicit	13	13	413/32	1/32	29/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 265 col 2	""	T001872:344	12.90625	0.03125
+T001872	345	k2	1	k2	explicit	13	13	207/16	1/32	15/16	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 266 col 2	""	T001872:345	12.9375	0.03125
+T001872	346	k2	1	k2	explicit	13	13	415/32	1/32	31/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 267 col 2	""	T001872:346	12.96875	0.03125
+T001872	347	k1	2	k1	explicit	14	14	13/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 269 col 1	""	T001872:347	13.0	0.125
+T001872	348	k2	1	k2	explicit	14	14	13/1	1/32	0/1	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 269 col 2	""	T001872:348	13.0	0.03125
+T001872	349	k3	1	k3	explicit	14	14	13/1	1/4	0/1	false	false	false	D	1	5	75		""	""	false		[]	4/4	G2	false	line 269 col 3	""	T001872:349	13.0	0.25
+T001872	350	k2	1	k2	explicit	14	14	417/32	1/32	1/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 270 col 2	""	T001872:350	13.03125	0.03125
+T001872	351	k2	1	k2	explicit	14	14	209/16	1/16	1/16	false	false	false	A	0	4	69	start	""	""	false		[]	4/4	G2	false	line 271 col 2	""	T001872:351	13.0625	0.0625
+T001872	352	k1	2	k1	explicit	14	14	105/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 272 col 1	""	T001872:352	13.125	0.125
+T001872	353	k2	1	k2	explicit	14	14	105/8	1/32	1/8	false	false	false	A	0	4	69	stop	""	""	false		[]	4/4	G2	false	line 272 col 2	""	T001872:353	13.125	0.03125
+T001872	354	k2	1	k2	explicit	14	14	421/32	1/32	5/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 273 col 2	""	T001872:354	13.15625	0.03125
+T001872	355	k2	1	k2	explicit	14	14	211/16	1/32	3/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 274 col 2	""	T001872:355	13.1875	0.03125
+T001872	356	k2	1	k2	explicit	14	14	423/32	1/32	7/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 275 col 2	""	T001872:356	13.21875	0.03125
+T001872	357	k1	2	k1	explicit	14	14	53/4	1/8	1/4	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 276 col 1	""	T001872:357	13.25	0.125
+T001872	358	k2	1	k2	explicit	14	14	53/4	1/32	1/4	false	false	false	D	1	4	63		""	""	false		[]	4/4	G2	false	line 276 col 2	""	T001872:358	13.25	0.03125
+T001872	359	k3	1	k3	explicit	14	14	53/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 276 col 3	""	T001872:359	13.25	0.25
+T001872	360	k2	1	k2	explicit	14	14	425/32	1/32	9/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 277 col 2	""	T001872:360	13.28125	0.03125
+T001872	361	k2	1	k2	explicit	14	14	213/16	1/16	5/16	false	false	false	F	1	4	66	start	""	""	false		[]	4/4	G2	false	line 278 col 2	""	T001872:361	13.3125	0.0625
+T001872	362	k1	2	k1	explicit	14	14	107/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 279 col 1	""	T001872:362	13.375	0.125
+T001872	363	k2	1	k2	explicit	14	14	107/8	1/32	3/8	false	false	false	F	1	4	66	stop	""	""	false		[]	4/4	G2	false	line 279 col 2	""	T001872:363	13.375	0.03125
+T001872	364	k2	1	k2	explicit	14	14	429/32	1/32	13/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 280 col 2	""	T001872:364	13.40625	0.03125
+T001872	365	k2	1	k2	explicit	14	14	215/16	1/32	7/16	false	false	false	D	1	4	63		""	""	false		[]	4/4	G2	false	line 281 col 2	""	T001872:365	13.4375	0.03125
+T001872	366	k2	1	k2	explicit	14	14	431/32	1/32	15/32	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 282 col 2	""	T001872:366	13.46875	0.03125
+T001872	367	k1	2	k1	explicit	14	14	27/2	1/8	1/2	false	false	false	D	1	3	51		""	""	false		[]	4/4	F4	false	line 283 col 1	""	T001872:367	13.5	0.125
+T001872	368	k2	1	k2	explicit	14	14	27/2	3/16	1/2	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 283 col 2	""	T001872:368	13.5	0.1875
+T001872	369	k3	1	k3	explicit	14	14	27/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 283 col 3	""	T001872:369	13.5	0.125
+T001872	370	k1	2	k1	explicit	14	14	109/8	1/8	5/8	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 284 col 1	""	T001872:370	13.625	0.125
+T001872	371	k3	1	k3	explicit	14	14	109/8	1/8	5/8	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 284 col 3	""	T001872:371	13.625	0.125
+T001872	372	k2	1	k2	explicit	14	14	219/16	1/32	11/16	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 285 col 2	""	T001872:372	13.6875	0.03125
+T001872	373	k2	1	k2	explicit	14	14	439/32	1/32	23/32	false	false	false	D	1	4	63		""	""	false		[]	4/4	G2	false	line 286 col 2	""	T001872:373	13.71875	0.03125
+T001872	374	k1	2	k1	explicit	14	14	55/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 287 col 1	""	T001872:374	13.75	0.25
+T001872	375	k2	1	k2	explicit	14	14	55/4	3/16	3/4	false	false	false	D	1	4	63		trill	""	false		[]	4/4	G2	false	line 287 col 2	""	T001872:375	13.75	0.1875
+T001872	376	k3	1	k3	explicit	14	14	55/4	1/8	3/4	false	false	false	F	1	5	78		""	""	false		[]	4/4	G2	false	line 287 col 3	""	T001872:376	13.75	0.125
+T001872	377	k3	1	k3	explicit	14	14	111/8	1/8	7/8	false	false	false	B	0	5	83		""	""	false		[]	4/4	G2	false	line 288 col 3	""	T001872:377	13.875	0.125
+T001872	378	k2	1	k2	explicit	14	14	223/16	1/32	15/16	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 289 col 2	""	T001872:378	13.9375	0.03125
+T001872	379	k2	1	k2	explicit	14	14	447/32	1/32	31/32	false	false	false	D	1	4	63		""	""	false		[]	4/4	G2	false	line 290 col 2	""	T001872:379	13.96875	0.03125
+T001872	380	k1	2	k1	explicit	15	15	14/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 292 col 1	""	T001872:380	14.0	0.125
+T001872	381	k2	1	k2	explicit	15	15	14/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 292 col 2	""	T001872:381	14.0	0.125
+T001872	382	k3	1	k3	explicit	15	15	14/1	1/8	0/1	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 292 col 3	""	T001872:382	14.0	0.125
+T001872	383	k1	2	k1	explicit	15	15	113/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	F4	false	line 293 col 1	""	T001872:383	14.125	0.03125
+T001872	384	k2	1	k2	explicit	15	15	113/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 293 col 2	""	T001872:384	14.125	0.125
+T001872	385	k3	1	k3	explicit	15	15	113/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 293 col 3	""	T001872:385	14.125	0.125
+T001872	386	k1	2	k1	explicit	15	15	453/32	1/32	5/32	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 294 col 1	""	T001872:386	14.15625	0.03125
+T001872	387	k1	2	k1	explicit	15	15	227/16	1/32	3/16	false	false	false	F	0	2	41		""	""	false		[]	4/4	F4	false	line 295 col 1	""	T001872:387	14.1875	0.03125
+T001872	388	k1	2	k1	explicit	15	15	455/32	1/32	7/32	false	false	false	G	0	2	43		""	""	false		[]	4/4	F4	false	line 296 col 1	""	T001872:388	14.21875	0.03125
+T001872	389	k1	2	k1	explicit	15	15	57/4	1/8	1/4	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 297 col 1	""	T001872:389	14.25	0.125
+T001872	390	k2	1	k2	explicit	15	15	57/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 297 col 2	""	T001872:390	14.25	0.25
+T001872	391	k3	1	k3	explicit	15	15	57/4	1/8	1/4	false	false	false	C	1	5	73		""	""	false		[]	4/4	G2	false	line 297 col 3	""	T001872:391	14.25	0.125
+T001872	392	k1	2	k1	explicit	15	15	115/8	1/32	3/8	true	false	false						""	""	false		[]	4/4	F4	false	line 298 col 1	""	T001872:392	14.375	0.03125
+T001872	393	k3	1	k3	explicit	15	15	115/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 298 col 3	""	T001872:393	14.375	0.125
+T001872	394	k1	2	k1	explicit	15	15	461/32	1/32	13/32	false	false	false	G	0	2	43		""	""	false		[]	4/4	F4	false	line 299 col 1	""	T001872:394	14.40625	0.03125
+T001872	395	k1	2	k1	explicit	15	15	231/16	1/32	7/16	false	false	false	F	0	2	41		""	""	false		[]	4/4	F4	false	line 300 col 1	""	T001872:395	14.4375	0.03125
+T001872	396	k1	2	k1	explicit	15	15	463/32	1/32	15/32	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 301 col 1	""	T001872:396	14.46875	0.03125
+T001872	397	k1	2	k1	explicit	15	15	29/2	1/8	1/2	false	false	false	D	0	2	38		""	""	false		[]	4/4	F4	false	line 302 col 1	""	T001872:397	14.5	0.125
+T001872	398	k2	1	k2	explicit	15	15	29/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 302 col 2	""	T001872:398	14.5	0.125
+T001872	399	k3	1	k3	explicit	15	15	29/2	1/8	1/2	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 302 col 3	""	T001872:399	14.5	0.125
+T001872	400	k1	2	k1	explicit	15	15	117/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	F4	false	line 303 col 1	""	T001872:400	14.625	0.125
+T001872	401	k2	1	k2	explicit	15	15	117/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 303 col 2	""	T001872:401	14.625	0.125
+T001872	402	k3	1	k3	explicit	15	15	117/8	1/32	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 303 col 3	""	T001872:402	14.625	0.03125
+T001872	403	k3	1	k3	explicit	15	15	469/32	1/32	21/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 304 col 3	""	T001872:403	14.65625	0.03125
+T001872	404	k3	1	k3	explicit	15	15	235/16	1/32	11/16	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 305 col 3	""	T001872:404	14.6875	0.03125
+T001872	405	k3	1	k3	explicit	15	15	471/32	1/32	23/32	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 306 col 3	""	T001872:405	14.71875	0.03125
+T001872	406	k1	2	k1	explicit	15	15	59/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 307 col 1	""	T001872:406	14.75	0.25
+T001872	407	k2	1	k2	explicit	15	15	59/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 307 col 2	""	T001872:407	14.75	0.125
+T001872	408	k3	1	k3	explicit	15	15	59/4	1/8	3/4	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 307 col 3	""	T001872:408	14.75	0.125
+T001872	409	k2	1	k2	explicit	15	15	119/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 308 col 2	""	T001872:409	14.875	0.125
+T001872	410	k3	1	k3	explicit	15	15	119/8	1/32	7/8	true	false	false						""	""	false		[]	4/4	G2	false	line 308 col 3	""	T001872:410	14.875	0.03125
+T001872	411	k3	1	k3	explicit	15	15	477/32	1/32	29/32	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 309 col 3	""	T001872:411	14.90625	0.03125
+T001872	412	k3	1	k3	explicit	15	15	239/16	1/32	15/16	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 310 col 3	""	T001872:412	14.9375	0.03125
+T001872	413	k3	1	k3	explicit	15	15	479/32	1/32	31/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 311 col 3	""	T001872:413	14.96875	0.03125
+T001872	414	k1	2	k1	explicit	16	16	15/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 313 col 1	""	T001872:414	15.0	0.125
+T001872	415	k2	1	k2	explicit	16	16	15/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 313 col 2	""	T001872:415	15.0	0.125
+T001872	416	k3	1	k3	explicit	16	16	15/1	1/8	0/1	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 313 col 3	""	T001872:416	15.0	0.125
+T001872	417	k1	2	k1	explicit	16	16	121/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 314 col 1	""	T001872:417	15.125	0.125
+T001872	418	k2	1	k2	explicit	16	16	121/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 314 col 2	""	T001872:418	15.125	0.125
+T001872	419	k3	1	k3	explicit	16	16	121/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 314 col 3	""	T001872:419	15.125	0.03125
+T001872	420	k3	1	k3	explicit	16	16	485/32	1/32	5/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 315 col 3	""	T001872:420	15.15625	0.03125
+T001872	421	k3	1	k3	explicit	16	16	243/16	1/32	3/16	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 316 col 3	""	T001872:421	15.1875	0.03125
+T001872	422	k3	1	k3	explicit	16	16	487/32	1/32	7/32	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 317 col 3	""	T001872:422	15.21875	0.03125
+T001872	423	k1	2	k1	explicit	16	16	61/4	1/8	1/4	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 318 col 1	""	T001872:423	15.25	0.125
+T001872	424	k2	1	k2	explicit	16	16	61/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 318 col 2	""	T001872:424	15.25	0.25
+T001872	425	k3	1	k3	explicit	16	16	61/4	1/32	1/4	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 318 col 3	""	T001872:425	15.25	0.03125
+T001872	426	k3	1	k3	explicit	16	16	489/32	1/32	9/32	false	false	false	B	-1	5	82		""	""	false		[]	4/4	G2	false	line 319 col 3	""	T001872:426	15.28125	0.03125
+T001872	427	k3	1	k3	explicit	16	16	245/16	1/32	5/16	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 320 col 3	""	T001872:427	15.3125	0.03125
+T001872	428	k3	1	k3	explicit	16	16	491/32	1/32	11/32	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 321 col 3	""	T001872:428	15.34375	0.03125
+T001872	429	k1	2	k1	explicit	16	16	123/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 322 col 1	""	T001872:429	15.375	0.125
+T001872	430	k3	1	k3	explicit	16	16	123/8	1/32	3/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 322 col 3	""	T001872:430	15.375	0.03125
+T001872	431	k3	1	k3	explicit	16	16	493/32	1/32	13/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 323 col 3	""	T001872:431	15.40625	0.03125
+T001872	432	k3	1	k3	explicit	16	16	247/16	1/32	7/16	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 324 col 3	""	T001872:432	15.4375	0.03125
+T001872	433	k3	1	k3	explicit	16	16	495/32	1/32	15/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 325 col 3	""	T001872:433	15.46875	0.03125
+T001872	434	k1	2	k1	explicit	16	16	31/2	1/8	1/2	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 326 col 1	""	T001872:434	15.5	0.125
+T001872	435	k2	1	k2	explicit	16	16	31/2	1/4	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 326 col 2	""	T001872:435	15.5	0.25
+T001872	436	k3	1	k3	explicit	16	16	31/2	1/32	1/2	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 326 col 3	""	T001872:436	15.5	0.03125
+T001872	437	k3	1	k3	explicit	16	16	497/32	1/32	17/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 327 col 3	""	T001872:437	15.53125	0.03125
+T001872	438	k3	1	k3	explicit	16	16	249/16	1/32	9/16	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 328 col 3	""	T001872:438	15.5625	0.03125
+T001872	439	k3	1	k3	explicit	16	16	499/32	1/32	19/32	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 329 col 3	""	T001872:439	15.59375	0.03125
+T001872	440	k1	2	k1	explicit	16	16	125/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 330 col 1	""	T001872:440	15.625	0.125
+T001872	441	k3	1	k3	explicit	16	16	125/8	1/32	5/8	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 330 col 3	""	T001872:441	15.625	0.03125
+T001872	442	k3	1	k3	explicit	16	16	501/32	1/32	21/32	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 331 col 3	""	T001872:442	15.65625	0.03125
+T001872	443	k3	1	k3	explicit	16	16	251/16	1/32	11/16	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 332 col 3	""	T001872:443	15.6875	0.03125
+T001872	444	k3	1	k3	explicit	16	16	503/32	1/32	23/32	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 333 col 3	""	T001872:444	15.71875	0.03125
+T001872	445	k1	2	k1	explicit	16	16	63/4	1/4	3/4	false	false	false	A	0	3	57	start	""	""	false		[]	4/4	F4	false	line 334 col 1	""	T001872:445	15.75	0.25
+T001872	446	k2	1	k2	explicit	16	16	63/4	1/32	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 334 col 2	""	T001872:446	15.75	0.03125
+T001872	447	k3	1	k3	explicit	16	16	63/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 334 col 3	""	T001872:447	15.75	0.125
+T001872	448	k2	1	k2	explicit	16	16	505/32	1/32	25/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 335 col 2	""	T001872:448	15.78125	0.03125
+T001872	449	k2	1	k2	explicit	16	16	253/16	1/32	13/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 336 col 2	""	T001872:449	15.8125	0.03125
+T001872	450	k2	1	k2	explicit	16	16	507/32	1/32	27/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 337 col 2	""	T001872:450	15.84375	0.03125
+T001872	451	k2	1	k2	explicit	16	16	127/8	1/32	7/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 338 col 2	""	T001872:451	15.875	0.03125
+T001872	452	k3	1	k3	explicit	16	16	127/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 338 col 3	""	T001872:452	15.875	0.125
+T001872	453	k2	1	k2	explicit	16	16	509/32	1/32	29/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 339 col 2	""	T001872:453	15.90625	0.03125
+T001872	454	k2	1	k2	explicit	16	16	255/16	1/32	15/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 340 col 2	""	T001872:454	15.9375	0.03125
+T001872	455	k2	1	k2	explicit	16	16	511/32	1/32	31/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 341 col 2	""	T001872:455	15.96875	0.03125
+T001872	456	k1	2	k1	explicit	17	17	16/1	1/32	0/1	false	false	false	A	0	3	57	stop	""	""	false		[]	4/4	F4	false	line 343 col 1	""	T001872:456	16.0	0.03125
+T001872	457	k2	1	k2	explicit	17	17	16/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 343 col 2	""	T001872:457	16.0	0.125
+T001872	458	k3	1	k3	explicit	17	17	16/1	1/2	0/1	false	false	false	B	0	4	71	start	""	""	false		[]	4/4	G2	false	line 343 col 3	""	T001872:458	16.0	0.5
+T001872	459	k1	2	k1	explicit	17	17	513/32	1/32	1/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 344 col 1	""	T001872:459	16.03125	0.03125
+T001872	460	k1	2	k1	explicit	17	17	257/16	1/32	1/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 345 col 1	""	T001872:460	16.0625	0.03125
+T001872	461	k1	2	k1	explicit	17	17	515/32	1/32	3/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 346 col 1	""	T001872:461	16.09375	0.03125
+T001872	462	k1	2	k1	explicit	17	17	129/8	1/32	1/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 347 col 1	""	T001872:462	16.125	0.03125
+T001872	463	k2	1	k2	explicit	17	17	129/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 347 col 2	""	T001872:463	16.125	0.125
+T001872	464	k1	2	k1	explicit	17	17	517/32	1/32	5/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 348 col 1	""	T001872:464	16.15625	0.03125
+T001872	465	k1	2	k1	explicit	17	17	259/16	1/32	3/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 349 col 1	""	T001872:465	16.1875	0.03125
+T001872	466	k1	2	k1	explicit	17	17	519/32	1/32	7/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 350 col 1	""	T001872:466	16.21875	0.03125
+T001872	467	k1	2	k1	explicit	17	17	65/4	1/32	1/4	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 351 col 1	""	T001872:467	16.25	0.03125
+T001872	468	k2	1	k2	explicit	17	17	65/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 351 col 2	""	T001872:468	16.25	0.125
+T001872	469	k1	2	k1	explicit	17	17	521/32	1/32	9/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 352 col 1	""	T001872:469	16.28125	0.03125
+T001872	470	k1	2	k1	explicit	17	17	261/16	1/32	5/16	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 353 col 1	""	T001872:470	16.3125	0.03125
+T001872	471	k1	2	k1	explicit	17	17	523/32	1/32	11/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 354 col 1	""	T001872:471	16.34375	0.03125
+T001872	472	k1	2	k1	explicit	17	17	131/8	1/32	3/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 355 col 1	""	T001872:472	16.375	0.03125
+T001872	473	k2	1	k2	explicit	17	17	131/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 355 col 2	""	T001872:473	16.375	0.125
+T001872	474	k1	2	k1	explicit	17	17	525/32	1/32	13/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 356 col 1	""	T001872:474	16.40625	0.03125
+T001872	475	k1	2	k1	explicit	17	17	263/16	1/32	7/16	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 357 col 1	""	T001872:475	16.4375	0.03125
+T001872	476	k1	2	k1	explicit	17	17	527/32	1/32	15/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 358 col 1	""	T001872:476	16.46875	0.03125
+T001872	477	k1	2	k1	explicit	17	17	33/2	1/8	1/2	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 359 col 1	""	T001872:477	16.5	0.125
+T001872	478	k2	1	k2	explicit	17	17	33/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 359 col 2	""	T001872:478	16.5	0.25
+T001872	479	k3	1	k3	explicit	17	17	33/2	1/16	1/2	false	false	false	B	0	4	71	stop	""	""	false		[]	4/4	G2	false	line 359 col 3	""	T001872:479	16.5	0.0625
+T001872	480	k3	1	k3	explicit	17	17	265/16	1/16	9/16	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 360 col 3	""	T001872:480	16.5625	0.0625
+T001872	481	k1	2	k1	explicit	17	17	133/8	1/32	5/8	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 361 col 1	""	T001872:481	16.625	0.03125
+T001872	482	k3	1	k3	explicit	17	17	133/8	1/8	5/8	false	false	false	A	0	4	69	start	""	""	false		[]	4/4	G2	false	line 361 col 3	""	T001872:482	16.625	0.125
+T001872	483	k1	2	k1	explicit	17	17	533/32	1/32	21/32	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 362 col 1	""	T001872:483	16.65625	0.03125
+T001872	484	k1	2	k1	explicit	17	17	267/16	1/32	11/16	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 363 col 1	""	T001872:484	16.6875	0.03125
+T001872	485	k1	2	k1	explicit	17	17	535/32	1/32	23/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 364 col 1	""	T001872:485	16.71875	0.03125
+T001872	486	k1	2	k1	explicit	17	17	67/4	1/8	3/4	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 365 col 1	""	T001872:486	16.75	0.125
+T001872	487	k2	1	k2	explicit	17	17	67/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 365 col 2	""	T001872:487	16.75	0.25
+T001872	488	k3	1	k3	explicit	17	17	67/4	1/16	3/4	false	false	false	A	0	4	69	stop	""	""	false		[]	4/4	G2	false	line 365 col 3	""	T001872:488	16.75	0.0625
+T001872	489	k3	1	k3	explicit	17	17	269/16	1/16	13/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 366 col 3	""	T001872:489	16.8125	0.0625
+T001872	490	k1	2	k1	explicit	17	17	135/8	1/32	7/8	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 367 col 1	""	T001872:490	16.875	0.03125
+T001872	491	k3	1	k3	explicit	17	17	135/8	1/8	7/8	false	false	false	D	0	4	62	start	""	""	false		[]	4/4	G2	false	line 367 col 3	""	T001872:491	16.875	0.125
+T001872	492	k1	2	k1	explicit	17	17	541/32	1/32	29/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 368 col 1	""	T001872:492	16.90625	0.03125
+T001872	493	k1	2	k1	explicit	17	17	271/16	1/32	15/16	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 369 col 1	""	T001872:493	16.9375	0.03125
+T001872	494	k1	2	k1	explicit	17	17	543/32	1/32	31/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 370 col 1	""	T001872:494	16.96875	0.03125
+T001872	495	k1	2	k1	explicit	18	18	17/1	1/32	0/1	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 372 col 1	""	T001872:495	17.0	0.03125
+T001872	496	k2	1	k2	explicit	18	18	17/1	1/4	0/1	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 372 col 2	""	T001872:496	17.0	0.25
+T001872	497	k3	1	k3	explicit	18	18	17/1	1/8	0/1	false	false	false	D	0	4	62	stop	""	""	false		[]	4/4	G2	false	line 372 col 3	""	T001872:497	17.0	0.125
+T001872	498	k1	2	k1	explicit	18	18	545/32	1/32	1/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 373 col 1	""	T001872:498	17.03125	0.03125
+T001872	499	k1	2	k1	explicit	18	18	273/16	1/16	1/16	false	false	false	D	0	3	50	start	""	""	false		[]	4/4	F4	false	line 374 col 1	""	T001872:499	17.0625	0.0625
+T001872	500	k1	2	k1	explicit	18	18	137/8	1/32	1/8	false	false	false	D	0	3	50	stop	""	""	false		[]	4/4	F4	false	line 375 col 1	""	T001872:500	17.125	0.03125
+T001872	501	k3	1	k3	explicit	18	18	137/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 375 col 3	""	T001872:501	17.125	0.125
+T001872	502	k1	2	k1	explicit	18	18	549/32	1/32	5/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 376 col 1	""	T001872:502	17.15625	0.03125
+T001872	503	k1	2	k1	explicit	18	18	275/16	1/32	3/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 377 col 1	""	T001872:503	17.1875	0.03125
+T001872	504	k1	2	k1	explicit	18	18	551/32	1/32	7/32	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 378 col 1	""	T001872:504	17.21875	0.03125
+T001872	505	k1	2	k1	explicit	18	18	69/4	1/32	1/4	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 379 col 1	""	T001872:505	17.25	0.03125
+T001872	506	k2	1	k2	explicit	18	18	69/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 379 col 2	""	T001872:506	17.25	0.25
+T001872	507	k3	1	k3	explicit	18	18	69/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 379 col 3	""	T001872:507	17.25	0.125
+T001872	508	k1	2	k1	explicit	18	18	553/32	1/32	9/32	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 380 col 1	""	T001872:508	17.28125	0.03125
+T001872	509	k1	2	k1	explicit	18	18	277/16	1/16	5/16	false	false	false	B	0	2	47	start	""	""	false		[]	4/4	F4	false	line 381 col 1	""	T001872:509	17.3125	0.0625
+T001872	510	k1	2	k1	explicit	18	18	139/8	1/32	3/8	false	false	false	B	0	2	47	stop	""	""	false		[]	4/4	F4	false	line 382 col 1	""	T001872:510	17.375	0.03125
+T001872	511	k3	1	k3	explicit	18	18	139/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 382 col 3	""	T001872:511	17.375	0.125
+T001872	512	k1	2	k1	explicit	18	18	557/32	1/32	13/32	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 383 col 1	""	T001872:512	17.40625	0.03125
+T001872	513	k1	2	k1	explicit	18	18	279/16	1/32	7/16	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 384 col 1	""	T001872:513	17.4375	0.03125
+T001872	514	k1	2	k1	explicit	18	18	559/32	1/32	15/32	false	false	false	F	1	2	42		""	""	false		[]	4/4	F4	false	line 385 col 1	""	T001872:514	17.46875	0.03125
+T001872	515	k1	2	k1	explicit	18	18	35/2	3/16	1/2	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 386 col 1	""	T001872:515	17.5	0.1875
+T001872	516	k2	1	k2	explicit	18	18	35/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 386 col 2	""	T001872:516	17.5	0.125
+T001872	517	k3	1	k3	explicit	18	18	35/2	1/4	1/2	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 386 col 3	""	T001872:517	17.5	0.25
+T001872	518	k2	1	k2	explicit	18	18	141/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 387 col 2	""	T001872:518	17.625	0.125
+T001872	519	k1	2	k1	explicit	18	18	283/16	1/32	11/16	false	false	false	F	1	2	42		""	""	false		[]	4/4	F4	false	line 388 col 1	""	T001872:519	17.6875	0.03125
+T001872	520	k1	2	k1	explicit	18	18	567/32	1/32	23/32	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 389 col 1	""	T001872:520	17.71875	0.03125
+T001872	521	k1	2	k1	explicit	18	18	71/4	3/16	3/4	false	false	false	G	1	2	44		trill	""	false		[]	4/4	F4	false	line 390 col 1	""	T001872:521	17.75	0.1875
+T001872	522	k2	1	k2	explicit	18	18	71/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 390 col 2	""	T001872:522	17.75	0.125
+T001872	523	k3	1	k3	explicit	18	18	71/4	1/4	3/4	false	false	false	B	0	4	71	start	""	""	false		[]	4/4	G2	false	line 390 col 3	""	T001872:523	17.75	0.25
+T001872	524	k2	1	k2	explicit	18	18	143/8	1/8	7/8	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 391 col 2	""	T001872:524	17.875	0.125
+T001872	525	k1	2	k1	explicit	18	18	287/16	1/32	15/16	false	false	false	F	1	2	42		""	""	false		[]	4/4	F4	false	line 392 col 1	""	T001872:525	17.9375	0.03125
+T001872	526	k1	2	k1	explicit	18	18	575/32	1/32	31/32	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 393 col 1	""	T001872:526	17.96875	0.03125
+T001872	527	k1	2	k1	explicit	19	19	18/1	3/16	0/1	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 395 col 1	""	T001872:527	18.0	0.1875
+T001872	528	k2	1	k2	explicit	19	19	18/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 395 col 2	""	T001872:528	18.0	0.125
+T001872	529	k3	1	k3	explicit	19	19	18/1	1/8	0/1	false	false	false	B	0	4	71	stop	""	""	false		[]	4/4	G2	false	line 395 col 3	""	T001872:529	18.0	0.125
+T001872	530	k2	1	k2	explicit	19	19	145/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 396 col 2	""	T001872:530	18.125	0.125
+T001872	531	k3	1	k3	explicit	19	19	145/8	1/32	1/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 396 col 3	""	T001872:531	18.125	0.03125
+T001872	532	k3	1	k3	explicit	19	19	581/32	1/32	5/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 397 col 3	""	T001872:532	18.15625	0.03125
+T001872	533	k1	2	k1	explicit	19	19	291/16	1/32	3/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 398 col 1	""	T001872:533	18.1875	0.03125
+T001872	534	k3	1	k3	explicit	19	19	291/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 398 col 3	""	T001872:534	18.1875	0.03125
+T001872	535	k1	2	k1	explicit	19	19	583/32	1/32	7/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 399 col 1	""	T001872:535	18.21875	0.03125
+T001872	536	k3	1	k3	explicit	19	19	583/32	1/32	7/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 399 col 3	""	T001872:536	18.21875	0.03125
+T001872	537	k1	2	k1	explicit	19	19	73/4	3/16	1/4	false	false	false	C	1	3	49		trill	""	false		[]	4/4	F4	false	line 400 col 1	""	T001872:537	18.25	0.1875
+T001872	538	k2	1	k2	explicit	19	19	73/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 400 col 2	""	T001872:538	18.25	0.25
+T001872	539	k3	1	k3	explicit	19	19	73/4	1/16	1/4	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 400 col 3	""	T001872:539	18.25	0.0625
+T001872	540	k3	1	k3	explicit	19	19	293/16	1/32	5/16	false	false	false	C	1	5	73		""	""	false		[]	4/4	G2	false	line 401 col 3	""	T001872:540	18.3125	0.03125
+T001872	541	k3	1	k3	explicit	19	19	587/32	1/32	11/32	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 402 col 3	""	T001872:541	18.34375	0.03125
+T001872	542	k3	1	k3	explicit	19	19	147/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 403 col 3	""	T001872:542	18.375	0.125
+T001872	543	k1	2	k1	explicit	19	19	295/16	1/32	7/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 404 col 1	""	T001872:543	18.4375	0.03125
+T001872	544	k1	2	k1	explicit	19	19	591/32	1/32	15/32	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 405 col 1	""	T001872:544	18.46875	0.03125
+T001872	545	k1	2	k1	explicit	19	19	37/2	3/16	1/2	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 406 col 1	""	T001872:545	18.5	0.1875
+T001872	546	k2	1	k2	explicit	19	19	37/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 406 col 2	""	T001872:546	18.5	0.125
+T001872	547	k3	1	k3	explicit	19	19	37/2	1/8	1/2	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 406 col 3	""	T001872:547	18.5	0.125
+T001872	548	k2	1	k2	explicit	19	19	149/8	1/32	5/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 407 col 2	""	T001872:548	18.625	0.03125
+T001872	549	k3	1	k3	explicit	19	19	149/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 407 col 3	""	T001872:549	18.625	0.125
+T001872	550	k2	1	k2	explicit	19	19	597/32	1/32	21/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 408 col 2	""	T001872:550	18.65625	0.03125
+T001872	551	k1	2	k1	explicit	19	19	299/16	1/32	11/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 409 col 1	""	T001872:551	18.6875	0.03125
+T001872	552	k2	1	k2	explicit	19	19	299/16	1/32	11/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 409 col 2	""	T001872:552	18.6875	0.03125
+T001872	553	k1	2	k1	explicit	19	19	599/32	1/32	23/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 410 col 1	""	T001872:553	18.71875	0.03125
+T001872	554	k2	1	k2	explicit	19	19	599/32	1/32	23/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 410 col 2	""	T001872:554	18.71875	0.03125
+T001872	555	k1	2	k1	explicit	19	19	75/4	3/16	3/4	false	false	false	F	1	3	54		trill	""	false		[]	4/4	F4	false	line 411 col 1	""	T001872:555	18.75	0.1875
+T001872	556	k2	1	k2	explicit	19	19	75/4	1/16	3/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 411 col 2	""	T001872:556	18.75	0.0625
+T001872	557	k3	1	k3	explicit	19	19	75/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 411 col 3	""	T001872:557	18.75	0.25
+T001872	558	k2	1	k2	explicit	19	19	301/16	1/32	13/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 412 col 2	""	T001872:558	18.8125	0.03125
+T001872	559	k2	1	k2	explicit	19	19	603/32	1/32	27/32	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 413 col 2	""	T001872:559	18.84375	0.03125
+T001872	560	k2	1	k2	explicit	19	19	151/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 414 col 2	""	T001872:560	18.875	0.125
+T001872	561	k1	2	k1	explicit	19	19	303/16	1/32	15/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 415 col 1	""	T001872:561	18.9375	0.03125
+T001872	562	k1	2	k1	explicit	19	19	607/32	1/32	31/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 416 col 1	""	T001872:562	18.96875	0.03125
+T001872	563	k1	2	k1	explicit	20	20	19/1	3/16	0/1	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 418 col 1	""	T001872:563	19.0	0.1875
+T001872	564	k2	1	k2	explicit	20	20	19/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 418 col 2	""	T001872:564	19.0	0.125
+T001872	565	k3	1	k3	explicit	20	20	19/1	1/16	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 418 col 3	""	T001872:565	19.0	0.0625
+T001872	566	k3	1	k3	explicit	20	20	305/16	1/32	1/16	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 419 col 3	""	T001872:566	19.0625	0.03125
+T001872	567	k3	1	k3	explicit	20	20	611/32	1/32	3/32	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 420 col 3	""	T001872:567	19.09375	0.03125
+T001872	568	k2	1	k2	explicit	20	20	153/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 421 col 2	""	T001872:568	19.125	0.125
+T001872	569	k3	1	k3	explicit	20	20	153/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 421 col 3	""	T001872:569	19.125	0.0625
+T001872	570	k1	2	k1	explicit	20	20	307/16	1/32	3/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 422 col 1	""	T001872:570	19.1875	0.03125
+T001872	571	k3	1	k3	explicit	20	20	307/16	1/32	3/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 422 col 3	""	T001872:571	19.1875	0.03125
+T001872	572	k1	2	k1	explicit	20	20	615/32	1/32	7/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 423 col 1	""	T001872:572	19.21875	0.03125
+T001872	573	k3	1	k3	explicit	20	20	615/32	1/32	7/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 423 col 3	""	T001872:573	19.21875	0.03125
+T001872	574	k1	2	k1	explicit	20	20	77/4	3/16	1/4	false	false	false	B	0	3	59		trill	""	false		[]	4/4	F4	false	line 424 col 1	""	T001872:574	19.25	0.1875
+T001872	575	k2	1	k2	explicit	20	20	77/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 424 col 2	""	T001872:575	19.25	0.25
+T001872	576	k3	1	k3	explicit	20	20	77/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 424 col 3	""	T001872:576	19.25	0.125
+T001872	577	k3	1	k3	explicit	20	20	155/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 425 col 3	""	T001872:577	19.375	0.125
+T001872	578	k1	2	k1	explicit	20	20	311/16	1/32	7/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 426 col 1	""	T001872:578	19.4375	0.03125
+T001872	579	k1	2	k1	explicit	20	20	623/32	1/32	15/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 427 col 1	""	T001872:579	19.46875	0.03125
+T001872	580	k1	2	k1	explicit	20	20	39/2	3/16	1/2	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 428 col 1	""	T001872:580	19.5	0.1875
+T001872	581	k2	1	k2	explicit	20	20	39/2	1/16	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 428 col 2	""	T001872:581	19.5	0.0625
+T001872	582	k3	1	k3	explicit	20	20	39/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 428 col 3	""	T001872:582	19.5	0.125
+T001872	583	k2	1	k2	explicit	20	20	313/16	1/32	9/16	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 429 col 2	""	T001872:583	19.5625	0.03125
+T001872	584	k2	1	k2	explicit	20	20	627/32	1/32	19/32	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 430 col 2	""	T001872:584	19.59375	0.03125
+T001872	585	k2	1	k2	explicit	20	20	157/8	1/16	5/8	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 431 col 2	""	T001872:585	19.625	0.0625
+T001872	586	k3	1	k3	explicit	20	20	157/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 431 col 3	""	T001872:586	19.625	0.125
+T001872	587	k1	2	k1	explicit	20	20	315/16	1/32	11/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 432 col 1	""	T001872:587	19.6875	0.03125
+T001872	588	k2	1	k2	explicit	20	20	315/16	1/32	11/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 432 col 2	""	T001872:588	19.6875	0.03125
+T001872	589	k1	2	k1	explicit	20	20	631/32	1/32	23/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 433 col 1	""	T001872:589	19.71875	0.03125
+T001872	590	k2	1	k2	explicit	20	20	631/32	1/32	23/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 433 col 2	""	T001872:590	19.71875	0.03125
+T001872	591	k1	2	k1	explicit	20	20	79/4	3/16	3/4	false	false	false	E	0	4	64		trill	""	false		[]	4/4	F4	false	line 434 col 1	""	T001872:591	19.75	0.1875
+T001872	592	k2	1	k2	explicit	20	20	79/4	1/8	3/4	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 434 col 2	""	T001872:592	19.75	0.125
+T001872	593	k3	1	k3	explicit	20	20	79/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 434 col 3	""	T001872:593	19.75	0.25
+T001872	594	k2	1	k2	explicit	20	20	159/8	1/8	7/8	false	false	false	B	-1	4	70		""	""	false		[]	4/4	G2	false	line 435 col 2	""	T001872:594	19.875	0.125
+T001872	595	k1	2	k1	explicit	20	20	319/16	1/32	15/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 436 col 1	""	T001872:595	19.9375	0.03125
+T001872	596	k1	2	k1	explicit	20	20	639/32	1/32	31/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 437 col 1	""	T001872:596	19.96875	0.03125
+T001872	597	k1	2	k1	explicit	21	21	20/1	3/16	0/1	false	false	false	F	0	4	65		""	""	false		[]	4/4	F4	false	line 439 col 1	""	T001872:597	20.0	0.1875
+T001872	598	k2	1	k2	explicit	21	21	20/1	1/16	0/1	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 439 col 2	""	T001872:598	20.0	0.0625
+T001872	599	k3	1	k3	explicit	21	21	20/1	1/4	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 439 col 3	""	T001872:599	20.0	0.25
+T001872	600	k2	1	k2	explicit	21	21	321/16	1/32	1/16	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 440 col 2	""	T001872:600	20.0625	0.03125
+T001872	601	k2	1	k2	explicit	21	21	643/32	1/32	3/32	false	false	false	C	1	5	73		""	""	false		[]	4/4	G2	false	line 441 col 2	""	T001872:601	20.09375	0.03125
+T001872	602	k2	1	k2	explicit	21	21	161/8	1/8	1/8	false	false	false	D	0	5	74	start	""	""	false		[]	4/4	G2	false	line 442 col 2	""	T001872:602	20.125	0.125
+T001872	603	k1	2	k1	explicit	21	21	323/16	1/32	3/16	false	false	false	G	0	4	67		""	""	false		[]	4/4	F4	false	line 443 col 1	""	T001872:603	20.1875	0.03125
+T001872	604	k1	2	k1	explicit	21	21	647/32	1/32	7/32	false	false	false	A	0	4	69		""	""	false		[]	4/4	F4	false	line 444 col 1	""	T001872:604	20.21875	0.03125
+T001872	605	k1	2	k1	explicit	21	21	81/4	3/16	1/4	false	false	false	A	0	4	69		trill	""	false		[]	4/4	F4	false	line 445 col 1	""	T001872:605	20.25	0.1875
+T001872	606	k2	1	k2	explicit	21	21	81/4	1/8	1/4	false	false	false	D	0	5	74	stop	""	""	false		[]	4/4	G2	false	line 445 col 2	""	T001872:606	20.25	0.125
+T001872	607	k3	1	k3	explicit	21	21	81/4	1/4	1/4	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 445 col 3	""	T001872:607	20.25	0.25
+T001872	608	k2	1	k2	explicit	21	21	163/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 446 col 2	""	T001872:608	20.375	0.125
+T001872	609	k1	2	k1	explicit	21	21	327/16	1/32	7/16	false	false	false	G	0	4	67		""	""	false		[]	4/4	F4	false	line 447 col 1	""	T001872:609	20.4375	0.03125
+T001872	610	k1	2	k1	explicit	21	21	655/32	1/32	15/32	false	false	false	A	0	4	69		""	""	false		[]	4/4	F4	false	line 448 col 1	""	T001872:610	20.46875	0.03125
+T001872	611	k1	2	k1	explicit	21	21	41/2	1/16	1/2	false	false	false	B	-1	4	70		""	""	false		[]	4/4	F4	false	line 449 col 1	""	T001872:611	20.5	0.0625
+T001872	612	k2	1	k2	explicit	21	21	41/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 449 col 2	""	T001872:612	20.5	0.25
+T001872	613	k3	1	k3	explicit	21	21	41/2	1/4	1/2	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 449 col 3	""	T001872:613	20.5	0.25
+T001872	614	k1	2	k1	explicit	21	21	329/16	1/32	9/16	false	false	false	B	-1	3	58		""	""	false		[]	4/4	F4	false	line 450 col 1	""	T001872:614	20.5625	0.03125
+T001872	615	k1	2	k1	explicit	21	21	659/32	1/32	19/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 451 col 1	""	T001872:615	20.59375	0.03125
+T001872	616	k1	2	k1	explicit	21	21	165/8	1/32	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 452 col 1	""	T001872:616	20.625	0.03125
+T001872	617	k1	2	k1	explicit	21	21	661/32	1/32	21/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 453 col 1	""	T001872:617	20.65625	0.03125
+T001872	618	k1	2	k1	explicit	21	21	331/16	1/32	11/16	false	false	false	B	-1	3	58		""	""	false		[]	4/4	F4	false	line 454 col 1	""	T001872:618	20.6875	0.03125
+T001872	619	k1	2	k1	explicit	21	21	663/32	1/32	23/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 455 col 1	""	T001872:619	20.71875	0.03125
+T001872	620	k1	2	k1	explicit	21	21	83/4	1/32	3/4	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 456 col 1	""	T001872:620	20.75	0.03125
+T001872	621	k2	1	k2	explicit	21	21	83/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 456 col 2	""	T001872:621	20.75	0.25
+T001872	622	k3	1	k3	explicit	21	21	83/4	1/4	3/4	false	false	false	B	-1	5	82		""	""	false		[]	4/4	G2	false	line 456 col 3	""	T001872:622	20.75	0.25
+T001872	623	k1	2	k1	explicit	21	21	665/32	1/32	25/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 457 col 1	""	T001872:623	20.78125	0.03125
+T001872	624	k1	2	k1	explicit	21	21	333/16	1/32	13/16	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 458 col 1	""	T001872:624	20.8125	0.03125
+T001872	625	k1	2	k1	explicit	21	21	667/32	1/32	27/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 459 col 1	""	T001872:625	20.84375	0.03125
+T001872	626	k1	2	k1	explicit	21	21	167/8	1/32	7/8	false	false	false	B	-1	3	58		""	""	false		[]	4/4	F4	false	line 460 col 1	""	T001872:626	20.875	0.03125
+T001872	627	k1	2	k1	explicit	21	21	669/32	1/32	29/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	F4	false	line 461 col 1	""	T001872:627	20.90625	0.03125
+T001872	628	k1	2	k1	explicit	21	21	335/16	1/32	15/16	false	false	false	G	0	3	55		""	""	false		[]	4/4	F4	false	line 462 col 1	""	T001872:628	20.9375	0.03125
+T001872	629	k1	2	k1	explicit	21	21	671/32	1/32	31/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 463 col 1	""	T001872:629	20.96875	0.03125
+T001872	630	k1	2	k1	explicit	22	22	21/1	1/32	0/1	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 465 col 1	""	T001872:630	21.0	0.03125
+T001872	631	k2	1	k2	explicit	22	22	21/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 465 col 2	""	T001872:631	21.0	0.125
+T001872	632	k3	1	k3	explicit	22	22	21/1	1/4	0/1	false	false	false	C	1	5	73		""	""	false		[]	4/4	G2	false	line 465 col 3	""	T001872:632	21.0	0.25
+T001872	633	k1	2	k1	explicit	22	22	673/32	1/32	1/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 466 col 1	""	T001872:633	21.03125	0.03125
+T001872	634	k1	2	k1	explicit	22	22	337/16	1/16	1/16	false	false	false	G	0	3	55	start	""	""	false		[]	4/4	F4	false	line 467 col 1	""	T001872:634	21.0625	0.0625
+T001872	635	k1	2	k1	explicit	22	22	169/8	1/32	1/8	false	false	false	G	0	3	55	stop	""	""	false		[]	4/4	F4	false	line 468 col 1	""	T001872:635	21.125	0.03125
+T001872	636	k2	1	k2	explicit	22	22	169/8	1/8	1/8	false	false	false	B	-1	4	70		""	""	false		[]	4/4	G2	false	line 468 col 2	""	T001872:636	21.125	0.125
+T001872	637	k1	2	k1	explicit	22	22	677/32	1/32	5/32	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 469 col 1	""	T001872:637	21.15625	0.03125
+T001872	638	k1	2	k1	explicit	22	22	339/16	1/32	3/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 470 col 1	""	T001872:638	21.1875	0.03125
+T001872	639	k1	2	k1	explicit	22	22	679/32	1/32	7/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 471 col 1	""	T001872:639	21.21875	0.03125
+T001872	640	k1	2	k1	explicit	22	22	85/4	1/32	1/4	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 472 col 1	""	T001872:640	21.25	0.03125
+T001872	641	k2	1	k2	explicit	22	22	85/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 472 col 2	""	T001872:641	21.25	0.125
+T001872	642	k3	1	k3	explicit	22	22	85/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 472 col 3	""	T001872:642	21.25	0.25
+T001872	643	k1	2	k1	explicit	22	22	681/32	1/32	9/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 473 col 1	""	T001872:643	21.28125	0.03125
+T001872	644	k1	2	k1	explicit	22	22	341/16	1/16	5/16	false	false	false	E	0	3	52	start	""	""	false		[]	4/4	F4	false	line 474 col 1	""	T001872:644	21.3125	0.0625
+T001872	645	k1	2	k1	explicit	22	22	171/8	1/32	3/8	false	false	false	E	0	3	52	stop	""	""	false		[]	4/4	F4	false	line 475 col 1	""	T001872:645	21.375	0.03125
+T001872	646	k2	1	k2	explicit	22	22	171/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 475 col 2	""	T001872:646	21.375	0.125
+T001872	647	k1	2	k1	explicit	22	22	685/32	1/32	13/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 476 col 1	""	T001872:647	21.40625	0.03125
+T001872	648	k1	2	k1	explicit	22	22	343/16	1/32	7/16	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 477 col 1	""	T001872:648	21.4375	0.03125
+T001872	649	k1	2	k1	explicit	22	22	687/32	1/32	15/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 478 col 1	""	T001872:649	21.46875	0.03125
+T001872	650	k1	2	k1	explicit	22	22	43/2	3/16	1/2	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 479 col 1	""	T001872:650	21.5	0.1875
+T001872	651	k2	1	k2	explicit	22	22	43/2	1/8	1/2	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 479 col 2	""	T001872:651	21.5	0.125
+T001872	652	k3	1	k3	explicit	22	22	43/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 479 col 3	""	T001872:652	21.5	0.125
+T001872	653	k2	1	k2	explicit	22	22	173/8	1/8	5/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 480 col 2	""	T001872:653	21.625	0.125
+T001872	654	k3	1	k3	explicit	22	22	173/8	1/8	5/8	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 480 col 3	""	T001872:654	21.625	0.125
+T001872	655	k1	2	k1	explicit	22	22	347/16	1/32	11/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 481 col 1	""	T001872:655	21.6875	0.03125
+T001872	656	k1	2	k1	explicit	22	22	695/32	1/32	23/32	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 482 col 1	""	T001872:656	21.71875	0.03125
+T001872	657	k1	2	k1	explicit	22	22	87/4	3/16	3/4	false	false	false	C	1	3	49		trill	""	false		[]	4/4	F4	false	line 483 col 1	""	T001872:657	21.75	0.1875
+T001872	658	k2	1	k2	explicit	22	22	87/4	1/4	3/4	false	false	false	A	0	4	69	start	""	""	false		[]	4/4	G2	false	line 483 col 2	""	T001872:658	21.75	0.25
+T001872	659	k3	1	k3	explicit	22	22	87/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 483 col 3	""	T001872:659	21.75	0.125
+T001872	660	k3	1	k3	explicit	22	22	175/8	1/8	7/8	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 484 col 3	""	T001872:660	21.875	0.125
+T001872	661	k1	2	k1	explicit	22	22	351/16	1/32	15/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 485 col 1	""	T001872:661	21.9375	0.03125
+T001872	662	k1	2	k1	explicit	22	22	703/32	1/32	31/32	false	false	false	C	1	3	49		""	""	false		[]	4/4	F4	false	line 486 col 1	""	T001872:662	21.96875	0.03125
+T001872	663	k1	2	k1	explicit	23	23	22/1	1/32	0/1	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 488 col 1	""	T001872:663	22.0	0.03125
+T001872	664	k2	1	k2	explicit	23	23	22/1	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false		[]	4/4	G2	false	line 488 col 2	""	T001872:664	22.0	0.125
+T001872	665	k3	1	k3	explicit	23	23	22/1	1/8	0/1	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 488 col 3	""	T001872:665	22.0	0.125
+T001872	666	k1	2	k1	explicit	23	23	705/32	1/32	1/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 489 col 1	""	T001872:666	22.03125	0.03125
+T001872	667	k1	2	k1	explicit	23	23	353/16	1/16	1/16	false	false	false	F	0	3	53	start	""	""	false		[]	4/4	F4	false	line 490 col 1	""	T001872:667	22.0625	0.0625
+T001872	668	k1	2	k1	explicit	23	23	177/8	1/32	1/8	false	false	false	F	0	3	53	stop	""	""	false		[]	4/4	F4	false	line 491 col 1	""	T001872:668	22.125	0.03125
+T001872	669	k2	1	k2	explicit	23	23	177/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 491 col 2	""	T001872:669	22.125	0.125
+T001872	670	k3	1	k3	explicit	23	23	177/8	1/8	1/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 491 col 3	""	T001872:670	22.125	0.125
+T001872	671	k1	2	k1	explicit	23	23	709/32	1/32	5/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 492 col 1	""	T001872:671	22.15625	0.03125
+T001872	672	k1	2	k1	explicit	23	23	355/16	1/32	3/16	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 493 col 1	""	T001872:672	22.1875	0.03125
+T001872	673	k1	2	k1	explicit	23	23	711/32	1/32	7/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 494 col 1	""	T001872:673	22.21875	0.03125
+T001872	674	k1	2	k1	explicit	23	23	89/4	1/32	1/4	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 495 col 1	""	T001872:674	22.25	0.03125
+T001872	675	k2	1	k2	explicit	23	23	89/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 495 col 2	""	T001872:675	22.25	0.125
+T001872	676	k3	1	k3	explicit	23	23	89/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 495 col 3	""	T001872:676	22.25	0.25
+T001872	677	k1	2	k1	explicit	23	23	713/32	1/32	9/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 496 col 1	""	T001872:677	22.28125	0.03125
+T001872	678	k1	2	k1	explicit	23	23	357/16	1/16	5/16	false	false	false	D	0	3	50	start	""	""	false		[]	4/4	F4	false	line 497 col 1	""	T001872:678	22.3125	0.0625
+T001872	679	k1	2	k1	explicit	23	23	179/8	1/32	3/8	false	false	false	D	0	3	50	stop	""	""	false		[]	4/4	F4	false	line 498 col 1	""	T001872:679	22.375	0.03125
+T001872	680	k2	1	k2	explicit	23	23	179/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 498 col 2	""	T001872:680	22.375	0.125
+T001872	681	k1	2	k1	explicit	23	23	717/32	1/32	13/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 499 col 1	""	T001872:681	22.40625	0.03125
+T001872	682	k1	2	k1	explicit	23	23	359/16	1/32	7/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 500 col 1	""	T001872:682	22.4375	0.03125
+T001872	683	k1	2	k1	explicit	23	23	719/32	1/32	15/32	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 501 col 1	""	T001872:683	22.46875	0.03125
+T001872	684	k1	2	k1	explicit	23	23	45/2	3/16	1/2	false	false	false	G	0	2	43		""	""	false		[]	4/4	F4	false	line 502 col 1	""	T001872:684	22.5	0.1875
+T001872	685	k2	1	k2	explicit	23	23	45/2	1/8	1/2	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 502 col 2	""	T001872:685	22.5	0.125
+T001872	686	k3	1	k3	explicit	23	23	45/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 502 col 3	""	T001872:686	22.5	0.125
+T001872	687	k2	1	k2	explicit	23	23	181/8	1/8	5/8	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 503 col 2	""	T001872:687	22.625	0.125
+T001872	688	k3	1	k3	explicit	23	23	181/8	1/8	5/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 503 col 3	""	T001872:688	22.625	0.125
+T001872	689	k1	2	k1	explicit	23	23	363/16	1/32	11/16	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 504 col 1	""	T001872:689	22.6875	0.03125
+T001872	690	k1	2	k1	explicit	23	23	727/32	1/32	23/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 505 col 1	""	T001872:690	22.71875	0.03125
+T001872	691	k1	2	k1	explicit	23	23	91/4	3/16	3/4	false	false	false	B	0	2	47		trill	""	false		[]	4/4	F4	false	line 506 col 1	""	T001872:691	22.75	0.1875
+T001872	692	k2	1	k2	explicit	23	23	91/4	1/4	3/4	false	false	false	G	0	4	67	start	""	""	false		[]	4/4	G2	false	line 506 col 2	""	T001872:692	22.75	0.25
+T001872	693	k3	1	k3	explicit	23	23	91/4	1/8	3/4	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 506 col 3	""	T001872:693	22.75	0.125
+T001872	694	k3	1	k3	explicit	23	23	183/8	1/8	7/8	false	false	false	G	0	5	79		""	""	false		[]	4/4	G2	false	line 507 col 3	""	T001872:694	22.875	0.125
+T001872	695	k1	2	k1	explicit	23	23	367/16	1/32	15/16	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 508 col 1	""	T001872:695	22.9375	0.03125
+T001872	696	k1	2	k1	explicit	23	23	735/32	1/32	31/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 509 col 1	""	T001872:696	22.96875	0.03125
+T001872	697	k1	2	k1	explicit	24	24	23/1	1/8	0/1	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 511 col 1	""	T001872:697	23.0	0.125
+T001872	698	k2	1	k2	explicit	24	24	23/1	1/8	0/1	false	false	false	G	0	4	67	stop	""	""	false		[]	4/4	G2	false	line 511 col 2	""	T001872:698	23.0	0.125
+T001872	699	k3	1	k3	explicit	24	24	23/1	1/8	0/1	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 511 col 3	""	T001872:699	23.0	0.125
+T001872	700	k1	2	k1	explicit	24	24	185/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	F4	false	line 512 col 1	""	T001872:700	23.125	0.03125
+T001872	701	k2	1	k2	explicit	24	24	185/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 512 col 2	""	T001872:701	23.125	0.125
+T001872	702	k3	1	k3	explicit	24	24	185/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 512 col 3	""	T001872:702	23.125	0.125
+T001872	703	k1	2	k1	explicit	24	24	741/32	1/32	5/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 513 col 1	""	T001872:703	23.15625	0.03125
+T001872	704	k1	2	k1	explicit	24	24	371/16	1/32	3/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 514 col 1	""	T001872:704	23.1875	0.03125
+T001872	705	k1	2	k1	explicit	24	24	743/32	1/32	7/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 515 col 1	""	T001872:705	23.21875	0.03125
+T001872	706	k1	2	k1	explicit	24	24	93/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false		[]	4/4	F4	false	line 516 col 1	""	T001872:706	23.25	0.125
+T001872	707	k2	1	k2	explicit	24	24	93/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 516 col 2	""	T001872:707	23.25	0.25
+T001872	708	k3	1	k3	explicit	24	24	93/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 516 col 3	""	T001872:708	23.25	0.125
+T001872	709	k1	2	k1	explicit	24	24	187/8	1/32	3/8	true	false	false						""	""	false		[]	4/4	F4	false	line 517 col 1	""	T001872:709	23.375	0.03125
+T001872	710	k3	1	k3	explicit	24	24	187/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false		[]	4/4	G2	false	line 517 col 3	""	T001872:710	23.375	0.125
+T001872	711	k1	2	k1	explicit	24	24	749/32	1/32	13/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	F4	false	line 518 col 1	""	T001872:711	23.40625	0.03125
+T001872	712	k1	2	k1	explicit	24	24	375/16	1/32	7/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	F4	false	line 519 col 1	""	T001872:712	23.4375	0.03125
+T001872	713	k1	2	k1	explicit	24	24	751/32	1/32	15/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	F4	false	line 520 col 1	""	T001872:713	23.46875	0.03125
+T001872	714	k1	2	k1	explicit	24	24	47/2	1/8	1/2	false	false	false	B	0	3	59		""	""	false		[]	4/4	F4	false	line 521 col 1	""	T001872:714	23.5	0.125
+T001872	715	k2	1	k2	explicit	24	24	47/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 521 col 2	""	T001872:715	23.5	0.125
+T001872	716	k3	1	k3	explicit	24	24	47/2	1/8	1/2	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 521 col 3	""	T001872:716	23.5	0.125
+T001872	717	k1	2	k1	explicit	24	24	189/8	1/32	5/8	true	false	false						""	""	false		[]	4/4	F4	false	line 522 col 1	""	T001872:717	23.625	0.03125
+T001872	718	k2	1	k2	explicit	24	24	189/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 522 col 2	""	T001872:718	23.625	0.125
+T001872	719	k3	1	k3	explicit	24	24	189/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 522 col 3	""	T001872:719	23.625	0.125
+T001872	720	k1	2	k1	explicit	24	24	757/32	1/32	21/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 523 col 1	""	T001872:720	23.65625	0.03125
+T001872	721	k1	2	k1	explicit	24	24	379/16	1/32	11/16	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 524 col 1	""	T001872:721	23.6875	0.03125
+T001872	722	k1	2	k1	explicit	24	24	759/32	1/32	23/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 525 col 1	""	T001872:722	23.71875	0.03125
+T001872	723	k1	2	k1	explicit	24	24	95/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 526 col 1	""	T001872:723	23.75	0.125
+T001872	724	k2	1	k2	explicit	24	24	95/4	1/8	3/4	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 526 col 2	""	T001872:724	23.75	0.125
+T001872	725	k3	1	k3	explicit	24	24	95/4	1/8	3/4	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 526 col 3	""	T001872:725	23.75	0.125
+T001872	726	k1	2	k1	explicit	24	24	191/8	1/32	7/8	true	false	false						""	""	false		[]	4/4	F4	false	line 527 col 1	""	T001872:726	23.875	0.03125
+T001872	727	k2	1	k2	explicit	24	24	191/8	1/8	7/8	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 527 col 2	""	T001872:727	23.875	0.125
+T001872	728	k3	1	k3	explicit	24	24	191/8	1/8	7/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 527 col 3	""	T001872:728	23.875	0.125
+T001872	729	k1	2	k1	explicit	24	24	765/32	1/32	29/32	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 528 col 1	""	T001872:729	23.90625	0.03125
+T001872	730	k1	2	k1	explicit	24	24	383/16	1/32	15/16	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 529 col 1	""	T001872:730	23.9375	0.03125
+T001872	731	k1	2	k1	explicit	24	24	767/32	1/32	31/32	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 530 col 1	""	T001872:731	23.96875	0.03125
+T001872	732	k1	2	k1	explicit	25	25	24/1	1/16	0/1	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 532 col 1	""	T001872:732	24.0	0.0625
+T001872	733	k2	1	k2	explicit	25	25	24/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 532 col 2	""	T001872:733	24.0	0.25
+T001872	734	k3	1	k3	explicit	25	25	24/1	1/4	0/1	false	false	false	C	0	5	72	start	""	""	false		[]	4/4	G2	false	line 532 col 3	""	T001872:734	24.0	0.25
+T001872	735	k1	2	k1	explicit	25	25	385/16	1/32	1/16	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 533 col 1	""	T001872:735	24.0625	0.03125
+T001872	736	k1	2	k1	explicit	25	25	771/32	1/32	3/32	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 534 col 1	""	T001872:736	24.09375	0.03125
+T001872	737	k1	2	k1	explicit	25	25	193/8	1/32	1/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 535 col 1	""	T001872:737	24.125	0.03125
+T001872	738	k1	2	k1	explicit	25	25	773/32	1/32	5/32	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 536 col 1	""	T001872:738	24.15625	0.03125
+T001872	739	k1	2	k1	explicit	25	25	387/16	1/32	3/16	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 537 col 1	""	T001872:739	24.1875	0.03125
+T001872	740	k1	2	k1	explicit	25	25	775/32	1/32	7/32	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 538 col 1	""	T001872:740	24.21875	0.03125
+T001872	741	k1	2	k1	explicit	25	25	97/4	1/4	1/4	false	false	false	A	0	3	57	start	""	""	false		[]	4/4	F4	false	line 539 col 1	""	T001872:741	24.25	0.25
+T001872	742	k2	1	k2	explicit	25	25	97/4	1/32	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 539 col 2	""	T001872:742	24.25	0.03125
+T001872	743	k3	1	k3	explicit	25	25	97/4	1/8	1/4	false	false	false	C	0	5	72	stop	""	""	false		[]	4/4	G2	false	line 539 col 3	""	T001872:743	24.25	0.125
+T001872	744	k2	1	k2	explicit	25	25	777/32	1/32	9/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 540 col 2	""	T001872:744	24.28125	0.03125
+T001872	745	k2	1	k2	explicit	25	25	389/16	1/32	5/16	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 541 col 2	""	T001872:745	24.3125	0.03125
+T001872	746	k2	1	k2	explicit	25	25	779/32	1/32	11/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 542 col 2	""	T001872:746	24.34375	0.03125
+T001872	747	k2	1	k2	explicit	25	25	195/8	1/32	3/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 543 col 2	""	T001872:747	24.375	0.03125
+T001872	748	k3	1	k3	explicit	25	25	195/8	1/8	3/8	true	false	false						""	""	false		[]	4/4	G2	false	line 543 col 3	""	T001872:748	24.375	0.125
+T001872	749	k2	1	k2	explicit	25	25	781/32	1/32	13/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 544 col 2	""	T001872:749	24.40625	0.03125
+T001872	750	k2	1	k2	explicit	25	25	391/16	1/32	7/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 545 col 2	""	T001872:750	24.4375	0.03125
+T001872	751	k2	1	k2	explicit	25	25	783/32	1/32	15/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 546 col 2	""	T001872:751	24.46875	0.03125
+T001872	752	k1	2	k1	explicit	25	25	49/2	1/8	1/2	false	false	false	A	0	3	57	stop	""	""	false		[]	4/4	F4	false	line 547 col 1	""	T001872:752	24.5	0.125
+T001872	753	k2	1	k2	explicit	25	25	49/2	1/8	1/2	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 547 col 2	""	T001872:753	24.5	0.125
+T001872	754	k3	1	k3	explicit	25	25	49/2	1/32	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 547 col 3	""	T001872:754	24.5	0.03125
+T001872	755	k3	1	k3	explicit	25	25	785/32	1/32	17/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 548 col 3	""	T001872:755	24.53125	0.03125
+T001872	756	k3	1	k3	explicit	25	25	393/16	1/32	9/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 549 col 3	""	T001872:756	24.5625	0.03125
+T001872	757	k3	1	k3	explicit	25	25	787/32	1/32	19/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 550 col 3	""	T001872:757	24.59375	0.03125
+T001872	758	k1	2	k1	explicit	25	25	197/8	1/16	5/8	false	false	false	G	1	3	56		""	""	false		[]	4/4	F4	false	line 551 col 1	""	T001872:758	24.625	0.0625
+T001872	759	k2	1	k2	explicit	25	25	197/8	1/16	5/8	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 551 col 2	""	T001872:759	24.625	0.0625
+T001872	760	k3	1	k3	explicit	25	25	197/8	1/32	5/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 551 col 3	""	T001872:760	24.625	0.03125
+T001872	761	k3	1	k3	explicit	25	25	789/32	1/32	21/32	false	false	false	F	1	5	78		""	""	false		[]	4/4	G2	false	line 552 col 3	""	T001872:761	24.65625	0.03125
+T001872	762	k1	2	k1	explicit	25	25	395/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false		[]	4/4	F4	false	line 553 col 1	""	T001872:762	24.6875	0.0625
+T001872	763	k2	1	k2	explicit	25	25	395/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 553 col 2	""	T001872:763	24.6875	0.0625
+T001872	764	k3	1	k3	explicit	25	25	395/16	1/32	11/16	false	false	false	G	1	5	80		""	""	false		[]	4/4	G2	false	line 553 col 3	""	T001872:764	24.6875	0.03125
+T001872	765	k3	1	k3	explicit	25	25	791/32	1/32	23/32	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 554 col 3	""	T001872:765	24.71875	0.03125
+T001872	766	k1	2	k1	explicit	25	25	99/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 555 col 1	""	T001872:766	24.75	0.125
+T001872	767	k2	1	k2	explicit	25	25	99/4	1/4	3/4	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 555 col 2	""	T001872:767	24.75	0.25
+T001872	768	k3	1	k3	explicit	25	25	99/4	1/32	3/4	false	false	false	B	0	5	83		""	""	false		[]	4/4	G2	false	line 555 col 3	""	T001872:768	24.75	0.03125
+T001872	769	k3	1	k3	explicit	25	25	793/32	1/32	25/32	false	false	false	A	0	5	81		""	""	false		[]	4/4	G2	false	line 556 col 3	""	T001872:769	24.78125	0.03125
+T001872	770	k3	1	k3	explicit	25	25	397/16	1/32	13/16	false	false	false	G	1	5	80		""	""	false		[]	4/4	G2	false	line 557 col 3	""	T001872:770	24.8125	0.03125
+T001872	771	k3	1	k3	explicit	25	25	795/32	1/32	27/32	false	false	false	F	1	5	78		""	""	false		[]	4/4	G2	false	line 558 col 3	""	T001872:771	24.84375	0.03125
+T001872	772	k1	2	k1	explicit	25	25	199/8	1/8	7/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 559 col 1	""	T001872:772	24.875	0.125
+T001872	773	k3	1	k3	explicit	25	25	199/8	1/32	7/8	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 559 col 3	""	T001872:773	24.875	0.03125
+T001872	774	k3	1	k3	explicit	25	25	797/32	1/32	29/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 560 col 3	""	T001872:774	24.90625	0.03125
+T001872	775	k3	1	k3	explicit	25	25	399/16	1/32	15/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 561 col 3	""	T001872:775	24.9375	0.03125
+T001872	776	k3	1	k3	explicit	25	25	799/32	1/32	31/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 562 col 3	""	T001872:776	24.96875	0.03125
+T001872	777	k1	2	k1	explicit	26	26	25/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 564 col 1	""	T001872:777	25.0	0.25
+T001872	778	k2	1	k2	explicit	26	26	25/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 564 col 2	""	T001872:778	25.0	0.25
+T001872	779	k3	1	k3	explicit	26	26	25/1	1/32	0/1	false	false	false	E	0	5	76		""	""	false		[]	4/4	G2	false	line 564 col 3	""	T001872:779	25.0	0.03125
+T001872	780	k3	1	k3	explicit	26	26	801/32	1/32	1/32	false	false	false	D	0	5	74		""	""	false		[]	4/4	G2	false	line 565 col 3	""	T001872:780	25.03125	0.03125
+T001872	781	k3	1	k3	explicit	26	26	401/16	1/32	1/16	false	false	false	C	0	5	72		""	""	false		[]	4/4	G2	false	line 566 col 3	""	T001872:781	25.0625	0.03125
+T001872	782	k3	1	k3	explicit	26	26	803/32	1/32	3/32	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 567 col 3	""	T001872:782	25.09375	0.03125
+T001872	783	k3	1	k3	explicit	26	26	201/8	1/32	1/8	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 568 col 3	""	T001872:783	25.125	0.03125
+T001872	784	k3	1	k3	explicit	26	26	805/32	1/32	5/32	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 569 col 3	""	T001872:784	25.15625	0.03125
+T001872	785	k3	1	k3	explicit	26	26	403/16	1/32	3/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 570 col 3	""	T001872:785	25.1875	0.03125
+T001872	786	k3	1	k3	explicit	26	26	807/32	1/32	7/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 571 col 3	""	T001872:786	25.21875	0.03125
+T001872	787	k1	2	k1	explicit	26	26	101/4	1/4	1/4	false	false	false	F	0	3	53		""	""	false		[]	4/4	F4	false	line 572 col 1	""	T001872:787	25.25	0.25
+T001872	788	k2	1	k2	explicit	26	26	101/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 572 col 2	""	T001872:788	25.25	0.25
+T001872	789	k3	1	k3	explicit	26	26	101/4	1/32	1/4	false	false	false	A	0	4	69		""	""	false		[]	4/4	G2	false	line 572 col 3	""	T001872:789	25.25	0.03125
+T001872	790	k3	1	k3	explicit	26	26	809/32	1/32	9/32	false	false	false	G	0	4	67		""	""	false		[]	4/4	G2	false	line 573 col 3	""	T001872:790	25.28125	0.03125
+T001872	791	k3	1	k3	explicit	26	26	405/16	1/32	5/16	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 574 col 3	""	T001872:791	25.3125	0.03125
+T001872	792	k3	1	k3	explicit	26	26	811/32	1/32	11/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 575 col 3	""	T001872:792	25.34375	0.03125
+T001872	793	k3	1	k3	explicit	26	26	203/8	1/32	3/8	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 576 col 3	""	T001872:793	25.375	0.03125
+T001872	794	k3	1	k3	explicit	26	26	813/32	1/32	13/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 577 col 3	""	T001872:794	25.40625	0.03125
+T001872	795	k3	1	k3	explicit	26	26	407/16	1/32	7/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 578 col 3	""	T001872:795	25.4375	0.03125
+T001872	796	k3	1	k3	explicit	26	26	815/32	1/32	15/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 579 col 3	""	T001872:796	25.46875	0.03125
+T001872	797	k1	2	k1	explicit	26	26	51/2	1/4	1/2	false	false	false	G	1	2	44		""	""	false		[]	4/4	F4	false	line 580 col 1	""	T001872:797	25.5	0.25
+T001872	798	k2	1	k2	explicit	26	26	51/2	1/32	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 580 col 2	""	T001872:798	25.5	0.03125
+T001872	799	k3	1	k3	explicit	26	26	51/2	1/32	1/2	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 580 col 3	""	T001872:799	25.5	0.03125
+T001872	800	k2	1	k2	explicit	26	26	817/32	1/32	17/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 581 col 2	""	T001872:800	25.53125	0.03125
+T001872	801	k3	1	k3	explicit	26	26	817/32	1/32	17/32	true	false	false						""	""	false		[]	4/4	G2	false	line 581 col 3	""	T001872:801	25.53125	0.03125
+T001872	802	k2	1	k2	explicit	26	26	409/16	1/32	9/16	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 582 col 2	""	T001872:802	25.5625	0.03125
+T001872	803	k3	1	k3	explicit	26	26	409/16	1/16	9/16	true	false	false						""	""	false		[]	4/4	G2	false	line 582 col 3	""	T001872:803	25.5625	0.0625
+T001872	804	k2	1	k2	explicit	26	26	819/32	1/32	19/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 583 col 2	""	T001872:804	25.59375	0.03125
+T001872	805	k2	1	k2	explicit	26	26	205/8	1/32	5/8	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 584 col 2	""	T001872:805	25.625	0.03125
+T001872	806	k3	1	k3	explicit	26	26	205/8	1/8	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 584 col 3	""	T001872:806	25.625	0.125
+T001872	807	k2	1	k2	explicit	26	26	821/32	1/32	21/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 585 col 2	""	T001872:807	25.65625	0.03125
+T001872	808	k2	1	k2	explicit	26	26	411/16	1/32	11/16	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 586 col 2	""	T001872:808	25.6875	0.03125
+T001872	809	k2	1	k2	explicit	26	26	823/32	1/32	23/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	G2	false	line 587 col 2	""	T001872:809	25.71875	0.03125
+T001872	810	k1	2	k1	explicit	26	26	103/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	F4	false	line 588 col 1	""	T001872:810	25.75	0.25
+T001872	811	k2	1	k2	explicit	26	26	103/4	1/32	3/4	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 588 col 2	""	T001872:811	25.75	0.03125
+T001872	812	k3	1	k3	explicit	26	26	103/4	1/4	3/4	true	false	false						""	""	false		[]	4/4	G2	false	line 588 col 3	""	T001872:812	25.75	0.25
+T001872	813	k2	1	k2	explicit	26	26	825/32	1/32	25/32	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 589 col 2	""	T001872:813	25.78125	0.03125
+T001872	814	k2	1	k2	explicit	26	26	413/16	1/32	13/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 590 col 2	""	T001872:814	25.8125	0.03125
+T001872	815	k2	1	k2	explicit	26	26	827/32	1/32	27/32	false	false	false	A	0	3	57		""	""	false		[]	4/4	G2	false	line 591 col 2	""	T001872:815	25.84375	0.03125
+T001872	816	k2	1	k2	explicit	26	26	207/8	1/32	7/8	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 592 col 2	""	T001872:816	25.875	0.03125
+T001872	817	k2	1	k2	explicit	26	26	829/32	1/32	29/32	false	false	false	F	1	3	54		""	""	false		[]	4/4	G2	false	line 593 col 2	""	T001872:817	25.90625	0.03125
+T001872	818	k2	1	k2	explicit	26	26	415/16	1/32	15/16	false	false	false	E	0	3	52		""	""	false		[]	4/4	G2	false	line 594 col 2	""	T001872:818	25.9375	0.03125
+T001872	819	k2	1	k2	explicit	26	26	831/32	1/32	31/32	false	false	false	D	1	3	51		""	""	false		[]	4/4	G2	false	line 595 col 2	""	T001872:819	25.96875	0.03125
+T001872	820	k1	2	k1	explicit	27	27	26/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	F4	false	line 597 col 1	""	T001872:820	26.0	0.125
+T001872	821	k2	1	k2	explicit	27	27	26/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false		[]	4/4	G2	false	line 597 col 2	""	T001872:821	26.0	0.125
+T001872	822	k3	1	k3	explicit	27	27	26/1	1/8	0/1	true	false	false						""	""	false		[]	4/4	G2	false	line 597 col 3	""	T001872:822	26.0	0.125
+T001872	823	k1	2	k1	explicit	27	27	209/8	1/8	1/8	false	false	false	D	0	3	50		""	""	false		[]	4/4	F4	false	line 598 col 1	""	T001872:823	26.125	0.125
+T001872	824	k2	1	k2	explicit	27	27	209/8	1/8	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 598 col 2	""	T001872:824	26.125	0.125
+T001872	825	k3	1	k3	explicit	27	27	209/8	1/32	1/8	true	false	false						""	""	false		[]	4/4	G2	false	line 598 col 3	""	T001872:825	26.125	0.03125
+T001872	826	k3	1	k3	explicit	27	27	837/32	1/32	5/32	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 599 col 3	""	T001872:826	26.15625	0.03125
+T001872	827	k3	1	k3	explicit	27	27	419/16	1/32	3/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 600 col 3	""	T001872:827	26.1875	0.03125
+T001872	828	k3	1	k3	explicit	27	27	839/32	1/32	7/32	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 601 col 3	""	T001872:828	26.21875	0.03125
+T001872	829	k1	2	k1	explicit	27	27	105/4	1/8	1/4	false	false	false	B	0	2	47		""	""	false		[]	4/4	F4	false	line 602 col 1	""	T001872:829	26.25	0.125
+T001872	830	k2	1	k2	explicit	27	27	105/4	1/4	1/4	true	false	false						""	""	false		[]	4/4	G2	false	line 602 col 2	""	T001872:830	26.25	0.25
+T001872	831	k3	1	k3	explicit	27	27	105/4	3/16	1/4	false	false	false	G	1	4	68		trill	""	false		[]	4/4	G2	false	line 602 col 3	""	T001872:831	26.25	0.1875
+T001872	832	k1	2	k1	explicit	27	27	211/8	1/8	3/8	false	false	false	E	0	3	52		""	""	false		[]	4/4	F4	false	line 603 col 1	""	T001872:832	26.375	0.125
+T001872	833	k3	1	k3	explicit	27	27	423/16	1/32	7/16	false	false	false	F	1	4	66		""	""	false		[]	4/4	G2	false	line 604 col 3	""	T001872:833	26.4375	0.03125
+T001872	834	k3	1	k3	explicit	27	27	847/32	1/32	15/32	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 605 col 3	""	T001872:834	26.46875	0.03125
+T001872	835	k1	2	k1	explicit	27	27	53/2	1/8	1/2	false	false	false	C	0	3	48		""	""	false		[]	4/4	F4	false	line 606 col 1	""	T001872:835	26.5	0.125
+T001872	836	k2	1	k2	explicit	27	27	53/2	1/8	1/2	true	false	false						""	""	false		[]	4/4	G2	false	line 606 col 2	""	T001872:836	26.5	0.125
+T001872	837	k3	1	k3	explicit	27	27	53/2	1/2	1/2	false	false	false	A	0	4	69	start	""	""	false		[]	4/4	G2	false	line 606 col 3	""	T001872:837	26.5	0.5
+T001872	838	k1	2	k1	explicit	27	27	213/8	1/8	5/8	false	false	false	A	0	2	45		""	""	false		[]	4/4	F4	false	line 607 col 1	""	T001872:838	26.625	0.125
+T001872	839	k2	1	k2	explicit	27	27	213/8	1/32	5/8	true	false	false						""	""	false		[]	4/4	G2	false	line 607 col 2	""	T001872:839	26.625	0.03125
+T001872	840	k2	1	k2	explicit	27	27	853/32	1/32	21/32	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 608 col 2	""	T001872:840	26.65625	0.03125
+T001872	841	k2	1	k2	explicit	27	27	427/16	1/32	11/16	false	false	false	C	0	4	60		""	""	false		[]	4/4	G2	false	line 609 col 2	""	T001872:841	26.6875	0.03125
+T001872	842	k2	1	k2	explicit	27	27	855/32	1/32	23/32	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 610 col 2	""	T001872:842	26.71875	0.03125
+T001872	843	k1	2	k1	explicit	27	27	107/4	1/8	3/4	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 611 col 1	""	T001872:843	26.75	0.125
+T001872	844	k2	1	k2	explicit	27	27	107/4	3/16	3/4	false	false	false	C	1	4	61		trill	""	false		[]	4/4	G2	false	line 611 col 2	""	T001872:844	26.75	0.1875
+T001872	845	k1	2	k1	explicit	27	27	215/8	1/8	7/8	false	false	false	G	0	2	43		""	""	false		[]	4/4	F4	false	line 612 col 1	""	T001872:845	26.875	0.125
+T001872	846	k2	1	k2	explicit	27	27	431/16	1/32	15/16	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 613 col 2	""	T001872:846	26.9375	0.03125
+T001872	847	k2	1	k2	explicit	27	27	863/32	1/32	31/32	false	false	false	C	1	4	61		""	""	false		[]	4/4	G2	false	line 614 col 2	""	T001872:847	26.96875	0.03125
+T001872	848	k1	2	k1	explicit	28	28	27/1	1/32	0/1	false	false	false	F	0	2	41		""	""	false		[]	4/4	F4	false	line 616 col 1	""	T001872:848	27.0	0.03125
+T001872	849	k2	1	k2	explicit	28	28	27/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false		[]	4/4	G2	false	line 616 col 2	""	T001872:849	27.0	0.125
+T001872	850	k3	1	k3	explicit	28	28	27/1	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false		[]	4/4	G2	false	line 616 col 3	""	T001872:850	27.0	0.125
+T001872	851	k1	2	k1	explicit	28	28	865/32	1/32	1/32	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 617 col 1	""	T001872:851	27.03125	0.03125
+T001872	852	k1	2	k1	explicit	28	28	433/16	1/8	1/16	false	false	false	D	0	2	38		""	""	false		[]	4/4	F4	false	line 618 col 1	""	T001872:852	27.0625	0.125
+T001872	853	k2	1	k2	explicit	28	28	217/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false		[]	4/4	G2	false	line 619 col 2	""	T001872:853	27.125	0.125
+T001872	854	k3	1	k3	explicit	28	28	217/8	1/8	1/8	false	false	false	B	0	4	71		""	""	false		[]	4/4	G2	false	line 619 col 3	""	T001872:854	27.125	0.125
+T001872	855	k1	2	k1	explicit	28	28	435/16	1/32	3/16	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 620 col 1	""	T001872:855	27.1875	0.03125
+T001872	856	k1	2	k1	explicit	28	28	871/32	1/32	7/32	false	false	false	F	0	2	41		""	""	false		[]	4/4	F4	false	line 621 col 1	""	T001872:856	27.21875	0.03125
+T001872	857	k1	2	k1	explicit	28	28	109/4	3/16	1/4	false	false	false	E	0	2	40		trill	""	false		[]	4/4	F4	false	line 622 col 1	""	T001872:857	27.25	0.1875
+T001872	858	k2	1	k2	explicit	28	28	109/4	1/8	1/4	false	false	false	G	1	3	56		""	""	false		[]	4/4	G2	false	line 622 col 2	""	T001872:858	27.25	0.125
+T001872	859	k3	1	k3	explicit	28	28	109/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false		[]	4/4	G2	false	line 622 col 3	""	T001872:859	27.25	0.125
+T001872	860	k2	1	k2	explicit	28	28	219/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false		[]	4/4	G2	false	line 623 col 2	""	T001872:860	27.375	0.125
+T001872	861	k3	1	k3	explicit	28	28	219/8	1/8	3/8	false	false	false	G	1	4	68		""	""	false		[]	4/4	G2	false	line 623 col 3	""	T001872:861	27.375	0.125
+T001872	862	k1	2	k1	explicit	28	28	439/16	1/32	7/16	false	false	false	D	0	2	38		""	""	false		[]	4/4	F4	false	line 624 col 1	""	T001872:862	27.4375	0.03125
+T001872	863	k1	2	k1	explicit	28	28	879/32	1/32	15/32	false	false	false	E	0	2	40		""	""	false		[]	4/4	F4	false	line 625 col 1	""	T001872:863	27.46875	0.03125
+T001872	864	k1	2	k1	explicit	28	28	55/2	1/2	1/2	false	false	true	A	0	1	33		""	""	true		[]	4/4	F4	false	line 626 col 1	""	T001872:864	27.5	0.5
+T001872	865	k1	2	k1	explicit	28	28	55/2	1/2	1/2	false	false	true	A	0	2	45		""	""	true		[]	4/4	F4	false	line 626 col 1	""	T001872:865	27.5	0.5
+T001872	866	k2	1	k2	explicit	28	28	55/2	1/2	1/2	false	false	true	C	0	4	60		""	""	true		[]	4/4	G2	false	line 626 col 2	""	T001872:866	27.5	0.5
+T001872	867	k2	1	k2	explicit	28	28	55/2	1/2	1/2	false	false	true	E	0	4	64		""	""	true		[]	4/4	G2	false	line 626 col 2	""	T001872:867	27.5	0.5
+T001872	868	k3	1	k3	explicit	28	28	55/2	1/2	1/2	false	false	false	A	0	4	69		""	""	true		[]	4/4	G2	false	line 626 col 3	""	T001872:868	27.5	0.5

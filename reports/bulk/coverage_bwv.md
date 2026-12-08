@@ -24,7 +24,7 @@ within 'full' works is not yet checked against a movement list.
 | Other keyboard suites | 9 | 0 | 0 | 0 | 0 | 9 |
 | Keyboard partitas | 6 | 6 | 0 | 0 | 0 | 0 |
 | Keyboard overtures | 17 | 0 | 0 | 0 | 0 | 17 |
-| Preludes and fugues (incl. WTC) | 84 | 30 | 29 | 0 | 0 | 25 |
+| Preludes and fugues (incl. WTC) | 84 | 59 | 0 | 0 | 0 | 25 |
 | Keyboard preludes | 26 | 16 | 0 | 0 | 0 | 10 |
 | Keyboard fugues | 20 | 1 | 0 | 0 | 0 | 19 |
 | Keyboard sonatas | 7 | 0 | 0 | 0 | 0 | 7 |
@@ -33,7 +33,7 @@ within 'full' works is not yet checked against a movement list.
 | Variations | 7 | 2 | 0 | 0 | 0 | 5 |
 | Chamber, solo instrument | 20 | 17 | 0 | 0 | 0 | 3 |
 | Chamber, several instruments | 31 | 4 | 0 | 0 | 0 | 27 |
-| Concertos | 36 | 12 | 3 | 0 | 0 | 21 |
+| Concertos | 36 | 15 | 0 | 0 | 0 | 21 |
 | Orchestral suites | 6 | 1 | 0 | 0 | 0 | 5 |
 | Canons | 7 | 0 | 0 | 0 | 0 | 7 |
 | Musical Offering, Art of Fugue | 2 | 2 | 0 | 0 | 0 | 0 |
@@ -44,4 +44,4 @@ within 'full' works is not yet checked against a movement list.
 | Sacred songs | 5 | 0 | 0 | 0 | 0 | 5 |
 | Quodlibet | 1 | 0 | 0 | 0 | 0 | 1 |
 | Organ sonatas | 6 | 2 | 0 | 0 | 0 | 4 |
-| **Total** | 1263 | 481 | 41 | 123 | 0 | 618 |
+| **Total** | 1263 | 513 | 9 | 123 | 0 | 618 |
