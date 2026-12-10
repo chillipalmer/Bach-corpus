@@ -116,8 +116,8 @@ def main():
         if w.get("pages"):  # a section holding several works: the map gives this work's pages (checked by eye)
             lo, hi = w["pages"]
             sec = {**sec, "pages": [o for o in sec["pages"] if lo <= o <= hi]}
-        shared = {o for o in sec["pages"]
-                  if any(o in s["pages"] for s in leaves if s["id"] != sec["id"] and s["path"][:len(sec["path"])] != sec["path"])}
+        others = [s for s in leaves if s["id"] != sec["id"] and s["path"][:len(sec["path"])] != sec["path"]]
+        shared = {o for o in sec["pages"] if any(o in s["pages"] for s in others)}
         print(f"BWV {w['bwv']}: BGA {w['bga']} '{sec['label']}' pages {sec['pages'][0]}-{sec['pages'][-1]}"
               f" ({len(sec['pages'])}){' shared ' + str(sorted(shared)) if shared else ''}", flush=True)
         if a.dry_run:
@@ -170,16 +170,20 @@ def main():
                  "scan_licence": st.get("licence"), "scan_licence_url": st.get("licence_url")}
         idx = out_dir / "index.json"
         idx.write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n")
-        rel = f"{w['bwv']}/index.json"
-        manifest[rel] = {"source_id": "omr_homr", "url": f"{blb.BASE}/{vol_id}", "commit": f"homr-{homr_v}",
-                         "path": rel, "archive_path": idx.relative_to(ROOT).as_posix(),
-                         "sha256": blb.sha256(idx), "bytes": idx.stat().st_size, "licence": LICENCE,
-                         "tier": "open_core", "item": rel,
-                         "acquired_at": datetime.now(UTC).isoformat(timespec="seconds"),
-                         "adapter": "omr-blb-homr/0.1"}
+        for f in sorted(out_dir.iterdir()):  # every committed file of the work: index and page outputs
+            rel = f"{w['bwv']}/{f.name}"
+            prev = manifest.get(rel)
+            digest = blb.sha256(f)
+            if prev and prev["sha256"] == digest:
+                continue
+            manifest[rel] = {"source_id": "omr_homr", "url": f"{blb.BASE}/{vol_id}", "commit": f"homr-{homr_v}",
+                             "path": rel, "archive_path": f.relative_to(ROOT).as_posix(),
+                             "sha256": digest, "bytes": f.stat().st_size, "licence": LICENCE,
+                             "tier": "open_core", "item": f"{w['bwv']}/index.json",
+                             "acquired_at": datetime.now(UTC).isoformat(timespec="seconds"),
+                             "adapter": "omr-blb-homr/0.1"}
         MANIFEST.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n"
                                     for r in sorted(manifest.values(), key=lambda r: r["path"])))
-
 
 if __name__ == "__main__":
     main()

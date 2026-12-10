@@ -12,7 +12,6 @@ from __future__ import annotations
 import csv
 import json
 import sys
-import zipfile
 from pathlib import Path
 
 import yaml
@@ -84,12 +83,15 @@ def main(map_path: Path):
              "Bar fill = share of bars whose content fills exactly one bar (a screen for rhythm errors, blind to",
              "pitch). Full table: omr_works.csv.", "",
              f"Validation: {sum(1 for r in done if r['validation_ok'])} pass (grade Unverified); "
-             f"{sum(1 for r in done if not r['validation_ok'])} fail (grade C), almost all on ties that lead nowhere "
-             f"({sum(r['broken_ties'] or 0 for r in done):,} in all; homr often reads a slur as a tie).", "",
-             "| BWV | BGA | Section | Pages | Notes | Bar fill | Broken ties | Grade |", "|---|---|---|---|---|---|---|---|"]
+             f"{sum(1 for r in done if not r['validation_ok'])} fail (grade C), almost all on ties that lead "
+             f"nowhere ({sum(r['broken_ties'] or 0 for r in done):,} in all; homr often reads a slur as a tie).",
+             "",
+             "| BWV | BGA | Section | Pages | Notes | Bar fill | Broken ties | Grade |",
+             "|---|---|---|---|---|---|---|---|"]
     for r in sorted(done, key=lambda r: (r["bar_fill"] or 0)):
+        fill = "" if r["bar_fill"] is None else format(r["bar_fill"], ".0%")
         lines.append(f"| {r['bwv']} | {r['bga']} | {r['section']} | {r['bga_pages']} | {r['notes'] or ''} | "
-                     f"{'' if r['bar_fill'] is None else format(r['bar_fill'], '.0%')} | {r['broken_ties']} | {r['quality_grade']} |")
+                     f"{fill} | {r['broken_ties']} | {r['quality_grade']} |")
     other = [r for r in rows if r["status"] != "done"]
     if other:
         lines += ["", "Not transcribed yet:", ""] + [f"- BWV {r['bwv']} (BGA {r['bga']}): {r['status']}" for r in other]

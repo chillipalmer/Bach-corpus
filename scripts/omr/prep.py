@@ -11,7 +11,7 @@ from PIL import Image, ImageOps
 
 
 def _longest_run(mask: np.ndarray) -> tuple[int, int]:
-    best, start, cur = (0, 0), None, 0
+    best, start = (0, 0), None
     for i, v in enumerate(list(mask) + [False]):
         if v and start is None:
             start = i

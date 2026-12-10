@@ -41,7 +41,7 @@ def main(map_path: Path):
     old = yaml.safe_load(CONFIG.read_text()) if CONFIG.exists() else {"movements": []}
     old_t = {mv["id"]: mv["transcriptions"][0]["id"] for mv in old["movements"]}
     next_t = max([int(t[1:]) for t in old_t.values()] + [500000]) + 1
-    works, versions, movements = load("works"), load("versions"), load("movements")
+    works, movements = load("works"), load("movements")
     by_bwv = {w["bwv"]: w for w in works}
     have_mv = {mv["id"] for mv in movements}
     cfg_mvs = []
