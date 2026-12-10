@@ -1,0 +1,146 @@
+description: 'M9 OMR pilot: 21 public-domain BGA pages (IMSLP) scored against checked
+  transcriptions. Page images are rendered at about 300 dpi from the IMSLP PDFs and
+  kept in data/cache/omr/scans (not committed).'
+engines:
+  audiveris: /tmp/audiveris/opt/audiveris/bin/Audiveris
+  homr: /tmp/omrvenv/bin/homr
+  oemer: /tmp/oemvenv/bin/oemer
+pages:
+- id: 772-p1
+  image: data/cache/omr/scans/772-p1.png
+  bwv: '772'
+  source: 'IMSLP #396133, Bach-Gesellschaft Ausgabe, public domain; PDF page 1'
+  source_pdf_sha256: d0318c9c3c78e60cd03bdb6c08507d1b40e1beeed648fb8e4bb87f9b80284be4
+  ground_truth: T000081
+- id: 795-p12
+  image: data/cache/omr/scans/795-p12.png
+  bwv: '795'
+  source: 'IMSLP #396136, Bach-Gesellschaft Ausgabe, public domain; PDF page 12'
+  source_pdf_sha256: 819e191d797222216451fa794c8ed4380409f60a4e80f1e622ee327fa0950cf5
+  ground_truth: T000127
+- id: 795-p13
+  image: data/cache/omr/scans/795-p13.png
+  bwv: '795'
+  source: 'IMSLP #396136, Bach-Gesellschaft Ausgabe, public domain; PDF page 13'
+  source_pdf_sha256: 819e191d797222216451fa794c8ed4380409f60a4e80f1e622ee327fa0950cf5
+  ground_truth: T000127
+- id: 847-p8
+  image: data/cache/omr/scans/847-p8.png
+  bwv: '847'
+  source: 'IMSLP #173661, Bach-Gesellschaft Ausgabe, public domain; PDF page 8'
+  source_pdf_sha256: 0b0e706f44a439e438e99c7f9ef1c95cebb170e089c2f62ac1ffa9f5857001eb
+  ground_truth: T000143
+- id: 847-p9
+  image: data/cache/omr/scans/847-p9.png
+  bwv: '847'
+  source: 'IMSLP #173661, Bach-Gesellschaft Ausgabe, public domain; PDF page 9'
+  source_pdf_sha256: 0b0e706f44a439e438e99c7f9ef1c95cebb170e089c2f62ac1ffa9f5857001eb
+  ground_truth: T000143
+- id: 870-p3
+  image: data/cache/omr/scans/870-p3.png
+  bwv: '870'
+  source: 'IMSLP #173660, Bach-Gesellschaft Ausgabe, public domain; PDF page 3'
+  source_pdf_sha256: 31a64e68a9a5a09e7a4f9ffeb82bcdfc086e840d9e1fb835a35827eb914abbfb
+  ground_truth: T001834
+- id: 870-p4
+  image: data/cache/omr/scans/870-p4.png
+  bwv: '870'
+  source: 'IMSLP #173660, Bach-Gesellschaft Ausgabe, public domain; PDF page 4'
+  source_pdf_sha256: 31a64e68a9a5a09e7a4f9ffeb82bcdfc086e840d9e1fb835a35827eb914abbfb
+  ground_truth: T001834
+- id: 870-p5
+  image: data/cache/omr/scans/870-p5.png
+  bwv: '870'
+  source: 'IMSLP #173660, Bach-Gesellschaft Ausgabe, public domain; PDF page 5'
+  source_pdf_sha256: 31a64e68a9a5a09e7a4f9ffeb82bcdfc086e840d9e1fb835a35827eb914abbfb
+  ground_truth: T001834
+- id: 870-p6
+  image: data/cache/omr/scans/870-p6.png
+  bwv: '870'
+  source: 'IMSLP #173660, Bach-Gesellschaft Ausgabe, public domain; PDF page 6'
+  source_pdf_sha256: 31a64e68a9a5a09e7a4f9ffeb82bcdfc086e840d9e1fb835a35827eb914abbfb
+  ground_truth: T000155
+- id: 870-p7
+  image: data/cache/omr/scans/870-p7.png
+  bwv: '870'
+  source: 'IMSLP #173660, Bach-Gesellschaft Ausgabe, public domain; PDF page 7'
+  source_pdf_sha256: 31a64e68a9a5a09e7a4f9ffeb82bcdfc086e840d9e1fb835a35827eb914abbfb
+  ground_truth: T000155
+- id: 1080-p3
+  image: data/cache/omr/scans/1080-p3.png
+  bwv: '1080'
+  source: 'IMSLP #02145, Bach-Gesellschaft Ausgabe, public domain; PDF page 3'
+  source_pdf_sha256: 932b578acfa25a214c52b6eeac1078dad60049cab0710f906a375911d353ee6a
+  ground_truth: T000158
+- id: 1080-p4
+  image: data/cache/omr/scans/1080-p4.png
+  bwv: '1080'
+  source: 'IMSLP #02145, Bach-Gesellschaft Ausgabe, public domain; PDF page 4'
+  source_pdf_sha256: 932b578acfa25a214c52b6eeac1078dad60049cab0710f906a375911d353ee6a
+  ground_truth: T000158
+- id: 1080-p5
+  image: data/cache/omr/scans/1080-p5.png
+  bwv: '1080'
+  source: 'IMSLP #02145, Bach-Gesellschaft Ausgabe, public domain; PDF page 5'
+  source_pdf_sha256: 932b578acfa25a214c52b6eeac1078dad60049cab0710f906a375911d353ee6a
+  ground_truth: T000158
+- id: 1079-p3
+  image: data/cache/omr/scans/1079-p3.png
+  bwv: '1079'
+  source: 'IMSLP #10042, Bach-Gesellschaft Ausgabe, public domain; PDF page 3'
+  source_pdf_sha256: c03598978dd2aa9420b56c579143dd82549569c257ac82b610a559919635664a
+  ground_truth: T001897
+- id: 1079-p4
+  image: data/cache/omr/scans/1079-p4.png
+  bwv: '1079'
+  source: 'IMSLP #10042, Bach-Gesellschaft Ausgabe, public domain; PDF page 4'
+  source_pdf_sha256: c03598978dd2aa9420b56c579143dd82549569c257ac82b610a559919635664a
+  ground_truth: T001897
+- id: chorales-bga39-p3
+  image: data/cache/omr/scans/chorales-bga39-p3.png
+  bwv: 253-264
+  source: 'IMSLP #04155, Bach-Gesellschaft Ausgabe, public domain; PDF page 3'
+  source_pdf_sha256: 40c9d581b855d452039d999faa8a18ebf909f40ad6646cf1f952048a684615e8
+  ground_truth: &id001
+  - T000335
+  - T000344
+  - T000017
+  - T000197
+  - T000437
+  - T000484
+  - T000203
+  - T000404
+  - T000507
+  - T000311
+  - T000287
+  - T000317
+- id: chorales-bga39-p4
+  image: data/cache/omr/scans/chorales-bga39-p4.png
+  bwv: 253-264
+  source: 'IMSLP #04155, Bach-Gesellschaft Ausgabe, public domain; PDF page 4'
+  source_pdf_sha256: 40c9d581b855d452039d999faa8a18ebf909f40ad6646cf1f952048a684615e8
+  ground_truth: *id001
+- id: chorales-bga39-p5
+  image: data/cache/omr/scans/chorales-bga39-p5.png
+  bwv: 253-264
+  source: 'IMSLP #04155, Bach-Gesellschaft Ausgabe, public domain; PDF page 5'
+  source_pdf_sha256: 40c9d581b855d452039d999faa8a18ebf909f40ad6646cf1f952048a684615e8
+  ground_truth: *id001
+- id: 1048-p3
+  image: data/cache/omr/scans/1048-p3.png
+  bwv: '1048'
+  source: 'IMSLP #02041, Bach-Gesellschaft Ausgabe, public domain; PDF page 3'
+  source_pdf_sha256: 3d79bc704bd726c01a368a1a7b3243fd3d7613449ec36bad96ff1433979173ba
+  ground_truth: T002069
+- id: 1048-p4
+  image: data/cache/omr/scans/1048-p4.png
+  bwv: '1048'
+  source: 'IMSLP #02041, Bach-Gesellschaft Ausgabe, public domain; PDF page 4'
+  source_pdf_sha256: 3d79bc704bd726c01a368a1a7b3243fd3d7613449ec36bad96ff1433979173ba
+  ground_truth: T002069
+- id: 988-p1
+  image: data/cache/omr/scans/988-p1.png
+  bwv: '988'
+  source: 'IMSLP #00823, Bach-Gesellschaft Ausgabe, public domain; PDF page 1'
+  source_pdf_sha256: f1600d575f7ee5fec1cf199cbdfe2884ba13669cb0eda0785c3835f33395b994
+  ground_truth: T002685

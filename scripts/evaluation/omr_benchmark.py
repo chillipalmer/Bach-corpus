@@ -20,10 +20,11 @@ pilot.yaml lists pages:
 Scoring. A page covers only part of a movement, so the ground truth is cut to the stretch the OMR
 output covers: both note lists are ordered by (onset, pitch) and aligned with difflib on MIDI pitch.
 Reported per page and engine:
-  - note_recall: matched notes / ground-truth notes in the covered stretch (first to last matched note)
+  - note_recall: matched notes / ground-truth notes in the covered stretch (the largest run of matches
+    without a gap of more than 40 ground-truth notes)
   - note_precision: matched notes / OMR notes
-  - onset_agreement: share of matched notes whose onset, relative to the first matched note, is the same
-    in both (rhythm right, not just pitch)
+  - onset_agreement: for consecutive matched notes, the share whose time interval is the same in both
+    (rhythm right, not just pitch; one wrong duration costs one step, not every later note)
   - voices_found / voices_expected: main voices in the OMR output vs the ground truth
 Results go to reports/omr/pilot.json and reports/omr/pilot.md. OMR output files go to
 data/cache/omr/out/ (not committed).
@@ -52,8 +53,11 @@ OUT = ROOT / "data" / "cache" / "omr" / "out"
 
 
 def run_engine(engine: str, cmd: str, image: Path, out_dir: Path,
-               timeout: int = 1800) -> tuple[Path | None, str, float]:
+               timeout: int = 1800) -> tuple[list[Path] | None, str, float]:
     out_dir.mkdir(parents=True, exist_ok=True)
+    done = sorted(out_dir.glob("*.mxl")) + sorted(out_dir.glob("*.musicxml"))
+    if done:  # reuse an earlier run; delete the folder to force a rerun
+        return done, "cached", float("nan")
     t0 = time.time()
     if engine == "audiveris":
         args = [cmd, "-batch", "-export", "-output", str(out_dir), str(image)]
@@ -77,10 +81,10 @@ def run_engine(engine: str, cmd: str, image: Path, out_dir: Path,
         log = (p.stdout + p.stderr)[-2000:]
     except subprocess.TimeoutExpired:
         return None, "timeout", time.time() - t0
-    for e in expect:
-        if e.exists():
-            return e, log, time.time() - t0
-    return None, log, time.time() - t0
+    found = [e for e in expect if e.exists()]
+    # Audiveris splits a page into movements (name.mvt1.mxl, name.mvt2.mxl) when it sees a new title
+    found += sorted(out_dir.glob(f"{image.stem}.mvt*.mxl"))
+    return (found or None), log, time.time() - t0
 
 
 def _seq(events):
@@ -97,37 +101,65 @@ def score(omr_events, gt_events) -> dict:
     pairs = [(blk.a + k, blk.b + k) for blk in sm.get_matching_blocks() for k in range(blk.size)]
     if not pairs:
         return {"omr_notes": len(a), "note_recall": 0.0, "note_precision": 0.0, "onset_agreement": None}
-    # Ground-truth stretch the page covers: drop stray matches far from the main run.
-    bi = sorted(j for _, j in pairs)
-    lo, hi = bi[len(bi) // 20], bi[-1 - len(bi) // 20]
-    pairs = [(i, j) for i, j in pairs if lo <= j <= hi]
-    window = hi - lo + 1
-    a0, b0 = a[pairs[0][0]].onset, b[pairs[0][1]].onset
-    on_ok = sum(1 for i, j in pairs if a[i].onset - a0 == b[j].onset - b0)
+    # Ground-truth stretch the page covers: the largest run of matches without a gap of more than 40
+    # ground-truth notes (stray matches elsewhere in the movement are dropped).
+    pairs.sort(key=lambda p: p[1])
+    runs, cur = [], [pairs[0]]
+    for p in pairs[1:]:
+        if p[1] - cur[-1][1] > 40:
+            runs.append(cur)
+            cur = []
+        cur.append(p)
+    runs.append(cur)
+    pairs = max(runs, key=len)
+    window = pairs[-1][1] - pairs[0][1] + 1
+    # Rhythm: for consecutive matched notes, is the time between them the same in both? One wrong
+    # duration then costs one step, not every later note.
+    steps = list(zip(pairs, pairs[1:], strict=False))
+    on_ok = sum(1 for (i1, j1), (i2, j2) in steps if a[i2].onset - a[i1].onset == b[j2].onset - b[j1].onset)
+    on_share = on_ok / len(steps) if steps else 1.0
     return {"omr_notes": len(a), "gt_notes_in_window": window, "matched": len(pairs),
             "note_recall": round(len(pairs) / window, 4), "note_precision": round(len(pairs) / len(a), 4),
-            "onset_agreement": round(on_ok / len(pairs), 4),
+            "onset_agreement": round(on_share, 4),
             "voices_found": len({e.voice_id for e in omr_events if not e.is_rest}),
             "voices_expected": len({e.voice_id for e in gt_events if not e.is_rest})}
 
 
-def gt_events(tid: str):
-    for d in (ROOT / "data/canonical/events", ROOT / "data/restricted/canonical/events"):
-        p = d / f"{tid}.tsv"
-        if p.exists():
-            return read_events(p)
-    raise FileNotFoundError(tid)
+def gt_events(tids):
+    """One transcription ID, or a list played one after another (e.g. a page of several chorales)."""
+    out, offset = [], 0
+    for tid in ([tids] if isinstance(tids, str) else tids):
+        for d in (ROOT / "data/canonical/events", ROOT / "data/restricted/canonical/events"):
+            p = d / f"{tid}.tsv"
+            if p.exists():
+                ev = read_events(p)
+                break
+        else:
+            raise FileNotFoundError(tid)
+        for e in ev:
+            e.onset += offset
+        out += ev
+        offset = max(e.onset + (e.duration or 0) for e in out) + 4
+    return out
 
 
 def one(job):
     page, engine, cmd = job
     image = (ROOT / page["image"]) if not Path(page["image"]).is_absolute() else Path(page["image"])
     out, log, secs = run_engine(engine, cmd, image, OUT / engine / page["id"])
-    res = {"page": page["id"], "engine": engine, "bwv": page.get("bwv"), "seconds": round(secs, 1)}
+    res = {"page": page["id"], "engine": engine, "bwv": page.get("bwv"),
+           "seconds": None if secs != secs else round(secs, 1)}
     if out is None:
         return {**res, "status": "failed", "log_tail": log[-400:]}
+    ev, offset = [], 0
     try:
-        ev, _ = parse_music21(out, f"OMR-{engine}-{page['id']}")
+        for f in out:
+            part, _ = parse_music21(f, f"OMR-{engine}-{page['id']}")
+            for e in part:
+                e.onset += offset
+            ev += part
+            if ev:
+                offset = max(e.onset + (e.duration or 0) for e in ev)
     except Exception as exc:  # noqa: BLE001
         return {**res, "status": "unreadable output", "error": str(exc)[:300]}
     return {**res, "status": "ok", **score(ev, gt_events(page["ground_truth"]))}
@@ -138,14 +170,23 @@ def main():
     ap.add_argument("config", type=Path)
     ap.add_argument("--engines", default="audiveris,homr,oemer")
     ap.add_argument("--jobs", type=int, default=2)
+    ap.add_argument("--pages", default="", help="comma-separated page ids (default: all)")
     a = ap.parse_args()
     cfg = yaml.safe_load(a.config.read_text())
     engines = a.engines.split(",")
-    jobs = [(p, e, cfg["engines"][e]) for p in cfg["pages"] for e in engines]
+    only = set(filter(None, a.pages.split(",")))
+    jobs = [(p, e, cfg["engines"][e]) for p in cfg["pages"] for e in engines if not only or p["id"] in only]
     with ProcessPoolExecutor(max_workers=a.jobs) as ex:
-        results = list(ex.map(one, jobs))
+        new = list(ex.map(one, jobs))
     out = ROOT / "reports" / "omr"
     out.mkdir(parents=True, exist_ok=True)
+    # Merge with earlier runs, so engines can be run separately (oemer needs ~6 GB per page).
+    old = json.loads((out / "pilot.json").read_text())["results"] if (out / "pilot.json").exists() else []
+    keyed = {(r["page"], r["engine"]): r for r in old}
+    keyed.update({(r["page"], r["engine"]): r for r in new})
+    order = {p["id"]: k for k, p in enumerate(cfg["pages"])}
+    results = sorted(keyed.values(), key=lambda r: (order.get(r["page"], 999), r["engine"]))
+    engines = sorted({r["engine"] for r in results})
     (out / "pilot.json").write_text(json.dumps({"pages": cfg["pages"], "results": results}, indent=1))
     lines = ["# OMR pilot: accuracy on public-domain BGA pages", "",
              "Scored against checked transcriptions (see scripts/evaluation/omr_benchmark.py for the method).", "",
@@ -153,11 +194,11 @@ def main():
              "|---|---|---|---|---|---|---|---|"]
     for r in results:
         if r["status"] != "ok":
-            lines.append(f"| {r['page']} | {r['engine']} | {r['status']} | | | | | {r['seconds']} |")
+            lines.append(f"| {r['page']} | {r['engine']} | {r['status']} | | | | | {r['seconds'] or ''} |")
             continue
         lines.append(f"| {r['page']} | {r['engine']} | ok | {r['note_recall']:.1%} | {r['note_precision']:.1%} | "
                      f"{(r['onset_agreement'] or 0):.1%} | {r.get('voices_found')} / {r.get('voices_expected')} | "
-                     f"{r['seconds']} |")
+                     f"{r['seconds'] or ''} |")
     lines += ["", "## Mean by engine", "", "| Engine | Pages ok | Recall | Precision | Onsets right |",
               "|---|---|---|---|---|"]
     for e in engines:
