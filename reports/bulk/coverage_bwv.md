@@ -1,7 +1,7 @@
 # Coverage against the full BWV list
 
-Reference: albertms10/bachproject @ c2a5b9332884 (1263 works, excluding lost works,
-fragments and collection ranges). 'Full' = all movements we know of come from a full-work
+Reference: albertms10/bachproject @ c2a5b9332884 (1453 entries, excluding collection
+ranges). 'Full' = all movements we know of come from a full-work
 source; 'partial' = only some movements (cantatas: chorales only). Movement completeness
 within 'full' works is not yet checked against a movement list.
 
@@ -45,3 +45,7 @@ within 'full' works is not yet checked against a movement list.
 | Quodlibet | 1 | 0 | 0 | 0 | 0 | 1 |
 | Organ sonatas | 6 | 2 | 0 | 0 | 0 | 4 |
 | **Total** | 1263 | 513 | 20 | 123 | 0 | 607 |
+| BWV Anhang (doubtful, spurious, lost) | 190 | 12 | 0 | 0 | 0 | 178 |
+
+Catalogue: 1436 works, of which 831 are seeded from the BWV list with no transcription yet. Listed works without a catalogue entry: 1.
+The Anhang row is outside the total: it holds doubtful and spurious works and lost music.

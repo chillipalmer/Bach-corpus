@@ -220,12 +220,16 @@ def _render(args):
 # ----------------------------------------------------------------------------- catalogue state
 class Cat:
     def __init__(self):
+        # Work IDs already published are kept: read them before the pilot step rewrites the catalogue.
+        prev = ROOT / "catalogue" / "works.jsonl"
+        self.prev_ids = {w["bwv"]: w["id"] for w in map(json.loads, prev.read_text().splitlines())} \
+            if prev.exists() else {}
         pilot.main()  # rewrites pilot/pilot.yaml + catalogue/*.jsonl deterministically
         self.cfg = yaml.safe_load((ROOT / "pilot" / "pilot.yaml").read_text())
         load = lambda n: [json.loads(x) for x in (ROOT / "catalogue" / f"{n}.jsonl").read_text().splitlines()]  # noqa
         self.works, self.versions, self.movements = load("works"), load("versions"), load("movements")
         self.mv_cfg = {m["id"]: m for m in self.cfg["movements"]}
-        self.next_w = max(int(w["id"][1:]) for w in self.works) + 1
+        self.next_w = max([int(w["id"][1:]) for w in self.works] + [int(i[1:]) for i in self.prev_ids.values()]) + 1
         self.next_t = max(int(t["id"][1:]) for m in self.cfg["movements"] for t in m["transcriptions"]) + 1
         self.by_bwv = {w["bwv"]: w["id"] for w in self.works}
         self.pilot_items = {(t["source"], t["item"], t.get("file"), t.get("score_no"))
@@ -238,8 +242,12 @@ class Cat:
     def work(self, bwv: str, **kw) -> str:
         if bwv in self.by_bwv:
             return self.by_bwv[bwv]
-        wid = f"W{self.next_w:05d}"
-        self.next_w += 1
+        taken = set(self.by_bwv.values())
+        if self.prev_ids.get(bwv) and self.prev_ids[bwv] not in taken:
+            wid = self.prev_ids[bwv]
+        else:
+            wid = f"W{self.next_w:05d}"
+            self.next_w += 1
         n = bwv_number(bwv)
         w = {"id": wid, "bwv": bwv, "authenticity": "disputed" if bwv.startswith("Anh") else "authentic",
              "completeness": "complete", "genre": genre_for(n), **kw}
@@ -617,6 +625,39 @@ def extra_lilypond(cat: Cat, src: Path, cache: Path, jobs: int, log: dict):
                  frozen=frozen)
 
 
+BWV_LIST_COMMIT = "c2a5b93328848fa092498f0ed6bded30d101f5b5"
+
+
+def seed_bwv(cat: Cat, src: Path, log: dict):
+    """Milestone M1: every work of the BWV list gets a catalogue entry, with or without a source.
+    The reference list (albertms10/bachproject, no stated licence) supplies BWV numbers only; titles stay
+    "BWV n" until checked against Bach Digital / BWV3. Collection ranges (file 39) are left out."""
+    clone = src / "albertms10_bachproject"
+    head = subprocess.run(["git", "-C", str(clone), "rev-parse", "HEAD"], capture_output=True, text=True).stdout
+    if head.strip() != BWV_LIST_COMMIT:
+        raise SystemExit(f"BWV list clone at {head.strip()}, pinned {BWV_LIST_COMMIT}")
+    seeded = []
+    for f in sorted((clone / "data" / "csv").glob("*.csv"), key=lambda p: int(p.name.split("-")[0])):
+        if f.name.split("-")[0] == "39":
+            continue
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            raw = r["BWV"].strip().split("\n")[0].replace(" ", "")
+            if re.search(r"[–-]\d", raw[1:]):
+                continue
+            m = re.match(r"^(Anh\.)?0*(\d+)([a-z]?)", raw)
+            if not m:
+                continue
+            bwv = ("Anh." if m.group(1) else "") + m.group(2) + m.group(3)
+            if bwv in cat.by_bwv:
+                continue
+            cat.work(bwv, title=f"BWV {bwv}", acquisition_status="none",
+                     notes="Seeded from the BWV work list; no transcription acquired yet. Title, scope "
+                           "and authenticity to be checked against BWV3 / Bach Digital.",
+                     **({"completeness": None} if bwv.startswith("Anh") else {}))
+            seeded.append(bwv)
+    log["seeded_works"] = seeded
+
+
 def check_clones(src: Path):
     for sid, d in CLONES.items():
         head = subprocess.run(["git", "-C", str(src / d), "rev-parse", "HEAD"], capture_output=True,
@@ -642,6 +683,7 @@ def main():
     brandenburg(cat, a.src)
     mutopia(cat, a.src, cache, a.jobs, log)
     extra_lilypond(cat, a.src, cache, a.jobs, log)
+    seed_bwv(cat, a.src, log)
     for m in cat.cfg["movements"]:  # pilot Mutopia transcriptions get their lineage too
         for t in m["transcriptions"]:
             if t["source"] == "mutopia" and "lineage" not in t:

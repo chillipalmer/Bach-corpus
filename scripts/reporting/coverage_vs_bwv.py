@@ -48,13 +48,13 @@ def main(clone: Path):
     ref = []
     for f in sorted((clone / "data/csv").glob("*.csv")):
         num = f.name.split("-")[0]
-        if num in ("38", "39"):
+        if num == "39":
             continue
         for r in csv.DictReader(open(f, encoding="utf-8")):
             b = r["BWV"]
             if re.search(r"[–-]\d", b.split("\n")[0][1:]):  # a range row, not one work
                 continue
-            ref.append((norm(b), GENRE_EN.get(num, num)))
+            ref.append((norm(b), "BWV Anhang (doubtful, spurious, lost)" if num == "38" else GENRE_EN.get(num, num)))
     works = [json.loads(x) for x in (ROOT / "catalogue/works.jsonl").read_text().splitlines()]
     res = json.loads((ROOT / "reports/bulk/bulk_results.json").read_text())
     by_work = defaultdict(list)
@@ -83,21 +83,31 @@ def main(clone: Path):
             per[g][s] += 1
     order = list(dict.fromkeys(g for _, g in ref))
     lines = ["# Coverage against the full BWV list", "",
-             f"Reference: albertms10/bachproject @ {PINNED[:12]} ({len(ref)} works, excluding lost works,",
-             "fragments and collection ranges). 'Full' = all movements we know of come from a full-work",
+             f"Reference: albertms10/bachproject @ {PINNED[:12]} ({len(ref)} entries, excluding collection",
+             "ranges). 'Full' = all movements we know of come from a full-work",
              "source; 'partial' = only some movements (cantatas: chorales only). Movement completeness",
              "within 'full' works is not yet checked against a movement list.", "",
              "| Genre | Listed | Full, open | Full, restricted only | Partial, open | Partial, restricted only "
              "| Missing |",
              "|---|---|---|---|---|---|---|"]
     tot = Counter()
-    for g in order:
+    anh = "BWV Anhang (doubtful, spurious, lost)"
+    for g in [g for g in order if g != anh]:
         c = per[g]
         tot.update(c)
         lines.append(f"| {g} | {c['listed']} | {c['full+open']} | {c['full+restricted only']} | {c['partial+open']} | "
                      f"{c['partial+restricted only']} | {c['missing']} |")
     lines.append(f"| **Total** | {tot['listed']} | {tot['full+open']} | {tot['full+restricted only']} | "
                  f"{tot['partial+open']} | {tot['partial+restricted only']} | {tot['missing']} |")
+    c = per[anh]
+    lines.append(f"| {anh} | {c['listed']} | {c['full+open']} | {c['full+restricted only']} | {c['partial+open']} | "
+                 f"{c['partial+restricted only']} | {c['missing']} |")
+    keys = {norm(w["bwv"]) for w in works}
+    uncatalogued = [b for b, _ in ref if b not in keys and re.sub(r"[a-z]$", "", b) not in keys]
+    seeded = sum(1 for w in works if w.get("acquisition_status") == "none")
+    lines += ["", f"Catalogue: {len(works)} works, of which {seeded} are seeded from the BWV list with no "
+              f"transcription yet. Listed works without a catalogue entry: {len(uncatalogued)}.",
+              "The Anhang row is outside the total: it holds doubtful and spurious works and lost music."]
     out = ROOT / "reports/bulk"
     (out / "coverage_bwv.md").write_text("\n".join(lines) + "\n")
     with open(out / "missing_bwv.csv", "w", newline="", encoding="utf-8") as fh:
