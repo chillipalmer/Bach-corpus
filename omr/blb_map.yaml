@@ -1,0 +1,174 @@
+# Gap works -> sections of the Bach-Gesellschaft Ausgabe (BGA) in the BLB Karlsruhe digital copy
+# (Johann Sebastian Bach's Werke, shelfmark DonMusDr 3032, Public Domain Mark 1.0).
+# volume/section ids are BLB Visual Library ids (METS via https://digital.blb-karlsruhe.de/oai/).
+# Mapping checked by hand: section order and key against the BGA volume contents as listed on IMSLP
+# ("Bach-Gesellschaft Ausgabe (Bach, Johann Sebastian)") and the key in the BWV reference list.
+# Batch 1 = priority 1 keyboard-texture works (organ, chamber); batch 2 = priority 2 keyboard works.
+# Orchestral scores are held back. Sections that hold several works are left out until split by page.
+volumes:
+  '3': 7479568
+  '9': 7592841
+  '36': 8120223
+  '42': 8191326
+  '43/1': 8191327
+  '15': 7668271
+  '38': 8125780
+  '40': 8186566
+works:
+  # BGA 15, Orgelwerke 1 (ed. W. Rust, 1867)
+  - {bwv: '525', bga: '15', section: 7771471, label: '1. Sonate [Es-Dur]'}
+  - {bwv: '526', bga: '15', section: 7771473, label: '2. Sonate [c-Moll]'}
+  - {bwv: '527', bga: '15', section: 7771474, label: '3. Sonate [d-Moll]'}
+  - {bwv: '530', bga: '15', section: 7771477, label: '6. Sonate [G-Dur]'}
+  - {bwv: '531', bga: '15', section: 7771480, label: '1. Praeludium & Fuga [C-Dur]'}
+  - {bwv: '532', bga: '15', section: 7771483, label: '2. Praeludium & Fuga [D-Dur]'}
+  - {bwv: '534', bga: '15', section: 7771488, label: '4. Praeludium & Fuga [f-Moll]'}
+  - {bwv: '535', bga: '15', section: 7771490, label: '5. Praeludium & Fuga [g-Moll]'}
+  - {bwv: '537', bga: '15', section: 7771497, label: '7. Praeludium & Fuga [c-Moll]'}
+  - {bwv: '538', bga: '15', section: 7771498, label: '8. Praeludium & Fuga [d-Moll]'}
+  - {bwv: '539', bga: '15', section: 7771500, label: '9. Praeludium & Fuga [d-Moll]'}
+  - {bwv: '540', bga: '15', section: 7771504, label: '10. Praeludium & Fuga [F-Dur]'}
+  - {bwv: '541', bga: '15', section: 7771505, label: '11. Praeludium & Fuga [G-Dur]'}
+  - {bwv: '543', bga: '15', section: 7771509, label: '13. Praeludium & Fuga [a-Moll]'}
+  - {bwv: '545', bga: '15', section: 7771511, label: '15. Praeludium & Fuga [C-Dur]'}
+  - {bwv: '546', bga: '15', section: 7771513, label: '16. Praeludium & Fuga [c-Moll]'}
+  - {bwv: '547', bga: '15', section: 7771515, label: '17. Praeludium & Fuga [C-Dur]'}
+  - {bwv: '548', bga: '15', section: 7771518, label: '18. Praeludium & Fuga [e-Moll]'}
+  - {bwv: '564', bga: '15', section: 7771523, label: '1. Toccata [C-Dur]'}
+  - {bwv: '566', bga: '15', section: 7771526, label: '3. Toccata [E-Dur]'}
+  # BGA 38, Orgelwerke 3 (ed. E. Naumann, 1891)
+  - {bwv: '550', bga: '38', section: 8569141, label: '2. Präludium & Fuge (G-Dur)'}
+  - {bwv: '551', bga: '38', section: 8569140, label: '3. Präludium & Fuge (a-Moll)'}
+  - {bwv: '561', bga: '38', section: 8569138, label: '5. Fantasie & Fuge (a-Moll)'}
+  - {bwv: '563', bga: '38', section: 8569137, label: '6. Fantasie mit Imitation (h-Moll)'}
+  - {bwv: '570', bga: '38', section: 8569136, label: '7. Fantasie (C-Dur)'}
+  - {bwv: '562', bga: '38', section: 8569135, label: '8. Fantasie (c-Moll)', note: 'fantasia only; the unfinished fugue is in Anhang I'}
+  - {bwv: '571', bga: '38', section: 8569134, label: '9. Fantasie (G-Dur)'}
+  - {bwv: '572', bga: '38', section: 8569133, label: '10. Fantasie (G-Dur)'}
+  - {bwv: '567', bga: '38', section: 8569132, label: '11. Präludium (C-Dur)'}
+  - {bwv: '569', bga: '38', section: 8569130, label: '13. Präludium (a-Moll)'}
+  - {bwv: '574', bga: '38', section: 8569129, label: '14. Fuge über ein Thema von Legrenzi (c-Moll)'}
+  - {bwv: '575', bga: '38', section: 8569128, label: '15. Fuge (c-Moll)'}
+  - {bwv: '576', bga: '38', section: 8569127, label: '16. Fuge (G-Dur)'}
+  - {bwv: '577', bga: '38', section: 8569126, label: '17. Fuge (G-Dur)'}
+  - {bwv: '578', bga: '38', section: 8569125, label: '18. Fuge (g-Moll)'}
+  - {bwv: '579', bga: '38', section: 8569124, label: '19. Fuge über ein Thema von Corelli (h-Moll)'}
+  - {bwv: '588', bga: '38', section: 8569123, label: '20. Kanzone (d-Moll)'}
+  - {bwv: '589', bga: '38', section: 8569122, label: '21. Allabreve (D-Dur)'}
+  - {bwv: '590', bga: '38', section: 8569121, label: '22. Pastorale (F-Dur)'}
+  - {bwv: '583', bga: '38', section: 8569120, label: '23. Trio (d-Moll)'}
+  - {bwv: '592', bga: '38', section: 8569117, label: '1. Konzert (G-Dur)', arrangement: true}
+  - {bwv: '593', bga: '38', section: 8569116, label: '2. Konzert (a-Moll)', arrangement: true}
+  - {bwv: '594', bga: '38', section: 8569115, label: '3. Konzert (C-Dur)', arrangement: true}
+  - {bwv: '595', bga: '38', section: 8569114, label: '4. Konzert (C-Dur)', arrangement: true}
+  # BGA 40, Orgelwerke 4 (ed. E. Naumann, 1893): chorale partitas
+  - {bwv: '766', bga: '40', section: 8640877, label: 'Christ, der du bist der helle Tag'}
+  - {bwv: '767', bga: '40', section: 8640841, label: 'O Gott, du frommer Gott!'}
+  - {bwv: '768', bga: '40', section: 8640820, label: 'Sei gegrüsset, Jesu gütig'}
+  - {bwv: '770', bga: '40', section: 8640784, label: 'Ach, was soll ich Sünder machen?'}
+  - {bwv: '771', bga: '40', section: 8640783, label: "Allein Gott in der Höh' sei Ehr'"}
+  # BGA 9, Kammermusik 1 (ed. W. Rust, 1860)
+  - {bwv: '1032', bga: '9', section: 7638686, label: '3. Sonata (A-Dur), Klavier und Flöte'}
+  - {bwv: '1025', bga: '9', section: 7638690, label: 'Suite für Klavier und Violine (A-Dur)'}
+  - {bwv: '1014', bga: '9', section: 7638700, label: '1. Sonata (h-moll), Klavier und Violine'}
+  - {bwv: '1015', bga: '9', section: 7638701, label: '2. Sonata (A-Dur)'}
+  - {bwv: '1016', bga: '9', section: 7638702, label: '3. Sonata (E-Dur)'}
+  - {bwv: '1018', bga: '9', section: 7638704, label: '5. Sonata (f-moll)'}
+  - {bwv: '1019', bga: '9', section: 7638705, label: '6. Sonata (G-Dur)'}
+  - {bwv: '1027', bga: '9', section: 7638708, label: '1. Sonata (G-Dur), Klavier und Viola da gamba'}
+  - {bwv: '1028', bga: '9', section: 7638709, label: '2. Sonata (D-Dur)'}
+  - {bwv: '1029', bga: '9', section: 7638710, label: '3. Sonata (BLB label b-moll; g-moll in BGA)'}
+  - {bwv: '1038', bga: '9', section: 7638712, label: 'Sonata für Flöte, Violine und bezifferten Bass (BLB label B-Dur; G-Dur in BGA)'}
+  - {bwv: '1037', bga: '9', section: 7638715, label: 'Sonata (C-Dur) für zwei Violinen und bezifferten Bass'}
+  - {bwv: '1020', bga: '9', section: 7638725, label: 'Anhang 6. Sonate für Klavier und Violine (g-moll)'}
+  # ---- batch 2: priority 2 keyboard works
+  - {bwv: '818', bga: '36', section: 8540127, label: '1. Suite (a-Moll)', batch: 2}
+  - {bwv: '819', bga: '36', section: 8540126, label: '2. Suite (Es-Dur)', batch: 2}
+  - {bwv: '820', bga: '36', section: 8540125, label: "3. Ouvertüre (F-Dur)", batch: 2}
+  - {bwv: '963', bga: '36', section: 8540124, label: '4. Sonate (D-Dur)', batch: 2}
+  - {bwv: '912', bga: '36', section: 8540123, label: '5. Toccata (D-Dur)', batch: 2}
+  - {bwv: '913', bga: '36', section: 8540122, label: '6. Toccata (d-Moll)', batch: 2}
+  - {bwv: '914', bga: '36', section: 8540121, label: '7. Toccata (e-Moll)', batch: 2}
+  - {bwv: '915', bga: '36', section: 8540120, label: '8. Toccata (g-Moll)', batch: 2}
+  - {bwv: '916', bga: '36', section: 8540119, label: '9. Toccata (G-Dur)', batch: 2}
+  - {bwv: '894', bga: '36', section: 8540115, label: "13. Präludium & Fuge (a-Moll)", batch: 2}
+  - {bwv: '921', bga: '36', section: 8540106, label: "22. Präludium (c-Moll)", batch: 2}
+  - {bwv: '922', bga: '36', section: 8540105, label: "23. Präludium (a-Moll)", batch: 2}
+  - {bwv: '906', bga: '36', section: 8540103, label: '25. Fantasie (c-Moll)', batch: 2}
+  - {bwv: '918', bga: '36', section: 8540102, label: "26. Fantasie über ein Rondo (c-Moll)", batch: 2, hold: 'shares page 256 with the neighbouring piece; split by system first'}
+  - {bwv: '919', bga: '36', section: 8540100, label: '27. Fantasie (c-Moll)', batch: 2, hold: 'shares page 256 with the neighbouring piece; split by system first'}
+  - {bwv: '961', bga: '36', section: 8540099, label: '28. Fughetta (c-Moll)', batch: 2}
+  - {bwv: '945', bga: '36', section: 8540098, label: '29. Fuge (e-Moll)', batch: 2}
+  - {bwv: '896', bga: '36', section: 8540097, label: '30. Fuge (A-Dur)', batch: 2}
+  - {bwv: '946', bga: '36', section: 8540096, label: '31. Fuge (C-Dur)', batch: 2}
+  - {bwv: '947', bga: '36', section: 8540095, label: '32. Fuge (a-Moll)', batch: 2}
+  - {bwv: '948', bga: '36', section: 8540094, label: '33. Fuge (d-Moll)', batch: 2}
+  - {bwv: '949', bga: '36', section: 8540093, label: '34. Fuge (A-Dur)', batch: 2}
+  - {bwv: '950', bga: '36', section: 8540092, label: '35. Fuge (A-Dur)', batch: 2}
+  - {bwv: '951', bga: '36', section: 8540091, label: '36. Fuge (h-Moll)', batch: 2}
+  - {bwv: '953', bga: '36', section: 8540089, label: '38. Fuge (C-Dur)', batch: 2}
+  - {bwv: '992', bga: '36', section: 8540087, label: '40. Capriccio (B-Dur)', batch: 2}
+  - {bwv: '993', bga: '36', section: 8540086, label: '41. Capriccio (E-Dur)', batch: 2}
+  - {bwv: '989', bga: '36', section: 8540085, label: '42. Aria variata (a-Moll)', batch: 2}
+  - {bwv: '964', bga: '42', section: 8654946, label: '1. Sonate (d-Moll)', batch: 2}
+  - {bwv: '968', bga: '42', section: 8654944, label: '3. Adagio (G-Dur)', batch: 2}
+  - {bwv: '965', bga: '42', section: 8654943, label: '4. Sonate (a-Moll)', batch: 2}
+  - {bwv: '966', bga: '42', section: 8654942, label: '5. Sonate (C-Dur)', batch: 2}
+  - {bwv: '954', bga: '42', section: 8654941, label: '6. Fuge (B-Dur)', batch: 2}
+  - {bwv: '955', bga: '42', section: 8654940, label: '7. Fuge (B-Dur)', batch: 2}
+  - {bwv: '897', bga: '42', section: 8654962, label: "2. Abt. 1. Präludium & Fuge (a-Moll)", batch: 2}
+  - {bwv: '905', bga: '42', section: 8654961, label: '2. Abt. 2. Fantasie & Fuge (d-Moll)', batch: 2}
+  - {bwv: '920', bga: '42', section: 8654960, label: '2. Abt. 3. Fantasie (g-Moll)', batch: 2}
+  - {bwv: '909', bga: '42', section: 8654959, label: '2. Abt. 4. Konzert & Fuge (c-Moll)', batch: 2}
+  - {bwv: '962', bga: '42', section: 8654958, label: '2. Abt. 5. Fugato (e-Moll)', batch: 2}
+  - {bwv: '956', bga: '42', section: 8654957, label: '2. Abt. 6. Fuge (e-Moll)', batch: 2}
+  - {bwv: '957', bga: '42', section: 8654956, label: '2. Abt. 7. Fuge (G-Dur)', batch: 2}
+  - {bwv: '958', bga: '42', section: 8654955, label: '2. Abt. 8. Fuge (a-Moll)', batch: 2}
+  - {bwv: '959', bga: '42', section: 8654954, label: '2. Abt. 9. Fuge (a-Moll)', batch: 2}
+  - {bwv: '923', bga: '42', section: 8654953, label: '2. Abt. 10. Praeludium (h-Moll)', batch: 2}
+  - {bwv: '821', bga: '42', section: 8654952, label: '2. Abt. 11. Suite (B-Dur)', batch: 2}
+  - {bwv: '969', bga: '42', section: 8654951, label: '2. Abt. 12. Andante (g-Moll)', batch: 2}
+  - {bwv: '844', bga: '42', section: 8654950, label: '2. Abt. 13. Scherzo (d-Moll)', batch: 2}
+  - {bwv: '990', bga: '42', section: 8654949, label: '2. Abt. 14. Sarabande mit Partita (C-Dur)', batch: 2}
+  - {bwv: '832', bga: '42', section: 8655160, label: 'Anhang I 3. Partie (A-Dur)', batch: 2}
+  - {bwv: '834', bga: '42', section: 8655159, label: 'Anhang I 4. Allemande (c-Moll)', batch: 2}
+  - {bwv: '845', bga: '42', section: 8655158, label: 'Anhang I 5. Gigue (f-Moll)', batch: 2}
+  - {bwv: '838', bga: '42', section: 8655157, label: 'Anhang I 6. Allemande & Courante (A-Dur)', batch: 2}
+  - {bwv: '835', bga: '42', section: 8655156, label: 'Anhang I 7. Allemande (a-Moll)', batch: 2}
+  - {bwv: '907', bga: '42', section: 8655155, label: 'Anhang I 8. Fantasie & Fughetta (B-Dur)', batch: 2}
+  - {bwv: '908', bga: '42', section: 8655154, label: 'Anhang I 9. Fantasie und Fughetta (D-Dur)', batch: 2}
+  - {bwv: '960', bga: '42', section: 8655153, label: 'Anhang I 10. Unvollendete Fuge (e-Moll)', batch: 2}
+  - {bwv: '844a', bga: '42', section: 8655150, label: 'Anhang I 12. Variante zu dem Scherzo 13', batch: 2}
+  - {bwv: '592a', bga: '42', section: 8655148, label: "Anhang I 13. Variante zu dem 1. Konzert für Orgel", batch: 2}
+  - {bwv: '911', bga: '3', section: 7537005, label: 'Toccata. c-Moll', batch: 2}
+  # ---- batch 3: works inside multi-work sections, split by page (piece starts checked on contact sheets;
+  #      every piece below starts at the top of a page and ends at the foot of one)
+  - {bwv: '553', bga: '38', section: 8569139, pages: [83, 86], label: '4. Acht kleine Präludien & Fugen, Nr. 1', batch: 3}
+  - {bwv: '554', bga: '38', section: 8569139, pages: [87, 89], label: '4. Acht kleine Präludien & Fugen, Nr. 2', batch: 3}
+  - {bwv: '555', bga: '38', section: 8569139, pages: [90, 92], label: '4. Acht kleine Präludien & Fugen, Nr. 3', batch: 3}
+  - {bwv: '556', bga: '38', section: 8569139, pages: [93, 95], label: '4. Acht kleine Präludien & Fugen, Nr. 4', batch: 3}
+  - {bwv: '557', bga: '38', section: 8569139, pages: [96, 98], label: '4. Acht kleine Präludien & Fugen, Nr. 5', batch: 3}
+  - {bwv: '558', bga: '38', section: 8569139, pages: [99, 101], label: '4. Acht kleine Präludien & Fugen, Nr. 6', batch: 3}
+  - {bwv: '559', bga: '38', section: 8569139, pages: [102, 104], label: '4. Acht kleine Präludien & Fugen, Nr. 7', batch: 3}
+  - {bwv: '560', bga: '38', section: 8569139, pages: [105, 107], label: '4. Acht kleine Präludien & Fugen, Nr. 8', batch: 3}
+  - {bwv: '1033', bga: '43/1', section: 8654978, pages: [25, 30], label: '3 Sonaten für Flöte & bezifferten Bass: Sonata I (C-Dur)', batch: 3}
+  - {bwv: '1034', bga: '43/1', section: 8654978, pages: [31, 42], label: '3 Sonaten für Flöte & bezifferten Bass: Sonata II (e-Moll)', batch: 3}
+  - {bwv: '1035', bga: '43/1', section: 8654978, pages: [43, 50], label: '3 Sonaten für Flöte & bezifferten Bass: Sonata III (E-Dur)', batch: 3}
+  - {bwv: '1023', bga: '43/1', section: 8654977, pages: [53, 60], label: 'Sonate (e-Moll) für Violine & bezifferten Bass', batch: 3}
+  - {bwv: '1026', bga: '43/1', section: 8654977, pages: [61, 66], label: 'Fuge (g-Moll) für Violine & bezifferten Bass', batch: 3}
+  - {bwv: '972', bga: '42', section: 8654938, pages: [101, 107], label: '16 Konzerte, Concerto 1', arrangement: true, batch: 3}
+  - {bwv: '973', bga: '42', section: 8654938, pages: [108, 114], label: '16 Konzerte, Concerto 2', arrangement: true, batch: 3}
+  - {bwv: '974', bga: '42', section: 8654938, pages: [115, 121], label: '16 Konzerte, Concerto 3', arrangement: true, batch: 3}
+  - {bwv: '975', bga: '42', section: 8654938, pages: [122, 128], label: '16 Konzerte, Concerto 4', arrangement: true, batch: 3}
+  - {bwv: '976', bga: '42', section: 8654938, pages: [129, 137], label: '16 Konzerte, Concerto 5', arrangement: true, batch: 3}
+  - {bwv: '977', bga: '42', section: 8654938, pages: [138, 142], label: '16 Konzerte, Concerto 6', arrangement: true, batch: 3}
+  - {bwv: '978', bga: '42', section: 8654938, pages: [143, 149], label: '16 Konzerte, Concerto 7', arrangement: true, batch: 3}
+  - {bwv: '979', bga: '42', section: 8654938, pages: [150, 160], label: '16 Konzerte, Concerto 8', arrangement: true, batch: 3}
+  - {bwv: '980', bga: '42', section: 8654938, pages: [161, 168], label: '16 Konzerte, Concerto 9', arrangement: true, batch: 3}
+  - {bwv: '981', bga: '42', section: 8654938, pages: [169, 176], label: '16 Konzerte, Concerto 10', arrangement: true, batch: 3}
+  - {bwv: '982', bga: '42', section: 8654938, pages: [177, 183], label: '16 Konzerte, Concerto 11', arrangement: true, batch: 3}
+  - {bwv: '983', bga: '42', section: 8654938, pages: [184, 189], label: '16 Konzerte, Concerto 12', arrangement: true, batch: 3}
+  - {bwv: '984', bga: '42', section: 8654938, pages: [190, 196], label: '16 Konzerte, Concerto 13', arrangement: true, batch: 3}
+  - {bwv: '985', bga: '42', section: 8654938, pages: [197, 202], label: '16 Konzerte, Concerto 14', arrangement: true, batch: 3}
+  - {bwv: '986', bga: '42', section: 8654938, pages: [203, 206], label: '16 Konzerte, Concerto 15', arrangement: true, batch: 3}
+  - {bwv: '987', bga: '42', section: 8654938, pages: [207, 212], label: '16 Konzerte, Concerto 16', arrangement: true, batch: 3}
