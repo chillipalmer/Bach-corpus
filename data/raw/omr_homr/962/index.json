@@ -1,0 +1,37 @@
+{
+ "bwv": "962",
+ "bga_volume": "42",
+ "bga_label": "2. Abt. 5. Fugato (e-Moll)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654958",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 240,
+   "page_label": "198",
+   "page_id": "8652270",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652270",
+   "shared_with_other_section": false,
+   "file": "p240.mxl",
+   "scan_sha256": "c5b357cd3e5139d69b20f1c154073ba48445562adb5c946545f734eb13b1a327"
+  },
+  {
+   "page_order": 241,
+   "page_label": "199",
+   "page_id": "8652271",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652271",
+   "shared_with_other_section": false,
+   "file": "p241.mxl",
+   "scan_sha256": "d403b3623de7934d03d9b1bd2f99444aff6c576431e86727b1397e6492f99b8c"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

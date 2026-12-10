@@ -1,0 +1,911 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T500099	0	p1		p1v1	inferred	1	1	0/1	1/2	0/1	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:0	0.0	0.5
+T500099	1	p1		p1v1	inferred	1	1	1/2	1/4	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:1	0.5	0.25
+T500099	2	p1		p1v1	inferred	1	1	3/4	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:2	0.75	0.125
+T500099	3	p1		p1v1	inferred	1	1	7/8	1/8	7/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:3	0.875	0.125
+T500099	4	p1		p1v2	inferred	1	1	0/1	1/8	0/1	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:4	0.0	0.125
+T500099	5	p1		p1v2	inferred	1	1	1/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:5	0.125	0.125
+T500099	6	p1		p1v2	inferred	1	1	1/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:6	0.25	0.125
+T500099	7	p1		p1v2	inferred	1	1	3/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:7	0.375	0.125
+T500099	8	p1		p1v2	inferred	1	1	1/2	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:8	0.5	0.125
+T500099	9	p1		p1v2	inferred	1	1	5/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:9	0.625	0.125
+T500099	10	p1		p1v2	inferred	1	1	3/4	1/4	3/4	false	false	false	C	0	5	72	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:10	0.75	0.25
+T500099	11	p1		p1v1	inferred	2	2	1/1	1/2	0/1	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:11	1.0	0.5
+T500099	12	p1		p1v1	inferred	2	2	3/2	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:12	1.5	0.125
+T500099	13	p1		p1v1	inferred	2	2	13/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:13	1.625	0.125
+T500099	14	p1		p1v1	inferred	2	2	7/4	1/8	3/4	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:14	1.75	0.125
+T500099	15	p1		p1v1	inferred	2	2	2/1	1/8	1/1	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:15	2.0	0.125
+T500099	16	p1		p1v2	inferred	2	2	1/1	1/8	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:16	1.0	0.125
+T500099	17	p1		p1v2	inferred	2	2	9/8	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:17	1.125	0.0625
+T500099	18	p1		p1v2	inferred	2	2	19/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:18	1.1875	0.0625
+T500099	19	p1		p1v2	inferred	2	2	5/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:19	1.25	0.125
+T500099	20	p1		p1v2	inferred	2	2	11/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:20	1.375	0.125
+T500099	21	p1		p1v2	inferred	2	2	3/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:21	1.5	0.25
+T500099	22	p1		p1v2	inferred	2	2	7/4	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:22	1.75	0.125
+T500099	23	p1		p1v1	inferred	3	3	17/8	1/8	0/1	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:23	2.125	0.125
+T500099	24	p1		p1v1	inferred	3	3	9/4	1/8	1/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:24	2.25	0.125
+T500099	25	p1		p1v1	inferred	3	3	19/8	1/4	1/4	false	false	false	G	0	5	79	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:25	2.375	0.25
+T500099	26	p1		p1v1	inferred	3	3	21/8	1/8	1/2	false	false	false	G	0	5	79	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:26	2.625	0.125
+T500099	27	p1		p1v1	inferred	3	3	11/4	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:27	2.75	0.0625
+T500099	28	p1		p1v1	inferred	3	3	45/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:28	2.8125	0.0625
+T500099	29	p1		p1v1	inferred	3	3	23/8	1/8	3/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:29	2.875	0.125
+T500099	30	p1		p1v1	inferred	3	3	3/1	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:30	3.0	0.125
+T500099	31	p1		p1v2	inferred	3	3	17/8	1/4	0/1	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:31	2.125	0.25
+T500099	32	p1		p1v2	inferred	3	3	19/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:32	2.375	0.125
+T500099	33	p1		p1v2	inferred	3	3	5/2	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:33	2.5	0.125
+T500099	34	p1		p1v2	inferred	3	3	21/8	1/2	1/2	false	false	false	A	1	4	70		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:34	2.625	0.5
+T500099	35	p1		p1v1	inferred	4	4	25/8	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:35	3.125	0.125
+T500099	36	p1		p1v1	inferred	4	4	13/4	1/8	1/8	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:36	3.25	0.125
+T500099	37	p1		p1v1	inferred	4	4	27/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:37	3.375	0.125
+T500099	38	p1		p1v1	inferred	4	4	7/2	1/8	3/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:38	3.5	0.125
+T500099	39	p1		p1v1	inferred	4	4	29/8	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:39	3.625	0.25
+T500099	40	p1		p1v1	inferred	4	4	31/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:40	3.875	0.125
+T500099	41	p1		p1v1	inferred	4	4	4/1	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:41	4.0	0.125
+T500099	42	p1		p1v2	inferred	4	4	25/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:42	3.125	0.125
+T500099	43	p1		p1v2	inferred	4	4	13/4	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:43	3.25	0.125
+T500099	44	p1		p1v2	inferred	4	4	27/8	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:44	3.375	0.125
+T500099	45	p1		p1v2	inferred	4	4	7/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:45	3.5	0.125
+T500099	46	p1		p1v2	inferred	4	4	29/8	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:46	3.625	0.25
+T500099	47	p1		p1v2	inferred	4	4	31/8	1/4	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:47	3.875	0.25
+T500099	48	p1		p1v1	inferred	5	5	33/8	1/8	0/1	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:48	4.125	0.125
+T500099	49	p1		p1v1	inferred	5	5	17/4	1/8	1/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:49	4.25	0.125
+T500099	50	p1		p1v1	inferred	5	5	35/8	1/8	1/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:50	4.375	0.125
+T500099	51	p1		p1v1	inferred	5	5	9/2	1/8	3/8	false	false	false	C	0	6	84		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:51	4.5	0.125
+T500099	52	p1		p1v1	inferred	5	5	37/8	1/2	1/2	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:52	4.625	0.5
+T500099	53	p1		p1v2	inferred	5	5	33/8	1/4	0/1	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:53	4.125	0.25
+T500099	54	p1		p1v2	inferred	5	5	35/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:54	4.375	0.125
+T500099	55	p1		p1v2	inferred	5	5	9/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:55	4.5	0.125
+T500099	56	p1		p1v2	inferred	5	5	37/8	1/2	1/2	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:56	4.625	0.5
+T500099	57	p1		p1v1	inferred	6	6	41/8	1/8	0/1	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:57	5.125	0.125
+T500099	58	p1		p1v1	inferred	6	6	21/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:58	5.25	0.125
+T500099	59	p1		p1v1	inferred	6	6	43/8	1/4	1/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:59	5.375	0.25
+T500099	60	p1		p1v1	inferred	6	6	45/8	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:60	5.625	0.125
+T500099	61	p1		p1v1	inferred	6	6	23/4	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:61	5.75	0.125
+T500099	62	p1		p1v1	inferred	6	6	47/8	1/16	3/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:62	5.875	0.0625
+T500099	63	p1		p1v1	inferred	6	6	95/16	1/16	13/16	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:63	5.9375	0.0625
+T500099	64	p1		p1v1	inferred	6	6	6/1	1/16	7/8	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:64	6.0	0.0625
+T500099	65	p1		p1v1	inferred	6	6	97/16	1/16	15/16	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:65	6.0625	0.0625
+T500099	66	p1		p1v2	inferred	6	6	41/8	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:66	5.125	0.125
+T500099	67	p1		p1v2	inferred	6	6	21/4	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:67	5.25	0.125
+T500099	68	p1		p1v2	inferred	6	6	43/8	1/8	1/4	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:68	5.375	0.125
+T500099	69	p1		p1v2	inferred	6	6	11/2	1/8	3/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:69	5.5	0.125
+T500099	70	p1		p1v2	inferred	6	6	45/8	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:70	5.625	0.125
+T500099	71	p1		p1v2	inferred	6	6	23/4	1/8	5/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:71	5.75	0.125
+T500099	72	p1		p1v2	inferred	6	6	47/8	1/4	3/4	false	false	false	G	0	4	67	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:72	5.875	0.25
+T500099	73	p1		p1v1	inferred	7	7	49/8	1/2	0/1	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:73	6.125	0.5
+T500099	74	p1		p1v1	inferred	7	7	53/8	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:74	6.625	0.125
+T500099	75	p1		p1v1	inferred	7	7	27/4	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:75	6.75	0.125
+T500099	76	p1		p1v1	inferred	7	7	55/8	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:76	6.875	0.125
+T500099	77	p1		p1v1	inferred	7	7	7/1	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:77	7.0	0.125
+T500099	78	p1		p1v2	inferred	7	7	49/8	1/8	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:78	6.125	0.125
+T500099	79	p1		p1v2	inferred	7	7	25/4	1/16	1/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:79	6.25	0.0625
+T500099	80	p1		p1v2	inferred	7	7	101/16	1/16	3/16	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:80	6.3125	0.0625
+T500099	81	p1		p1v2	inferred	7	7	51/8	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:81	6.375	0.125
+T500099	82	p1		p1v2	inferred	7	7	13/2	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:82	6.5	0.125
+T500099	83	p1		p1v2	inferred	7	7	53/8	1/8	1/2	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:83	6.625	0.125
+T500099	84	p1		p1v2	inferred	7	7	27/4	1/8	5/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:84	6.75	0.125
+T500099	85	p1		p1v2	inferred	7	7	55/8	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:85	6.875	0.125
+T500099	86	p1		p1v2	inferred	7	7	7/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:86	7.0	0.125
+T500099	87	p1		p1v1	inferred	8	8	57/8	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:87	7.125	0.125
+T500099	88	p1		p1v1	inferred	8	8	29/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:88	7.25	0.125
+T500099	89	p1		p1v1	inferred	8	8	59/8	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:89	7.375	0.125
+T500099	90	p1		p1v1	inferred	8	8	15/2	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:90	7.5	0.125
+T500099	91	p1		p1v1	inferred	8	8	61/8	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:91	7.625	0.125
+T500099	92	p1		p1v1	inferred	8	8	31/4	1/8	5/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:92	7.75	0.125
+T500099	93	p1		p1v1	inferred	8	8	63/8	1/4	3/4	false	false	false	C	0	6	84	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:93	7.875	0.25
+T500099	94	p1		p1v2	inferred	8	8	57/8	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:94	7.125	0.25
+T500099	95	p1		p1v2	inferred	8	8	59/8	1/4	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:95	7.375	0.25
+T500099	96	p1		p1v2	inferred	8	8	61/8	1/4	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:96	7.625	0.25
+T500099	97	p1		p1v2	inferred	8	8	63/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:97	7.875	0.125
+T500099	98	p1		p1v2	inferred	8	8	8/1	1/8	7/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:98	8.0	0.125
+T500099	99	p1		p1v1	inferred	9	9	65/8	1/8	0/1	false	false	false	C	0	6	84	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:99	8.125	0.125
+T500099	100	p1		p1v1	inferred	9	9	33/4	1/16	1/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:100	8.25	0.0625
+T500099	101	p1		p1v1	inferred	9	9	133/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:101	8.3125	0.0625
+T500099	102	p1		p1v1	inferred	9	9	67/8	1/8	1/4	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:102	8.375	0.125
+T500099	103	p1		p1v1	inferred	9	9	17/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:103	8.5	0.125
+T500099	104	p1		p1v1	inferred	9	9	69/8	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:104	8.625	0.125
+T500099	105	p1		p1v1	inferred	9	9	35/4	1/8	5/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:105	8.75	0.125
+T500099	106	p1		p1v1	inferred	9	9	71/8	1/4	3/4	false	false	false	B	0	5	83	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:106	8.875	0.25
+T500099	107	p1		p1v2	inferred	9	9	65/8	1/2	0/1	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:107	8.125	0.5
+T500099	108	p1		p1v2	inferred	9	9	69/8	3/8	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:108	8.625	0.375
+T500099	109	p1		p1v2	inferred	9	9	9/1	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:109	9.0	0.125
+T500099	110	p1		p1v1	inferred	10	10	73/8	1/8	0/1	false	false	false	B	0	5	83	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:110	9.125	0.125
+T500099	111	p1		p1v1	inferred	10	10	37/4	1/16	1/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:111	9.25	0.0625
+T500099	112	p1		p1v1	inferred	10	10	149/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:112	9.3125	0.0625
+T500099	113	p1		p1v1	inferred	10	10	75/8	1/8	1/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:113	9.375	0.125
+T500099	114	p1		p1v1	inferred	10	10	19/2	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:114	9.5	0.125
+T500099	115	p1		p1v1	inferred	10	10	77/8	1/8	1/2	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:115	9.625	0.125
+T500099	116	p1		p1v1	inferred	10	10	39/4	1/8	5/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:116	9.75	0.125
+T500099	117	p1		p1v1	inferred	10	10	79/8	1/4	3/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:117	9.875	0.25
+T500099	118	p1		p1v2	inferred	10	10	73/8	1/2	0/1	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:118	9.125	0.5
+T500099	119	p1		p1v2	inferred	10	10	77/8	3/8	1/2	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:119	9.625	0.375
+T500099	120	p1		p1v2	inferred	10	10	10/1	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:120	10.0	0.125
+T500099	121	p1		p1v1	inferred	11	11	81/8	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:121	10.125	0.25
+T500099	122	p1		p1v1	inferred	11	11	83/8	1/4	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:122	10.375	0.25
+T500099	123	p1		p1v1	inferred	11	11	85/8	1/4	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:123	10.625	0.25
+T500099	124	p1		p1v1	inferred	11	11	87/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:124	10.875	0.125
+T500099	125	p1		p1v1	inferred	11	11	11/1	1/8	7/8	false	false	false	C	0	6	84		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:125	11.0	0.125
+T500099	126	p1		p1v2	inferred	11	11	81/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:126	10.125	0.125
+T500099	127	p1		p1v2	inferred	11	11	41/4	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:127	10.25	0.125
+T500099	128	p1		p1v2	inferred	11	11	83/8	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:128	10.375	0.125
+T500099	129	p1		p1v2	inferred	11	11	21/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:129	10.5	0.125
+T500099	130	p1		p1v2	inferred	11	11	85/8	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:130	10.625	0.125
+T500099	131	p1		p1v2	inferred	11	11	43/4	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:131	10.75	0.125
+T500099	132	p1		p1v2	inferred	11	11	87/8	1/4	3/4	false	false	false	E	0	5	76	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:132	10.875	0.25
+T500099	133	p1		p1v1	inferred	12	12	89/8	1/2	0/1	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:133	11.125	0.5
+T500099	134	p1		p1v1	inferred	12	12	93/8	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:134	11.625	0.25
+T500099	135	p1		p1v1	inferred	12	12	95/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:135	11.875	0.125
+T500099	136	p1		p1v1	inferred	12	12	12/1	1/8	7/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:136	12.0	0.125
+T500099	137	p1		p1v2	inferred	12	12	89/8	1/8	0/1	false	false	false	E	0	5	76	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:137	11.125	0.125
+T500099	138	p1		p1v2	inferred	12	12	45/4	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:138	11.25	0.0625
+T500099	139	p1		p1v2	inferred	12	12	181/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:139	11.3125	0.0625
+T500099	140	p1		p1v2	inferred	12	12	91/8	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:140	11.375	0.125
+T500099	141	p1		p1v2	inferred	12	12	23/2	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:141	11.5	0.125
+T500099	142	p1		p1v2	inferred	12	12	93/8	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:142	11.625	0.125
+T500099	143	p1		p1v2	inferred	12	12	47/4	1/8	5/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:143	11.75	0.125
+T500099	144	p1		p1v2	inferred	12	12	95/8	1/4	3/4	false	false	false	D	0	5	74	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:144	11.875	0.25
+T500099	145	p1		p1v1	inferred	13	13	97/8	1/2	0/1	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:145	12.125	0.5
+T500099	146	p1		p1v1	inferred	13	13	101/8	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:146	12.625	0.25
+T500099	147	p1		p1v1	inferred	13	13	103/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:147	12.875	0.125
+T500099	148	p1		p1v1	inferred	13	13	13/1	1/8	7/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:148	13.0	0.125
+T500099	149	p1		p1v2	inferred	13	13	97/8	1/8	0/1	false	false	false	D	0	5	74	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:149	12.125	0.125
+T500099	150	p1		p1v2	inferred	13	13	49/4	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:150	12.25	0.0625
+T500099	151	p1		p1v2	inferred	13	13	197/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:151	12.3125	0.0625
+T500099	152	p1		p1v2	inferred	13	13	99/8	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:152	12.375	0.125
+T500099	153	p1		p1v2	inferred	13	13	25/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:153	12.5	0.125
+T500099	154	p1		p1v2	inferred	13	13	101/8	1/8	1/2	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:154	12.625	0.125
+T500099	155	p1		p1v2	inferred	13	13	51/4	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:155	12.75	0.125
+T500099	156	p1		p1v2	inferred	13	13	103/8	1/4	3/4	false	false	false	C	0	5	72	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:156	12.875	0.25
+T500099	157	p1		p1v1	inferred	14	14	105/8	1/2	0/1	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:157	13.125	0.5
+T500099	158	p1		p1v1	inferred	14	14	109/8	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:158	13.625	0.125
+T500099	159	p1		p1v1	inferred	14	14	55/4	1/8	5/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:159	13.75	0.125
+T500099	160	p1		p1v1	inferred	14	14	111/8	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:160	13.875	0.125
+T500099	161	p1		p1v2	inferred	14	14	105/8	1/8	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:161	13.125	0.125
+T500099	162	p1		p1v2	inferred	14	14	53/4	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:162	13.25	0.0625
+T500099	163	p1		p1v2	inferred	14	14	213/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:163	13.3125	0.0625
+T500099	164	p1		p1v2	inferred	14	14	107/8	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:164	13.375	0.125
+T500099	165	p1		p1v2	inferred	14	14	27/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:165	13.5	0.125
+T500099	166	p1		p1v2	inferred	14	14	109/8	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:166	13.625	0.125
+T500099	167	p1		p1v2	inferred	14	14	55/4	1/8	5/8	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:167	13.75	0.125
+T500099	168	p1		p1v2	inferred	14	14	111/8	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:168	13.875	0.125
+T500099	169	p1		p1v2	inferred	14	14	14/1	1/8	7/8	false	false	true	G	1	4	68		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:169	14.0	0.125
+T500099	170	p1		p1v2	inferred	14	14	14/1	1/8	7/8	false	false	true	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:170	14.0	0.125
+T500099	171	p1		p1v1	inferred	15	15	113/8	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:171	14.125	0.125
+T500099	172	p1		p1v1	inferred	15	15	57/4	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:172	14.25	0.125
+T500099	173	p1		p1v1	inferred	15	15	115/8	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:173	14.375	0.25
+T500099	174	p1		p1v1	inferred	15	15	117/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:174	14.625	0.125
+T500099	175	p1		p1v1	inferred	15	15	59/4	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:175	14.75	0.125
+T500099	176	p1		p1v1	inferred	15	15	119/8	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:176	14.875	0.125
+T500099	177	p1		p1v1	inferred	15	15	15/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:177	15.0	0.125
+T500099	178	p1		p1v2	inferred	15	15	113/8	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:178	14.125	0.125
+T500099	179	p1		p1v2	inferred	15	15	57/4	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:179	14.25	0.125
+T500099	180	p1		p1v2	inferred	15	15	115/8	1/4	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:180	14.375	0.25
+T500099	181	p1		p1v2	inferred	15	15	117/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:181	14.625	0.125
+T500099	182	p1		p1v2	inferred	15	15	59/4	1/8	5/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:182	14.75	0.125
+T500099	183	p1		p1v2	inferred	15	15	119/8	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:183	14.875	0.125
+T500099	184	p1		p1v2	inferred	15	15	15/1	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:184	15.0	0.125
+T500099	185	p1		p1v1	inferred	16	16	121/8	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:185	15.125	0.125
+T500099	186	p1		p1v1	inferred	16	16	61/4	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:186	15.25	0.125
+T500099	187	p1		p1v1	inferred	16	16	123/8	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:187	15.375	0.25
+T500099	188	p1		p1v1	inferred	16	16	125/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:188	15.625	0.125
+T500099	189	p1		p1v1	inferred	16	16	63/4	1/8	5/8	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:189	15.75	0.125
+T500099	190	p1		p1v1	inferred	16	16	127/8	1/8	3/4	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:190	15.875	0.125
+T500099	191	p1		p1v1	inferred	16	16	16/1	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:191	16.0	0.125
+T500099	192	p1		p1v2	inferred	16	16	121/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:192	15.125	0.125
+T500099	193	p1		p1v2	inferred	16	16	61/4	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:193	15.25	0.125
+T500099	194	p1		p1v2	inferred	16	16	123/8	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:194	15.375	0.25
+T500099	195	p1		p1v2	inferred	16	16	125/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:195	15.625	0.125
+T500099	196	p1		p1v2	inferred	16	16	63/4	1/8	5/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:196	15.75	0.125
+T500099	197	p1		p1v2	inferred	16	16	127/8	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:197	15.875	0.125
+T500099	198	p1		p1v2	inferred	16	16	16/1	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:198	16.0	0.125
+T500099	199	p1		p1v1	inferred	17	17	129/8	1/8	0/1	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:199	16.125	0.125
+T500099	200	p1		p1v1	inferred	17	17	65/4	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:200	16.25	0.125
+T500099	201	p1		p1v1	inferred	17	17	131/8	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:201	16.375	0.25
+T500099	202	p1		p1v1	inferred	17	17	133/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:202	16.625	0.125
+T500099	203	p1		p1v1	inferred	17	17	67/4	1/8	5/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:203	16.75	0.125
+T500099	204	p1		p1v1	inferred	17	17	135/8	1/8	3/4	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:204	16.875	0.125
+T500099	205	p1		p1v1	inferred	17	17	17/1	1/8	7/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:205	17.0	0.125
+T500099	206	p1		p1v2	inferred	17	17	129/8	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:206	16.125	0.125
+T500099	207	p1		p1v2	inferred	17	17	65/4	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:207	16.25	0.125
+T500099	208	p1		p1v2	inferred	17	17	131/8	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:208	16.375	0.25
+T500099	209	p1		p1v2	inferred	17	17	133/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:209	16.625	0.125
+T500099	210	p1		p1v2	inferred	17	17	67/4	1/8	5/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:210	16.75	0.125
+T500099	211	p1		p1v2	inferred	17	17	135/8	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:211	16.875	0.125
+T500099	212	p1		p1v2	inferred	17	17	17/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:212	17.0	0.125
+T500099	213	p1		p1v1	inferred	18	18	137/8	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:213	17.125	0.125
+T500099	214	p1		p1v1	inferred	18	18	69/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:214	17.25	0.125
+T500099	215	p1		p1v1	inferred	18	18	139/8	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:215	17.375	0.125
+T500099	216	p1		p1v1	inferred	18	18	35/2	1/8	3/8	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:216	17.5	0.125
+T500099	217	p1		p1v1	inferred	18	18	141/8	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:217	17.625	0.125
+T500099	218	p1		p1v1	inferred	18	18	71/4	1/8	5/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:218	17.75	0.125
+T500099	219	p1		p1v1	inferred	18	18	143/8	1/4	3/4	false	false	false	C	0	6	84	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:219	17.875	0.25
+T500099	220	p1		p1v2	inferred	18	18	137/8	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:220	17.125	0.125
+T500099	221	p1		p1v2	inferred	18	18	69/4	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:221	17.25	0.125
+T500099	222	p1		p1v2	inferred	18	18	139/8	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:222	17.375	0.125
+T500099	223	p1		p1v2	inferred	18	18	35/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:223	17.5	0.125
+T500099	224	p1		p1v2	inferred	18	18	141/8	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:224	17.625	0.125
+T500099	225	p1		p1v2	inferred	18	18	71/4	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:225	17.75	0.125
+T500099	226	p1		p1v2	inferred	18	18	143/8	1/16	3/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:226	17.875	0.0625
+T500099	227	p1		p1v2	inferred	18	18	287/16	1/16	13/16	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:227	17.9375	0.0625
+T500099	228	p1		p1v2	inferred	18	18	18/1	1/16	7/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:228	18.0	0.0625
+T500099	229	p1		p1v2	inferred	18	18	289/16	1/16	15/16	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:229	18.0625	0.0625
+T500099	230	p1		p1v1	inferred	19	19	145/8	1/8	0/1	false	false	false	C	0	6	84	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:230	18.125	0.125
+T500099	231	p1		p1v1	inferred	19	19	73/4	1/16	1/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:231	18.25	0.0625
+T500099	232	p1		p1v1	inferred	19	19	293/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:232	18.3125	0.0625
+T500099	233	p1		p1v1	inferred	19	19	147/8	1/8	1/4	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:233	18.375	0.125
+T500099	234	p1		p1v1	inferred	19	19	37/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:234	18.5	0.125
+T500099	235	p1		p1v1	inferred	19	19	149/8	1/8	1/2	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:235	18.625	0.125
+T500099	236	p1		p1v1	inferred	19	19	75/4	1/8	5/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:236	18.75	0.125
+T500099	237	p1		p1v1	inferred	19	19	151/8	1/4	3/4	false	false	false	B	0	5	83	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:237	18.875	0.25
+T500099	238	p1		p1v2	inferred	19	19	145/8	1/4	0/1	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:238	18.125	0.25
+T500099	239	p1		p1v2	inferred	19	19	147/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:239	18.375	0.125
+T500099	240	p1		p1v2	inferred	19	19	37/2	1/8	3/8	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:240	18.5	0.125
+T500099	241	p1		p1v2	inferred	19	19	149/8	3/8	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:241	18.625	0.375
+T500099	242	p1		p1v2	inferred	19	19	19/1	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:242	19.0	0.125
+T500099	243	p1		p1v1	inferred	20	20	153/8	1/8	0/1	false	false	false	B	0	5	83	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:243	19.125	0.125
+T500099	244	p1		p1v1	inferred	20	20	77/4	1/16	1/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:244	19.25	0.0625
+T500099	245	p1		p1v1	inferred	20	20	309/16	1/16	3/16	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:245	19.3125	0.0625
+T500099	246	p1		p1v1	inferred	20	20	155/8	1/8	1/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:246	19.375	0.125
+T500099	247	p1		p1v1	inferred	20	20	39/2	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:247	19.5	0.125
+T500099	248	p1		p1v1	inferred	20	20	157/8	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:248	19.625	0.25
+T500099	249	p1		p1v1	inferred	20	20	159/8	1/8	3/4	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:249	19.875	0.125
+T500099	250	p1		p1v1	inferred	20	20	20/1	1/8	7/8	false	false	false	A	0	5	81	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:250	20.0	0.125
+T500099	251	p1		p1v2	inferred	20	20	153/8	1/4	0/1	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:251	19.125	0.25
+T500099	252	p1		p1v2	inferred	20	20	155/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:252	19.375	0.125
+T500099	253	p1		p1v2	inferred	20	20	39/2	1/8	3/8	false	false	false	E	0	5	76	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:253	19.5	0.125
+T500099	254	p1		p1v2	inferred	20	20	157/8	1/8	1/2	false	false	false	E	0	5	76	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:254	19.625	0.125
+T500099	255	p1		p1v2	inferred	20	20	79/4	1/16	5/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:255	19.75	0.0625
+T500099	256	p1		p1v2	inferred	20	20	317/16	1/16	11/16	false	false	false	C	1	5	73		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:256	19.8125	0.0625
+T500099	257	p1		p1v2	inferred	20	20	159/8	1/8	3/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:257	19.875	0.125
+T500099	258	p1		p1v2	inferred	20	20	20/1	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:258	20.0	0.125
+T500099	259	p1		p1v1	inferred	21	21	161/8	1/8	0/1	false	false	false	A	0	5	81	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:259	20.125	0.125
+T500099	260	p1		p1v1	inferred	21	21	81/4	1/16	1/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:260	20.25	0.0625
+T500099	261	p1		p1v1	inferred	21	21	325/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:261	20.3125	0.0625
+T500099	262	p1		p1v1	inferred	21	21	163/8	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:262	20.375	0.125
+T500099	263	p1		p1v1	inferred	21	21	41/2	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:263	20.5	0.125
+T500099	264	p1		p1v1	inferred	21	21	165/8	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:264	20.625	0.25
+T500099	265	p1		p1v1	inferred	21	21	167/8	1/8	3/4	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:265	20.875	0.125
+T500099	266	p1		p1v1	inferred	21	21	21/1	1/8	7/8	false	false	false	G	0	5	79	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:266	21.0	0.125
+T500099	267	p1		p1v2	inferred	21	21	161/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:267	20.125	0.125
+T500099	268	p1		p1v2	inferred	21	21	81/4	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:268	20.25	0.125
+T500099	269	p1		p1v2	inferred	21	21	163/8	1/4	1/4	false	false	false	D	0	5	74	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:269	20.375	0.25
+T500099	270	p1		p1v2	inferred	21	21	165/8	1/8	1/2	false	false	false	D	0	5	74	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:270	20.625	0.125
+T500099	271	p1		p1v2	inferred	21	21	83/4	1/16	5/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:271	20.75	0.0625
+T500099	272	p1		p1v2	inferred	21	21	333/16	1/16	11/16	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:272	20.8125	0.0625
+T500099	273	p1		p1v2	inferred	21	21	167/8	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:273	20.875	0.125
+T500099	274	p1		p1v2	inferred	21	21	21/1	1/8	7/8	false	false	false	B	-1	4	70		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:274	21.0	0.125
+T500099	275	p1		p1v1	inferred	22	22	169/8	1/8	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:275	21.125	0.125
+T500099	276	p1		p1v1	inferred	22	22	85/4	1/16	1/8	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:276	21.25	0.0625
+T500099	277	p1		p1v1	inferred	22	22	341/16	1/16	3/16	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:277	21.3125	0.0625
+T500099	278	p1		p1v1	inferred	22	22	171/8	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:278	21.375	0.125
+T500099	279	p1		p1v1	inferred	22	22	43/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:279	21.5	0.125
+T500099	280	p1		p1v1	inferred	22	22	173/8	1/2	1/2	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:280	21.625	0.5
+T500099	281	p1		p1v2	inferred	22	22	169/8	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:281	21.125	0.25
+T500099	282	p1		p1v2	inferred	22	22	171/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:282	21.375	0.125
+T500099	283	p1		p1v2	inferred	22	22	43/2	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:283	21.5	0.125
+T500099	284	p1		p1v2	inferred	22	22	173/8	1/2	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:284	21.625	0.5
+T500099	285	p1		p1v1	inferred	23	23	177/8	1/4	0/1	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:285	22.125	0.25
+T500099	286	p1		p1v1	inferred	23	23	179/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:286	22.375	0.125
+T500099	287	p1		p1v1	inferred	23	23	45/2	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:287	22.5	0.125
+T500099	288	p1		p1v1	inferred	23	23	181/8	1/2	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:288	22.625	0.5
+T500099	289	p1		p1v2	inferred	23	23	177/8	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:289	22.125	0.25
+T500099	290	p1		p1v2	inferred	23	23	179/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:290	22.375	0.125
+T500099	291	p1		p1v2	inferred	23	23	45/2	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:291	22.5	0.125
+T500099	292	p1		p1v2	inferred	23	23	181/8	1/2	1/2	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:292	22.625	0.5
+T500099	293	p1		p1v1	inferred	24	24	185/8	1/4	0/1	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:293	23.125	0.25
+T500099	294	p1		p1v1	inferred	24	24	187/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:294	23.375	0.125
+T500099	295	p1		p1v1	inferred	24	24	47/2	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:295	23.5	0.125
+T500099	296	p1		p1v1	inferred	24	24	189/8	1/2	1/2	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:296	23.625	0.5
+T500099	297	p1		p1v2	inferred	24	24	185/8	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:297	23.125	0.25
+T500099	298	p1		p1v2	inferred	24	24	187/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:298	23.375	0.125
+T500099	299	p1		p1v2	inferred	24	24	47/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:299	23.5	0.125
+T500099	300	p1		p1v2	inferred	24	24	189/8	1/2	1/2	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:300	23.625	0.5
+T500099	301	p2		p2	inferred	2	2	1/1	1/1	0/1	false	false	false	D	0	2	38		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:301	1.0	1.0
+T500099	302	p2		p2	inferred	2	2	2/1	1/8	1/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:302	2.0	0.125
+T500099	303	p2		p2	inferred	3	3	17/8	1/8	0/1	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:303	2.125	0.125
+T500099	304	p2		p2	inferred	3	3	9/4	1/8	1/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:304	2.25	0.125
+T500099	305	p2		p2	inferred	3	3	19/8	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:305	2.375	0.125
+T500099	306	p2		p2	inferred	3	3	5/2	1/8	3/8	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:306	2.5	0.125
+T500099	307	p2		p2	inferred	3	3	21/8	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:307	2.625	0.25
+T500099	308	p2		p2	inferred	3	3	23/8	1/4	3/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:308	2.875	0.25
+T500099	309	p2		p2v5	inferred	4	4	25/8	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:309	3.125	0.125
+T500099	310	p2		p2v5	inferred	4	4	13/4	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:310	3.25	0.125
+T500099	311	p2		p2v5	inferred	4	4	27/8	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:311	3.375	0.125
+T500099	312	p2		p2v5	inferred	4	4	7/2	1/8	3/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:312	3.5	0.125
+T500099	313	p2		p2v5	inferred	4	4	29/8	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:313	3.625	0.25
+T500099	314	p2		p2v6	inferred	4	4	25/8	1/2	0/1	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:314	3.125	0.5
+T500099	315	p2		p2v6	inferred	4	4	29/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:315	3.625	0.125
+T500099	316	p2		p2v6	inferred	4	4	15/4	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:316	3.75	0.125
+T500099	317	p2		p2v6	inferred	4	4	31/8	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:317	3.875	0.125
+T500099	318	p2		p2v6	inferred	4	4	4/1	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:318	4.0	0.125
+T500099	319	p2		p2	inferred	5	5	33/8	1/8	0/1	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:319	4.125	0.125
+T500099	320	p2		p2	inferred	5	5	17/4	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:320	4.25	0.125
+T500099	321	p2		p2	inferred	5	5	35/8	1/4	1/4	false	false	false	C	0	4	60	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:321	4.375	0.25
+T500099	322	p2		p2	inferred	5	5	37/8	1/8	1/2	false	false	false	C	0	4	60	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:322	4.625	0.125
+T500099	323	p2		p2	inferred	5	5	19/4	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:323	4.75	0.0625
+T500099	324	p2		p2	inferred	5	5	77/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:324	4.8125	0.0625
+T500099	325	p2		p2	inferred	5	5	39/8	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:325	4.875	0.125
+T500099	326	p2		p2	inferred	5	5	5/1	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:326	5.0	0.125
+T500099	327	p2		p2	inferred	6	6	41/8	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:327	5.125	0.25
+T500099	328	p2		p2	inferred	6	6	43/8	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:328	5.375	0.25
+T500099	329	p2		p2	inferred	6	6	45/8	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:329	5.625	0.125
+T500099	330	p2		p2	inferred	6	6	23/4	1/8	5/8	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:330	5.75	0.125
+T500099	331	p2		p2	inferred	6	6	47/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:331	5.875	0.125
+T500099	332	p2		p2	inferred	6	6	6/1	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:332	6.0	0.125
+T500099	333	p2		p2	inferred	7	7	49/8	1/2	0/1	false	false	false	A	1	3	58		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:333	6.125	0.5
+T500099	334	p2		p2	inferred	7	7	53/8	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:334	6.625	0.125
+T500099	335	p2		p2	inferred	7	7	27/4	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:335	6.75	0.125
+T500099	336	p2		p2	inferred	7	7	55/8	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:336	6.875	0.125
+T500099	337	p2		p2	inferred	7	7	7/1	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:337	7.0	0.125
+T500099	338	p2		p2	inferred	8	8	57/8	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:338	7.125	0.25
+T500099	339	p2		p2	inferred	8	8	59/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:339	7.375	0.125
+T500099	340	p2		p2	inferred	8	8	15/2	1/8	3/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:340	7.5	0.125
+T500099	341	p2		p2	inferred	8	8	61/8	1/8	1/2	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:341	7.625	0.125
+T500099	342	p2		p2	inferred	8	8	31/4	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:342	7.75	0.125
+T500099	343	p2		p2	inferred	8	8	63/8	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:343	7.875	0.125
+T500099	344	p2		p2	inferred	8	8	8/1	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:344	8.0	0.125
+T500099	345	p2		p2	inferred	9	9	65/8	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:345	8.125	0.25
+T500099	346	p2		p2	inferred	9	9	67/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:346	8.375	0.125
+T500099	347	p2		p2	inferred	9	9	17/2	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:347	8.5	0.125
+T500099	348	p2		p2	inferred	9	9	69/8	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:348	8.625	0.125
+T500099	349	p2		p2	inferred	9	9	35/4	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:349	8.75	0.125
+T500099	350	p2		p2	inferred	9	9	71/8	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:350	8.875	0.125
+T500099	351	p2		p2	inferred	9	9	9/1	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:351	9.0	0.125
+T500099	352	p2		p2	inferred	10	10	73/8	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:352	9.125	0.25
+T500099	353	p2		p2	inferred	10	10	75/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:353	9.375	0.125
+T500099	354	p2		p2	inferred	10	10	19/2	1/8	3/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:354	9.5	0.125
+T500099	355	p2		p2	inferred	10	10	77/8	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:355	9.625	0.125
+T500099	356	p2		p2	inferred	10	10	39/4	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:356	9.75	0.125
+T500099	357	p2		p2	inferred	10	10	79/8	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:357	9.875	0.125
+T500099	358	p2		p2	inferred	10	10	10/1	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:358	10.0	0.125
+T500099	359	p2		p2	inferred	11	11	81/8	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:359	10.125	0.25
+T500099	360	p2		p2	inferred	11	11	83/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:360	10.375	0.125
+T500099	361	p2		p2	inferred	11	11	21/2	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:361	10.5	0.125
+T500099	362	p2		p2	inferred	11	11	85/8	1/8	1/2	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:362	10.625	0.125
+T500099	363	p2		p2	inferred	11	11	43/4	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:363	10.75	0.125
+T500099	364	p2		p2	inferred	11	11	87/8	1/8	3/4	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:364	10.875	0.125
+T500099	365	p2		p2	inferred	11	11	11/1	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:365	11.0	0.125
+T500099	366	p2		p2	inferred	12	12	89/8	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:366	11.125	0.25
+T500099	367	p2		p2	inferred	12	12	91/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:367	11.375	0.125
+T500099	368	p2		p2	inferred	12	12	23/2	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:368	11.5	0.125
+T500099	369	p2		p2	inferred	12	12	93/8	1/8	1/2	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:369	11.625	0.125
+T500099	370	p2		p2	inferred	12	12	47/4	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:370	11.75	0.125
+T500099	371	p2		p2	inferred	12	12	95/8	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:371	11.875	0.125
+T500099	372	p2		p2	inferred	12	12	12/1	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:372	12.0	0.125
+T500099	373	p2		p2	inferred	13	13	97/8	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:373	12.125	0.25
+T500099	374	p2		p2	inferred	13	13	99/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:374	12.375	0.125
+T500099	375	p2		p2	inferred	13	13	25/2	1/8	3/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:375	12.5	0.125
+T500099	376	p2		p2	inferred	13	13	101/8	1/8	1/2	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:376	12.625	0.125
+T500099	377	p2		p2	inferred	13	13	51/4	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:377	12.75	0.125
+T500099	378	p2		p2	inferred	13	13	103/8	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:378	12.875	0.125
+T500099	379	p2		p2	inferred	13	13	13/1	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:379	13.0	0.125
+T500099	380	p2		p2	inferred	14	14	105/8	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:380	13.125	0.25
+T500099	381	p2		p2	inferred	14	14	107/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:381	13.375	0.125
+T500099	382	p2		p2	inferred	14	14	27/2	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:382	13.5	0.125
+T500099	383	p2		p2	inferred	14	14	109/8	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:383	13.625	0.125
+T500099	384	p2		p2	inferred	14	14	55/4	1/8	5/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:384	13.75	0.125
+T500099	385	p2		p2	inferred	14	14	111/8	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:385	13.875	0.125
+T500099	386	p2		p2	inferred	14	14	14/1	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:386	14.0	0.125
+T500099	387	p2		p2	inferred	15	15	113/8	1/4	0/1	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:387	14.125	0.25
+T500099	388	p2		p2	inferred	15	15	115/8	1/16	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:388	14.375	0.0625
+T500099	389	p2		p2	inferred	15	15	231/16	1/16	5/16	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:389	14.4375	0.0625
+T500099	390	p2		p2	inferred	15	15	29/2	1/16	3/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:390	14.5	0.0625
+T500099	391	p2		p2	inferred	15	15	233/16	1/16	7/16	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:391	14.5625	0.0625
+T500099	392	p2		p2	inferred	15	15	117/8	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:392	14.625	0.125
+T500099	393	p2		p2	inferred	15	15	59/4	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:393	14.75	0.125
+T500099	394	p2		p2	inferred	15	15	119/8	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:394	14.875	0.125
+T500099	395	p2		p2	inferred	15	15	15/1	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:395	15.0	0.125
+T500099	396	p2		p2	inferred	16	16	121/8	1/4	0/1	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:396	15.125	0.25
+T500099	397	p2		p2	inferred	16	16	123/8	1/16	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:397	15.375	0.0625
+T500099	398	p2		p2	inferred	16	16	247/16	1/16	5/16	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:398	15.4375	0.0625
+T500099	399	p2		p2	inferred	16	16	31/2	1/16	3/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:399	15.5	0.0625
+T500099	400	p2		p2	inferred	16	16	249/16	1/16	7/16	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:400	15.5625	0.0625
+T500099	401	p2		p2	inferred	16	16	125/8	1/8	1/2	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:401	15.625	0.125
+T500099	402	p2		p2	inferred	16	16	63/4	1/8	5/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:402	15.75	0.125
+T500099	403	p2		p2	inferred	16	16	127/8	1/8	3/4	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:403	15.875	0.125
+T500099	404	p2		p2	inferred	16	16	16/1	1/8	7/8	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:404	16.0	0.125
+T500099	405	p2		p2	inferred	17	17	129/8	1/4	0/1	false	false	false	F	1	2	42		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:405	16.125	0.25
+T500099	406	p2		p2	inferred	17	17	131/8	1/16	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:406	16.375	0.0625
+T500099	407	p2		p2	inferred	17	17	263/16	1/16	5/16	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:407	16.4375	0.0625
+T500099	408	p2		p2	inferred	17	17	33/2	1/16	3/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:408	16.5	0.0625
+T500099	409	p2		p2	inferred	17	17	265/16	1/16	7/16	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:409	16.5625	0.0625
+T500099	410	p2		p2	inferred	17	17	133/8	1/8	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:410	16.625	0.125
+T500099	411	p2		p2	inferred	17	17	67/4	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:411	16.75	0.125
+T500099	412	p2		p2	inferred	17	17	135/8	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:412	16.875	0.125
+T500099	413	p2		p2	inferred	17	17	17/1	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:413	17.0	0.125
+T500099	414	p2		p2	inferred	18	18	137/8	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:414	17.125	0.125
+T500099	415	p2		p2	inferred	18	18	69/4	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:415	17.25	0.125
+T500099	416	p2		p2	inferred	18	18	139/8	1/8	1/4	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:416	17.375	0.125
+T500099	417	p2		p2	inferred	18	18	35/2	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:417	17.5	0.125
+T500099	418	p2		p2	inferred	18	18	141/8	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:418	17.625	0.25
+T500099	419	p2		p2	inferred	18	18	143/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:419	17.875	0.125
+T500099	420	p2		p2	inferred	18	18	18/1	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:420	18.0	0.125
+T500099	421	p2		p2	inferred	19	19	145/8	1/4	0/1	false	false	false	D	1	3	51		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:421	18.125	0.25
+T500099	422	p2		p2	inferred	19	19	147/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:422	18.375	0.125
+T500099	423	p2		p2	inferred	19	19	37/2	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:423	18.5	0.125
+T500099	424	p2		p2	inferred	19	19	149/8	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:424	18.625	0.125
+T500099	425	p2		p2	inferred	19	19	75/4	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:425	18.75	0.125
+T500099	426	p2		p2	inferred	19	19	151/8	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:426	18.875	0.125
+T500099	427	p2		p2	inferred	19	19	19/1	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:427	19.0	0.125
+T500099	428	p2		p2	inferred	20	20	153/8	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:428	19.125	0.25
+T500099	429	p2		p2	inferred	20	20	155/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:429	19.375	0.125
+T500099	430	p2		p2	inferred	20	20	39/2	1/8	3/8	false	false	false	C	1	3	49		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:430	19.5	0.125
+T500099	431	p2		p2	inferred	20	20	157/8	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:431	19.625	0.125
+T500099	432	p2		p2	inferred	20	20	79/4	1/8	5/8	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:432	19.75	0.125
+T500099	433	p2		p2	inferred	20	20	159/8	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:433	19.875	0.125
+T500099	434	p2		p2	inferred	20	20	20/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:434	20.0	0.125
+T500099	435	p2		p2	inferred	21	21	161/8	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:435	20.125	0.125
+T500099	436	p2		p2	inferred	21	21	81/4	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:436	20.25	0.125
+T500099	437	p2		p2	inferred	21	21	163/8	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:437	20.375	0.25
+T500099	438	p2		p2	inferred	21	21	165/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:438	20.625	0.125
+T500099	439	p2		p2	inferred	21	21	83/4	1/8	5/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:439	20.75	0.125
+T500099	440	p2		p2	inferred	21	21	167/8	1/8	3/4	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:440	20.875	0.125
+T500099	441	p2		p2	inferred	21	21	21/1	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:441	21.0	0.125
+T500099	442	p2		p2	inferred	22	22	169/8	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:442	21.125	0.125
+T500099	443	p2		p2	inferred	22	22	85/4	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:443	21.25	0.125
+T500099	444	p2		p2	inferred	22	22	171/8	1/4	1/4	false	false	false	A	0	3	57	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:444	21.375	0.25
+T500099	445	p2		p2	inferred	22	22	173/8	1/8	1/2	false	false	false	A	0	3	57	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:445	21.625	0.125
+T500099	446	p2		p2	inferred	22	22	87/4	1/16	5/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:446	21.75	0.0625
+T500099	447	p2		p2	inferred	22	22	349/16	1/16	11/16	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:447	21.8125	0.0625
+T500099	448	p2		p2	inferred	22	22	175/8	1/8	3/4	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:448	21.875	0.125
+T500099	449	p2		p2	inferred	22	22	22/1	1/8	7/8	false	false	false	F	0	3	53		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:449	22.0	0.125
+T500099	450	p2		p2	inferred	23	23	177/8	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:450	22.125	0.125
+T500099	451	p2		p2	inferred	23	23	89/4	1/8	1/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:451	22.25	0.125
+T500099	452	p2		p2	inferred	23	23	179/8	1/4	1/4	false	false	false	B	-1	3	58	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:452	22.375	0.25
+T500099	453	p2		p2	inferred	23	23	181/8	1/8	1/2	false	false	false	B	-1	3	58	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:453	22.625	0.125
+T500099	454	p2		p2	inferred	23	23	91/4	1/16	5/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:454	22.75	0.0625
+T500099	455	p2		p2	inferred	23	23	365/16	1/16	11/16	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:455	22.8125	0.0625
+T500099	456	p2		p2	inferred	23	23	183/8	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:456	22.875	0.125
+T500099	457	p2		p2	inferred	23	23	23/1	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:457	23.0	0.125
+T500099	458	p2		p2	inferred	24	24	185/8	1/8	0/1	false	false	false	F	0	3	53		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:458	23.125	0.125
+T500099	459	p2		p2	inferred	24	24	93/4	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:459	23.25	0.125
+T500099	460	p2		p2	inferred	24	24	187/8	1/4	1/4	false	false	false	C	0	4	60	start	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:460	23.375	0.25
+T500099	461	p2		p2	inferred	24	24	189/8	1/8	1/2	false	false	false	C	0	4	60	stop	""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:461	23.625	0.125
+T500099	462	p2		p2	inferred	24	24	95/4	1/16	5/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:462	23.75	0.0625
+T500099	463	p2		p2	inferred	24	24	381/16	1/16	11/16	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:463	23.8125	0.0625
+T500099	464	p2		p2	inferred	24	24	191/8	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:464	23.875	0.125
+T500099	465	p2		p2	inferred	24	24	24/1	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 240 (p240.mxl)	""	T500099:465	24.0	0.125
+T500099	466	p1		p1v1	inferred	1	26	193/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:466	24.125	0.125
+T500099	467	p1		p1v1	inferred	1	26	97/4	1/4	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:467	24.25	0.25
+T500099	468	p1		p1v1	inferred	1	26	49/2	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:468	24.5	0.125
+T500099	469	p1		p1v1	inferred	1	26	197/8	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:469	24.625	0.125
+T500099	470	p1		p1v1	inferred	1	26	99/4	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:470	24.75	0.125
+T500099	471	p1		p1v1	inferred	1	26	199/8	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:471	24.875	0.125
+T500099	472	p1		p1v1	inferred	1	26	25/1	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:472	25.0	0.125
+T500099	473	p1		p1v2	inferred	1	26	193/8	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:473	24.125	0.125
+T500099	474	p1		p1v2	inferred	1	26	97/4	1/8	1/8	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:474	24.25	0.125
+T500099	475	p1		p1v2	inferred	1	26	195/8	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:475	24.375	0.125
+T500099	476	p1		p1v2	inferred	1	26	49/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:476	24.5	0.125
+T500099	477	p1		p1v2	inferred	1	26	197/8	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:477	24.625	0.25
+T500099	478	p1		p1v2	inferred	1	26	199/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:478	24.875	0.125
+T500099	479	p1		p1v2	inferred	1	26	25/1	1/16	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:479	25.0	0.0625
+T500099	480	p1		p1v2	inferred	1	26	401/16	1/16	15/16	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:480	25.0625	0.0625
+T500099	481	p1		p1v1	inferred	2	27	201/8	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:481	25.125	0.125
+T500099	482	p1		p1v1	inferred	2	27	101/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:482	25.25	0.125
+T500099	483	p1		p1v1	inferred	2	27	203/8	1/4	1/4	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:483	25.375	0.25
+T500099	484	p1		p1v1	inferred	2	27	205/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:484	25.625	0.125
+T500099	485	p1		p1v1	inferred	2	27	103/4	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:485	25.75	0.125
+T500099	486	p1		p1v1	inferred	2	27	207/8	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:486	25.875	0.125
+T500099	487	p1		p1v1	inferred	2	27	26/1	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:487	26.0	0.125
+T500099	488	p1		p1v2	inferred	2	27	201/8	1/8	0/1	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:488	25.125	0.125
+T500099	489	p1		p1v2	inferred	2	27	101/4	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:489	25.25	0.125
+T500099	490	p1		p1v2	inferred	2	27	203/8	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:490	25.375	0.125
+T500099	491	p1		p1v2	inferred	2	27	51/2	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:491	25.5	0.125
+T500099	492	p1		p1v2	inferred	2	27	205/8	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:492	25.625	0.25
+T500099	493	p1		p1v2	inferred	2	27	207/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:493	25.875	0.125
+T500099	494	p1		p1v2	inferred	2	27	26/1	1/16	7/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:494	26.0	0.0625
+T500099	495	p1		p1v2	inferred	2	27	417/16	1/16	15/16	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:495	26.0625	0.0625
+T500099	496	p1		p1v1	inferred	3	28	209/8	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:496	26.125	0.125
+T500099	497	p1		p1v1	inferred	3	28	105/4	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:497	26.25	0.125
+T500099	498	p1		p1v1	inferred	3	28	211/8	1/4	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:498	26.375	0.25
+T500099	499	p1		p1v1	inferred	3	28	213/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:499	26.625	0.125
+T500099	500	p1		p1v1	inferred	3	28	107/4	1/8	5/8	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:500	26.75	0.125
+T500099	501	p1		p1v1	inferred	3	28	215/8	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:501	26.875	0.125
+T500099	502	p1		p1v1	inferred	3	28	27/1	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:502	27.0	0.125
+T500099	503	p1		p1v2	inferred	3	28	209/8	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:503	26.125	0.125
+T500099	504	p1		p1v2	inferred	3	28	105/4	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:504	26.25	0.125
+T500099	505	p1		p1v2	inferred	3	28	211/8	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:505	26.375	0.125
+T500099	506	p1		p1v2	inferred	3	28	53/2	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:506	26.5	0.125
+T500099	507	p1		p1v2	inferred	3	28	213/8	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:507	26.625	0.25
+T500099	508	p1		p1v2	inferred	3	28	215/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:508	26.875	0.125
+T500099	509	p1		p1v2	inferred	3	28	27/1	1/16	7/8	false	false	false	F	0	4	65		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:509	27.0	0.0625
+T500099	510	p1		p1v2	inferred	3	28	433/16	1/16	15/16	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:510	27.0625	0.0625
+T500099	511	p1		p1v1	inferred	4	29	217/8	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:511	27.125	0.125
+T500099	512	p1		p1v1	inferred	4	29	109/4	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:512	27.25	0.125
+T500099	513	p1		p1v1	inferred	4	29	219/8	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:513	27.375	0.25
+T500099	514	p1		p1v1	inferred	4	29	221/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:514	27.625	0.125
+T500099	515	p1		p1v1	inferred	4	29	111/4	1/8	5/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:515	27.75	0.125
+T500099	516	p1		p1v1	inferred	4	29	223/8	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:516	27.875	0.125
+T500099	517	p1		p1v1	inferred	4	29	28/1	1/8	7/8	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:517	28.0	0.125
+T500099	518	p1		p1v2	inferred	4	29	217/8	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:518	27.125	0.125
+T500099	519	p1		p1v2	inferred	4	29	109/4	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:519	27.25	0.125
+T500099	520	p1		p1v2	inferred	4	29	219/8	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:520	27.375	0.125
+T500099	521	p1		p1v2	inferred	4	29	55/2	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:521	27.5	0.125
+T500099	522	p1		p1v2	inferred	4	29	221/8	1/4	1/2	false	false	false	G	1	3	56		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:522	27.625	0.25
+T500099	523	p1		p1v2	inferred	4	29	223/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:523	27.875	0.125
+T500099	524	p1		p1v2	inferred	4	29	28/1	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:524	28.0	0.0625
+T500099	525	p1		p1v2	inferred	4	29	449/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:525	28.0625	0.0625
+T500099	526	p1		p1v1	inferred	5	30	225/8	1/4	0/1	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:526	28.125	0.25
+T500099	527	p1		p1v1	inferred	5	30	227/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:527	28.375	0.125
+T500099	528	p1		p1v1	inferred	5	30	57/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:528	28.5	0.125
+T500099	529	p1		p1v1	inferred	5	30	229/8	1/2	1/2	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:529	28.625	0.5
+T500099	530	p1		p1v2	inferred	5	30	225/8	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:530	28.125	0.125
+T500099	531	p1		p1v2	inferred	5	30	113/4	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:531	28.25	0.125
+T500099	532	p1		p1v2	inferred	5	30	227/8	1/4	1/4	false	false	false	C	0	5	72	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:532	28.375	0.25
+T500099	533	p1		p1v2	inferred	5	30	229/8	1/8	1/2	false	false	false	C	0	5	72	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:533	28.625	0.125
+T500099	534	p1		p1v2	inferred	5	30	115/4	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:534	28.75	0.0625
+T500099	535	p1		p1v2	inferred	5	30	461/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:535	28.8125	0.0625
+T500099	536	p1		p1v2	inferred	5	30	231/8	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:536	28.875	0.125
+T500099	537	p1		p1v2	inferred	5	30	29/1	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:537	29.0	0.125
+T500099	538	p1		p1v1	inferred	6	31	233/8	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:538	29.125	0.125
+T500099	539	p1		p1v1	inferred	6	31	117/4	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:539	29.25	0.0625
+T500099	540	p1		p1v1	inferred	6	31	469/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:540	29.3125	0.0625
+T500099	541	p1		p1v1	inferred	6	31	235/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:541	29.375	0.125
+T500099	542	p1		p1v1	inferred	6	31	59/2	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:542	29.5	0.125
+T500099	543	p1		p1v1	inferred	6	31	237/8	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:543	29.625	0.25
+T500099	544	p1		p1v1	inferred	6	31	239/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:544	29.875	0.125
+T500099	545	p1		p1v1	inferred	6	31	30/1	1/16	7/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:545	30.0	0.0625
+T500099	546	p1		p1v1	inferred	6	31	481/16	1/16	15/16	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:546	30.0625	0.0625
+T500099	547	p1		p1v2	inferred	6	31	233/8	1/2	0/1	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:547	29.125	0.5
+T500099	548	p1		p1v2	inferred	6	31	237/8	1/2	1/2	false	false	false	A	0	4	69	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:548	29.625	0.5
+T500099	549	p1		p1v1	inferred	7	32	241/8	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:549	30.125	0.125
+T500099	550	p1		p1v1	inferred	7	32	121/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:550	30.25	0.125
+T500099	551	p1		p1v1	inferred	7	32	243/8	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:551	30.375	0.125
+T500099	552	p1		p1v1	inferred	7	32	61/2	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:552	30.5	0.125
+T500099	553	p1		p1v1	inferred	7	32	245/8	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:553	30.625	0.25
+T500099	554	p1		p1v1	inferred	7	32	247/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:554	30.875	0.125
+T500099	555	p1		p1v1	inferred	7	32	31/1	1/16	7/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:555	31.0	0.0625
+T500099	556	p1		p1v1	inferred	7	32	497/16	1/16	15/16	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:556	31.0625	0.0625
+T500099	557	p1		p1v2	inferred	7	32	241/8	1/2	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:557	30.125	0.5
+T500099	558	p1		p1v2	inferred	7	32	245/8	1/2	1/2	false	false	false	G	0	4	67	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:558	30.625	0.5
+T500099	559	p1		p1v1	inferred	8	33	249/8	1/8	0/1	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:559	31.125	0.125
+T500099	560	p1		p1v1	inferred	8	33	125/4	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:560	31.25	0.125
+T500099	561	p1		p1v1	inferred	8	33	251/8	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:561	31.375	0.125
+T500099	562	p1		p1v1	inferred	8	33	63/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:562	31.5	0.125
+T500099	563	p1		p1v1	inferred	8	33	253/8	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:563	31.625	0.25
+T500099	564	p1		p1v1	inferred	8	33	255/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:564	31.875	0.125
+T500099	565	p1		p1v1	inferred	8	33	32/1	1/16	7/8	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:565	32.0	0.0625
+T500099	566	p1		p1v1	inferred	8	33	513/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:566	32.0625	0.0625
+T500099	567	p1		p1v2	inferred	8	33	249/8	1/2	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:567	31.125	0.5
+T500099	568	p1		p1v2	inferred	8	33	253/8	1/2	1/2	false	false	false	F	0	4	65	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:568	31.625	0.5
+T500099	569	p1		p1v1	inferred	9	34	257/8	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:569	32.125	0.125
+T500099	570	p1		p1v1	inferred	9	34	129/4	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:570	32.25	0.125
+T500099	571	p1		p1v1	inferred	9	34	259/8	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:571	32.375	0.125
+T500099	572	p1		p1v1	inferred	9	34	65/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:572	32.5	0.125
+T500099	573	p1		p1v1	inferred	9	34	261/8	1/4	1/2	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:573	32.625	0.25
+T500099	574	p1		p1v1	inferred	9	34	263/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:574	32.875	0.125
+T500099	575	p1		p1v1	inferred	9	34	33/1	1/16	7/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:575	33.0	0.0625
+T500099	576	p1		p1v1	inferred	9	34	529/16	1/16	15/16	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:576	33.0625	0.0625
+T500099	577	p1		p1v2	inferred	9	34	257/8	1/2	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:577	32.125	0.5
+T500099	578	p1		p1v2	inferred	9	34	261/8	1/2	1/2	false	false	false	E	0	4	64	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:578	32.625	0.5
+T500099	579	p1		p1v1	inferred	10	35	265/8	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:579	33.125	0.125
+T500099	580	p1		p1v1	inferred	10	35	133/4	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:580	33.25	0.125
+T500099	581	p1		p1v1	inferred	10	35	267/8	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:581	33.375	0.125
+T500099	582	p1		p1v1	inferred	10	35	67/2	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:582	33.5	0.125
+T500099	583	p1		p1v1	inferred	10	35	269/8	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:583	33.625	0.5
+T500099	584	p1		p1v2	inferred	10	35	265/8	3/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:584	33.125	0.375
+T500099	585	p1		p1v2	inferred	10	35	67/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:585	33.5	0.125
+T500099	586	p1		p1v2	inferred	10	35	269/8	1/2	1/2	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:586	33.625	0.5
+T500099	587	p1		p1v1	inferred	11	36	273/8	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:587	34.125	0.125
+T500099	588	p1		p1v1	inferred	11	36	137/4	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:588	34.25	0.0625
+T500099	589	p1		p1v1	inferred	11	36	549/16	1/16	3/16	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:589	34.3125	0.0625
+T500099	590	p1		p1v1	inferred	11	36	275/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:590	34.375	0.125
+T500099	591	p1		p1v1	inferred	11	36	69/2	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:591	34.5	0.125
+T500099	592	p1		p1v1	inferred	11	36	277/8	1/2	1/2	false	false	false	C	0	5	72	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:592	34.625	0.5
+T500099	593	p1		p1v2	inferred	11	36	273/8	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:593	34.125	0.25
+T500099	594	p1		p1v2	inferred	11	36	275/8	1/4	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:594	34.375	0.25
+T500099	595	p1		p1v2	inferred	11	36	277/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:595	34.625	0.125
+T500099	596	p1		p1v2	inferred	11	36	139/4	1/16	5/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:596	34.75	0.0625
+T500099	597	p1		p1v2	inferred	11	36	557/16	1/16	11/16	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:597	34.8125	0.0625
+T500099	598	p1		p1v2	inferred	11	36	279/8	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:598	34.875	0.125
+T500099	599	p1		p1v2	inferred	11	36	35/1	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:599	35.0	0.125
+T500099	600	p1		p1v1	inferred	12	37	281/8	1/8	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:600	35.125	0.125
+T500099	601	p1		p1v1	inferred	12	37	141/4	1/16	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:601	35.25	0.0625
+T500099	602	p1		p1v1	inferred	12	37	565/16	1/16	3/16	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:602	35.3125	0.0625
+T500099	603	p1		p1v1	inferred	12	37	283/8	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:603	35.375	0.125
+T500099	604	p1		p1v1	inferred	12	37	71/2	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:604	35.5	0.125
+T500099	605	p1		p1v1	inferred	12	37	285/8	1/2	1/2	false	false	false	B	0	4	71	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:605	35.625	0.5
+T500099	606	p1		p1v2	inferred	12	37	281/8	1/2	0/1	false	false	false	F	1	4	66	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:606	35.125	0.5
+T500099	607	p1		p1v2	inferred	12	37	285/8	1/8	1/2	false	false	false	F	1	4	66	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:607	35.625	0.125
+T500099	608	p1		p1v2	inferred	12	37	143/4	1/16	5/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:608	35.75	0.0625
+T500099	609	p1		p1v2	inferred	12	37	573/16	1/16	11/16	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:609	35.8125	0.0625
+T500099	610	p1		p1v2	inferred	12	37	287/8	1/8	3/4	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:610	35.875	0.125
+T500099	611	p1		p1v2	inferred	12	37	36/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:611	36.0	0.125
+T500099	612	p1		p1v1	inferred	13	38	289/8	1/8	0/1	false	false	false	B	0	4	71	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:612	36.125	0.125
+T500099	613	p1		p1v1	inferred	13	38	145/4	1/16	1/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:613	36.25	0.0625
+T500099	614	p1		p1v1	inferred	13	38	581/16	1/16	3/16	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:614	36.3125	0.0625
+T500099	615	p1		p1v1	inferred	13	38	291/8	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:615	36.375	0.125
+T500099	616	p1		p1v1	inferred	13	38	73/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:616	36.5	0.125
+T500099	617	p1		p1v1	inferred	13	38	293/8	1/2	1/2	false	false	false	A	0	4	69	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:617	36.625	0.5
+T500099	618	p1		p1v2	inferred	13	38	289/8	1/2	0/1	false	false	false	E	0	4	64	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:618	36.125	0.5
+T500099	619	p1		p1v2	inferred	13	38	293/8	1/8	1/2	false	false	false	E	0	4	64	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:619	36.625	0.125
+T500099	620	p1		p1v2	inferred	13	38	147/4	1/16	5/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:620	36.75	0.0625
+T500099	621	p1		p1v2	inferred	13	38	589/16	1/16	11/16	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:621	36.8125	0.0625
+T500099	622	p1		p1v2	inferred	13	38	295/8	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:622	36.875	0.125
+T500099	623	p1		p1v2	inferred	13	38	37/1	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:623	37.0	0.125
+T500099	624	p1		p1v1	inferred	14	39	297/8	1/8	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:624	37.125	0.125
+T500099	625	p1		p1v1	inferred	14	39	149/4	1/16	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:625	37.25	0.0625
+T500099	626	p1		p1v1	inferred	14	39	597/16	1/16	3/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:626	37.3125	0.0625
+T500099	627	p1		p1v1	inferred	14	39	299/8	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:627	37.375	0.125
+T500099	628	p1		p1v1	inferred	14	39	75/2	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:628	37.5	0.125
+T500099	629	p1		p1v1	inferred	14	39	301/8	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:629	37.625	0.125
+T500099	630	p1		p1v1	inferred	14	39	151/4	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:630	37.75	0.0625
+T500099	631	p1		p1v1	inferred	14	39	605/16	1/16	11/16	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:631	37.8125	0.0625
+T500099	632	p1		p1v1	inferred	14	39	303/8	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:632	37.875	0.125
+T500099	633	p1		p1v1	inferred	14	39	38/1	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:633	38.0	0.125
+T500099	634	p1		p1v2	inferred	14	39	297/8	1/2	0/1	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:634	37.125	0.5
+T500099	635	p1		p1v2	inferred	14	39	301/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:635	37.625	0.125
+T500099	636	p1		p1v2	inferred	14	39	151/4	1/8	5/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:636	37.75	0.125
+T500099	637	p1		p1v2	inferred	14	39	303/8	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:637	37.875	0.125
+T500099	638	p1		p1v2	inferred	14	39	38/1	1/8	7/8	false	false	false	G	1	4	68		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:638	38.0	0.125
+T500099	639	p1		p1v1	inferred	15	40	305/8	1/8	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:639	38.125	0.125
+T500099	640	p1		p1v1	inferred	15	40	153/4	1/8	1/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:640	38.25	0.125
+T500099	641	p1		p1v1	inferred	15	40	307/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:641	38.375	0.125
+T500099	642	p1		p1v1	inferred	15	40	77/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:642	38.5	0.125
+T500099	643	p1		p1v1	inferred	15	40	309/8	3/8	1/2	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:643	38.625	0.375
+T500099	644	p1		p1v1	inferred	15	40	39/1	1/8	7/8	false	false	false	F	1	5	78	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:644	39.0	0.125
+T500099	645	p1		p1v2	inferred	15	40	305/8	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:645	38.125	0.125
+T500099	646	p1		p1v2	inferred	15	40	153/4	1/8	1/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:646	38.25	0.125
+T500099	647	p1		p1v2	inferred	15	40	307/8	1/4	1/4	false	false	false	C	0	5	72	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:647	38.375	0.25
+T500099	648	p1		p1v2	inferred	15	40	309/8	1/8	1/2	false	false	false	C	0	5	72	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:648	38.625	0.125
+T500099	649	p1		p1v2	inferred	15	40	155/4	1/16	5/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:649	38.75	0.0625
+T500099	650	p1		p1v2	inferred	15	40	621/16	1/16	11/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:650	38.8125	0.0625
+T500099	651	p1		p1v2	inferred	15	40	311/8	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:651	38.875	0.125
+T500099	652	p1		p1v2	inferred	15	40	39/1	1/8	7/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:652	39.0	0.125
+T500099	653	p1		p1v1	inferred	16	41	313/8	1/8	0/1	false	false	false	F	1	5	78	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:653	39.125	0.125
+T500099	654	p1		p1v1	inferred	16	41	157/4	1/16	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:654	39.25	0.0625
+T500099	655	p1		p1v1	inferred	16	41	629/16	1/16	3/16	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:655	39.3125	0.0625
+T500099	656	p1		p1v1	inferred	16	41	315/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:656	39.375	0.125
+T500099	657	p1		p1v1	inferred	16	41	79/2	1/8	3/8	false	false	false	G	0	5	79	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:657	39.5	0.125
+T500099	658	p1		p1v1	inferred	16	41	317/8	1/8	1/2	false	false	false	G	0	5	79	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:658	39.625	0.125
+T500099	659	p1		p1v1	inferred	16	41	159/4	1/16	5/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:659	39.75	0.0625
+T500099	660	p1		p1v1	inferred	16	41	637/16	1/16	11/16	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:660	39.8125	0.0625
+T500099	661	p1		p1v1	inferred	16	41	319/8	1/8	3/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:661	39.875	0.125
+T500099	662	p1		p1v1	inferred	16	41	40/1	1/8	7/8	false	false	false	A	0	5	81	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:662	40.0	0.125
+T500099	663	p1		p1v2	inferred	16	41	313/8	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:663	39.125	0.25
+T500099	664	p1		p1v2	inferred	16	41	315/8	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:664	39.375	0.125
+T500099	665	p1		p1v2	inferred	16	41	79/2	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:665	39.5	0.125
+T500099	666	p1		p1v2	inferred	16	41	317/8	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:666	39.625	0.25
+T500099	667	p1		p1v2	inferred	16	41	319/8	1/8	3/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:667	39.875	0.125
+T500099	668	p1		p1v2	inferred	16	41	40/1	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:668	40.0	0.125
+T500099	669	p1		p1v1	inferred	17	42	321/8	1/8	0/1	false	false	false	A	0	5	81	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:669	40.125	0.125
+T500099	670	p1		p1v1	inferred	17	42	161/4	1/16	1/8	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:670	40.25	0.0625
+T500099	671	p1		p1v1	inferred	17	42	645/16	1/16	3/16	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:671	40.3125	0.0625
+T500099	672	p1		p1v1	inferred	17	42	323/8	1/8	1/4	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:672	40.375	0.125
+T500099	673	p1		p1v1	inferred	17	42	81/2	1/8	3/8	false	false	false	B	0	5	83	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:673	40.5	0.125
+T500099	674	p1		p1v1	inferred	17	42	325/8	1/8	1/2	false	false	false	B	0	5	83	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:674	40.625	0.125
+T500099	675	p1		p1v1	inferred	17	42	163/4	1/16	5/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:675	40.75	0.0625
+T500099	676	p1		p1v1	inferred	17	42	653/16	1/16	11/16	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:676	40.8125	0.0625
+T500099	677	p1		p1v1	inferred	17	42	327/8	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:677	40.875	0.125
+T500099	678	p1		p1v1	inferred	17	42	41/1	1/8	7/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:678	41.0	0.125
+T500099	679	p1		p1v2	inferred	17	42	321/8	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:679	40.125	0.25
+T500099	680	p1		p1v2	inferred	17	42	323/8	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:680	40.375	0.125
+T500099	681	p1		p1v2	inferred	17	42	81/2	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:681	40.5	0.125
+T500099	682	p1		p1v2	inferred	17	42	325/8	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:682	40.625	0.25
+T500099	683	p1		p1v2	inferred	17	42	327/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:683	40.875	0.125
+T500099	684	p1		p1v2	inferred	17	42	41/1	1/8	7/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:684	41.0	0.125
+T500099	685	p1		p1v1	inferred	18	43	329/8	1/8	0/1	false	false	false	F	0	5	77		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:685	41.125	0.125
+T500099	686	p1		p1v1	inferred	18	43	165/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:686	41.25	0.125
+T500099	687	p1		p1v1	inferred	18	43	331/8	1/16	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:687	41.375	0.0625
+T500099	688	p1		p1v1	inferred	18	43	663/16	1/16	5/16	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:688	41.4375	0.0625
+T500099	689	p1		p1v1	inferred	18	43	83/2	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:689	41.5	0.0625
+T500099	690	p1		p1v1	inferred	18	43	665/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:690	41.5625	0.0625
+T500099	691	p1		p1v1	inferred	18	43	333/8	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:691	41.625	0.5
+T500099	692	p1		p1v2	inferred	18	43	329/8	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:692	41.125	0.25
+T500099	693	p1		p1v1	inferred	19	44	337/8	1/8	0/1	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:693	42.125	0.125
+T500099	694	p1		p1v1	inferred	19	44	169/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:694	42.25	0.125
+T500099	695	p1		p1v1	inferred	19	44	339/8	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:695	42.375	0.125
+T500099	696	p1		p1v1	inferred	19	44	85/2	1/8	3/8	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:696	42.5	0.125
+T500099	697	p1		p1v1	inferred	19	44	341/8	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:697	42.625	0.125
+T500099	698	p1		p1v1	inferred	19	44	171/4	1/8	5/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:698	42.75	0.125
+T500099	699	p1		p1v1	inferred	19	44	343/8	1/4	3/4	false	false	false	C	0	6	84	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:699	42.875	0.25
+T500099	700	p1		p1v2	inferred	19	44	337/8	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:700	42.125	0.25
+T500099	701	p1		p1v2	inferred	19	44	339/8	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:701	42.375	0.25
+T500099	702	p1		p1v2	inferred	19	44	341/8	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:702	42.625	0.125
+T500099	703	p1		p1v2	inferred	19	44	171/4	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:703	42.75	0.125
+T500099	704	p1		p1v2	inferred	19	44	343/8	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:704	42.875	0.125
+T500099	705	p1		p1v2	inferred	19	44	43/1	1/16	7/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:705	43.0	0.0625
+T500099	706	p1		p1v2	inferred	19	44	689/16	1/16	15/16	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:706	43.0625	0.0625
+T500099	707	p1		p1v1	inferred	20	45	345/8	1/8	0/1	false	false	false	C	0	6	84	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:707	43.125	0.125
+T500099	708	p1		p1v1	inferred	20	45	173/4	1/16	1/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:708	43.25	0.0625
+T500099	709	p1		p1v1	inferred	20	45	693/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:709	43.3125	0.0625
+T500099	710	p1		p1v1	inferred	20	45	347/8	1/8	1/4	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:710	43.375	0.125
+T500099	711	p1		p1v1	inferred	20	45	87/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:711	43.5	0.125
+T500099	712	p1		p1v1	inferred	20	45	349/8	1/8	1/2	false	false	false	G	1	5	80		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:712	43.625	0.125
+T500099	713	p1		p1v1	inferred	20	45	175/4	1/8	5/8	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:713	43.75	0.125
+T500099	714	p1		p1v1	inferred	20	45	351/8	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:714	43.875	0.125
+T500099	715	p1		p1v1	inferred	20	45	44/1	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:715	44.0	0.125
+T500099	716	p1		p1v2	inferred	20	45	345/8	1/2	0/1	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:716	43.125	0.5
+T500099	717	p1		p1v2	inferred	20	45	349/8	1/8	1/2	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:717	43.625	0.125
+T500099	718	p1		p1v2	inferred	20	45	175/4	1/8	5/8	false	false	false	D	0	5	74		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:718	43.75	0.125
+T500099	719	p1		p1v2	inferred	20	45	351/8	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:719	43.875	0.125
+T500099	720	p1		p1v2	inferred	20	45	44/1	1/8	7/8	false	false	false	B	0	4	71	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:720	44.0	0.125
+T500099	721	p1		p1v1	inferred	21	46	353/8	3/8	0/1	false	false	false	C	0	5	72		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:721	44.125	0.375
+T500099	722	p1		p1v1	inferred	21	46	89/2	1/16	3/8	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:722	44.5	0.0625
+T500099	723	p1		p1v1	inferred	21	46	713/16	1/16	7/16	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:723	44.5625	0.0625
+T500099	724	p1		p1v1	inferred	21	46	357/8	1/8	1/2	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:724	44.625	0.125
+T500099	725	p1		p1v1	inferred	21	46	179/4	1/8	5/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:725	44.75	0.125
+T500099	726	p1		p1v1	inferred	21	46	359/8	1/4	3/4	false	false	false	A	1	4	70		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:726	44.875	0.25
+T500099	727	p1		p1v2	inferred	21	46	353/8	1/8	0/1	false	false	false	B	0	4	71	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:727	44.125	0.125
+T500099	728	p1		p1v2	inferred	21	46	177/4	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:728	44.25	0.125
+T500099	729	p1		p1v2	inferred	21	46	355/8	1/4	1/4	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:729	44.375	0.25
+T500099	730	p1		p1v2	inferred	21	46	357/8	3/8	1/2	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:730	44.625	0.375
+T500099	731	p1		p1v2	inferred	21	46	45/1	1/16	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:731	45.0	0.0625
+T500099	732	p1		p1v2	inferred	21	46	721/16	1/16	15/16	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:732	45.0625	0.0625
+T500099	733	p1		p1v1	inferred	22	47	361/8	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:733	45.125	0.25
+T500099	734	p1		p1v1	inferred	22	47	363/8	1/4	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:734	45.375	0.25
+T500099	735	p1		p1v1	inferred	22	47	365/8	1/2	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:735	45.625	0.5
+T500099	736	p1		p1v2	inferred	22	47	361/8	1/4	0/1	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:736	45.125	0.25
+T500099	737	p1		p1v2	inferred	22	47	363/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:737	45.375	0.125
+T500099	738	p1		p1v2	inferred	22	47	91/2	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:738	45.5	0.125
+T500099	739	p1		p1v2	inferred	22	47	365/8	1/8	1/2	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:739	45.625	0.125
+T500099	740	p1		p1v2	inferred	22	47	183/4	1/8	5/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:740	45.75	0.125
+T500099	741	p1		p1v2	inferred	22	47	367/8	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:741	45.875	0.125
+T500099	742	p1		p1v2	inferred	22	47	46/1	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:742	46.0	0.125
+T500099	743	p1		p1v1	inferred	23	48	369/8	1/8	0/1	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:743	46.125	0.125
+T500099	744	p1		p1v1	inferred	23	48	185/4	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:744	46.25	0.125
+T500099	745	p1		p1v1	inferred	23	48	371/8	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:745	46.375	0.125
+T500099	746	p1		p1v1	inferred	23	48	93/2	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:746	46.5	0.125
+T500099	747	p1		p1v1	inferred	23	48	373/8	1/8	1/2	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:747	46.625	0.125
+T500099	748	p1		p1v1	inferred	23	48	187/4	1/8	5/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:748	46.75	0.125
+T500099	749	p1		p1v1	inferred	23	48	375/8	1/4	3/4	false	false	false	C	0	6	84	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:749	46.875	0.25
+T500099	750	p1		p1v2	inferred	23	48	369/8	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:750	46.125	0.25
+T500099	751	p1		p1v2	inferred	23	48	371/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:751	46.375	0.125
+T500099	752	p1		p1v2	inferred	23	48	93/2	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:752	46.5	0.125
+T500099	753	p1		p1v2	inferred	23	48	373/8	1/8	1/2	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:753	46.625	0.125
+T500099	754	p1		p1v2	inferred	23	48	187/4	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:754	46.75	0.125
+T500099	755	p1		p1v2	inferred	23	48	375/8	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:755	46.875	0.125
+T500099	756	p1		p1v2	inferred	23	48	47/1	1/8	7/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:756	47.0	0.125
+T500099	757	p1		p1v1	inferred	24	49	377/8	1/8	0/1	false	false	false	C	0	6	84	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:757	47.125	0.125
+T500099	758	p1		p1v1	inferred	24	49	189/4	1/16	1/8	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:758	47.25	0.0625
+T500099	759	p1		p1v1	inferred	24	49	757/16	1/16	3/16	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:759	47.3125	0.0625
+T500099	760	p1		p1v1	inferred	24	49	379/8	1/8	1/4	false	false	false	B	0	5	83		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:760	47.375	0.125
+T500099	761	p1		p1v1	inferred	24	49	95/2	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:761	47.5	0.125
+T500099	762	p1		p1v1	inferred	24	49	381/8	3/8	1/2	false	false	false	G	0	5	79		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:762	47.625	0.375
+T500099	763	p1		p1v1	inferred	24	49	48/1	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:763	48.0	0.125
+T500099	764	p1		p1v2	inferred	24	49	377/8	1/2	0/1	false	false	false	D	1	5	75	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:764	47.125	0.5
+T500099	765	p1		p1v2	inferred	24	49	381/8	1/8	1/2	false	false	false	D	1	5	75	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:765	47.625	0.125
+T500099	766	p1		p1v2	inferred	24	49	191/4	1/16	5/8	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:766	47.75	0.0625
+T500099	767	p1		p1v2	inferred	24	49	765/16	1/16	11/16	false	false	false	D	1	5	75		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:767	47.8125	0.0625
+T500099	768	p1		p1v2	inferred	24	49	383/8	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:768	47.875	0.125
+T500099	769	p1		p1v2	inferred	24	49	48/1	1/8	7/8	false	false	false	E	0	4	64	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:769	48.0	0.125
+T500099	770	p1		p1v1	inferred	25	50	385/8	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:770	48.125	0.5
+T500099	771	p1		p1v1	inferred	25	50	389/8	1/2	1/2	false	false	false	E	0	4	64		""	""	true					false	omr:homr page 241 (p241.mxl)	""	T500099:771	48.625	0.5
+T500099	772	p1		p1v2	inferred	25	50	385/8	1/8	0/1	false	false	false	E	0	4	64	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:772	48.125	0.125
+T500099	773	p1		p1v2	inferred	25	50	193/4	1/16	1/8	false	false	false	D	1	4	63		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:773	48.25	0.0625
+T500099	774	p1		p1v2	inferred	25	50	773/16	1/16	3/16	false	false	false	C	1	4	61		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:774	48.3125	0.0625
+T500099	775	p1		p1v2	inferred	25	50	387/8	1/4	1/4	false	false	false	D	1	4	63		trill	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:775	48.375	0.25
+T500099	776	p1		p1v2	inferred	25	50	389/8	1/2	1/2	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:776	48.625	0.5
+T500099	777	p2		p2	inferred	1	26	193/8	1/8	0/1	false	false	false	G	1	3	56		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:777	24.125	0.125
+T500099	778	p2		p2	inferred	1	26	97/4	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:778	24.25	0.125
+T500099	779	p2		p2	inferred	1	26	195/8	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:779	24.375	0.125
+T500099	780	p2		p2	inferred	1	26	49/2	1/8	3/8	false	false	false	G	1	3	56		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:780	24.5	0.125
+T500099	781	p2		p2	inferred	1	26	197/8	1/2	1/2	false	false	false	A	0	3	57	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:781	24.625	0.5
+T500099	782	p2		p2	inferred	2	27	201/8	1/2	0/1	false	false	false	A	0	3	57	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:782	25.125	0.5
+T500099	783	p2		p2	inferred	2	27	205/8	1/2	1/2	false	false	false	G	0	3	55	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:783	25.625	0.5
+T500099	784	p2		p2	inferred	3	28	209/8	1/2	0/1	false	false	false	G	0	3	55	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:784	26.125	0.5
+T500099	785	p2		p2	inferred	3	28	213/8	1/2	1/2	false	false	false	F	0	3	53	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:785	26.625	0.5
+T500099	786	p2		p2	inferred	4	29	217/8	1/2	0/1	false	false	false	F	0	3	53	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:786	27.125	0.5
+T500099	787	p2		p2	inferred	4	29	221/8	1/2	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:787	27.625	0.5
+T500099	788	p2		p2	inferred	5	30	225/8	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:788	28.125	0.125
+T500099	789	p2		p2	inferred	5	30	113/4	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:789	28.25	0.125
+T500099	790	p2		p2	inferred	5	30	227/8	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:790	28.375	0.125
+T500099	791	p2		p2	inferred	5	30	57/2	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:791	28.5	0.125
+T500099	792	p2		p2	inferred	5	30	229/8	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:792	28.625	0.25
+T500099	793	p2		p2	inferred	5	30	231/8	1/4	3/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:793	28.875	0.25
+T500099	794	p2		p2	inferred	6	31	233/8	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:794	29.125	0.25
+T500099	795	p2		p2	inferred	6	31	235/8	1/4	1/4	false	false	false	E	0	2	40		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:795	29.375	0.25
+T500099	796	p2		p2	inferred	6	31	237/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:796	29.625	0.125
+T500099	797	p2		p2	inferred	6	31	119/4	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:797	29.75	0.125
+T500099	798	p2		p2	inferred	6	31	239/8	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:798	29.875	0.125
+T500099	799	p2		p2	inferred	6	31	30/1	1/8	7/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:799	30.0	0.125
+T500099	800	p2		p2	inferred	7	32	241/8	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:800	30.125	0.125
+T500099	801	p2		p2	inferred	7	32	121/4	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:801	30.25	0.125
+T500099	802	p2		p2	inferred	7	32	243/8	1/4	1/4	false	false	false	F	0	3	53		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:802	30.375	0.25
+T500099	803	p2		p2	inferred	7	32	245/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:803	30.625	0.125
+T500099	804	p2		p2	inferred	7	32	123/4	1/8	5/8	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:804	30.75	0.125
+T500099	805	p2		p2	inferred	7	32	247/8	1/8	3/4	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:805	30.875	0.125
+T500099	806	p2		p2	inferred	7	32	31/1	1/8	7/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:806	31.0	0.125
+T500099	807	p2		p2	inferred	8	33	249/8	1/8	0/1	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:807	31.125	0.125
+T500099	808	p2		p2	inferred	8	33	125/4	1/8	1/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:808	31.25	0.125
+T500099	809	p2		p2	inferred	8	33	251/8	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:809	31.375	0.25
+T500099	810	p2		p2	inferred	8	33	253/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:810	31.625	0.125
+T500099	811	p2		p2	inferred	8	33	127/4	1/8	5/8	false	false	false	F	0	2	41		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:811	31.75	0.125
+T500099	812	p2		p2	inferred	8	33	255/8	1/8	3/4	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:812	31.875	0.125
+T500099	813	p2		p2	inferred	8	33	32/1	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:813	32.0	0.125
+T500099	814	p2		p2	inferred	9	34	257/8	1/8	0/1	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:814	32.125	0.125
+T500099	815	p2		p2	inferred	9	34	129/4	1/8	1/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:815	32.25	0.125
+T500099	816	p2		p2	inferred	9	34	259/8	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:816	32.375	0.25
+T500099	817	p2		p2	inferred	9	34	261/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:817	32.625	0.125
+T500099	818	p2		p2	inferred	9	34	131/4	1/8	5/8	false	false	false	E	0	2	40		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:818	32.75	0.125
+T500099	819	p2		p2	inferred	9	34	263/8	1/8	3/4	false	false	false	F	1	2	42		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:819	32.875	0.125
+T500099	820	p2		p2	inferred	9	34	33/1	1/8	7/8	false	false	false	G	1	2	44		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:820	33.0	0.125
+T500099	821	p2		p2	inferred	10	35	265/8	1/8	0/1	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:821	33.125	0.125
+T500099	822	p2		p2	inferred	10	35	133/4	1/8	1/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:822	33.25	0.125
+T500099	823	p2		p2	inferred	10	35	267/8	1/4	1/4	false	false	false	C	0	3	48	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:823	33.375	0.25
+T500099	824	p2		p2	inferred	10	35	269/8	1/8	1/2	false	false	false	C	0	3	48	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:824	33.625	0.125
+T500099	825	p2		p2	inferred	10	35	135/4	1/16	5/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:825	33.75	0.0625
+T500099	826	p2		p2	inferred	10	35	541/16	1/16	11/16	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:826	33.8125	0.0625
+T500099	827	p2		p2	inferred	10	35	271/8	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:827	33.875	0.125
+T500099	828	p2		p2	inferred	10	35	34/1	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:828	34.0	0.125
+T500099	829	p2		p2	inferred	11	36	273/8	1/4	0/1	false	false	false	G	0	2	43		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:829	34.125	0.25
+T500099	830	p2		p2	inferred	11	36	275/8	1/4	1/4	false	false	false	G	1	2	44		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:830	34.375	0.25
+T500099	831	p2		p2	inferred	11	36	277/8	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:831	34.625	0.25
+T500099	832	p2		p2	inferred	11	36	279/8	1/8	3/4	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:832	34.875	0.125
+T500099	833	p2		p2	inferred	11	36	35/1	1/8	7/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:833	35.0	0.125
+T500099	834	p2		p2	inferred	12	37	281/8	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:834	35.125	0.25
+T500099	835	p2		p2	inferred	12	37	283/8	1/8	1/4	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:835	35.375	0.125
+T500099	836	p2		p2	inferred	12	37	71/2	1/8	3/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:836	35.5	0.125
+T500099	837	p2		p2	inferred	12	37	285/8	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:837	35.625	0.25
+T500099	838	p2		p2	inferred	12	37	287/8	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:838	35.875	0.125
+T500099	839	p2		p2	inferred	12	37	36/1	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:839	36.0	0.125
+T500099	840	p2		p2	inferred	13	38	289/8	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:840	36.125	0.25
+T500099	841	p2		p2	inferred	13	38	291/8	1/8	1/4	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:841	36.375	0.125
+T500099	842	p2		p2	inferred	13	38	73/2	1/8	3/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:842	36.5	0.125
+T500099	843	p2		p2	inferred	13	38	293/8	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:843	36.625	0.25
+T500099	844	p2		p2	inferred	13	38	295/8	1/16	3/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:844	36.875	0.0625
+T500099	845	p2		p2	inferred	13	38	591/16	1/16	13/16	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:845	36.9375	0.0625
+T500099	846	p2		p2	inferred	13	38	37/1	1/16	7/8	false	false	false	G	0	3	55		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:846	37.0	0.0625
+T500099	847	p2		p2	inferred	13	38	593/16	1/16	15/16	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:847	37.0625	0.0625
+T500099	848	p2		p2	inferred	14	39	297/8	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:848	37.125	0.25
+T500099	849	p2		p2	inferred	14	39	299/8	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:849	37.375	0.25
+T500099	850	p2		p2	inferred	14	39	301/8	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:850	37.625	0.25
+T500099	851	p2		p2	inferred	14	39	303/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:851	37.875	0.125
+T500099	852	p2		p2	inferred	14	39	38/1	1/16	7/8	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:852	38.0	0.0625
+T500099	853	p2		p2	inferred	14	39	609/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:853	38.0625	0.0625
+T500099	854	p2		p2	inferred	15	40	305/8	1/8	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:854	38.125	0.125
+T500099	855	p2		p2	inferred	15	40	153/4	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:855	38.25	0.125
+T500099	856	p2		p2	inferred	15	40	307/8	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:856	38.375	0.125
+T500099	857	p2		p2	inferred	15	40	77/2	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:857	38.5	0.125
+T500099	858	p2		p2	inferred	15	40	309/8	1/2	1/2	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:858	38.625	0.5
+T500099	859	p2		p2	inferred	16	41	313/8	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:859	39.125	0.5
+T500099	860	p2		p2	inferred	16	41	317/8	1/2	1/2	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:860	39.625	0.5
+T500099	861	p2		p2	inferred	17	42	321/8	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:861	40.125	0.25
+T500099	862	p2		p2	inferred	17	42	323/8	1/4	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:862	40.375	0.25
+T500099	863	p2		p2	inferred	17	42	325/8	1/8	1/2	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:863	40.625	0.125
+T500099	864	p2		p2	inferred	17	42	163/4	1/8	5/8	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:864	40.75	0.125
+T500099	865	p2		p2	inferred	17	42	327/8	1/8	3/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:865	40.875	0.125
+T500099	866	p2		p2	inferred	17	42	41/1	1/8	7/8	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:866	41.0	0.125
+T500099	867	p2		p2v5	inferred	18	43	331/8	1/8	1/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:867	41.375	0.125
+T500099	868	p2		p2v5	inferred	18	43	83/2	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:868	41.5	0.125
+T500099	869	p2		p2v5	inferred	18	43	333/8	1/2	1/2	false	false	false	G	1	3	56		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:869	41.625	0.5
+T500099	870	p2		p2v6	inferred	18	43	329/8	1/8	0/1	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:870	41.125	0.125
+T500099	871	p2		p2v6	inferred	18	43	165/4	1/8	1/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:871	41.25	0.125
+T500099	872	p2		p2v6	inferred	18	43	331/8	1/4	1/4	false	false	false	F	0	3	53	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:872	41.375	0.25
+T500099	873	p2		p2v6	inferred	18	43	333/8	1/8	1/2	false	false	false	F	0	3	53	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:873	41.625	0.125
+T500099	874	p2		p2v6	inferred	18	43	167/4	1/16	5/8	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:874	41.75	0.0625
+T500099	875	p2		p2v6	inferred	18	43	669/16	1/16	11/16	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:875	41.8125	0.0625
+T500099	876	p2		p2v6	inferred	18	43	335/8	1/8	3/4	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:876	41.875	0.125
+T500099	877	p2		p2v6	inferred	18	43	42/1	1/8	7/8	false	false	false	D	0	3	50		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:877	42.0	0.125
+T500099	878	p2		p2v5	inferred	19	44	337/8	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:878	42.125	0.25
+T500099	879	p2		p2v5	inferred	19	44	343/8	1/8	3/4	true	false	false						""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:879	42.875	0.125
+T500099	880	p2		p2v6	inferred	19	44	337/8	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:880	42.125	0.25
+T500099	881	p2		p2v6	inferred	19	44	339/8	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:881	42.375	0.25
+T500099	882	p2		p2v6	inferred	19	44	341/8	1/4	1/2	false	false	false	A	0	2	45		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:882	42.625	0.25
+T500099	883	p2		p2v6	inferred	19	44	43/1	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:883	43.0	0.125
+T500099	884	p2		p2	inferred	20	45	345/8	1/2	0/1	false	false	false	D	1	3	51		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:884	43.125	0.5
+T500099	885	p2		p2	inferred	20	45	349/8	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:885	43.625	0.25
+T500099	886	p2		p2	inferred	20	45	351/8	1/4	3/4	false	false	false	G	1	3	56		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:886	43.875	0.25
+T500099	887	p2		p2	inferred	21	46	353/8	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:887	44.125	0.25
+T500099	888	p2		p2	inferred	21	46	355/8	1/4	1/4	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:888	44.375	0.25
+T500099	889	p2		p2	inferred	21	46	357/8	1/2	1/2	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:889	44.625	0.5
+T500099	890	p2		p2	inferred	22	47	361/8	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:890	45.125	0.125
+T500099	891	p2		p2	inferred	22	47	181/4	1/8	1/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:891	45.25	0.125
+T500099	892	p2		p2	inferred	22	47	363/8	1/8	1/4	false	false	false	C	1	3	49		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:892	45.375	0.125
+T500099	893	p2		p2	inferred	22	47	91/2	1/8	3/8	false	false	false	D	1	3	51		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:893	45.5	0.125
+T500099	894	p2		p2	inferred	22	47	365/8	1/8	1/2	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:894	45.625	0.125
+T500099	895	p2		p2	inferred	22	47	183/4	1/8	5/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:895	45.75	0.125
+T500099	896	p2		p2	inferred	22	47	367/8	1/4	3/4	false	false	false	G	0	3	55	start	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:896	45.875	0.25
+T500099	897	p2		p2	inferred	23	48	369/8	1/8	0/1	false	false	false	G	0	3	55	stop	""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:897	46.125	0.125
+T500099	898	p2		p2	inferred	23	48	185/4	1/16	1/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:898	46.25	0.0625
+T500099	899	p2		p2	inferred	23	48	741/16	1/16	3/16	false	false	false	E	0	3	52		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:899	46.3125	0.0625
+T500099	900	p2		p2	inferred	23	48	371/8	1/8	1/4	false	false	false	C	0	4	60		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:900	46.375	0.125
+T500099	901	p2		p2	inferred	23	48	93/2	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:901	46.5	0.125
+T500099	902	p2		p2	inferred	23	48	373/8	3/8	1/2	false	false	false	A	0	3	57		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:902	46.625	0.375
+T500099	903	p2		p2	inferred	23	48	47/1	1/8	7/8	false	false	false	F	1	3	54		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:903	47.0	0.125
+T500099	904	p2		p2	inferred	24	49	377/8	3/8	0/1	false	false	false	B	0	3	59		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:904	47.125	0.375
+T500099	905	p2		p2	inferred	24	49	95/2	1/8	3/8	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:905	47.5	0.125
+T500099	906	p2		p2	inferred	24	49	381/8	3/8	1/2	false	false	false	C	0	3	48		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:906	47.625	0.375
+T500099	907	p2		p2	inferred	24	49	48/1	1/8	7/8	false	false	false	A	1	2	46		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:907	48.0	0.125
+T500099	908	p2		p2	inferred	25	50	385/8	1/2	0/1	false	false	false	B	0	2	47		""	""	false					false	omr:homr page 241 (p241.mxl)	""	T500099:908	48.125	0.5
+T500099	909	p2		p2	inferred	25	50	389/8	1/2	1/2	false	false	false	E	0	2	40		""	""	true					false	omr:homr page 241 (p241.mxl)	""	T500099:909	48.625	0.5

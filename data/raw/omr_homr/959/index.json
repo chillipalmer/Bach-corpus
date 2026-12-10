@@ -1,0 +1,46 @@
+{
+ "bwv": "959",
+ "bga_volume": "42",
+ "bga_label": "2. Abt. 9. Fuge (a-Moll)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654954",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 250,
+   "page_label": "208",
+   "page_id": "8652280",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652280",
+   "shared_with_other_section": false,
+   "file": "p250.mxl",
+   "scan_sha256": "147aaf970427744ab1e26d38bbaf1a62c0cf8d91947ea64ed519fecbff01da0c"
+  },
+  {
+   "page_order": 251,
+   "page_label": "209",
+   "page_id": "8652281",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652281",
+   "shared_with_other_section": false,
+   "file": "p251.mxl",
+   "scan_sha256": "077c1c321c3e3f712f79db752089d2628e22821c5e154493ea46a7bd72063f72"
+  },
+  {
+   "page_order": 252,
+   "page_label": "210",
+   "page_id": "8652282",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652282",
+   "shared_with_other_section": false,
+   "file": "p252.mxl",
+   "scan_sha256": "8e9d388741d90b11256ce592421207a27e0b3ef09119cdd2872e9636f22266c0"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

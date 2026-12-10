@@ -1,0 +1,37 @@
+{
+ "bwv": "968",
+ "bga_volume": "42",
+ "bga_label": "3. Adagio (G-Dur)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654944",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 69,
+   "page_label": "27",
+   "page_id": "8652099",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652099",
+   "shared_with_other_section": false,
+   "file": "p069.mxl",
+   "scan_sha256": "9858e35e7bce8c3ba4fb85c9ca30547bd77463a07d0d24b5fc8a2f53a260168d"
+  },
+  {
+   "page_order": 70,
+   "page_label": "28",
+   "page_id": "8652100",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652100",
+   "shared_with_other_section": false,
+   "file": "p070.mxl",
+   "scan_sha256": "2f34a0df7ef4cd72453ce75da19c8ea68de3276ce42a27aa3a9b2954b86b3e8b"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

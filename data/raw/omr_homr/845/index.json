@@ -1,0 +1,37 @@
+{
+ "bwv": "845",
+ "bga_volume": "42",
+ "bga_label": "Anhang I 5. Gigue (f-Moll)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8655158",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 305,
+   "page_label": "263",
+   "page_id": "8652335",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652335",
+   "shared_with_other_section": false,
+   "file": "p305.mxl",
+   "scan_sha256": "fdc39b1d45a552074ddf51d988f2865de0e3c09f6836d81107c96c2b6729bf27"
+  },
+  {
+   "page_order": 306,
+   "page_label": "264",
+   "page_id": "8652336",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652336",
+   "shared_with_other_section": false,
+   "file": "p306.mxl",
+   "scan_sha256": "b4ad73eaa3edcaf629b6377f8b9f91e94d48558fce8c09d88253d74cdd82adf9"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

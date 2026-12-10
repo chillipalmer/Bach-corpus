@@ -71,6 +71,9 @@ def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
         if len(meta.get("scores", [])) > 1 and opts.get("score_no") is None:
             meta["warnings"].append(f"file contains {len(meta['scores'])} \\score blocks; all were read")
         return ev, meta
+    if fmt == "omr-pages":
+        from .omr import parse_omr_pages
+        return parse_omr_pages(path, tid)
     if fmt in ("musicxml", "mxl"):
         from .m21 import parse_music21
         return parse_music21(path, tid)

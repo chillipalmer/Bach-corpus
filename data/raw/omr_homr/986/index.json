@@ -1,0 +1,55 @@
+{
+ "bwv": "986",
+ "bga_volume": "42",
+ "bga_label": "16 Konzerte, Concerto 15",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654938",
+ "note": null,
+ "arrangement": true,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 203,
+   "page_label": "161",
+   "page_id": "8652233",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652233",
+   "shared_with_other_section": false,
+   "file": "p203.mxl",
+   "scan_sha256": "8d855339c0b548176874eace777c696f53b9283c6741006e014652dbede7c4a4"
+  },
+  {
+   "page_order": 204,
+   "page_label": "162",
+   "page_id": "8652234",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652234",
+   "shared_with_other_section": false,
+   "file": "p204.mxl",
+   "scan_sha256": "9f1a8941a1342af669b42e7d0cfff6330118a34e7370d78bf30c92f9bc5267b7"
+  },
+  {
+   "page_order": 205,
+   "page_label": "163",
+   "page_id": "8652235",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652235",
+   "shared_with_other_section": false,
+   "file": "p205.mxl",
+   "scan_sha256": "93e9d48a934bce5a828493cfb13de04540f8a34a9250459ff417c0eb9a8ece61"
+  },
+  {
+   "page_order": 206,
+   "page_label": "164",
+   "page_id": "8652236",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652236",
+   "shared_with_other_section": false,
+   "file": "p206.mxl",
+   "scan_sha256": "8ae44e1bd79cbf545d86f1a5f038024bb1fc49c663131107c23e1da797721fd8"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

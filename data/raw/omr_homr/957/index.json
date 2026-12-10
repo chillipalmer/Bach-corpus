@@ -1,0 +1,37 @@
+{
+ "bwv": "957",
+ "bga_volume": "42",
+ "bga_label": "2. Abt. 7. Fuge (G-Dur)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654956",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 245,
+   "page_label": "203",
+   "page_id": "8652275",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652275",
+   "shared_with_other_section": false,
+   "file": "p245.mxl",
+   "scan_sha256": "81a888bbfcd16f58d8b0d9b5f28f57fab5c4540c4ce31fd5c3861591aeb222c6"
+  },
+  {
+   "page_order": 246,
+   "page_label": "204",
+   "page_id": "8652276",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652276",
+   "shared_with_other_section": false,
+   "file": "p246.mxl",
+   "scan_sha256": "6d029b3f8ff77eebdb800ff4254620ebe6f814df46fe6861adff8d0e4d66ba06"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

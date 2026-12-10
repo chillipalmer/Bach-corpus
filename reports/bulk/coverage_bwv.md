@@ -8,31 +8,31 @@ within 'full' works is not yet checked against a movement list.
 | Genre | Listed | Full, open | Full, restricted only | Partial, open | Partial, restricted only | Missing |
 |---|---|---|---|---|---|---|
 | Cantatas | 258 | 11 | 2 | 111 | 0 | 134 |
-| Organ preludes and fugues | 62 | 11 | 0 | 0 | 0 | 51 |
-| Organ trios | 4 | 0 | 0 | 0 | 0 | 4 |
-| Other organ works | 5 | 0 | 0 | 0 | 0 | 5 |
-| Organ concertos | 7 | 0 | 0 | 0 | 0 | 7 |
+| Organ preludes and fugues | 62 | 58 | 0 | 0 | 0 | 4 |
+| Organ trios | 4 | 1 | 0 | 0 | 0 | 3 |
+| Other organ works | 5 | 3 | 0 | 0 | 0 | 2 |
+| Organ concertos | 7 | 5 | 0 | 0 | 0 | 2 |
 | Pedal exercise | 1 | 0 | 0 | 0 | 0 | 1 |
 | Organ chorale preludes | 202 | 120 | 0 | 0 | 0 | 82 |
-| Organ partitas | 7 | 2 | 0 | 0 | 0 | 5 |
+| Organ partitas | 7 | 7 | 0 | 0 | 0 | 0 |
 | Inventions | 16 | 16 | 0 | 0 | 0 | 0 |
 | Sinfonias | 15 | 15 | 0 | 0 | 0 | 0 |
 | Duets | 4 | 4 | 0 | 0 | 0 | 0 |
 | Motets | 7 | 3 | 0 | 0 | 0 | 4 |
 | English suites | 6 | 2 | 4 | 0 | 0 | 0 |
 | French suites | 9 | 4 | 5 | 0 | 0 | 0 |
-| Other keyboard suites | 9 | 0 | 0 | 0 | 0 | 9 |
+| Other keyboard suites | 9 | 6 | 0 | 0 | 0 | 3 |
 | Keyboard partitas | 6 | 6 | 0 | 0 | 0 | 0 |
-| Keyboard overtures | 17 | 0 | 2 | 0 | 0 | 15 |
-| Preludes and fugues (incl. WTC) | 84 | 59 | 7 | 0 | 0 | 18 |
-| Keyboard preludes | 26 | 16 | 0 | 0 | 0 | 10 |
-| Keyboard fugues | 20 | 1 | 0 | 0 | 0 | 19 |
-| Keyboard sonatas | 7 | 0 | 0 | 0 | 0 | 7 |
-| Keyboard concertos | 18 | 1 | 0 | 0 | 0 | 17 |
+| Keyboard overtures | 17 | 7 | 2 | 0 | 0 | 8 |
+| Preludes and fugues (incl. WTC) | 84 | 75 | 7 | 0 | 0 | 2 |
+| Keyboard preludes | 26 | 20 | 0 | 0 | 0 | 6 |
+| Keyboard fugues | 20 | 20 | 0 | 0 | 0 | 0 |
+| Keyboard sonatas | 7 | 6 | 0 | 0 | 0 | 1 |
+| Keyboard concertos | 18 | 17 | 0 | 0 | 0 | 1 |
 | Masses | 14 | 1 | 0 | 0 | 0 | 13 |
-| Variations | 7 | 2 | 0 | 0 | 0 | 5 |
+| Variations | 7 | 6 | 0 | 0 | 0 | 1 |
 | Chamber, solo instrument | 20 | 17 | 0 | 0 | 0 | 3 |
-| Chamber, several instruments | 31 | 4 | 0 | 0 | 0 | 27 |
+| Chamber, several instruments | 31 | 25 | 0 | 0 | 0 | 6 |
 | Concertos | 36 | 15 | 0 | 0 | 0 | 21 |
 | Orchestral suites | 6 | 1 | 0 | 0 | 0 | 5 |
 | Canons | 7 | 0 | 0 | 0 | 0 | 7 |
@@ -43,9 +43,11 @@ within 'full' works is not yet checked against a movement list.
 | Arias | 82 | 9 | 0 | 0 | 0 | 73 |
 | Sacred songs | 5 | 0 | 0 | 0 | 0 | 5 |
 | Quodlibet | 1 | 0 | 0 | 0 | 0 | 1 |
-| Organ sonatas | 6 | 2 | 0 | 0 | 0 | 4 |
-| **Total** | 1263 | 513 | 20 | 123 | 0 | 607 |
+| Organ sonatas | 6 | 6 | 0 | 0 | 0 | 0 |
+| **Total** | 1263 | 677 | 20 | 123 | 0 | 443 |
 | BWV Anhang (doubtful, spurious, lost) | 190 | 12 | 0 | 0 | 0 | 178 |
 
-Catalogue: 1436 works, of which 831 are seeded from the BWV list with no transcription yet. Listed works without a catalogue entry: 1.
+Of the full, open works, 148 come only from OMR of the Bach-Gesellschaft Ausgabe (homr; graded Unverified, or C where validation finds errors, until cross-checked); see reports/omr/omr_scaleup.md.
+
+Catalogue: 1436 works, of which 683 are seeded from the BWV list with no transcription yet. Listed works without a catalogue entry: 1.
 The Anhang row is outside the total: it holds doubtful and spurious works and lost music.

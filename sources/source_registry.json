@@ -740,6 +740,32 @@
       "counts": {
         "transcriptions": 207
       }
+    },
+    {
+      "id": "blb-bga-omr",
+      "name": "Bach-Gesellschaft Ausgabe, BLB Karlsruhe digital copy, read by OMR (homr)",
+      "maintainer": "Badische Landesbibliothek Karlsruhe (scans); this project (OMR output)",
+      "url": "https://digital.blb-karlsruhe.de/id/7472838",
+      "formats": [
+        "MusicXML (homr output, one file per page)"
+      ],
+      "counts": {
+        "bga_volumes_available": 59
+      },
+      "genres": [
+        "organ",
+        "keyboard",
+        "chamber"
+      ],
+      "editorial_basis": "Joh. Seb. Bach's Werke, Bach-Gesellschaft, Leipzig 1851-1899 (copy DonMusDr 3032)",
+      "licence": "Scans: Public Domain Mark 1.0 (as stated in the BLB METS records). OMR output: this project, CC BY-SA 4.0",
+      "tier": "open_core",
+      "version": "homr 0.7.1; BLB METS records fetched 2026-12-10",
+      "voice_identity": "C: homr gives one voice per staff; contrapuntal voices must be inferred",
+      "verified_by": "OAI-PMH METS records; pages checked against BGA contents (IMSLP volume listing) and by eye",
+      "download": "OAI-PMH GetRecord (metadataPrefix=mets) + /download/webcache/0/<page id>, at most 1 request per 1.5 s",
+      "access_date": "2026-12-10",
+      "notes": "IMSLP holds the same edition, but its file downloads sit behind a browser check, so they are not fetched by script. Page scans are cached locally (data/cache, not committed); omr/blb_scans_manifest.csv pins every scan by URL and SHA-256."
     }
   ]
 }

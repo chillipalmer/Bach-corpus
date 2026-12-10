@@ -1,0 +1,37 @@
+{
+ "bwv": "570",
+ "bga_volume": "38",
+ "bga_label": "7. Fantasie (C-Dur)",
+ "blb_volume_id": "8125780",
+ "blb_section_id": "8569136",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 122,
+   "page_label": "62",
+   "page_id": "8542804",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8542804",
+   "shared_with_other_section": false,
+   "file": "p122.mxl",
+   "scan_sha256": "66b5a8ab4e4895366a61794a86df482e5ebcf06ee560ca7a84bb3c96d6434344"
+  },
+  {
+   "page_order": 123,
+   "page_label": "63",
+   "page_id": "8542805",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8542805",
+   "shared_with_other_section": false,
+   "file": "p123.mxl",
+   "scan_sha256": "77bcfef85fcecb5b33b084518074f63f4f85fcaacfdfe687148cf74d0211afb1"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

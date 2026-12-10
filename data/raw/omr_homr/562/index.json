@@ -1,0 +1,46 @@
+{
+ "bwv": "562",
+ "bga_volume": "38",
+ "bga_label": "8. Fantasie (c-Moll)",
+ "blb_volume_id": "8125780",
+ "blb_section_id": "8569135",
+ "note": "fantasia only; the unfinished fugue is in Anhang I",
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 124,
+   "page_label": "64",
+   "page_id": "8542806",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8542806",
+   "shared_with_other_section": false,
+   "file": "p124.mxl",
+   "scan_sha256": "76a6d3a4f4f4d7998ca525006f0203c41a20757fdeda09f2e846d7dba9563c67"
+  },
+  {
+   "page_order": 125,
+   "page_label": "65",
+   "page_id": "8542807",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8542807",
+   "shared_with_other_section": false,
+   "file": "p125.mxl",
+   "scan_sha256": "bb8b01a59dbf8b8fe684b59177af989b515538633a78100634af52dfe3ce6c59"
+  },
+  {
+   "page_order": 126,
+   "page_label": "66",
+   "page_id": "8542808",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8542808",
+   "shared_with_other_section": false,
+   "file": "p126.mxl",
+   "scan_sha256": "e0569f0abe80254c4c96d583e30305037b02f5f5862bc29bd3c1d7decc7bb504"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

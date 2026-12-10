@@ -40,7 +40,8 @@ def test_tracked_raw_files_match_manifest_checksums():
 
 def test_derived_open_outputs_only_from_open_transcriptions():
     tiers = {}
-    for res in (ROOT / "reports/pilot/pilot_results.json", ROOT / "reports/bulk/bulk_results.json"):
+    for res in (ROOT / "reports/pilot/pilot_results.json", ROOT / "reports/bulk/bulk_results.json",
+                ROOT / "reports/omr/omr_results.json"):  # OMR layer: its own transcription ids (T5xxxxx)
         if res.exists():  # the bulk run (later) overrides the pilot run
             tiers.update({t["id"]: t.get("tier") for m in json.loads(res.read_text())["movements"]
                           for t in m["transcriptions"]})

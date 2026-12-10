@@ -57,10 +57,13 @@ def main(clone: Path):
             ref.append((norm(b), "BWV Anhang (doubtful, spurious, lost)" if num == "38" else GENRE_EN.get(num, num)))
     works = [json.loads(x) for x in (ROOT / "catalogue/works.jsonl").read_text().splitlines()]
     res = json.loads((ROOT / "reports/bulk/bulk_results.json").read_text())
+    omr_path = ROOT / "reports/omr/omr_results.json"  # OMR layer (scripts/omr), open tier, Unverified
+    omr = json.loads(omr_path.read_text())["movements"] if omr_path.exists() else []
     by_work = defaultdict(list)
-    for m in res["movements"]:
+    for m in res["movements"] + omr:
         by_work[m["movement_id"].split(".")[0]].append(m)
     status: dict[str, str] = {}
+    omr_only = set()
     for w in works:
         mvs = by_work.get(w["id"], [])
         if not mvs:
@@ -71,6 +74,8 @@ def main(clone: Path):
         s = ("partial" if partial else "full") + ("+open" if has_open else "+restricted only")
         key = norm(w["bwv"])
         status[key] = max(status.get(key, ""), s)
+        if all(t.get("source") == "omr_homr" for m in mvs for t in m["transcriptions"]):
+            omr_only.add(key)
     per = defaultdict(Counter)
     missing = []
     for b, g in ref:
@@ -102,6 +107,10 @@ def main(clone: Path):
     c = per[anh]
     lines.append(f"| {anh} | {c['listed']} | {c['full+open']} | {c['full+restricted only']} | {c['partial+open']} | "
                  f"{c['partial+restricted only']} | {c['missing']} |")
+    omr_listed = sum(1 for b, g in ref if g != anh and b in omr_only)
+    lines += ["", f"Of the full, open works, {omr_listed} come only from OMR of the Bach-Gesellschaft Ausgabe "
+              "(homr; graded Unverified, or C where validation finds errors, until cross-checked); "
+              "see reports/omr/omr_scaleup.md."]
     keys = {norm(w["bwv"]) for w in works}
     uncatalogued = [b for b, _ in ref if b not in keys and re.sub(r"[a-z]$", "", b) not in keys]
     seeded = sum(1 for w in works if w.get("acquisition_status") == "none")
