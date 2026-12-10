@@ -150,7 +150,9 @@ def one(job):
     res = {"page": page["id"], "engine": engine, "bwv": page.get("bwv"),
            "seconds": None if secs != secs else round(secs, 1)}
     if out is None:
-        return {**res, "status": "failed", "log_tail": log[-400:]}
+        # Keep only the engine's own error lines: the raw log also echoes environment settings.
+        err = [ln for ln in log.splitlines() if "error" in ln.lower() or "exception" in ln.lower()]
+        return {**res, "status": "failed", "error": " | ".join(err[-3:])[-400:]}
     ev, offset = [], 0
     try:
         for f in out:

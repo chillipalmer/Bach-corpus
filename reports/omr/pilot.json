@@ -605,7 +605,7 @@
    "bwv": "1080",
    "seconds": 402.8,
    "status": "failed",
-   "log_tail": "\n    mm = gen_measure(buffer, grp, num, at_beginning, double_barline)\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 741, in gen_measure\n    mm.align_symbols()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 299, in align_symbols\n    assert track_nums == 2, track_nums\n           ^^^^^^^^^^^^^^^\nAssertionError: 4\n"
+   "error": "AssertionError: 4"
   },
   {
    "page": "1080-p4",
@@ -778,7 +778,7 @@
    "bwv": "253-264",
    "seconds": 444.0,
    "status": "failed",
-   "log_tail": "\n    mm = gen_measure(buffer, grp, num, at_beginning, double_barline)\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 741, in gen_measure\n    mm.align_symbols()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 299, in align_symbols\n    assert track_nums == 2, track_nums\n           ^^^^^^^^^^^^^^^\nAssertionError: 4\n"
+   "error": "AssertionError: 4"
   },
   {
    "page": "chorales-bga39-p4",
@@ -876,7 +876,7 @@
    "bwv": "1048",
    "seconds": 481.1,
    "status": "failed",
-   "log_tail": "\n    mm = gen_measure(buffer, grp, num, at_beginning, double_barline)\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 741, in gen_measure\n    mm.align_symbols()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/tmp/oemvenv/lib/python3.13/site-packages/oemer/build_system.py\", line 299, in align_symbols\n    assert track_nums == 2, track_nums\n           ^^^^^^^^^^^^^^^\nAssertionError: 8\n"
+   "error": "AssertionError: 8"
   },
   {
    "page": "1048-p4",
