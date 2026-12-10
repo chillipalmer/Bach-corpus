@@ -1,0 +1,82 @@
+{
+ "bwv": "978",
+ "bga_volume": "42",
+ "bga_label": "16 Konzerte, Concerto 7",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654938",
+ "note": null,
+ "arrangement": true,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 143,
+   "page_label": "101",
+   "page_id": "8652173",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652173",
+   "shared_with_other_section": false,
+   "file": "p143.mxl",
+   "scan_sha256": "08da56a9efa55a09a1d6a0093dbe4787d7628984d30fcf21d356ec9c64ed79f7"
+  },
+  {
+   "page_order": 144,
+   "page_label": "102",
+   "page_id": "8652174",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652174",
+   "shared_with_other_section": false,
+   "file": "p144.mxl",
+   "scan_sha256": "3e34f2f825ebab62d86856d668db72019a94990546c78532ccdff17d9b553a8f"
+  },
+  {
+   "page_order": 145,
+   "page_label": "103",
+   "page_id": "8652175",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652175",
+   "shared_with_other_section": false,
+   "file": "p145.mxl",
+   "scan_sha256": "d377d82185df6cfca5f1429abb0f334f5d1cb68c6d281ca605002b201dfb6059"
+  },
+  {
+   "page_order": 146,
+   "page_label": "104",
+   "page_id": "8652176",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652176",
+   "shared_with_other_section": false,
+   "file": "p146.mxl",
+   "scan_sha256": "93ec13c4d55ebe45aa37cbbf2952c525765bde5afe2abb4b7f693899f145257f"
+  },
+  {
+   "page_order": 147,
+   "page_label": "105",
+   "page_id": "8652177",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652177",
+   "shared_with_other_section": false,
+   "file": "p147.mxl",
+   "scan_sha256": "832a5a3d4bfbb267a20928d9e347c370486dc71e02ef09789137df8aa5858c98"
+  },
+  {
+   "page_order": 148,
+   "page_label": "106",
+   "page_id": "8652178",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652178",
+   "shared_with_other_section": false,
+   "file": "p148.mxl",
+   "scan_sha256": "d0fca07766e256d491da851c1bc1fb773c59dd73fd48ace8a7f5ac440ddc0be2"
+  },
+  {
+   "page_order": 149,
+   "page_label": "107",
+   "page_id": "8652179",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652179",
+   "shared_with_other_section": false,
+   "file": "p149.mxl",
+   "scan_sha256": "a867ffac904aa945cbb3a8d1794626151bd3500e6928386dec8eb66a0e0b45d2"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

@@ -1,0 +1,37 @@
+{
+ "bwv": "923",
+ "bga_volume": "42",
+ "bga_label": "2. Abt. 10. Praeludium (h-Moll)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8654953",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 253,
+   "page_label": "211",
+   "page_id": "8652283",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652283",
+   "shared_with_other_section": false,
+   "file": "p253.mxl",
+   "scan_sha256": "cb83fed3afa669a5cecd51eac6fc178b9b2a2ef5ac37585a398dff265341ba5f"
+  },
+  {
+   "page_order": 254,
+   "page_label": "212",
+   "page_id": "8652284",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652284",
+   "shared_with_other_section": false,
+   "file": "p254.mxl",
+   "scan_sha256": "f23e11eb8fe55d4f8edf5b3167e2f888bb47ddab3979315a3c95274d132ce745"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

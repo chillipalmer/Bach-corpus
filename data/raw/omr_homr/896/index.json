@@ -1,0 +1,37 @@
+{
+ "bwv": "896",
+ "bga_volume": "36",
+ "bga_label": "30. Fuge (A-Dur)",
+ "blb_volume_id": "8120223",
+ "blb_section_id": "8540097",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 261,
+   "page_label": "157",
+   "page_id": "8522579",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522579",
+   "shared_with_other_section": false,
+   "file": "p261.mxl",
+   "scan_sha256": "98f8bf631a69bbecf69db17363430cc840426f5e09e78e470cd6ba62fde016ba"
+  },
+  {
+   "page_order": 262,
+   "page_label": "158",
+   "page_id": "8522580",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522580",
+   "shared_with_other_section": false,
+   "file": "p262.mxl",
+   "scan_sha256": "82ee15a085c122e73d164c8d44dc3e3e07f5f066ed587efaca1061c379de1a12"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

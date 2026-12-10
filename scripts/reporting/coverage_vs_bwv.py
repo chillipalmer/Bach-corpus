@@ -109,7 +109,7 @@ def main(clone: Path):
                  f"{c['partial+restricted only']} | {c['missing']} |")
     omr_listed = sum(1 for b, g in ref if g != anh and b in omr_only)
     lines += ["", f"Of the full, open works, {omr_listed} come only from OMR of the Bach-Gesellschaft Ausgabe "
-              "(homr, grade Unverified until cross-checked); see reports/omr/omr_scaleup.md."]
+              "(homr; graded Unverified, or C where validation finds errors, until cross-checked); see reports/omr/omr_scaleup.md."]
     keys = {norm(w["bwv"]) for w in works}
     uncatalogued = [b for b, _ in ref if b not in keys and re.sub(r"[a-z]$", "", b) not in keys]
     seeded = sum(1 for w in works if w.get("acquisition_status") == "none")

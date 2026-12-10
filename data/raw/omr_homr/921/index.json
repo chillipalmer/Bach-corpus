@@ -1,0 +1,37 @@
+{
+ "bwv": "921",
+ "bga_volume": "36",
+ "bga_label": "22. Präludium (c-Moll)",
+ "blb_volume_id": "8120223",
+ "blb_section_id": "8540106",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 240,
+   "page_label": "136",
+   "page_id": "8522558",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522558",
+   "shared_with_other_section": false,
+   "file": "p240.mxl",
+   "scan_sha256": "1adf215983897097af6c1e9b6ca169db8e48748e943c4b5f99e3d3bd37dc3533"
+  },
+  {
+   "page_order": 241,
+   "page_label": "137",
+   "page_id": "8522559",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522559",
+   "shared_with_other_section": false,
+   "file": "p241.mxl",
+   "scan_sha256": "716be1457e968fadd51c296b9727ae10a677f0bfe8b92c7744687ba876420453"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

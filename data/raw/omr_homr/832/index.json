@@ -1,0 +1,55 @@
+{
+ "bwv": "832",
+ "bga_volume": "42",
+ "bga_label": "Anhang I 3. Partie (A-Dur)",
+ "blb_volume_id": "8191326",
+ "blb_section_id": "8655160",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 297,
+   "page_label": "255",
+   "page_id": "8652327",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652327",
+   "shared_with_other_section": false,
+   "file": "p297.mxl",
+   "scan_sha256": "a0cf607535699f2f9d1c9646c3b8fe557d5ffff6b3d0b9a511fff4df1a0dfb30"
+  },
+  {
+   "page_order": 298,
+   "page_label": "256",
+   "page_id": "8652328",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652328",
+   "shared_with_other_section": false,
+   "file": "p298.mxl",
+   "scan_sha256": "fbe17b9023abcd0e5ba4e6a73c9c0ae9184f213fda0df5ec1f0fadacd129867b"
+  },
+  {
+   "page_order": 299,
+   "page_label": "257",
+   "page_id": "8652329",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652329",
+   "shared_with_other_section": false,
+   "file": "p299.mxl",
+   "scan_sha256": "e1a5d9074c1cdacb1a47b6335e7f3fca7b97420066b3b024059797f32355e69f"
+  },
+  {
+   "page_order": 300,
+   "page_label": "258",
+   "page_id": "8652330",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8652330",
+   "shared_with_other_section": false,
+   "file": "p300.mxl",
+   "scan_sha256": "a813d4ce562bb63b05d930837e0922acdf7bee5a0d959424e89b2fc6f5bcc7a1"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}

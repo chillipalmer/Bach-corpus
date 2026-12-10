@@ -1,0 +1,2532 @@
+version: 1
+description: 'OMR layer: homr transcriptions of Bach-Gesellschaft pages (BLB Karlsruhe
+  scans)'
+sources:
+  omr_homr:
+    url: https://digital.blb-karlsruhe.de (Bach-Gesellschaft Ausgabe, shelfmark DonMusDr
+      3032)
+    commit: homr-0.7.1
+    licence: Public Domain Mark 1.0 (scans); OMR output CC BY-SA 4.0 (this project)
+    tier: open_core
+    lineage: omr:homr
+movements:
+- id: W00854.V1.M01
+  bwv: '525'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 1. Sonate [Es-Dur]
+    pages:
+    - '3'
+    - '12'
+    pages_without_output: []
+  transcriptions:
+  - id: T500001
+    source: omr_homr
+    item: 525/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00855.V1.M01
+  bwv: '526'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 2. Sonate [c-Moll]
+    pages:
+    - '13'
+    - '25'
+    pages_without_output: []
+  transcriptions:
+  - id: T500002
+    source: omr_homr
+    item: 526/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00856.V1.M01
+  bwv: '527'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 3. Sonate [d-Moll]
+    pages:
+    - '26'
+    - '39'
+    pages_without_output: []
+  transcriptions:
+  - id: T500003
+    source: omr_homr
+    item: 527/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00857.V1.M01
+  bwv: '530'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 6. Sonate [G-Dur]
+    pages:
+    - '66'
+    - '78'
+    pages_without_output: []
+  transcriptions:
+  - id: T500004
+    source: omr_homr
+    item: 530/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00858.V1.M01
+  bwv: '531'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 1. Praeludium & Fuga [C-Dur]
+    pages:
+    - '81'
+    - '87'
+    pages_without_output: []
+  transcriptions:
+  - id: T500005
+    source: omr_homr
+    item: 531/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00859.V1.M01
+  bwv: '532'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 2. Praeludium & Fuga [D-Dur]
+    pages:
+    - '88'
+    - '99'
+    pages_without_output: []
+  transcriptions:
+  - id: T500006
+    source: omr_homr
+    item: 532/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00862.V1.M01
+  bwv: '534'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 4. Praeludium & Fuga [f-Moll]
+    pages:
+    - '104'
+    - '111'
+    pages_without_output: []
+  transcriptions:
+  - id: T500007
+    source: omr_homr
+    item: 534/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00863.V1.M01
+  bwv: '535'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 5. Praeludium & Fuga [g-Moll]
+    pages:
+    - '112'
+    - '119'
+    pages_without_output: []
+  transcriptions:
+  - id: T500008
+    source: omr_homr
+    item: 535/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00866.V1.M01
+  bwv: '537'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 7. Praeludium & Fuga [c-Moll]
+    pages:
+    - '129'
+    - '135'
+    pages_without_output: []
+  transcriptions:
+  - id: T500009
+    source: omr_homr
+    item: 537/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00867.V1.M01
+  bwv: '538'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 8. Praeludium & Fuga [d-Moll]
+    pages:
+    - '136'
+    - '147'
+    pages_without_output: []
+  transcriptions:
+  - id: T500010
+    source: omr_homr
+    item: 538/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00868.V1.M01
+  bwv: '539'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 9. Praeludium & Fuga [d-Moll]
+    pages:
+    - '148'
+    - '153'
+    pages_without_output: []
+  transcriptions:
+  - id: T500011
+    source: omr_homr
+    item: 539/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00869.V1.M01
+  bwv: '540'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 10. Praeludium & Fuga [F-Dur]
+    pages:
+    - '154'
+    - '168'
+    pages_without_output: []
+  transcriptions:
+  - id: T500012
+    source: omr_homr
+    item: 540/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00870.V1.M01
+  bwv: '541'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 11. Praeludium & Fuga [G-Dur]
+    pages:
+    - '169'
+    - '176'
+    pages_without_output: []
+  transcriptions:
+  - id: T500013
+    source: omr_homr
+    item: 541/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00871.V1.M01
+  bwv: '543'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 13. Praeludium & Fuga [a-Moll]
+    pages:
+    - '189'
+    - '198'
+    pages_without_output: []
+  transcriptions:
+  - id: T500014
+    source: omr_homr
+    item: 543/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00872.V1.M01
+  bwv: '545'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 15. Praeludium & Fuga [C-Dur]
+    pages:
+    - '212'
+    - '217'
+    pages_without_output: []
+  transcriptions:
+  - id: T500015
+    source: omr_homr
+    item: 545/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00875.V1.M01
+  bwv: '546'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 16. Praeludium & Fuga [c-Moll]
+    pages:
+    - '218'
+    - '227'
+    pages_without_output: []
+  transcriptions:
+  - id: T500016
+    source: omr_homr
+    item: 546/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00876.V1.M01
+  bwv: '547'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 17. Praeludium & Fuga [C-Dur]
+    pages:
+    - '228'
+    - '235'
+    pages_without_output: []
+  transcriptions:
+  - id: T500017
+    source: omr_homr
+    item: 547/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00877.V1.M01
+  bwv: '548'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 18. Praeludium & Fuga [e-Moll]
+    pages:
+    - '236'
+    - '250'
+    pages_without_output: []
+  transcriptions:
+  - id: T500018
+    source: omr_homr
+    item: 548/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00879.V1.M01
+  bwv: '550'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 2. Präludium & Fuge (G-Dur)
+    pages:
+    - '9'
+    - '16'
+    pages_without_output: []
+  transcriptions:
+  - id: T500021
+    source: omr_homr
+    item: 550/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00880.V1.M01
+  bwv: '551'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 3. Präludium & Fuge (a-Moll)
+    pages:
+    - '17'
+    - '22'
+    pages_without_output: []
+  transcriptions:
+  - id: T500022
+    source: omr_homr
+    item: 551/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00882.V1.M01
+  bwv: '553'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 1
+    pages:
+    - '23'
+    - '26'
+    pages_without_output: []
+  transcriptions:
+  - id: T500120
+    source: omr_homr
+    item: 553/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00883.V1.M01
+  bwv: '554'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 2
+    pages:
+    - '27'
+    - '29'
+    pages_without_output: []
+  transcriptions:
+  - id: T500121
+    source: omr_homr
+    item: 554/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00884.V1.M01
+  bwv: '555'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 3
+    pages:
+    - '30'
+    - '32'
+    pages_without_output: []
+  transcriptions:
+  - id: T500122
+    source: omr_homr
+    item: 555/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00885.V1.M01
+  bwv: '556'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 4
+    pages:
+    - '33'
+    - '35'
+    pages_without_output: []
+  transcriptions:
+  - id: T500123
+    source: omr_homr
+    item: 556/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00886.V1.M01
+  bwv: '557'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 5
+    pages:
+    - '36'
+    - '38'
+    pages_without_output: []
+  transcriptions:
+  - id: T500124
+    source: omr_homr
+    item: 557/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00887.V1.M01
+  bwv: '558'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 6
+    pages:
+    - '39'
+    - '41'
+    pages_without_output: []
+  transcriptions:
+  - id: T500125
+    source: omr_homr
+    item: 558/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00888.V1.M01
+  bwv: '559'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 7
+    pages:
+    - '42'
+    - '44'
+    pages_without_output: []
+  transcriptions:
+  - id: T500126
+    source: omr_homr
+    item: 559/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00889.V1.M01
+  bwv: '560'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Acht kleine Präludien & Fugen, Nr. 8
+    pages:
+    - '45'
+    - '47'
+    pages_without_output: []
+  transcriptions:
+  - id: T500127
+    source: omr_homr
+    item: 560/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00890.V1.M01
+  bwv: '561'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 5. Fantasie & Fuge (a-Moll)
+    pages:
+    - '48'
+    - '58'
+    pages_without_output: []
+  transcriptions:
+  - id: T500023
+    source: omr_homr
+    item: 561/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00891.V1.M01
+  bwv: '562'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 8. Fantasie (c-Moll)
+    pages:
+    - '64'
+    - '66'
+    pages_without_output: []
+  transcriptions:
+  - id: T500026
+    source: omr_homr
+    item: 562/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00892.V1.M01
+  bwv: '563'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 6. Fantasie mit Imitation (h-Moll)
+    pages:
+    - '59'
+    - '61'
+    pages_without_output: []
+  transcriptions:
+  - id: T500024
+    source: omr_homr
+    item: 563/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00893.V1.M01
+  bwv: '564'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 1. Toccata [C-Dur]
+    pages:
+    - '253'
+    - '266'
+    pages_without_output: []
+  transcriptions:
+  - id: T500019
+    source: omr_homr
+    item: 564/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00894.V1.M01
+  bwv: '566'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '15'
+    section: 3. Toccata [E-Dur]
+    pages:
+    - '276'
+    - '286'
+    pages_without_output: []
+  transcriptions:
+  - id: T500020
+    source: omr_homr
+    item: 566/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00896.V1.M01
+  bwv: '567'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 11. Präludium (C-Dur)
+    pages:
+    - '84'
+    - '84'
+    pages_without_output: []
+  transcriptions:
+  - id: T500029
+    source: omr_homr
+    item: 567/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00897.V1.M01
+  bwv: '569'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 13. Präludium (a-Moll)
+    pages:
+    - '89'
+    - '93'
+    pages_without_output: []
+  transcriptions:
+  - id: T500030
+    source: omr_homr
+    item: 569/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00898.V1.M01
+  bwv: '570'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 7. Fantasie (C-Dur)
+    pages:
+    - '62'
+    - '63'
+    pages_without_output: []
+  transcriptions:
+  - id: T500025
+    source: omr_homr
+    item: 570/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00899.V1.M01
+  bwv: '571'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 9. Fantasie (G-Dur)
+    pages:
+    - '67'
+    - '74'
+    pages_without_output: []
+  transcriptions:
+  - id: T500027
+    source: omr_homr
+    item: 571/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00900.V1.M01
+  bwv: '572'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 10. Fantasie (G-Dur)
+    pages:
+    - '75'
+    - '83'
+    pages_without_output: []
+  transcriptions:
+  - id: T500028
+    source: omr_homr
+    item: 572/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00902.V1.M01
+  bwv: '574'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 14. Fuge über ein Thema von Legrenzi (c-Moll)
+    pages:
+    - '94'
+    - '100'
+    pages_without_output: []
+  transcriptions:
+  - id: T500031
+    source: omr_homr
+    item: 574/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00905.V1.M01
+  bwv: '575'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 15. Fuge (c-Moll)
+    pages:
+    - '101'
+    - '105'
+    pages_without_output: []
+  transcriptions:
+  - id: T500032
+    source: omr_homr
+    item: 575/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00906.V1.M01
+  bwv: '576'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 16. Fuge (G-Dur)
+    pages:
+    - '106'
+    - '110'
+    pages_without_output: []
+  transcriptions:
+  - id: T500033
+    source: omr_homr
+    item: 576/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00907.V1.M01
+  bwv: '577'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 17. Fuge (G-Dur)
+    pages:
+    - '111'
+    - '115'
+    pages_without_output: []
+  transcriptions:
+  - id: T500034
+    source: omr_homr
+    item: 577/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00908.V1.M01
+  bwv: '578'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 18. Fuge (g-Moll)
+    pages:
+    - '116'
+    - '120'
+    pages_without_output: []
+  transcriptions:
+  - id: T500035
+    source: omr_homr
+    item: 578/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00909.V1.M01
+  bwv: '579'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 19. Fuge über ein Thema von Corelli (h-Moll)
+    pages:
+    - '121'
+    - '125'
+    pages_without_output: []
+  transcriptions:
+  - id: T500036
+    source: omr_homr
+    item: 579/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00912.V1.M01
+  bwv: '583'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 23. Trio (d-Moll)
+    pages:
+    - '143'
+    - '146'
+    pages_without_output: []
+  transcriptions:
+  - id: T500040
+    source: omr_homr
+    item: 583/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00917.V1.M01
+  bwv: '588'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 20. Kanzone (d-Moll)
+    pages:
+    - '126'
+    - '130'
+    pages_without_output: []
+  transcriptions:
+  - id: T500037
+    source: omr_homr
+    item: 588/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00918.V1.M01
+  bwv: '589'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 21. Allabreve (D-Dur)
+    pages:
+    - '131'
+    - '134'
+    pages_without_output: []
+  transcriptions:
+  - id: T500038
+    source: omr_homr
+    item: 589/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00919.V1.M01
+  bwv: '590'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 22. Pastorale (F-Dur)
+    pages:
+    - '135'
+    - '142'
+    pages_without_output: []
+  transcriptions:
+  - id: T500039
+    source: omr_homr
+    item: 590/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00921.V1.M01
+  bwv: '592'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 1. Konzert (G-Dur)
+    pages:
+    - '149'
+    - '157'
+    pages_without_output: []
+  transcriptions:
+  - id: T500041
+    source: omr_homr
+    item: 592/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00922.V1.M01
+  bwv: 592a
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 13. Variante zu dem 1. Konzert für Orgel
+    pages:
+    - '282'
+    - '288'
+    pages_without_output: []
+  transcriptions:
+  - id: T500118
+    source: omr_homr
+    item: 592a/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00923.V1.M01
+  bwv: '593'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 2. Konzert (a-Moll)
+    pages:
+    - '158'
+    - '170'
+    pages_without_output: []
+  transcriptions:
+  - id: T500042
+    source: omr_homr
+    item: 593/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00924.V1.M01
+  bwv: '594'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 3. Konzert (C-Dur)
+    pages:
+    - '171'
+    - '195'
+    pages_without_output: []
+  transcriptions:
+  - id: T500043
+    source: omr_homr
+    item: 594/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W00925.V1.M01
+  bwv: '595'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '38'
+    section: 4. Konzert (C-Dur)
+    pages:
+    - '196'
+    - '202'
+    pages_without_output: []
+  transcriptions:
+  - id: T500044
+    source: omr_homr
+    item: 595/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01032.V1.M01
+  bwv: '766'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '40'
+    section: Christ, der du bist der helle Tag
+    pages:
+    - '107'
+    - '113'
+    pages_without_output: []
+  transcriptions:
+  - id: T500045
+    source: omr_homr
+    item: 766/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01033.V1.M01
+  bwv: '767'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '40'
+    section: O Gott, du frommer Gott!
+    pages:
+    - '114'
+    - '121'
+    pages_without_output: []
+  transcriptions:
+  - id: T500046
+    source: omr_homr
+    item: 767/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01034.V1.M01
+  bwv: '768'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '40'
+    section: Sei gegrüsset, Jesu gütig
+    pages:
+    - '122'
+    - '136'
+    pages_without_output: []
+  transcriptions:
+  - id: T500047
+    source: omr_homr
+    item: 768/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01036.V1.M01
+  bwv: '770'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '40'
+    section: Ach, was soll ich Sünder machen?
+    pages:
+    - '189'
+    - '194'
+    pages_without_output: []
+  transcriptions:
+  - id: T500048
+    source: omr_homr
+    item: 770/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01037.V1.M01
+  bwv: '771'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '40'
+    section: Allein Gott in der Höh' sei Ehr'
+    pages:
+    - '195'
+    - '207'
+    pages_without_output: []
+  transcriptions:
+  - id: T500049
+    source: omr_homr
+    item: 771/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01042.V1.M01
+  bwv: '818'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 1. Suite (a-Moll)
+    pages:
+    - '3'
+    - '7'
+    pages_without_output: []
+  transcriptions:
+  - id: T500063
+    source: omr_homr
+    item: 818/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01044.V1.M01
+  bwv: '819'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 2. Suite (Es-Dur)
+    pages:
+    - '8'
+    - '13'
+    pages_without_output: []
+  transcriptions:
+  - id: T500064
+    source: omr_homr
+    item: 819/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01046.V1.M01
+  bwv: '820'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 3. Ouvertüre (F-Dur)
+    pages:
+    - '14'
+    - '18'
+    pages_without_output: []
+  transcriptions:
+  - id: T500065
+    source: omr_homr
+    item: 820/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01047.V1.M01
+  bwv: '821'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 11. Suite (B-Dur)
+    pages:
+    - '213'
+    - '217'
+    pages_without_output: []
+  transcriptions:
+  - id: T500105
+    source: omr_homr
+    item: 821/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01052.V1.M01
+  bwv: '832'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 3. Partie (A-Dur)
+    pages:
+    - '255'
+    - '258'
+    pages_without_output: []
+  transcriptions:
+  - id: T500109
+    source: omr_homr
+    item: 832/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01054.V1.M01
+  bwv: '834'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 4. Allemande (c-Moll)
+    pages:
+    - '259'
+    - '262'
+    pages_without_output: []
+  transcriptions:
+  - id: T500110
+    source: omr_homr
+    item: 834/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01055.V1.M01
+  bwv: '835'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 7. Allemande (a-Moll)
+    pages:
+    - '267'
+    - '267'
+    pages_without_output: []
+  transcriptions:
+  - id: T500113
+    source: omr_homr
+    item: 835/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01058.V1.M01
+  bwv: '838'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 6. Allemande & Courante (A-Dur)
+    pages:
+    - '265'
+    - '266'
+    pages_without_output: []
+  transcriptions:
+  - id: T500112
+    source: omr_homr
+    item: 838/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01064.V1.M01
+  bwv: '844'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 13. Scherzo (d-Moll)
+    pages:
+    - '220'
+    - '220'
+    pages_without_output: []
+  transcriptions:
+  - id: T500107
+    source: omr_homr
+    item: 844/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01065.V1.M01
+  bwv: 844a
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 12. Variante zu dem Scherzo 13
+    pages:
+    - '281'
+    - '281'
+    pages_without_output: []
+  transcriptions:
+  - id: T500117
+    source: omr_homr
+    item: 844a/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01066.V1.M01
+  bwv: '845'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 5. Gigue (f-Moll)
+    pages:
+    - '263'
+    - '264'
+    pages_without_output: []
+  transcriptions:
+  - id: T500111
+    source: omr_homr
+    item: 845/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01073.V1.M01
+  bwv: '894'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 13. Präludium & Fuge (a-Moll)
+    pages:
+    - '91'
+    - '103'
+    pages_without_output: []
+  transcriptions:
+  - id: T500072
+    source: omr_homr
+    item: 894/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01074.V1.M01
+  bwv: '896'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 30. Fuge (A-Dur)
+    pages:
+    - '157'
+    - '158'
+    pages_without_output: []
+  transcriptions:
+  - id: T500078
+    source: omr_homr
+    item: 896/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01075.V1.M01
+  bwv: '897'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 1. Präludium & Fuge (a-Moll)
+    pages:
+    - '173'
+    - '178'
+    pages_without_output: []
+  transcriptions:
+  - id: T500095
+    source: omr_homr
+    item: 897/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01077.V1.M01
+  bwv: '905'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 2. Fantasie & Fuge (d-Moll)
+    pages:
+    - '179'
+    - '182'
+    pages_without_output: []
+  transcriptions:
+  - id: T500096
+    source: omr_homr
+    item: 905/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01078.V1.M01
+  bwv: '906'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 25. Fantasie (c-Moll)
+    pages:
+    - '145'
+    - '147'
+    pages_without_output: []
+  transcriptions:
+  - id: T500075
+    source: omr_homr
+    item: 906/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01079.V1.M01
+  bwv: '907'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 8. Fantasie & Fughetta (B-Dur)
+    pages:
+    - '268'
+    - '271'
+    pages_without_output: []
+  transcriptions:
+  - id: T500114
+    source: omr_homr
+    item: 907/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01080.V1.M01
+  bwv: '908'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 9. Fantasie und Fughetta (D-Dur)
+    pages:
+    - '272'
+    - '275'
+    pages_without_output: []
+  transcriptions:
+  - id: T500115
+    source: omr_homr
+    item: 908/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01081.V1.M01
+  bwv: '909'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 4. Konzert & Fuge (c-Moll)
+    pages:
+    - '190'
+    - '197'
+    pages_without_output: []
+  transcriptions:
+  - id: T500098
+    source: omr_homr
+    item: 909/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01082.V1.M01
+  bwv: '911'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '3'
+    section: Toccata. c-Moll
+    pages:
+    - '322'
+    - '333'
+    pages_without_output: []
+  transcriptions:
+  - id: T500119
+    source: omr_homr
+    item: 911/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01083.V1.M01
+  bwv: '912'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 5. Toccata (D-Dur)
+    pages:
+    - '26'
+    - '35'
+    pages_without_output: []
+  transcriptions:
+  - id: T500067
+    source: omr_homr
+    item: 912/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01085.V1.M01
+  bwv: '913'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 6. Toccata (d-Moll)
+    pages:
+    - '36'
+    - '46'
+    pages_without_output: []
+  transcriptions:
+  - id: T500068
+    source: omr_homr
+    item: 913/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01086.V1.M01
+  bwv: '914'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 7. Toccata (e-Moll)
+    pages:
+    - '47'
+    - '53'
+    pages_without_output: []
+  transcriptions:
+  - id: T500069
+    source: omr_homr
+    item: 914/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01087.V1.M01
+  bwv: '915'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 8. Toccata (g-Moll)
+    pages:
+    - '54'
+    - '62'
+    pages_without_output: []
+  transcriptions:
+  - id: T500070
+    source: omr_homr
+    item: 915/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01088.V1.M01
+  bwv: '916'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 9. Toccata (G-Dur)
+    pages:
+    - '63'
+    - '70'
+    pages_without_output: []
+  transcriptions:
+  - id: T500071
+    source: omr_homr
+    item: 916/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01091.V1.M01
+  bwv: '920'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 3. Fantasie (g-Moll)
+    pages:
+    - '183'
+    - '189'
+    pages_without_output: []
+  transcriptions:
+  - id: T500097
+    source: omr_homr
+    item: 920/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01092.V1.M01
+  bwv: '921'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 22. Präludium (c-Moll)
+    pages:
+    - '136'
+    - '137'
+    pages_without_output: []
+  transcriptions:
+  - id: T500073
+    source: omr_homr
+    item: 921/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01093.V1.M01
+  bwv: '922'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 23. Präludium (a-Moll)
+    pages:
+    - '138'
+    - '142'
+    pages_without_output: []
+  transcriptions:
+  - id: T500074
+    source: omr_homr
+    item: 922/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01094.V1.M01
+  bwv: '923'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 10. Praeludium (h-Moll)
+    pages:
+    - '211'
+    - '212'
+    pages_without_output: []
+  transcriptions:
+  - id: T500104
+    source: omr_homr
+    item: 923/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01102.V1.M01
+  bwv: '945'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 29. Fuge (e-Moll)
+    pages:
+    - '155'
+    - '156'
+    pages_without_output: []
+  transcriptions:
+  - id: T500077
+    source: omr_homr
+    item: 945/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01103.V1.M01
+  bwv: '946'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 31. Fuge (C-Dur)
+    pages:
+    - '159'
+    - '160'
+    pages_without_output: []
+  transcriptions:
+  - id: T500079
+    source: omr_homr
+    item: 946/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01104.V1.M01
+  bwv: '947'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 32. Fuge (a-Moll)
+    pages:
+    - '161'
+    - '163'
+    pages_without_output: []
+  transcriptions:
+  - id: T500080
+    source: omr_homr
+    item: 947/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01105.V1.M01
+  bwv: '948'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 33. Fuge (d-Moll)
+    pages:
+    - '164'
+    - '168'
+    pages_without_output: []
+  transcriptions:
+  - id: T500081
+    source: omr_homr
+    item: 948/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01106.V1.M01
+  bwv: '949'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 34. Fuge (A-Dur)
+    pages:
+    - '169'
+    - '172'
+    pages_without_output: []
+  transcriptions:
+  - id: T500082
+    source: omr_homr
+    item: 949/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01107.V1.M01
+  bwv: '950'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 35. Fuge (A-Dur)
+    pages:
+    - '173'
+    - '177'
+    pages_without_output: []
+  transcriptions:
+  - id: T500083
+    source: omr_homr
+    item: 950/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01108.V1.M01
+  bwv: '951'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 36. Fuge (h-Moll)
+    pages:
+    - '178'
+    - '183'
+    pages_without_output: []
+  transcriptions:
+  - id: T500084
+    source: omr_homr
+    item: 951/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01110.V1.M01
+  bwv: '953'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 38. Fuge (C-Dur)
+    pages:
+    - '186'
+    - '187'
+    pages_without_output: []
+  transcriptions:
+  - id: T500085
+    source: omr_homr
+    item: 953/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01111.V1.M01
+  bwv: '954'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 6. Fuge (B-Dur)
+    pages:
+    - '50'
+    - '54'
+    pages_without_output: []
+  transcriptions:
+  - id: T500093
+    source: omr_homr
+    item: 954/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01112.V1.M01
+  bwv: '955'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 7. Fuge (B-Dur)
+    pages:
+    - '55'
+    - '58'
+    pages_without_output: []
+  transcriptions:
+  - id: T500094
+    source: omr_homr
+    item: 955/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01114.V1.M01
+  bwv: '956'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 6. Fuge (e-Moll)
+    pages:
+    - '200'
+    - '202'
+    pages_without_output: []
+  transcriptions:
+  - id: T500100
+    source: omr_homr
+    item: 956/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01115.V1.M01
+  bwv: '957'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 7. Fuge (G-Dur)
+    pages:
+    - '203'
+    - '204'
+    pages_without_output: []
+  transcriptions:
+  - id: T500101
+    source: omr_homr
+    item: 957/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01116.V1.M01
+  bwv: '958'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 8. Fuge (a-Moll)
+    pages:
+    - '205'
+    - '207'
+    pages_without_output: []
+  transcriptions:
+  - id: T500102
+    source: omr_homr
+    item: 958/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01117.V1.M01
+  bwv: '959'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 9. Fuge (a-Moll)
+    pages:
+    - '208'
+    - '210'
+    pages_without_output: []
+  transcriptions:
+  - id: T500103
+    source: omr_homr
+    item: 959/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01118.V1.M01
+  bwv: '960'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: Anhang I 10. Unvollendete Fuge (e-Moll)
+    pages:
+    - '276'
+    - '278'
+    pages_without_output: []
+  transcriptions:
+  - id: T500116
+    source: omr_homr
+    item: 960/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01119.V1.M01
+  bwv: '961'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 28. Fughetta (c-Moll)
+    pages:
+    - '154'
+    - '154'
+    pages_without_output: []
+  transcriptions:
+  - id: T500076
+    source: omr_homr
+    item: 961/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01120.V1.M01
+  bwv: '962'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 5. Fugato (e-Moll)
+    pages:
+    - '198'
+    - '199'
+    pages_without_output: []
+  transcriptions:
+  - id: T500099
+    source: omr_homr
+    item: 962/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01121.V1.M01
+  bwv: '963'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 4. Sonate (D-Dur)
+    pages:
+    - '19'
+    - '25'
+    pages_without_output: []
+  transcriptions:
+  - id: T500066
+    source: omr_homr
+    item: 963/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01122.V1.M01
+  bwv: '964'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 1. Sonate (d-Moll)
+    pages:
+    - '3'
+    - '15'
+    pages_without_output: []
+  transcriptions:
+  - id: T500089
+    source: omr_homr
+    item: 964/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01123.V1.M01
+  bwv: '965'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 4. Sonate (a-Moll)
+    pages:
+    - '29'
+    - '41'
+    pages_without_output: []
+  transcriptions:
+  - id: T500091
+    source: omr_homr
+    item: 965/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01124.V1.M01
+  bwv: '966'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 5. Sonate (C-Dur)
+    pages:
+    - '42'
+    - '49'
+    pages_without_output: []
+  transcriptions:
+  - id: T500092
+    source: omr_homr
+    item: 966/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01126.V1.M01
+  bwv: '968'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 3. Adagio (G-Dur)
+    pages:
+    - '27'
+    - '28'
+    pages_without_output: []
+  transcriptions:
+  - id: T500090
+    source: omr_homr
+    item: 968/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01127.V1.M01
+  bwv: '969'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 12. Andante (g-Moll)
+    pages:
+    - '218'
+    - '219'
+    pages_without_output: []
+  transcriptions:
+  - id: T500106
+    source: omr_homr
+    item: 969/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01129.V1.M01
+  bwv: '972'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 1
+    pages:
+    - '59'
+    - '65'
+    pages_without_output: []
+  transcriptions:
+  - id: T500133
+    source: omr_homr
+    item: 972/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01130.V1.M01
+  bwv: '973'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 2
+    pages:
+    - '66'
+    - '72'
+    pages_without_output: []
+  transcriptions:
+  - id: T500134
+    source: omr_homr
+    item: 973/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01131.V1.M01
+  bwv: '974'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 3
+    pages:
+    - '73'
+    - '79'
+    pages_without_output: []
+  transcriptions:
+  - id: T500135
+    source: omr_homr
+    item: 974/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01132.V1.M01
+  bwv: '975'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 4
+    pages:
+    - '80'
+    - '86'
+    pages_without_output: []
+  transcriptions:
+  - id: T500136
+    source: omr_homr
+    item: 975/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01133.V1.M01
+  bwv: '976'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 5
+    pages:
+    - '87'
+    - '95'
+    pages_without_output: []
+  transcriptions:
+  - id: T500137
+    source: omr_homr
+    item: 976/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01134.V1.M01
+  bwv: '977'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 6
+    pages:
+    - '96'
+    - '100'
+    pages_without_output: []
+  transcriptions:
+  - id: T500138
+    source: omr_homr
+    item: 977/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01135.V1.M01
+  bwv: '978'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 7
+    pages:
+    - '101'
+    - '107'
+    pages_without_output: []
+  transcriptions:
+  - id: T500139
+    source: omr_homr
+    item: 978/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01136.V1.M01
+  bwv: '979'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 8
+    pages:
+    - '108'
+    - '118'
+    pages_without_output: []
+  transcriptions:
+  - id: T500140
+    source: omr_homr
+    item: 979/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01137.V1.M01
+  bwv: '980'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 9
+    pages:
+    - '119'
+    - '126'
+    pages_without_output: []
+  transcriptions:
+  - id: T500141
+    source: omr_homr
+    item: 980/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01138.V1.M01
+  bwv: '981'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 10
+    pages:
+    - '127'
+    - '134'
+    pages_without_output: []
+  transcriptions:
+  - id: T500142
+    source: omr_homr
+    item: 981/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01139.V1.M01
+  bwv: '982'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 11
+    pages:
+    - '135'
+    - '141'
+    pages_without_output: []
+  transcriptions:
+  - id: T500143
+    source: omr_homr
+    item: 982/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01140.V1.M01
+  bwv: '983'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 12
+    pages:
+    - '142'
+    - '147'
+    pages_without_output: []
+  transcriptions:
+  - id: T500144
+    source: omr_homr
+    item: 983/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01141.V1.M01
+  bwv: '984'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 13
+    pages:
+    - '148'
+    - '154'
+    pages_without_output: []
+  transcriptions:
+  - id: T500145
+    source: omr_homr
+    item: 984/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01142.V1.M01
+  bwv: '985'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 14
+    pages:
+    - '155'
+    - '160'
+    pages_without_output: []
+  transcriptions:
+  - id: T500146
+    source: omr_homr
+    item: 985/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01143.V1.M01
+  bwv: '986'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 15
+    pages:
+    - '161'
+    - '164'
+    pages_without_output: []
+  transcriptions:
+  - id: T500147
+    source: omr_homr
+    item: 986/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01144.V1.M01
+  bwv: '987'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 16 Konzerte, Concerto 16
+    pages:
+    - '165'
+    - '170'
+    pages_without_output: []
+  transcriptions:
+  - id: T500148
+    source: omr_homr
+    item: 987/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01145.V1.M01
+  bwv: '989'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 42. Aria variata (a-Moll)
+    pages:
+    - '203'
+    - '208'
+    pages_without_output: []
+  transcriptions:
+  - id: T500088
+    source: omr_homr
+    item: 989/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01146.V1.M01
+  bwv: '990'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '42'
+    section: 2. Abt. 14. Sarabande mit Partita (C-Dur)
+    pages:
+    - '221'
+    - '233'
+    pages_without_output: []
+  transcriptions:
+  - id: T500108
+    source: omr_homr
+    item: 990/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01148.V1.M01
+  bwv: '992'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 40. Capriccio (B-Dur)
+    pages:
+    - '190'
+    - '196'
+    pages_without_output: []
+  transcriptions:
+  - id: T500086
+    source: omr_homr
+    item: 992/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01149.V1.M01
+  bwv: '993'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '36'
+    section: 41. Capriccio (E-Dur)
+    pages:
+    - '197'
+    - '202'
+    pages_without_output: []
+  transcriptions:
+  - id: T500087
+    source: omr_homr
+    item: 993/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01153.V1.M01
+  bwv: '1014'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 1. Sonata (h-moll), Klavier und Violine
+    pages:
+    - '69'
+    - '83'
+    pages_without_output: []
+  transcriptions:
+  - id: T500052
+    source: omr_homr
+    item: 1014/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01154.V1.M01
+  bwv: '1015'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 2. Sonata (A-Dur)
+    pages:
+    - '84'
+    - '97'
+    pages_without_output: []
+  transcriptions:
+  - id: T500053
+    source: omr_homr
+    item: 1015/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01155.V1.M01
+  bwv: '1016'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 3. Sonata (E-Dur)
+    pages:
+    - '98'
+    - '119'
+    pages_without_output: []
+  transcriptions:
+  - id: T500054
+    source: omr_homr
+    item: 1016/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01156.V1.M01
+  bwv: '1018'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 5. Sonata (f-moll)
+    pages:
+    - '136'
+    - '153'
+    pages_without_output: []
+  transcriptions:
+  - id: T500055
+    source: omr_homr
+    item: 1018/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01158.V1.M01
+  bwv: '1019'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 6. Sonata (G-Dur)
+    pages:
+    - '154'
+    - '172'
+    pages_without_output: []
+  transcriptions:
+  - id: T500056
+    source: omr_homr
+    item: 1019/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01160.V1.M01
+  bwv: '1020'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: Anhang 6. Sonate für Klavier und Violine (g-moll)
+    pages:
+    - '274'
+    - ''
+    pages_without_output:
+    - 316
+  transcriptions:
+  - id: T500062
+    source: omr_homr
+    item: 1020/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01163.V1.M01
+  bwv: '1023'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: 43/1
+    section: Sonate (e-Moll) für Violine & bezifferten Bass
+    pages:
+    - '31'
+    - '38'
+    pages_without_output: []
+  transcriptions:
+  - id: T500131
+    source: omr_homr
+    item: 1023/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01165.V1.M01
+  bwv: '1025'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: Suite für Klavier und Violine (A-Dur)
+    pages:
+    - '43'
+    - '66'
+    pages_without_output: []
+  transcriptions:
+  - id: T500051
+    source: omr_homr
+    item: 1025/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01166.V1.M01
+  bwv: '1026'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: 43/1
+    section: Fuge (g-Moll) für Violine & bezifferten Bass
+    pages:
+    - '39'
+    - '44'
+    pages_without_output: []
+  transcriptions:
+  - id: T500132
+    source: omr_homr
+    item: 1026/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01167.V1.M01
+  bwv: '1027'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 1. Sonata (G-Dur), Klavier und Viola da gamba
+    pages:
+    - '175'
+    - '188'
+    pages_without_output: []
+  transcriptions:
+  - id: T500057
+    source: omr_homr
+    item: 1027/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01168.V1.M01
+  bwv: '1028'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 2. Sonata (D-Dur)
+    pages:
+    - '189'
+    - '202'
+    pages_without_output: []
+  transcriptions:
+  - id: T500058
+    source: omr_homr
+    item: 1028/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01169.V1.M01
+  bwv: '1029'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 3. Sonata (BLB label b-moll; g-moll in BGA)
+    pages:
+    - '203'
+    - '218'
+    pages_without_output: []
+  transcriptions:
+  - id: T500059
+    source: omr_homr
+    item: 1029/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01172.V1.M01
+  bwv: '1032'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: 3. Sonata (A-Dur), Klavier und Flöte
+    pages:
+    - '32'
+    - '40'
+    pages_without_output: []
+  transcriptions:
+  - id: T500050
+    source: omr_homr
+    item: 1032/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01173.V1.M01
+  bwv: '1033'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: 43/1
+    section: '3 Sonaten für Flöte & bezifferten Bass: Sonata I (C-Dur)'
+    pages:
+    - '3'
+    - '8'
+    pages_without_output: []
+  transcriptions:
+  - id: T500128
+    source: omr_homr
+    item: 1033/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01174.V1.M01
+  bwv: '1034'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: 43/1
+    section: '3 Sonaten für Flöte & bezifferten Bass: Sonata II (e-Moll)'
+    pages:
+    - '9'
+    - '20'
+    pages_without_output: []
+  transcriptions:
+  - id: T500129
+    source: omr_homr
+    item: 1034/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01175.V1.M01
+  bwv: '1035'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: 43/1
+    section: '3 Sonaten für Flöte & bezifferten Bass: Sonata III (E-Dur)'
+    pages:
+    - '21'
+    - '28'
+    pages_without_output: []
+  transcriptions:
+  - id: T500130
+    source: omr_homr
+    item: 1035/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01177.V1.M01
+  bwv: '1037'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: Sonata (C-Dur) für zwei Violinen und bezifferten Bass
+    pages:
+    - '231'
+    - '242'
+    pages_without_output: []
+  transcriptions:
+  - id: T500061
+    source: omr_homr
+    item: 1037/index.json
+    format: omr-pages
+    lineage: omr:homr
+- id: W01178.V1.M01
+  bwv: '1038'
+  title: Complete work (OMR page set; movements not yet split)
+  nominal_voices: null
+  bga:
+    volume: '9'
+    section: Sonata für Flöte, Violine und bezifferten Bass (BLB label B-Dur; G-Dur
+      in BGA)
+    pages:
+    - '221'
+    - '228'
+    pages_without_output: []
+  transcriptions:
+  - id: T500060
+    source: omr_homr
+    item: 1038/index.json
+    format: omr-pages
+    lineage: omr:homr
+report_dir: reports/omr
+results_file: omr_results.json

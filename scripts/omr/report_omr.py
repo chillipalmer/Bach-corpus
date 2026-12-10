@@ -64,10 +64,11 @@ def main(map_path: Path):
                      "notes": v.get("n_notes"), "bars": tot,
                      "bar_fill": round(ok / tot, 3) if tot else None,
                      "quality_grade": (t.get("grades") or {}).get("quality"),
-                     "validation_errors": len(v.get("errors", []))})
+                     "broken_ties": v.get("broken_ties"), "overlaps": v.get("overlaps"),
+                     "validation_ok": v.get("ok")})
     out = ROOT / "reports/omr"
     fields = ["bwv", "bga", "section", "batch", "status", "transcription", "pages", "pages_without_output",
-              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "validation_errors"]
+              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "broken_ties", "overlaps", "validation_ok"]
     with open(out / "omr_works.csv", "w", newline="", encoding="utf-8") as fh:
         wr = csv.DictWriter(fh, fieldnames=fields)
         wr.writeheader()
@@ -79,13 +80,16 @@ def main(map_path: Path):
     fill = sum((r["bar_fill"] or 0) * r["bars"] for r in done) / bars if bars else 0
     lines = ["# OMR scale-up: works transcribed", "",
              f"{len(done)} works, {pages} BGA pages, {notes:,} notes, {bars:,} bars; bar fill {fill:.1%} overall.",
-             "All OMR transcriptions are grade Unverified (no independent source to check them against).",
+             "No OMR transcription has an independent source to check it against, so none is graded above Unverified.",
              "Bar fill = share of bars whose content fills exactly one bar (a screen for rhythm errors, blind to",
              "pitch). Full table: omr_works.csv.", "",
-             "| BWV | BGA | Section | Pages | Notes | Bar fill |", "|---|---|---|---|---|---|"]
+             f"Validation: {sum(1 for r in done if r['validation_ok'])} pass (grade Unverified); "
+             f"{sum(1 for r in done if not r['validation_ok'])} fail (grade C), almost all on ties that lead nowhere "
+             f"({sum(r['broken_ties'] or 0 for r in done):,} in all; homr often reads a slur as a tie).", "",
+             "| BWV | BGA | Section | Pages | Notes | Bar fill | Broken ties | Grade |", "|---|---|---|---|---|---|---|---|"]
     for r in sorted(done, key=lambda r: (r["bar_fill"] or 0)):
         lines.append(f"| {r['bwv']} | {r['bga']} | {r['section']} | {r['bga_pages']} | {r['notes'] or ''} | "
-                     f"{'' if r['bar_fill'] is None else format(r['bar_fill'], '.0%')} |")
+                     f"{'' if r['bar_fill'] is None else format(r['bar_fill'], '.0%')} | {r['broken_ties']} | {r['quality_grade']} |")
     other = [r for r in rows if r["status"] != "done"]
     if other:
         lines += ["", "Not transcribed yet:", ""] + [f"- BWV {r['bwv']} (BGA {r['bga']}): {r['status']}" for r in other]

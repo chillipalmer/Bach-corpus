@@ -21,6 +21,9 @@ def parse_omr_pages(index_path: str | Path, tid: str):
     events, meta = [], {"warnings": [], "errors": [], "pages": len(idx["pages"])}
     offset, m_off, seq = 0, 0, 0
     for pg in idx["pages"]:
+        if not pg.get("file") and "No staffs found" in (pg.get("error") or ""):
+            meta["warnings"].append(f"page {pg['page_order']}: no staves found (blank or text page)")
+            continue
         if not pg.get("file"):
             meta["errors"].append(f"page {pg['page_label'] or pg['page_order']}: no OMR output")
             continue

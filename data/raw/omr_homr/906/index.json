@@ -1,0 +1,46 @@
+{
+ "bwv": "906",
+ "bga_volume": "36",
+ "bga_label": "25. Fantasie (c-Moll)",
+ "blb_volume_id": "8120223",
+ "blb_section_id": "8540103",
+ "note": null,
+ "arrangement": false,
+ "engine": "homr 0.7.1",
+ "preprocessing": {
+  "crop": "largest bright region, 1% margin",
+  "width_px": 2500,
+  "grey": true
+ },
+ "pages": [
+  {
+   "page_order": 249,
+   "page_label": "145",
+   "page_id": "8522567",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522567",
+   "shared_with_other_section": false,
+   "file": "p249.mxl",
+   "scan_sha256": "3db6dada224281f698493c4d7b338416b4f8185ff5740d8efd4293e881321440"
+  },
+  {
+   "page_order": 250,
+   "page_label": "146",
+   "page_id": "8522568",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522568",
+   "shared_with_other_section": false,
+   "file": "p250.mxl",
+   "scan_sha256": "71ea976acd1a4d35319ad074cfaec811a7ec48d9c5140f6fd21edc7173b7aef1"
+  },
+  {
+   "page_order": 251,
+   "page_label": "147",
+   "page_id": "8522569",
+   "url": "https://digital.blb-karlsruhe.de/download/webcache/0/8522569",
+   "shared_with_other_section": false,
+   "file": "p251.mxl",
+   "scan_sha256": "de0449337cdfd24cd14b592290afa64169c281a22a8be685cdf78e09f844b91d"
+  }
+ ],
+ "scan_licence": "PDM 1.0",
+ "scan_licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+}
