@@ -58,6 +58,11 @@ Voice grade = how well contrapuntal voice identity is preserved. **A** means one
 | [BCFB](https://zenodo.org/records/5084914) v2.0 | Figured bass for 139 chorales (MusicXML/kern/MEI, NBA basis) | CC BY 4.0 | open |
 | [BCMH](https://github.com/MusicCogCompLab/BCMH) `97dfc249b90a` | 100 chorale reductions + RN | CC BY 4.0, but derived from NC KernScores | restricted (chain of title) |
 | DCML suites/solo | Harmony, cadence, phrase labels | CC BY-NC-SA 4.0 | restricted |
+| [DCML Distant Listening Corpus](https://github.com/DCMLab/distant_listening_corpus) (added 2026-12-12) | Meta-corpus bundling the DCML suites/solo above, plus C.P.E., J.C. and W.F. Bach keyboard works | CC BY-NC-SA 4.0 | restricted |
+| [dilemmadata](https://github.com/johentsch/dilemmadata) (added 2026-12-12) | AugmentedNet (353 pieces incl. When in Rome) + DLC merged into one RN format; no Bach beyond the sources above | not stated; per source | reference |
+| Commercial printed analyses of the Inventions (added 2026-12-12) | Harmonic analyses sold as sheet music | all rights reserved | reference |
+
+No machine-readable harmonic analysis of the Inventions, the Sinfonias or WTC I Fugue 10 was found (search 2026-12-12). The two-voice harmony used by Punctus is its own reading, checked by hand.
 
 ### Catalogue and reference
 
