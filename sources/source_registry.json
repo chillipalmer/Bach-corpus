@@ -768,6 +768,75 @@
       "notes": "IMSLP holds the same edition, but its file downloads sit behind a browser check, so they are not fetched by script. Page scans are cached locally (data/cache, not committed); omr/blb_scans_manifest.csv pins every scan by URL and SHA-256."
     },
     {
+      "maintainer": "DCML (EPFL)",
+      "url": "https://github.com/DCMLab/distant_listening_corpus",
+      "formats": [
+        "mscx",
+        "tsv"
+      ],
+      "counts": {
+        "subcorpora": "40+",
+        "js_bach_movements": "89 English/French Suites + 68 solo (same as dcml-en-fr-suites, dcml-bach-solo)"
+      },
+      "genres": [
+        "harmonic analysis (meta-corpus)"
+      ],
+      "licence": "CC BY-NC-SA 4.0",
+      "ml_reuse": "Non-commercial",
+      "tier": "restricted_local",
+      "layer": "score + harmony annotations",
+      "verified_by": "project page (dcmlab.github.io/distant_listening_corpus)",
+      "download": "git clone (submodules)",
+      "notes": "Bundles the DCML Bach collections already listed separately; also C.P.E., J.C. and W.F. Bach keyboard works. No Inventions, Sinfonias or fugues.",
+      "id": "dcml-distant-listening",
+      "name": "DCML Distant Listening Corpus",
+      "access_date": "2026-12-12"
+    },
+    {
+      "maintainer": "J. Hentschel et al.",
+      "url": "https://github.com/johentsch/dilemmadata",
+      "formats": [
+        "tsv",
+        "musicxml",
+        "rntxt",
+        "mscx"
+      ],
+      "counts": {
+        "augmentednet_pieces": 353,
+        "dlc_subcorpora": "40+"
+      },
+      "genres": [
+        "harmonic analysis (merged meta-corpus)"
+      ],
+      "licence": "not stated in README (inherits its sources' licences)",
+      "ml_reuse": "Per source; DLC parts non-commercial",
+      "tier": "reference_only",
+      "layer": "annotation",
+      "verified_by": "README + paper (arXiv 2606.31595)",
+      "download": "git clone / Zenodo",
+      "notes": "Merges the AugmentedNet dataset (ABC, BPS, HaydnSun, TAVERN, When in Rome, WTC) with the DLC into one Roman-numeral format. Bach content = chorales, WTC preludes, suites, solo works; nothing new beyond the sources listed here.",
+      "id": "dilemmadata",
+      "name": "dilemmadata (AugmentedNet + DLC merged)",
+      "access_date": "2026-12-12"
+    },
+    {
+      "maintainer": "various (commercial)",
+      "url": "https://www.sheetmusicplus.com/title/22526484",
+      "formats": [
+        "pdf"
+      ],
+      "genres": [
+        "printed harmonic analysis"
+      ],
+      "licence": "commercial, all rights reserved",
+      "ml_reuse": "No",
+      "tier": "reference_only",
+      "notes": "Printed analyses of the 15 Inventions are sold as sheet music; no free machine-readable analysis of the Inventions, Sinfonias or WTC I Fugue 10 was found (search 2026-12-12). Reference for spot checks only.",
+      "id": "commercial-invention-analyses",
+      "name": "Published analyses of the Inventions (commercial)",
+      "access_date": "2026-12-12"
+    },
+    {
       "id": "tobi",
       "name": "Tobi's Notenarchiv, Bach-Archiv",
       "maintainer": "Tobias Schölkopf",
