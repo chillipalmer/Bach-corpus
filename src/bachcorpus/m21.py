@@ -6,6 +6,7 @@ Lyrics (first verse), ornaments, articulations, fermatas and ties are carried ov
 
 from __future__ import annotations
 
+import re
 from fractions import Fraction
 from pathlib import Path
 
@@ -61,8 +62,31 @@ def stream_to_events(score, transcription_id: str) -> list[Event]:
     return events
 
 
+_FRACTION_TUPLET = re.compile(r"<actual-notes>\s*(\d+)\s*</actual-notes>(\s*)"
+                              r"<normal-notes>\s*(\d+)/(\d+)\s*</normal-notes>")
+
+
+def _fix_fraction_tuplets(text: str) -> tuple[str, int]:
+    """Some converters (CapToMusic.py, used by Tobi's Notenarchiv) write <normal-notes>3/2</normal-notes>,
+    which MusicXML does not allow (an integer is required) and music21 cannot read. actual a, normal b/c is
+    the same ratio as actual a*c, normal b, so it is rewritten that way. The raw file is not changed."""
+    def sub(m):
+        a, sp, b, c = int(m.group(1)), m.group(2), int(m.group(3)), int(m.group(4))
+        return f"<actual-notes>{a * c}</actual-notes>{sp}<normal-notes>{b}</normal-notes>"
+    return _FRACTION_TUPLET.subn(sub, text)
+
+
 def parse_music21(path: str | Path, transcription_id: str) -> tuple[list[Event], dict]:
     from music21 import converter
 
+    path = Path(path)
+    warnings: list[str] = []
+    if path.suffix.lower() in (".xml", ".musicxml"):
+        text = path.read_text(encoding="utf-8", errors="replace")
+        fixed, n = _fix_fraction_tuplets(text)
+        if n:
+            warnings.append(f"{n} tuplet ratio(s) with a fractional normal-notes value rewritten as integers")
+            score = converter.parseData(fixed, format="musicxml")
+            return stream_to_events(score, transcription_id), {"warnings": warnings}
     score = converter.parse(str(path))
-    return stream_to_events(score, transcription_id), {"warnings": []}
+    return stream_to_events(score, transcription_id), {"warnings": warnings}

@@ -45,7 +45,7 @@ within 'full' works is not yet checked against a movement list.
 | Quodlibet | 1 | 1 | 0 | 0 | 0 | 0 |
 | Organ sonatas | 6 | 6 | 0 | 0 | 0 | 0 |
 | **Total** | 1263 | 1253 | 0 | 0 | 0 | 10 |
-| BWV Anhang (doubtful, spurious, lost) | 190 | 146 | 1 | 0 | 0 | 43 |
+| BWV Anhang (doubtful, spurious, lost) | 190 | 147 | 0 | 0 | 0 | 43 |
 
 Of the full, open works, 148 come only from OMR of the Bach-Gesellschaft Ausgabe (homr; graded by agreement with Tobi's Notenarchiv, a restricted-tier transcription, where it has the work); see reports/omr/omr_scaleup.md.
 
