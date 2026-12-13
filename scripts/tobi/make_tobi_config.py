@@ -61,7 +61,7 @@ def sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def file_sets() -> dict[str, list[dict]]:
+def file_sets(parts: bool = False) -> dict[str, list[dict]]:
     """bwv -> list of {path, label, url} for each extracted MusicXML file, in natural file order."""
     rows = {}
     for x in DOWNLOADS.read_text().splitlines():
@@ -70,7 +70,7 @@ def file_sets() -> dict[str, list[dict]]:
     by_bwv: dict[str, list[dict]] = {}
     for r in rows.values():
         for m in r["members"]:
-            if PART_EXTRACT.search(Path(m).stem):
+            if PART_EXTRACT.search(Path(m).stem) and not parts:
                 continue
             by_bwv.setdefault(r["bwv"], []).append({"path": m, "label": r["label"], "url": r["url"],
                                                     "zip_sha256": r["sha256"], "acquired_at": r["acquired_at"]})
@@ -80,14 +80,17 @@ def file_sets() -> dict[str, list[dict]]:
 
 
 def write_manifest(sets: dict[str, list[dict]]) -> set[str]:
+    """Every extracted file gets a row (part extracts too: they are archived, just not used)."""
     out = []
+    every = file_sets(parts=True)
     for bwv, files in sorted(sets.items(), key=lambda kv: natkey(kv[0])):
-        for f in files:
+        for f in every[bwv]:
             p = RAW / f["path"]
             out.append({"source_id": "tobi", "url": f["url"], "commit": SOURCE["commit"], "path": f["path"],
                         "archive_path": str(p.relative_to(ROOT)), "sha256": sha(p), "bytes": p.stat().st_size,
                         "zip_sha256": f["zip_sha256"], "licence": SOURCE["licence"], "tier": SOURCE["tier"],
                         "bwv": bwv, "acquired_at": f["acquired_at"], "adapter": "http-index/0.1"})
+        files = [f for f in files if not PART_EXTRACT.search(Path(f["path"]).stem)]
         plain = [f for f in files if not VARIANT.search(Path(f["path"]).stem)] or files
         idx = RAW / "sets" / f"{bwv}.json"
         idx.parent.mkdir(parents=True, exist_ok=True)
