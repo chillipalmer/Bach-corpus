@@ -26,8 +26,7 @@ Grades are defined in `docs/DATA_DICTIONARY.md`.
 
 ## Not in this release
 
-- {{works_restricted_only}} works whose only transcriptions are under non-commercial licences, and
-  {{missing_main}} listed works with no source at all. See `release/LIMITATIONS.md`.
+- {{not_released_text}} See `release/LIMITATIONS.md`.
 - {{omr_review_count}} works that come from OMR are still to be reviewed by a person.
 
 ## Licences

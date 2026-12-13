@@ -234,7 +234,7 @@ continuity. It never applies style rules such as parallel fifths.
 | Column | Meaning |
 |---|---|
 | `work_id`, `bwv`, `title`, `genre`, `authenticity` | From the catalogue |
-| `status` | `open` (at least one open transcription), `restricted_only` (data exists but may not be released), `none` (no transcription) |
+| `status` | `open` (at least one open transcription), `restricted_only` (data exists but may not be released), `conversion_failed` (a transcription exists but could not be converted), `none` (no transcription) |
 | `coverage` | `full` or `partial` (only some movements, e.g. cantata chorales); empty when there is no data |
 | `movements_with_data` | Movements with any transcription |
 | `open_transcriptions`, `restricted_transcriptions` | Counts |

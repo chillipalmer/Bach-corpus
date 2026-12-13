@@ -170,8 +170,10 @@ def work_status(movements: list[dict]) -> list[dict]:
     for w in works:
         ts = [t for m in by_work.get(w["id"], []) for t in m["transcriptions"].values()]
         open_ts = [t for t in ts if t["tier"] == "open_core" and not t.get("arrangement")]
-        restr = [t for t in ts if t["tier"] != "open_core"]
-        status = "open" if open_ts else ("restricted_only" if ts else "none")
+        restr = [t for t in ts if t["tier"] == "restricted_local"]
+        failed = [t for t in ts if t["tier"] is None]  # conversion failed, no tier recorded
+        status = ("open" if open_ts else "restricted_only" if restr else
+                  "conversion_failed" if failed else "none")
         omr = [omr_rows[t["id"]] for t in open_ts if t["id"] in omr_rows]
         omr_only = bool(open_ts) and all(t["source"] == "omr_homr" for t in open_ts)
         out.append({
@@ -251,7 +253,7 @@ def build_blocks(cfg: dict, date: str, ws: list[dict], omr: list[dict], trans: d
     ro_note = ""
     if ro:
         top, n = ro_src.most_common(1)[0]
-        ro_note = f"The source that holds most of these is `{top}` ({n} works)."
+        ro_note = f"The source that holds most of these is `{top}` ({n} work{'s' if n != 1 else ''})."
     ro_table = md_table(["Genre", "Works held only in the restricted tier"],
                         [[g, n] for g, n in ro_g.most_common()] + [["**Total**", len(ro)]]) if ro else \
         "None: every work with data has at least one open transcription."
@@ -288,6 +290,15 @@ def build_blocks(cfg: dict, date: str, ws: list[dict], omr: list[dict], trans: d
     v = Counter(t["grades"].get("voice") or "none" for t in open_t)
     events = [f for f in files if f.startswith("data/canonical/events/")]
     partial_open = sum(1 for w in ws if w["status"] == "open" and w["coverage"] == "partial")
+    partial_text = (f"For {partial_open} works, mostly cantatas, only the four-part chorale movements are present "
+                    "(`coverage = partial` in `release/work_status.csv`). " if partial_open else
+                    "No work is known to be only partly present. ")
+    failed = [w for w in ws if w["status"] == "conversion_failed"]
+    n_failed = sum(1 for t in trans.values() if t["tier"] is None)
+    failed_text = (f"{n_failed} transcription(s) could not be converted and are not in the release"
+                   + (f"; for {len(failed)} work(s) ({', '.join('BWV ' + w['bwv'] for w in failed)}) that leaves no "
+                      "data at all (`status = conversion_failed`)." if failed else ".")) if n_failed else \
+        "Every transcription converted."
     omr_only = sum(1 for w in ws if w["omr_only"] == "true")
     head, dirty = git_commit()
     return {
@@ -295,7 +306,12 @@ def build_blocks(cfg: dict, date: str, ws: list[dict], omr: list[dict], trans: d
         "commit": head[:12] + (" (uncommitted changes)" if dirty else ""),
         "works_total": str(len(ws)), "works_open": str(st["open"]),
         "works_restricted_only": str(st["restricted_only"]), "works_none": str(st["none"]),
-        "works_partial_open": str(partial_open), "works_omr_only": str(omr_only),
+        "works_partial_open": str(partial_open), "partial_text": partial_text, "failed_text": failed_text,
+        "works_failed": str(len(failed)),
+        "not_released_text": ((f"{st['restricted_only']} works whose only transcriptions are under non-commercial "
+                               "licences, and " if st["restricted_only"] else "")
+                              + f"{len(miss_main)} listed works with no known source "
+                              f"(plus {len(miss_anh)} Anhang entries)."), "works_omr_only": str(omr_only),
         "missing_main": str(len(miss_main)), "missing_anhang": str(len(miss_anh)),
         "restricted_only_table": ro_table, "restricted_only_note": ro_note.strip(), "missing_table": miss_text,
         "omr_review_count": str(len(omr)), "omr_grade_counts": omr_counts or "none",
