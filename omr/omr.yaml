@@ -9,6 +9,12 @@ sources:
     licence: Public Domain Mark 1.0 (scans); OMR output CC BY-SA 4.0 (this project)
     tier: open_core
     lineage: omr:homr
+  tobi:
+    url: https://tobis-notenarchiv.de (Bach-Archiv, Tobias Schölkopf)
+    commit: http-download
+    licence: 'CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)'
+    tier: restricted_local
+    lineage: tobi-capella
 movements:
 - id: W00854.V1.M01
   bwv: '525'
@@ -27,6 +33,11 @@ movements:
     item: 525/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690001
+    source: tobi
+    item: sets/525.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00855.V1.M01
   bwv: '526'
   title: Complete work (OMR page set; movements not yet split)
@@ -44,6 +55,11 @@ movements:
     item: 526/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690002
+    source: tobi
+    item: sets/526.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00856.V1.M01
   bwv: '527'
   title: Complete work (OMR page set; movements not yet split)
@@ -61,6 +77,11 @@ movements:
     item: 527/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690003
+    source: tobi
+    item: sets/527.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00857.V1.M01
   bwv: '530'
   title: Complete work (OMR page set; movements not yet split)
@@ -78,6 +99,11 @@ movements:
     item: 530/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690004
+    source: tobi
+    item: sets/530.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00858.V1.M01
   bwv: '531'
   title: Complete work (OMR page set; movements not yet split)
@@ -95,6 +121,11 @@ movements:
     item: 531/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690005
+    source: tobi
+    item: sets/531.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00859.V1.M01
   bwv: '532'
   title: Complete work (OMR page set; movements not yet split)
@@ -112,6 +143,11 @@ movements:
     item: 532/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690006
+    source: tobi
+    item: sets/532.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00862.V1.M01
   bwv: '534'
   title: Complete work (OMR page set; movements not yet split)
@@ -129,6 +165,11 @@ movements:
     item: 534/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690007
+    source: tobi
+    item: sets/534.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00863.V1.M01
   bwv: '535'
   title: Complete work (OMR page set; movements not yet split)
@@ -146,6 +187,11 @@ movements:
     item: 535/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690008
+    source: tobi
+    item: sets/535.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00866.V1.M01
   bwv: '537'
   title: Complete work (OMR page set; movements not yet split)
@@ -163,6 +209,11 @@ movements:
     item: 537/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690009
+    source: tobi
+    item: sets/537.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00867.V1.M01
   bwv: '538'
   title: Complete work (OMR page set; movements not yet split)
@@ -180,6 +231,11 @@ movements:
     item: 538/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690010
+    source: tobi
+    item: sets/538.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00868.V1.M01
   bwv: '539'
   title: Complete work (OMR page set; movements not yet split)
@@ -197,6 +253,11 @@ movements:
     item: 539/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690011
+    source: tobi
+    item: sets/539.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00869.V1.M01
   bwv: '540'
   title: Complete work (OMR page set; movements not yet split)
@@ -214,6 +275,11 @@ movements:
     item: 540/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690012
+    source: tobi
+    item: sets/540.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00870.V1.M01
   bwv: '541'
   title: Complete work (OMR page set; movements not yet split)
@@ -231,6 +297,11 @@ movements:
     item: 541/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690013
+    source: tobi
+    item: sets/541.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00871.V1.M01
   bwv: '543'
   title: Complete work (OMR page set; movements not yet split)
@@ -248,6 +319,11 @@ movements:
     item: 543/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690014
+    source: tobi
+    item: sets/543.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00872.V1.M01
   bwv: '545'
   title: Complete work (OMR page set; movements not yet split)
@@ -265,6 +341,11 @@ movements:
     item: 545/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690015
+    source: tobi
+    item: sets/545.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00875.V1.M01
   bwv: '546'
   title: Complete work (OMR page set; movements not yet split)
@@ -282,6 +363,11 @@ movements:
     item: 546/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690016
+    source: tobi
+    item: sets/546.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00876.V1.M01
   bwv: '547'
   title: Complete work (OMR page set; movements not yet split)
@@ -299,6 +385,11 @@ movements:
     item: 547/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690017
+    source: tobi
+    item: sets/547.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00877.V1.M01
   bwv: '548'
   title: Complete work (OMR page set; movements not yet split)
@@ -316,6 +407,11 @@ movements:
     item: 548/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690018
+    source: tobi
+    item: sets/548.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00879.V1.M01
   bwv: '550'
   title: Complete work (OMR page set; movements not yet split)
@@ -333,6 +429,11 @@ movements:
     item: 550/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690021
+    source: tobi
+    item: sets/550.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00880.V1.M01
   bwv: '551'
   title: Complete work (OMR page set; movements not yet split)
@@ -350,6 +451,11 @@ movements:
     item: 551/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690022
+    source: tobi
+    item: sets/551.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00882.V1.M01
   bwv: '553'
   title: Complete work (OMR page set; movements not yet split)
@@ -367,6 +473,11 @@ movements:
     item: 553/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690120
+    source: tobi
+    item: sets/553.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00883.V1.M01
   bwv: '554'
   title: Complete work (OMR page set; movements not yet split)
@@ -384,6 +495,11 @@ movements:
     item: 554/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690121
+    source: tobi
+    item: sets/554.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00884.V1.M01
   bwv: '555'
   title: Complete work (OMR page set; movements not yet split)
@@ -401,6 +517,11 @@ movements:
     item: 555/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690122
+    source: tobi
+    item: sets/555.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00885.V1.M01
   bwv: '556'
   title: Complete work (OMR page set; movements not yet split)
@@ -418,6 +539,11 @@ movements:
     item: 556/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690123
+    source: tobi
+    item: sets/556.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00886.V1.M01
   bwv: '557'
   title: Complete work (OMR page set; movements not yet split)
@@ -435,6 +561,11 @@ movements:
     item: 557/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690124
+    source: tobi
+    item: sets/557.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00887.V1.M01
   bwv: '558'
   title: Complete work (OMR page set; movements not yet split)
@@ -452,6 +583,11 @@ movements:
     item: 558/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690125
+    source: tobi
+    item: sets/558.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00888.V1.M01
   bwv: '559'
   title: Complete work (OMR page set; movements not yet split)
@@ -469,6 +605,11 @@ movements:
     item: 559/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690126
+    source: tobi
+    item: sets/559.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00889.V1.M01
   bwv: '560'
   title: Complete work (OMR page set; movements not yet split)
@@ -486,6 +627,11 @@ movements:
     item: 560/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690127
+    source: tobi
+    item: sets/560.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00890.V1.M01
   bwv: '561'
   title: Complete work (OMR page set; movements not yet split)
@@ -503,6 +649,11 @@ movements:
     item: 561/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690023
+    source: tobi
+    item: sets/561.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00891.V1.M01
   bwv: '562'
   title: Complete work (OMR page set; movements not yet split)
@@ -520,6 +671,11 @@ movements:
     item: 562/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690026
+    source: tobi
+    item: sets/562.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00892.V1.M01
   bwv: '563'
   title: Complete work (OMR page set; movements not yet split)
@@ -537,6 +693,11 @@ movements:
     item: 563/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690024
+    source: tobi
+    item: sets/563.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00893.V1.M01
   bwv: '564'
   title: Complete work (OMR page set; movements not yet split)
@@ -554,6 +715,11 @@ movements:
     item: 564/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690019
+    source: tobi
+    item: sets/564.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00894.V1.M01
   bwv: '566'
   title: Complete work (OMR page set; movements not yet split)
@@ -571,6 +737,11 @@ movements:
     item: 566/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690020
+    source: tobi
+    item: sets/566.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00896.V1.M01
   bwv: '567'
   title: Complete work (OMR page set; movements not yet split)
@@ -588,6 +759,11 @@ movements:
     item: 567/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690029
+    source: tobi
+    item: sets/567.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00897.V1.M01
   bwv: '569'
   title: Complete work (OMR page set; movements not yet split)
@@ -605,6 +781,11 @@ movements:
     item: 569/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690030
+    source: tobi
+    item: sets/569.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00898.V1.M01
   bwv: '570'
   title: Complete work (OMR page set; movements not yet split)
@@ -622,6 +803,11 @@ movements:
     item: 570/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690025
+    source: tobi
+    item: sets/570.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00899.V1.M01
   bwv: '571'
   title: Complete work (OMR page set; movements not yet split)
@@ -639,6 +825,11 @@ movements:
     item: 571/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690027
+    source: tobi
+    item: sets/571.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00900.V1.M01
   bwv: '572'
   title: Complete work (OMR page set; movements not yet split)
@@ -656,6 +847,11 @@ movements:
     item: 572/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690028
+    source: tobi
+    item: sets/572.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00902.V1.M01
   bwv: '574'
   title: Complete work (OMR page set; movements not yet split)
@@ -673,6 +869,11 @@ movements:
     item: 574/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690031
+    source: tobi
+    item: sets/574.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00905.V1.M01
   bwv: '575'
   title: Complete work (OMR page set; movements not yet split)
@@ -690,6 +891,11 @@ movements:
     item: 575/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690032
+    source: tobi
+    item: sets/575.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00906.V1.M01
   bwv: '576'
   title: Complete work (OMR page set; movements not yet split)
@@ -707,6 +913,11 @@ movements:
     item: 576/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690033
+    source: tobi
+    item: sets/576.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00907.V1.M01
   bwv: '577'
   title: Complete work (OMR page set; movements not yet split)
@@ -724,6 +935,11 @@ movements:
     item: 577/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690034
+    source: tobi
+    item: sets/577.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00908.V1.M01
   bwv: '578'
   title: Complete work (OMR page set; movements not yet split)
@@ -741,6 +957,11 @@ movements:
     item: 578/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690035
+    source: tobi
+    item: sets/578.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00909.V1.M01
   bwv: '579'
   title: Complete work (OMR page set; movements not yet split)
@@ -758,6 +979,11 @@ movements:
     item: 579/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690036
+    source: tobi
+    item: sets/579.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00912.V1.M01
   bwv: '583'
   title: Complete work (OMR page set; movements not yet split)
@@ -775,6 +1001,11 @@ movements:
     item: 583/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690040
+    source: tobi
+    item: sets/583.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00917.V1.M01
   bwv: '588'
   title: Complete work (OMR page set; movements not yet split)
@@ -792,6 +1023,11 @@ movements:
     item: 588/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690037
+    source: tobi
+    item: sets/588.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00918.V1.M01
   bwv: '589'
   title: Complete work (OMR page set; movements not yet split)
@@ -809,6 +1045,11 @@ movements:
     item: 589/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690038
+    source: tobi
+    item: sets/589.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00919.V1.M01
   bwv: '590'
   title: Complete work (OMR page set; movements not yet split)
@@ -826,6 +1067,11 @@ movements:
     item: 590/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690039
+    source: tobi
+    item: sets/590.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00921.V1.M01
   bwv: '592'
   title: Complete work (OMR page set; movements not yet split)
@@ -843,6 +1089,11 @@ movements:
     item: 592/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690041
+    source: tobi
+    item: sets/592.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00922.V1.M01
   bwv: 592a
   title: Complete work (OMR page set; movements not yet split)
@@ -860,6 +1111,11 @@ movements:
     item: 592a/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690118
+    source: tobi
+    item: sets/592a.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00923.V1.M01
   bwv: '593'
   title: Complete work (OMR page set; movements not yet split)
@@ -877,6 +1133,11 @@ movements:
     item: 593/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690042
+    source: tobi
+    item: sets/593.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00924.V1.M01
   bwv: '594'
   title: Complete work (OMR page set; movements not yet split)
@@ -894,6 +1155,11 @@ movements:
     item: 594/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690043
+    source: tobi
+    item: sets/594.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W00925.V1.M01
   bwv: '595'
   title: Complete work (OMR page set; movements not yet split)
@@ -911,6 +1177,11 @@ movements:
     item: 595/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690044
+    source: tobi
+    item: sets/595.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01032.V1.M01
   bwv: '766'
   title: Complete work (OMR page set; movements not yet split)
@@ -928,6 +1199,11 @@ movements:
     item: 766/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690045
+    source: tobi
+    item: sets/766.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01033.V1.M01
   bwv: '767'
   title: Complete work (OMR page set; movements not yet split)
@@ -945,6 +1221,11 @@ movements:
     item: 767/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690046
+    source: tobi
+    item: sets/767.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01034.V1.M01
   bwv: '768'
   title: Complete work (OMR page set; movements not yet split)
@@ -962,6 +1243,11 @@ movements:
     item: 768/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690047
+    source: tobi
+    item: sets/768.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01036.V1.M01
   bwv: '770'
   title: Complete work (OMR page set; movements not yet split)
@@ -979,6 +1265,11 @@ movements:
     item: 770/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690048
+    source: tobi
+    item: sets/770.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01037.V1.M01
   bwv: '771'
   title: Complete work (OMR page set; movements not yet split)
@@ -996,6 +1287,11 @@ movements:
     item: 771/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690049
+    source: tobi
+    item: sets/771.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01042.V1.M01
   bwv: '818'
   title: Complete work (OMR page set; movements not yet split)
@@ -1013,6 +1309,11 @@ movements:
     item: 818/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690063
+    source: tobi
+    item: sets/818.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01044.V1.M01
   bwv: '819'
   title: Complete work (OMR page set; movements not yet split)
@@ -1030,6 +1331,11 @@ movements:
     item: 819/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690064
+    source: tobi
+    item: sets/819.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01046.V1.M01
   bwv: '820'
   title: Complete work (OMR page set; movements not yet split)
@@ -1047,6 +1353,11 @@ movements:
     item: 820/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690065
+    source: tobi
+    item: sets/820.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01047.V1.M01
   bwv: '821'
   title: Complete work (OMR page set; movements not yet split)
@@ -1064,6 +1375,11 @@ movements:
     item: 821/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690105
+    source: tobi
+    item: sets/821.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01052.V1.M01
   bwv: '832'
   title: Complete work (OMR page set; movements not yet split)
@@ -1081,6 +1397,11 @@ movements:
     item: 832/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690109
+    source: tobi
+    item: sets/832.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01054.V1.M01
   bwv: '834'
   title: Complete work (OMR page set; movements not yet split)
@@ -1098,6 +1419,11 @@ movements:
     item: 834/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690110
+    source: tobi
+    item: sets/834.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01055.V1.M01
   bwv: '835'
   title: Complete work (OMR page set; movements not yet split)
@@ -1115,6 +1441,11 @@ movements:
     item: 835/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690113
+    source: tobi
+    item: sets/835.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01058.V1.M01
   bwv: '838'
   title: Complete work (OMR page set; movements not yet split)
@@ -1132,6 +1463,11 @@ movements:
     item: 838/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690112
+    source: tobi
+    item: sets/838.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01064.V1.M01
   bwv: '844'
   title: Complete work (OMR page set; movements not yet split)
@@ -1149,6 +1485,11 @@ movements:
     item: 844/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690107
+    source: tobi
+    item: sets/844.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01065.V1.M01
   bwv: 844a
   title: Complete work (OMR page set; movements not yet split)
@@ -1166,6 +1507,11 @@ movements:
     item: 844a/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690117
+    source: tobi
+    item: sets/844a.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01066.V1.M01
   bwv: '845'
   title: Complete work (OMR page set; movements not yet split)
@@ -1183,6 +1529,11 @@ movements:
     item: 845/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690111
+    source: tobi
+    item: sets/845.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01073.V1.M01
   bwv: '894'
   title: Complete work (OMR page set; movements not yet split)
@@ -1200,6 +1551,11 @@ movements:
     item: 894/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690072
+    source: tobi
+    item: sets/894.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01074.V1.M01
   bwv: '896'
   title: Complete work (OMR page set; movements not yet split)
@@ -1217,6 +1573,11 @@ movements:
     item: 896/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690078
+    source: tobi
+    item: sets/896.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01075.V1.M01
   bwv: '897'
   title: Complete work (OMR page set; movements not yet split)
@@ -1234,6 +1595,11 @@ movements:
     item: 897/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690095
+    source: tobi
+    item: sets/897.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01077.V1.M01
   bwv: '905'
   title: Complete work (OMR page set; movements not yet split)
@@ -1251,6 +1617,11 @@ movements:
     item: 905/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690096
+    source: tobi
+    item: sets/905.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01078.V1.M01
   bwv: '906'
   title: Complete work (OMR page set; movements not yet split)
@@ -1268,6 +1639,11 @@ movements:
     item: 906/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690075
+    source: tobi
+    item: sets/906.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01079.V1.M01
   bwv: '907'
   title: Complete work (OMR page set; movements not yet split)
@@ -1285,6 +1661,11 @@ movements:
     item: 907/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690114
+    source: tobi
+    item: sets/907.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01080.V1.M01
   bwv: '908'
   title: Complete work (OMR page set; movements not yet split)
@@ -1302,6 +1683,11 @@ movements:
     item: 908/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690115
+    source: tobi
+    item: sets/908.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01081.V1.M01
   bwv: '909'
   title: Complete work (OMR page set; movements not yet split)
@@ -1319,6 +1705,11 @@ movements:
     item: 909/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690098
+    source: tobi
+    item: sets/909.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01082.V1.M01
   bwv: '911'
   title: Complete work (OMR page set; movements not yet split)
@@ -1336,6 +1727,11 @@ movements:
     item: 911/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690119
+    source: tobi
+    item: sets/911.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01083.V1.M01
   bwv: '912'
   title: Complete work (OMR page set; movements not yet split)
@@ -1353,6 +1749,11 @@ movements:
     item: 912/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690067
+    source: tobi
+    item: sets/912.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01085.V1.M01
   bwv: '913'
   title: Complete work (OMR page set; movements not yet split)
@@ -1370,6 +1771,11 @@ movements:
     item: 913/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690068
+    source: tobi
+    item: sets/913.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01086.V1.M01
   bwv: '914'
   title: Complete work (OMR page set; movements not yet split)
@@ -1387,6 +1793,11 @@ movements:
     item: 914/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690069
+    source: tobi
+    item: sets/914.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01087.V1.M01
   bwv: '915'
   title: Complete work (OMR page set; movements not yet split)
@@ -1404,6 +1815,11 @@ movements:
     item: 915/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690070
+    source: tobi
+    item: sets/915.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01088.V1.M01
   bwv: '916'
   title: Complete work (OMR page set; movements not yet split)
@@ -1421,6 +1837,11 @@ movements:
     item: 916/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690071
+    source: tobi
+    item: sets/916.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01091.V1.M01
   bwv: '920'
   title: Complete work (OMR page set; movements not yet split)
@@ -1438,6 +1859,11 @@ movements:
     item: 920/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690097
+    source: tobi
+    item: sets/920.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01092.V1.M01
   bwv: '921'
   title: Complete work (OMR page set; movements not yet split)
@@ -1455,6 +1881,11 @@ movements:
     item: 921/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690073
+    source: tobi
+    item: sets/921.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01093.V1.M01
   bwv: '922'
   title: Complete work (OMR page set; movements not yet split)
@@ -1472,6 +1903,11 @@ movements:
     item: 922/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690074
+    source: tobi
+    item: sets/922.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01094.V1.M01
   bwv: '923'
   title: Complete work (OMR page set; movements not yet split)
@@ -1489,6 +1925,11 @@ movements:
     item: 923/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690104
+    source: tobi
+    item: sets/923.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01102.V1.M01
   bwv: '945'
   title: Complete work (OMR page set; movements not yet split)
@@ -1506,6 +1947,11 @@ movements:
     item: 945/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690077
+    source: tobi
+    item: sets/945.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01103.V1.M01
   bwv: '946'
   title: Complete work (OMR page set; movements not yet split)
@@ -1523,6 +1969,11 @@ movements:
     item: 946/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690079
+    source: tobi
+    item: sets/946.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01104.V1.M01
   bwv: '947'
   title: Complete work (OMR page set; movements not yet split)
@@ -1540,6 +1991,11 @@ movements:
     item: 947/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690080
+    source: tobi
+    item: sets/947.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01105.V1.M01
   bwv: '948'
   title: Complete work (OMR page set; movements not yet split)
@@ -1557,6 +2013,11 @@ movements:
     item: 948/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690081
+    source: tobi
+    item: sets/948.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01106.V1.M01
   bwv: '949'
   title: Complete work (OMR page set; movements not yet split)
@@ -1574,6 +2035,11 @@ movements:
     item: 949/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690082
+    source: tobi
+    item: sets/949.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01107.V1.M01
   bwv: '950'
   title: Complete work (OMR page set; movements not yet split)
@@ -1591,6 +2057,11 @@ movements:
     item: 950/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690083
+    source: tobi
+    item: sets/950.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01108.V1.M01
   bwv: '951'
   title: Complete work (OMR page set; movements not yet split)
@@ -1608,6 +2079,11 @@ movements:
     item: 951/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690084
+    source: tobi
+    item: sets/951.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01110.V1.M01
   bwv: '953'
   title: Complete work (OMR page set; movements not yet split)
@@ -1625,6 +2101,11 @@ movements:
     item: 953/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690085
+    source: tobi
+    item: sets/953.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01111.V1.M01
   bwv: '954'
   title: Complete work (OMR page set; movements not yet split)
@@ -1642,6 +2123,11 @@ movements:
     item: 954/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690093
+    source: tobi
+    item: sets/954.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01112.V1.M01
   bwv: '955'
   title: Complete work (OMR page set; movements not yet split)
@@ -1659,6 +2145,11 @@ movements:
     item: 955/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690094
+    source: tobi
+    item: sets/955.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01114.V1.M01
   bwv: '956'
   title: Complete work (OMR page set; movements not yet split)
@@ -1676,6 +2167,11 @@ movements:
     item: 956/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690100
+    source: tobi
+    item: sets/956.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01115.V1.M01
   bwv: '957'
   title: Complete work (OMR page set; movements not yet split)
@@ -1693,6 +2189,11 @@ movements:
     item: 957/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690101
+    source: tobi
+    item: sets/957.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01116.V1.M01
   bwv: '958'
   title: Complete work (OMR page set; movements not yet split)
@@ -1710,6 +2211,11 @@ movements:
     item: 958/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690102
+    source: tobi
+    item: sets/958.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01117.V1.M01
   bwv: '959'
   title: Complete work (OMR page set; movements not yet split)
@@ -1727,6 +2233,11 @@ movements:
     item: 959/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690103
+    source: tobi
+    item: sets/959.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01118.V1.M01
   bwv: '960'
   title: Complete work (OMR page set; movements not yet split)
@@ -1744,6 +2255,11 @@ movements:
     item: 960/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690116
+    source: tobi
+    item: sets/960.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01119.V1.M01
   bwv: '961'
   title: Complete work (OMR page set; movements not yet split)
@@ -1761,6 +2277,11 @@ movements:
     item: 961/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690076
+    source: tobi
+    item: sets/961.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01120.V1.M01
   bwv: '962'
   title: Complete work (OMR page set; movements not yet split)
@@ -1778,6 +2299,11 @@ movements:
     item: 962/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690099
+    source: tobi
+    item: sets/962.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01121.V1.M01
   bwv: '963'
   title: Complete work (OMR page set; movements not yet split)
@@ -1795,6 +2321,11 @@ movements:
     item: 963/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690066
+    source: tobi
+    item: sets/963.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01122.V1.M01
   bwv: '964'
   title: Complete work (OMR page set; movements not yet split)
@@ -1812,6 +2343,11 @@ movements:
     item: 964/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690089
+    source: tobi
+    item: sets/964.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01123.V1.M01
   bwv: '965'
   title: Complete work (OMR page set; movements not yet split)
@@ -1829,6 +2365,11 @@ movements:
     item: 965/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690091
+    source: tobi
+    item: sets/965.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01124.V1.M01
   bwv: '966'
   title: Complete work (OMR page set; movements not yet split)
@@ -1846,6 +2387,11 @@ movements:
     item: 966/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690092
+    source: tobi
+    item: sets/966.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01126.V1.M01
   bwv: '968'
   title: Complete work (OMR page set; movements not yet split)
@@ -1863,6 +2409,11 @@ movements:
     item: 968/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690090
+    source: tobi
+    item: sets/968.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01127.V1.M01
   bwv: '969'
   title: Complete work (OMR page set; movements not yet split)
@@ -1880,6 +2431,11 @@ movements:
     item: 969/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690106
+    source: tobi
+    item: sets/969.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01129.V1.M01
   bwv: '972'
   title: Complete work (OMR page set; movements not yet split)
@@ -1897,6 +2453,11 @@ movements:
     item: 972/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690133
+    source: tobi
+    item: sets/972.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01130.V1.M01
   bwv: '973'
   title: Complete work (OMR page set; movements not yet split)
@@ -1914,6 +2475,11 @@ movements:
     item: 973/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690134
+    source: tobi
+    item: sets/973.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01131.V1.M01
   bwv: '974'
   title: Complete work (OMR page set; movements not yet split)
@@ -1931,6 +2497,11 @@ movements:
     item: 974/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690135
+    source: tobi
+    item: sets/974.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01132.V1.M01
   bwv: '975'
   title: Complete work (OMR page set; movements not yet split)
@@ -1948,6 +2519,11 @@ movements:
     item: 975/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690136
+    source: tobi
+    item: sets/975.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01133.V1.M01
   bwv: '976'
   title: Complete work (OMR page set; movements not yet split)
@@ -1965,6 +2541,11 @@ movements:
     item: 976/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690137
+    source: tobi
+    item: sets/976.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01134.V1.M01
   bwv: '977'
   title: Complete work (OMR page set; movements not yet split)
@@ -1982,6 +2563,11 @@ movements:
     item: 977/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690138
+    source: tobi
+    item: sets/977.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01135.V1.M01
   bwv: '978'
   title: Complete work (OMR page set; movements not yet split)
@@ -1999,6 +2585,11 @@ movements:
     item: 978/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690139
+    source: tobi
+    item: sets/978.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01136.V1.M01
   bwv: '979'
   title: Complete work (OMR page set; movements not yet split)
@@ -2016,6 +2607,11 @@ movements:
     item: 979/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690140
+    source: tobi
+    item: sets/979.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01137.V1.M01
   bwv: '980'
   title: Complete work (OMR page set; movements not yet split)
@@ -2033,6 +2629,11 @@ movements:
     item: 980/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690141
+    source: tobi
+    item: sets/980.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01138.V1.M01
   bwv: '981'
   title: Complete work (OMR page set; movements not yet split)
@@ -2050,6 +2651,11 @@ movements:
     item: 981/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690142
+    source: tobi
+    item: sets/981.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01139.V1.M01
   bwv: '982'
   title: Complete work (OMR page set; movements not yet split)
@@ -2067,6 +2673,11 @@ movements:
     item: 982/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690143
+    source: tobi
+    item: sets/982.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01140.V1.M01
   bwv: '983'
   title: Complete work (OMR page set; movements not yet split)
@@ -2084,6 +2695,11 @@ movements:
     item: 983/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690144
+    source: tobi
+    item: sets/983.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01141.V1.M01
   bwv: '984'
   title: Complete work (OMR page set; movements not yet split)
@@ -2101,6 +2717,11 @@ movements:
     item: 984/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690145
+    source: tobi
+    item: sets/984.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01142.V1.M01
   bwv: '985'
   title: Complete work (OMR page set; movements not yet split)
@@ -2118,6 +2739,11 @@ movements:
     item: 985/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690146
+    source: tobi
+    item: sets/985.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01143.V1.M01
   bwv: '986'
   title: Complete work (OMR page set; movements not yet split)
@@ -2135,6 +2761,11 @@ movements:
     item: 986/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690147
+    source: tobi
+    item: sets/986.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01144.V1.M01
   bwv: '987'
   title: Complete work (OMR page set; movements not yet split)
@@ -2152,6 +2783,11 @@ movements:
     item: 987/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690148
+    source: tobi
+    item: sets/987.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01145.V1.M01
   bwv: '989'
   title: Complete work (OMR page set; movements not yet split)
@@ -2169,6 +2805,11 @@ movements:
     item: 989/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690088
+    source: tobi
+    item: sets/989.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01146.V1.M01
   bwv: '990'
   title: Complete work (OMR page set; movements not yet split)
@@ -2186,6 +2827,11 @@ movements:
     item: 990/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690108
+    source: tobi
+    item: sets/990.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01148.V1.M01
   bwv: '992'
   title: Complete work (OMR page set; movements not yet split)
@@ -2203,6 +2849,11 @@ movements:
     item: 992/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690086
+    source: tobi
+    item: sets/992.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01149.V1.M01
   bwv: '993'
   title: Complete work (OMR page set; movements not yet split)
@@ -2220,6 +2871,11 @@ movements:
     item: 993/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690087
+    source: tobi
+    item: sets/993.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01153.V1.M01
   bwv: '1014'
   title: Complete work (OMR page set; movements not yet split)
@@ -2237,6 +2893,11 @@ movements:
     item: 1014/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690052
+    source: tobi
+    item: sets/1014.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01154.V1.M01
   bwv: '1015'
   title: Complete work (OMR page set; movements not yet split)
@@ -2254,6 +2915,11 @@ movements:
     item: 1015/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690053
+    source: tobi
+    item: sets/1015.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01155.V1.M01
   bwv: '1016'
   title: Complete work (OMR page set; movements not yet split)
@@ -2271,6 +2937,11 @@ movements:
     item: 1016/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690054
+    source: tobi
+    item: sets/1016.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01156.V1.M01
   bwv: '1018'
   title: Complete work (OMR page set; movements not yet split)
@@ -2288,6 +2959,11 @@ movements:
     item: 1018/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690055
+    source: tobi
+    item: sets/1018.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01158.V1.M01
   bwv: '1019'
   title: Complete work (OMR page set; movements not yet split)
@@ -2305,6 +2981,11 @@ movements:
     item: 1019/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690056
+    source: tobi
+    item: sets/1019.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01160.V1.M01
   bwv: '1020'
   title: Complete work (OMR page set; movements not yet split)
@@ -2323,6 +3004,11 @@ movements:
     item: 1020/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690062
+    source: tobi
+    item: sets/1020.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01163.V1.M01
   bwv: '1023'
   title: Complete work (OMR page set; movements not yet split)
@@ -2340,6 +3026,11 @@ movements:
     item: 1023/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690131
+    source: tobi
+    item: sets/1023.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01165.V1.M01
   bwv: '1025'
   title: Complete work (OMR page set; movements not yet split)
@@ -2357,6 +3048,11 @@ movements:
     item: 1025/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690051
+    source: tobi
+    item: sets/1025.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01166.V1.M01
   bwv: '1026'
   title: Complete work (OMR page set; movements not yet split)
@@ -2374,6 +3070,11 @@ movements:
     item: 1026/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690132
+    source: tobi
+    item: sets/1026.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01167.V1.M01
   bwv: '1027'
   title: Complete work (OMR page set; movements not yet split)
@@ -2391,6 +3092,11 @@ movements:
     item: 1027/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690057
+    source: tobi
+    item: sets/1027.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01168.V1.M01
   bwv: '1028'
   title: Complete work (OMR page set; movements not yet split)
@@ -2408,6 +3114,11 @@ movements:
     item: 1028/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690058
+    source: tobi
+    item: sets/1028.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01169.V1.M01
   bwv: '1029'
   title: Complete work (OMR page set; movements not yet split)
@@ -2425,6 +3136,11 @@ movements:
     item: 1029/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690059
+    source: tobi
+    item: sets/1029.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01172.V1.M01
   bwv: '1032'
   title: Complete work (OMR page set; movements not yet split)
@@ -2442,6 +3158,11 @@ movements:
     item: 1032/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690050
+    source: tobi
+    item: sets/1032.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01173.V1.M01
   bwv: '1033'
   title: Complete work (OMR page set; movements not yet split)
@@ -2459,6 +3180,11 @@ movements:
     item: 1033/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690128
+    source: tobi
+    item: sets/1033.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01174.V1.M01
   bwv: '1034'
   title: Complete work (OMR page set; movements not yet split)
@@ -2476,6 +3202,11 @@ movements:
     item: 1034/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690129
+    source: tobi
+    item: sets/1034.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01175.V1.M01
   bwv: '1035'
   title: Complete work (OMR page set; movements not yet split)
@@ -2493,6 +3224,11 @@ movements:
     item: 1035/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690130
+    source: tobi
+    item: sets/1035.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01177.V1.M01
   bwv: '1037'
   title: Complete work (OMR page set; movements not yet split)
@@ -2510,6 +3246,11 @@ movements:
     item: 1037/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690061
+    source: tobi
+    item: sets/1037.json
+    format: musicxml-set
+    lineage: tobi-capella
 - id: W01178.V1.M01
   bwv: '1038'
   title: Complete work (OMR page set; movements not yet split)
@@ -2528,5 +3269,10 @@ movements:
     item: 1038/index.json
     format: omr-pages
     lineage: omr:homr
+  - id: T690060
+    source: tobi
+    item: sets/1038.json
+    format: musicxml-set
+    lineage: tobi-capella
 report_dir: reports/omr
 results_file: omr_results.json

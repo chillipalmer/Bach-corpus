@@ -74,6 +74,9 @@ def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
     if fmt == "omr-pages":
         from .omr import parse_omr_pages
         return parse_omr_pages(path, tid)
+    if fmt == "musicxml-set":
+        from .fileset import parse_file_set
+        return parse_file_set(path, tid)
     if fmt in ("musicxml", "mxl"):
         from .m21 import parse_music21
         return parse_music21(path, tid)

@@ -23,6 +23,9 @@ SOURCE = {"url": "https://digital.blb-karlsruhe.de (Bach-Gesellschaft Ausgabe, s
           "commit": "homr-0.7.1",
           "licence": "Public Domain Mark 1.0 (scans); OMR output CC BY-SA 4.0 (this project)",
           "tier": "open_core", "lineage": "omr:homr"}
+TOBI = {"url": "https://tobis-notenarchiv.de (Bach-Archiv, Tobias Schölkopf)", "commit": "http-download",
+        "licence": "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)", "tier": "restricted_local",
+        "lineage": "tobi-capella"}
 MV_TITLE = "Complete work (OMR page set; movements not yet split)"
 
 
@@ -41,6 +44,11 @@ def main(map_path: Path):
     old = yaml.safe_load(CONFIG.read_text()) if CONFIG.exists() else {"movements": []}
     old_t = {mv["id"]: mv["transcriptions"][0]["id"] for mv in old["movements"]}
     next_t = max([int(t[1:]) for t in old_t.values()] + [500000]) + 1
+    # Tobi's file sets (restricted tier) as cross-checks; IDs from T690001+ (see scripts/tobi)
+    tobi_mf = ROOT / "sources/manifests/tobi.jsonl"
+    tobi_sets = {json.loads(x)["path"] for x in tobi_mf.read_text().splitlines()} if tobi_mf.exists() else set()
+    old_x = {mv["id"]: t["id"] for mv in old["movements"] for t in mv["transcriptions"] if t["source"] == "tobi"}
+    next_x = max([int(t[1:]) for t in old_x.values()] + [690000]) + 1
     works, movements = load("works"), load("movements")
     by_bwv = {w["bwv"]: w for w in works}
     have_mv = {mv["id"] for mv in movements}
@@ -59,11 +67,18 @@ def main(map_path: Path):
             tid, next_t = f"T{next_t:06d}", next_t + 1
         missing = [p["page_order"] for p in idx["pages"] if not p.get("file")]
         t = {"id": tid, "source": "omr_homr", "item": rel, "format": "omr-pages", "lineage": "omr:homr"}
+        trs = [t]
+        if f"sets/{w['bwv']}.json" in tobi_sets:  # independent check: Tobi's files for the work, end to end
+            ttid = old_x.get(mid)
+            if ttid is None:
+                ttid, next_x = f"T{next_x:06d}", next_x + 1
+            trs.append({"id": ttid, "source": "tobi", "item": f"sets/{w['bwv']}.json", "format": "musicxml-set",
+                        "lineage": "tobi-capella"})
         cfg_mvs.append({"id": mid, "bwv": w["bwv"], "title": MV_TITLE, "nominal_voices": None,
                         "bga": {"volume": w["bga"], "section": w["label"],
                                 "pages": [idx["pages"][0]["page_label"], idx["pages"][-1]["page_label"]],
                                 "pages_without_output": missing},
-                        "transcriptions": [t]})
+                        "transcriptions": trs})
         if mid not in have_mv:
             movements.append({"id": mid, "version_id": f"{work['id']}.V1", "order": 1, "title": MV_TITLE,
                               "nominal_voices": None,
@@ -75,7 +90,8 @@ def main(map_path: Path):
                              + (" Bach's arrangement of another composer's concerto." if w.get("arrangement") else ""))
     cfg = {"version": 1,
            "description": "OMR layer: homr transcriptions of Bach-Gesellschaft pages (BLB Karlsruhe scans)",
-           "sources": {"omr_homr": SOURCE}, "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
+           "sources": {"omr_homr": SOURCE, **({"tobi": TOBI} if tobi_sets else {})},
+           "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
            "report_dir": "reports/omr", "results_file": "omr_results.json"}
     CONFIG.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
     save("works", works)
