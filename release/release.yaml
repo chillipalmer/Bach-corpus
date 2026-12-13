@@ -1,0 +1,59 @@
+# Release definition. `python scripts/release/build_release.py` reads this file, regenerates the
+# release documents in release/ and builds the data bundle in dist/ (git-ignored).
+#
+# Re-cutting: the bundle takes whatever the repository holds in the open tier at the time. When a
+# source changes tier (as Tobi's Notenarchiv did on 2026-12-13, by the maintainer's permission) or a new open source
+# is imported (for example Craig Sapp's bulk kern files), re-run its pipeline so its manifest rows say
+# `open_core` and its canonical files are committed, take it out of `restricted_sources` below if it is
+# listed there, bump `version`, and re-run the build.
+
+version: "0.1.0"
+title: "Bach corpus: catalogue and open-core symbolic data"
+date: null            # set on the day of release (YYYY-MM-DD); null = today when building
+
+# Sources that must never appear in a release bundle, whatever their manifest rows say. The build
+# fails if any bundled file traces back to one of them. Mixed sources (Mutopia, which has both open
+# and non-commercial items) are guarded per file by their manifest tier instead.
+restricted_sources:
+  - music21       # music21 corpus terms, some items non-commercial
+  - cc389         # Chorale Corpus (cc389), non-commercial
+  - dcml_solo     # DCML solo works, CC BY-NC-SA
+  - dcml_suites   # DCML suites, CC BY-NC-SA
+  - madrisan      # madrisan/open-scores, non-commercial
+
+# Everything below is copied into the bundle. Directories are taken from `git ls-files`, so
+# untracked or git-ignored files (data/restricted, caches) can never be picked up.
+include:
+  files:
+    - LICENSE
+    - DATA_LICENSE.md
+    - sources/source_registry.json
+    - reports/bulk/coverage.csv
+    - reports/bulk/coverage_bwv.md
+    - reports/bulk/missing_bwv.csv
+    - reports/bulk/movements.csv
+    - reports/omr/omr_works.csv
+    - reports/omr/omr_scaleup.md
+    - reports/voicesep/eval.md
+    - docs/DATA_DICTIONARY.md
+    - release/LIMITATIONS.md
+    - release/RELEASE_NOTES.md
+    - release/work_status.csv
+    - release/omr_review.csv
+  dirs:
+    - catalogue
+    - data/canonical
+    - data/derived
+    - data/raw
+    - sources/permissions
+  # Written by the build with restricted rows removed
+  filtered:
+    - sources/manifests        # one .jsonl per source, open_core rows only
+    - reports/bulk/transcriptions.csv   # open_core rows only
+
+# Results files that give each transcription id its tier (later files override earlier ones)
+results:
+  - reports/pilot/pilot_results.json
+  - reports/bulk/bulk_results.json
+  - reports/omr/omr_results.json
+  - reports/tobi/tobi_results.json

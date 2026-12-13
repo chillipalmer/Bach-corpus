@@ -1,0 +1,33 @@
+# Cutting a release
+
+Everything in a release is generated from the repository by `scripts/release/build_release.py`,
+configured by `release/release.yaml`. Only the open tier is ever bundled; the build refuses to run if
+any file traces back to a restricted source, has a restricted manifest row, or fails its checksum.
+
+| File | Edited by hand? |
+|---|---|
+| `release/release.yaml` | Yes: version, date, excluded sources, what goes in the bundle |
+| `release/templates/*.md` | Yes: wording of the limitations, release notes and bundle README |
+| `docs/DATA_DICTIONARY.md` | Yes (a test fails if a column is missing from it) |
+| `release/LIMITATIONS.md`, `RELEASE_NOTES.md`, `work_status.csv`, `omr_review.csv` | No: generated |
+
+## Steps
+
+1. Make sure the pipelines and reports are current (`reports/bulk/*`, `reports/omr/*`, and
+   `python scripts/reporting/coverage_vs_bwv.py <bachproject clone>` for `missing_bwv.csv`).
+2. Set `version` and `date` in `release/release.yaml`.
+3. `python scripts/release/build_release.py` regenerates the release documents and writes
+   `dist/bach-corpus-v<version>.zip` (git-ignored). `--check` runs only the guards, `--docs` only the
+   documents, `--draft` builds a preview bundle named `-draft`.
+4. Commit the regenerated documents, merge to the default branch, and tag `v<version>`.
+5. Publish a GitHub release from the tag and attach the zip. Releases have no DOI for now (decided
+   2026-12-13); one can be added for a later version through Zenodo's GitHub integration.
+
+## Re-cutting after the open tier changes
+
+- **A source becomes open** (as Tobi's Notenarchiv did when its maintainer gave permission):
+  switch its tier in the source's config script and in `sources/source_registry.json`, re-run its
+  pipeline so its manifest rows say `open_core` and its event tables are committed, remove it from
+  `restricted_sources` in `release/release.yaml`, then bump the version and rebuild.
+- **A new open source arrives** (for example Craig Sapp's bulk kern files): import it as `open_core`,
+  re-run the pipelines and coverage report, bump the version and rebuild.
