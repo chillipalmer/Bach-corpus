@@ -41,7 +41,10 @@ SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv)",
 # BWV_0714_Neumeister, BWV_0243_a_Es ...): kept as their own movements, but left out of the file set
 # used to compare a whole work, which holds only the plain files when there are any.
 PART_EXTRACT = re.compile(r"_(Vl|vl|Fl|VdG)$")
-VARIANT = re.compile(r"_[A-Za-z][A-Za-z0-9]*$")
+VARIANT = re.compile(r"_[A-Za-z][\w-]*$")
+MOVEMENT_NO = re.compile(r"^BWV_(?:Anh_)?\d+[a-zA-Z]?_(\d+)")
+FILL_MARK = "Tobi's Notenarchiv adds"
+STUB = "Stub: only chorale movements"
 
 
 def natkey(s: str):
@@ -110,6 +113,50 @@ def title_of(f: dict, n: int) -> str:
     return f"{lab} [{name}]" if lab else f"Tobi file {name}"
 
 
+def open_elsewhere() -> dict[str, bool]:
+    """work id -> has an open, non-arrangement transcription outside the Tobi layer."""
+    out: dict[str, bool] = {}
+    for f in ("reports/bulk/bulk_results.json", "reports/omr/omr_results.json"):
+        p = ROOT / f
+        if not p.exists():
+            continue
+        for m in json.loads(p.read_text())["movements"]:
+            w = m["movement_id"].split(".")[0]
+            out[w] = out.get(w, False) or any(t.get("tier") == "open_core" and not t.get("arrangement")
+                                              and t.get("source") != "tobi" for t in m["transcriptions"])
+    return out
+
+
+def fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs):
+    """Works that already have movements (cantatas with only their chorales; works held only in restricted
+    sources): each plain, numbered Tobi file n goes to movement M<n>, as an added transcription when that
+    movement exists, else as a new movement; a file without a movement number (one file for the whole work)
+    becomes movement M00 "Complete work". Alternative versions and part extracts are left out."""
+    used = set()
+    for f in files:
+        stem = Path(f["path"]).stem
+        if VARIANT.search(stem):
+            continue
+        m = MOVEMENT_NO.match(stem)
+        n = int(m.group(1)) if m else 0
+        mid = f"{work['id']}.V1.M{n:02d}"
+        if mid in used:  # a second file for the same number (e.g. BWV_0001_6_2): an alternative setting
+            continue
+        used.add(mid)
+        tid = old_t.get(mid)
+        if tid is None:
+            tid, next_t = f"T{next_t:06d}", next_t + 1
+        title = title_of(f, n) if n else f"Complete work (one Tobi file) [{stem}]"
+        cfg_mvs.append({"id": mid, "bwv": work["bwv"], "title": title, "nominal_voices": None,
+                        "transcriptions": [{"id": tid, "source": "tobi", "item": f["path"],
+                                            "format": "musicxml", "lineage": "tobi-capella"}]})
+        if mid not in have_mv:
+            movements.append({"id": mid, "version_id": f"{work['id']}.V1", "order": n, "title": title,
+                              "nominal_voices": None, "other_ids": {"tobi": stem}})
+            have_mv.add(mid)
+    return next_t
+
+
 def main():
     sets = file_sets()
     write_manifest(sets)
@@ -118,11 +165,26 @@ def main():
     next_t = max([int(t[1:]) for t in old_t.values()] + [600000]) + 1
     works, movements = load("works"), load("movements")
     have_mv = {mv["id"] for mv in movements}
-    cfg_mvs, n_works = [], 0
+    cfg_mvs, n_works, n_fill = [], 0, 0
+    elsewhere = open_elsewhere()
     for work in works:
         files = sets.get(work["bwv"])
-        ours = work.get("notes", "").startswith("Transcribed from Tobi's Notenarchiv")
-        if not files or not (work.get("acquisition_status") == "none" or ours):
+        if not files:
+            continue
+        notes = work.get("notes", "")
+        ours = notes.startswith("Transcribed from Tobi's Notenarchiv")
+        if not (work.get("acquisition_status") == "none" or ours):
+            stub = notes.startswith(STUB)
+            if stub or FILL_MARK in notes or not elsewhere.get(work["id"], False):
+                next_t = fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs)
+                n_fill += 1
+                add = (f"{FILL_MARK} the movements other sources lack (open tier, 2026-12-13); movements follow "
+                       "Tobi's files.")
+                if stub:
+                    work["notes"] = "Chorale movements from the chorale corpora. " + add
+                elif FILL_MARK not in notes:
+                    work["notes"] = (notes + " " + add).strip()
+                work["acquisition_status"] = "complete"
             continue
         n_works += 1
         for n, f in enumerate(files, 1):
@@ -143,14 +205,15 @@ def main():
                          "follow Tobi's files, so a movement may hold several numbers or an alternative version. "
                          "Grade Unverified until checked against an independent source.")
     cfg = {"version": 1,
-           "description": "Tobi's Notenarchiv layer: works with no other transcription",
+           "description": "Tobi's Notenarchiv layer: works with no other transcription, and movements other "
+                          "sources lack",
            "sources": {"tobi": SOURCE}, "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
            "report_dir": "reports/tobi", "results_file": "tobi_results.json"}
     CONFIG.parent.mkdir(exist_ok=True)
     CONFIG.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
     save("works", works)
     save("movements", movements)
-    print(n_works, "works,", len(cfg_mvs), "movements")
+    print(n_works, "works,", n_fill, "filled works,", len(cfg_mvs), "movements")
 
 
 if __name__ == "__main__":

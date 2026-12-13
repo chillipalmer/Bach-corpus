@@ -1,0 +1,723 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T601396	0	p1		p1	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 1	""	T601396:0	0.0	1.0
+T601396	1	p1		p1	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 2	""	T601396:1	1.0	1.0
+T601396	2	p1		p1	explicit	3	3	2/1	1/2	0/1	true	false	false						""	""	false					false	part 1 measure 3	""	T601396:2	2.0	0.5
+T601396	3	p1		p1	explicit	3	3	5/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 3	""	T601396:3	2.5	0.25
+T601396	4	p1		p1	explicit	3	3	11/4	1/4	3/4	false	false	false	F	0	5	77	start	""	""	false					false	part 1 measure 3	""	T601396:4	2.75	0.25
+T601396	5	p1		p1	explicit	4	4	3/1	1/1	0/1	false	false	false	F	0	5	77	stop	""	""	false					false	part 1 measure 4	""	T601396:5	3.0	1.0
+T601396	6	p1		p1	explicit	5	5	4/1	1/1	0/1	false	false	false	A	0	5	81	start	""	""	false					false	part 1 measure 5	""	T601396:6	4.0	1.0
+T601396	7	p1		p1	explicit	6	6	5/1	1/2	0/1	false	false	false	A	0	5	81	stop	""	""	false					false	part 1 measure 6	""	T601396:7	5.0	0.5
+T601396	8	p1		p1	explicit	6	6	11/2	1/2	1/2	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 6	""	T601396:8	5.5	0.5
+T601396	9	p1		p1	explicit	7	7	6/1	1/1	0/1	false	false	false	G	0	5	79	start	""	""	false					false	part 1 measure 7	""	T601396:9	6.0	1.0
+T601396	10	p1		p1	explicit	8	8	7/1	1/2	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	part 1 measure 8	""	T601396:10	7.0	0.5
+T601396	11	p1		p1	explicit	8	8	15/2	1/2	1/2	false	false	false	G	1	5	80		""	""	false					false	part 1 measure 8	""	T601396:11	7.5	0.5
+T601396	12	p1		p1	explicit	9	9	8/1	1/4	0/1	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 9	""	T601396:12	8.0	0.25
+T601396	13	p1		p1	explicit	9	9	33/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 9	""	T601396:13	8.25	0.125
+T601396	14	p1		p1	explicit	9	9	67/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 9	""	T601396:14	8.375	0.125
+T601396	15	p1		p1	explicit	9	9	17/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 9	""	T601396:15	8.5	0.25
+T601396	16	p1		p1	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 10	""	T601396:16	8.75	0.25
+T601396	17	p1		p1	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 11	""	T601396:17	9.0	1.0
+T601396	18	p1		p1	explicit	12	12	10/1	1/2	0/1	true	false	false						""	""	false					false	part 1 measure 12	""	T601396:18	10.0	0.5
+T601396	19	p1		p1	explicit	12	12	21/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 12	""	T601396:19	10.5	0.25
+T601396	20	p1		p1	explicit	12	12	43/4	1/4	3/4	false	false	false	G	0	5	79	start	""	""	false					false	part 1 measure 12	""	T601396:20	10.75	0.25
+T601396	21	p1		p1	explicit	13	13	11/1	1/1	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	part 1 measure 13	""	T601396:21	11.0	1.0
+T601396	22	p1		p1	explicit	14	14	12/1	1/1	0/1	false	false	false	F	1	5	78	start	""	""	false					false	part 1 measure 14	""	T601396:22	12.0	1.0
+T601396	23	p1		p1	explicit	15	15	13/1	1/4	0/1	false	false	false	F	1	5	78	stop	""	""	false					false	part 1 measure 15	""	T601396:23	13.0	0.25
+T601396	24	p1		p1	explicit	15	15	53/4	1/4	1/4	false	false	false	D	1	5	75		""	""	false					false	part 1 measure 15	""	T601396:24	13.25	0.25
+T601396	25	p1		p1	explicit	15	15	27/2	1/2	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 15	""	T601396:25	13.5	0.5
+T601396	26	p1		p1	explicit	16	16	14/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 16	""	T601396:26	14.0	0.25
+T601396	27	p1		p1	explicit	16	16	57/4	1/4	1/4	false	false	false	A	1	5	82		""	""	false					false	part 1 measure 16	""	T601396:27	14.25	0.25
+T601396	28	p1		p1	explicit	16	16	29/2	1/2	1/2	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 16	""	T601396:28	14.5	0.5
+T601396	29	p1		p1	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 17	""	T601396:29	15.0	0.25
+T601396	30	p1		p1	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 18	""	T601396:30	15.25	1.0
+T601396	31	p1		p1	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 19	""	T601396:31	16.25	1.0
+T601396	32	p1		p1	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 20	""	T601396:32	17.25	1.0
+T601396	33	p1		p1	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 1 measure 21	""	T601396:33	18.25	0.75
+T601396	34	p1		p1	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 22	""	T601396:34	19.0	0.25
+T601396	35	p1		p1	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 23	""	T601396:35	19.25	1.0
+T601396	36	p1		p1	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 24	""	T601396:36	20.25	1.0
+T601396	37	p1		p1	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 25	""	T601396:37	21.25	1.0
+T601396	38	p1		p1	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 26	""	T601396:38	22.25	1.0
+T601396	39	p1		p1	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 27	""	T601396:39	23.25	1.0
+T601396	40	p1		p1	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 28	""	T601396:40	24.25	1.0
+T601396	41	p1		p1	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 29	""	T601396:41	25.25	1.0
+T601396	42	p1		p1	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 1 measure 30	""	T601396:42	26.25	0.75
+T601396	43	p2		p2	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 1	""	T601396:43	0.0	1.0
+T601396	44	p2		p2	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 2	""	T601396:44	1.0	1.0
+T601396	45	p2		p2	explicit	3	3	2/1	1/2	0/1	true	false	false						""	""	false					false	part 2 measure 3	""	T601396:45	2.0	0.5
+T601396	46	p2		p2	explicit	3	3	5/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 3	""	T601396:46	2.5	0.25
+T601396	47	p2		p2	explicit	3	3	11/4	1/4	3/4	false	false	false	C	0	5	72	start	""	""	false					false	part 2 measure 3	""	T601396:47	2.75	0.25
+T601396	48	p2		p2	explicit	4	4	3/1	1/1	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 2 measure 4	""	T601396:48	3.0	1.0
+T601396	49	p2		p2	explicit	5	5	4/1	1/4	0/1	false	false	false	A	0	4	69		""	""	false					false	part 2 measure 5	""	T601396:49	4.0	0.25
+T601396	50	p2		p2	explicit	5	5	17/4	3/4	1/4	false	false	false	C	0	5	72	start	""	""	false					false	part 2 measure 5	""	T601396:50	4.25	0.75
+T601396	51	p2		p2	explicit	6	6	5/1	3/4	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 2 measure 6	""	T601396:51	5.0	0.75
+T601396	52	p2		p2	explicit	6	6	23/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 2 measure 6	""	T601396:52	5.75	0.25
+T601396	53	p2		p2	explicit	7	7	6/1	1/1	0/1	false	false	false	B	-1	4	70		""	""	false					false	part 2 measure 7	""	T601396:53	6.0	1.0
+T601396	54	p2		p2	explicit	8	8	7/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	part 2 measure 8	""	T601396:54	7.0	0.5
+T601396	55	p2		p2	explicit	8	8	15/2	1/2	1/2	false	false	false	E	0	5	76		""	""	false					false	part 2 measure 8	""	T601396:55	7.5	0.5
+T601396	56	p2		p2	explicit	9	9	8/1	1/4	0/1	false	false	false	F	1	5	78		""	""	false					false	part 2 measure 9	""	T601396:56	8.0	0.25
+T601396	57	p2		p2	explicit	9	9	33/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 2 measure 9	""	T601396:57	8.25	0.125
+T601396	58	p2		p2	explicit	9	9	67/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 2 measure 9	""	T601396:58	8.375	0.125
+T601396	59	p2		p2	explicit	9	9	17/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 2 measure 9	""	T601396:59	8.5	0.25
+T601396	60	p2		p2	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 2 measure 10	""	T601396:60	8.75	0.25
+T601396	61	p2		p2	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 11	""	T601396:61	9.0	1.0
+T601396	62	p2		p2	explicit	12	12	10/1	1/2	0/1	true	false	false						""	""	false					false	part 2 measure 12	""	T601396:62	10.0	0.5
+T601396	63	p2		p2	explicit	12	12	21/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 12	""	T601396:63	10.5	0.25
+T601396	64	p2		p2	explicit	12	12	43/4	1/4	3/4	false	false	false	E	0	5	76	start	""	""	false					false	part 2 measure 12	""	T601396:64	10.75	0.25
+T601396	65	p2		p2	explicit	13	13	11/1	1/1	0/1	false	false	false	E	0	5	76	continue	""	""	false					false	part 2 measure 13	""	T601396:65	11.0	1.0
+T601396	66	p2		p2	explicit	14	14	12/1	1/4	0/1	false	false	false	E	0	5	76	stop	""	""	false					false	part 2 measure 14	""	T601396:66	12.0	0.25
+T601396	67	p2		p2	explicit	14	14	49/4	1/4	1/4	false	false	false	A	1	4	70		""	""	false					false	part 2 measure 14	""	T601396:67	12.25	0.25
+T601396	68	p2		p2	explicit	14	14	25/2	1/2	1/2	false	false	false	B	0	4	71	start	""	""	false					false	part 2 measure 14	""	T601396:68	12.5	0.5
+T601396	69	p2		p2	explicit	15	15	13/1	1/2	0/1	false	false	false	B	0	4	71	start	""	""	false					false	part 2 measure 15	""	T601396:69	13.0	0.5
+T601396	70	p2		p2	explicit	15	15	27/2	1/4	1/2	false	false	false	B	0	4	71	stop	""	""	false					false	part 2 measure 15	""	T601396:70	13.5	0.25
+T601396	71	p2		p2	explicit	15	15	55/4	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	part 2 measure 15	""	T601396:71	13.75	0.25
+T601396	72	p2		p2	explicit	16	16	14/1	1/4	0/1	true	false	false						""	""	false					false	part 2 measure 16	""	T601396:72	14.0	0.25
+T601396	73	p2		p2	explicit	16	16	57/4	1/4	1/4	false	false	false	C	1	5	73		""	""	false					false	part 2 measure 16	""	T601396:73	14.25	0.25
+T601396	74	p2		p2	explicit	16	16	29/2	1/2	1/2	false	false	false	D	0	5	74		""	""	false					false	part 2 measure 16	""	T601396:74	14.5	0.5
+T601396	75	p2		p2	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 2 measure 17	""	T601396:75	15.0	0.25
+T601396	76	p2		p2	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 18	""	T601396:76	15.25	1.0
+T601396	77	p2		p2	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 19	""	T601396:77	16.25	1.0
+T601396	78	p2		p2	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 20	""	T601396:78	17.25	1.0
+T601396	79	p2		p2	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 2 measure 21	""	T601396:79	18.25	0.75
+T601396	80	p2		p2	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 2 measure 22	""	T601396:80	19.0	0.25
+T601396	81	p2		p2	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 23	""	T601396:81	19.25	1.0
+T601396	82	p2		p2	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 24	""	T601396:82	20.25	1.0
+T601396	83	p2		p2	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 25	""	T601396:83	21.25	1.0
+T601396	84	p2		p2	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 26	""	T601396:84	22.25	1.0
+T601396	85	p2		p2	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 27	""	T601396:85	23.25	1.0
+T601396	86	p2		p2	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 28	""	T601396:86	24.25	1.0
+T601396	87	p2		p2	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 29	""	T601396:87	25.25	1.0
+T601396	88	p2		p2	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 2 measure 30	""	T601396:88	26.25	0.75
+T601396	89	p3		p3	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 1	""	T601396:89	0.0	1.0
+T601396	90	p3		p3	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 2	""	T601396:90	1.0	1.0
+T601396	91	p3		p3	explicit	3	3	2/1	1/2	0/1	true	false	false						""	""	false					false	part 3 measure 3	""	T601396:91	2.0	0.5
+T601396	92	p3		p3	explicit	3	3	5/2	1/4	1/2	true	false	false						""	""	false					false	part 3 measure 3	""	T601396:92	2.5	0.25
+T601396	93	p3		p3	explicit	3	3	11/4	1/4	3/4	false	false	false	A	0	4	69	start	""	""	false					false	part 3 measure 3	""	T601396:93	2.75	0.25
+T601396	94	p3		p3	explicit	4	4	3/1	1/1	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	part 3 measure 4	""	T601396:94	3.0	1.0
+T601396	95	p3		p3	explicit	5	5	4/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 3 measure 5	""	T601396:95	4.0	0.25
+T601396	96	p3		p3	explicit	5	5	17/4	3/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	part 3 measure 5	""	T601396:96	4.25	0.75
+T601396	97	p3		p3	explicit	6	6	5/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 3 measure 6	""	T601396:97	5.0	0.25
+T601396	98	p3		p3	explicit	6	6	21/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 6	""	T601396:98	5.25	0.25
+T601396	99	p3		p3	explicit	6	6	11/2	3/8	1/2	false	false	false	A	0	4	69		""	""	false					false	part 3 measure 6	""	T601396:99	5.5	0.375
+T601396	100	p3		p3	explicit	6	6	47/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 6	""	T601396:100	5.875	0.125
+T601396	101	p3		p3	explicit	7	7	6/1	1/1	0/1	false	false	false	D	0	4	62		""	""	false					false	part 3 measure 7	""	T601396:101	6.0	1.0
+T601396	102	p3		p3	explicit	8	8	7/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 3 measure 8	""	T601396:102	7.0	0.5
+T601396	103	p3		p3	explicit	8	8	15/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 3 measure 8	""	T601396:103	7.5	0.5
+T601396	104	p3		p3	explicit	9	9	8/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	part 3 measure 9	""	T601396:104	8.0	0.25
+T601396	105	p3		p3	explicit	9	9	33/4	1/8	1/4	false	false	false	G	1	4	68		""	""	false					false	part 3 measure 9	""	T601396:105	8.25	0.125
+T601396	106	p3		p3	explicit	9	9	67/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 3 measure 9	""	T601396:106	8.375	0.125
+T601396	107	p3		p3	explicit	9	9	17/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 3 measure 9	""	T601396:107	8.5	0.25
+T601396	108	p3		p3	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 3 measure 10	""	T601396:108	8.75	0.25
+T601396	109	p3		p3	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 11	""	T601396:109	9.0	1.0
+T601396	110	p3		p3	explicit	12	12	10/1	1/2	0/1	true	false	false						""	""	false					false	part 3 measure 12	""	T601396:110	10.0	0.5
+T601396	111	p3		p3	explicit	12	12	21/2	1/4	1/2	true	false	false						""	""	false					false	part 3 measure 12	""	T601396:111	10.5	0.25
+T601396	112	p3		p3	explicit	12	12	43/4	1/4	3/4	false	false	false	B	0	4	71	start	""	""	false					false	part 3 measure 12	""	T601396:112	10.75	0.25
+T601396	113	p3		p3	explicit	13	13	11/1	1/2	0/1	false	false	false	B	0	4	71	stop	""	""	false					false	part 3 measure 13	""	T601396:113	11.0	0.5
+T601396	114	p3		p3	explicit	13	13	23/2	1/2	1/2	false	false	false	E	0	4	64		""	""	false					false	part 3 measure 13	""	T601396:114	11.5	0.5
+T601396	115	p3		p3	explicit	14	14	12/1	3/8	0/1	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 14	""	T601396:115	12.0	0.375
+T601396	116	p3		p3	explicit	14	14	99/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 3 measure 14	""	T601396:116	12.375	0.125
+T601396	117	p3		p3	explicit	14	14	25/2	1/2	1/2	false	false	false	D	0	4	62	start	""	""	false					false	part 3 measure 14	""	T601396:117	12.5	0.5
+T601396	118	p3		p3	explicit	15	15	13/1	1/4	0/1	false	false	false	D	0	4	62	stop	""	""	false					false	part 3 measure 15	""	T601396:118	13.0	0.25
+T601396	119	p3		p3	explicit	15	15	53/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 15	""	T601396:119	13.25	0.25
+T601396	120	p3		p3	explicit	15	15	27/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 3 measure 15	""	T601396:120	13.5	0.25
+T601396	121	p3		p3	explicit	15	15	55/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 3 measure 15	""	T601396:121	13.75	0.25
+T601396	122	p3		p3	explicit	16	16	14/1	1/4	0/1	true	false	false						""	""	false					false	part 3 measure 16	""	T601396:122	14.0	0.25
+T601396	123	p3		p3	explicit	16	16	57/4	1/4	1/4	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 16	""	T601396:123	14.25	0.25
+T601396	124	p3		p3	explicit	16	16	29/2	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	part 3 measure 16	""	T601396:124	14.5	0.5
+T601396	125	p3		p3	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 3 measure 17	""	T601396:125	15.0	0.25
+T601396	126	p3		p3	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 18	""	T601396:126	15.25	1.0
+T601396	127	p3		p3	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 19	""	T601396:127	16.25	1.0
+T601396	128	p3		p3	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 20	""	T601396:128	17.25	1.0
+T601396	129	p3		p3	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 3 measure 21	""	T601396:129	18.25	0.75
+T601396	130	p3		p3	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 3 measure 22	""	T601396:130	19.0	0.25
+T601396	131	p3		p3	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 23	""	T601396:131	19.25	1.0
+T601396	132	p3		p3	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 24	""	T601396:132	20.25	1.0
+T601396	133	p3		p3	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 25	""	T601396:133	21.25	1.0
+T601396	134	p3		p3	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 26	""	T601396:134	22.25	1.0
+T601396	135	p3		p3	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 27	""	T601396:135	23.25	1.0
+T601396	136	p3		p3	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 28	""	T601396:136	24.25	1.0
+T601396	137	p3		p3	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 3 measure 29	""	T601396:137	25.25	1.0
+T601396	138	p3		p3	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 3 measure 30	""	T601396:138	26.25	0.75
+T601396	139	p4		p4	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 1	""	T601396:139	0.0	1.0
+T601396	140	p4		p4	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 2	""	T601396:140	1.0	1.0
+T601396	141	p4		p4	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 3	""	T601396:141	2.0	1.0
+T601396	142	p4		p4	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 4	""	T601396:142	3.0	1.0
+T601396	143	p4		p4	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 5	""	T601396:143	4.0	1.0
+T601396	144	p4		p4	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 6	""	T601396:144	5.0	1.0
+T601396	145	p4		p4	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 7	""	T601396:145	6.0	1.0
+T601396	146	p4		p4	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 8	""	T601396:146	7.0	1.0
+T601396	147	p4		p4	explicit	9	9	8/1	3/4	0/1	true	false	false						""	""	false					false	part 4 measure 9	""	T601396:147	8.0	0.75
+T601396	148	p4		p4	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 4 measure 10	""	T601396:148	8.75	0.25
+T601396	149	p4		p4	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 11	""	T601396:149	9.0	1.0
+T601396	150	p4		p4	explicit	12	12	10/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 12	""	T601396:150	10.0	1.0
+T601396	151	p4		p4	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 13	""	T601396:151	11.0	1.0
+T601396	152	p4		p4	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 14	""	T601396:152	12.0	1.0
+T601396	153	p4		p4	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 15	""	T601396:153	13.0	1.0
+T601396	154	p4		p4	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 4 measure 16	""	T601396:154	14.0	1.0
+T601396	155	p4		p4	explicit	17	17	15/1	1/8	0/1	false	false	false	F	1	4	66		""	""	false	Was				false	part 4 measure 17	""	T601396:155	15.0	0.125
+T601396	156	p4		p4	explicit	17	17	121/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	part 4 measure 17	""	T601396:156	15.125	0.125
+T601396	157	p4		p4	explicit	18	18	61/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false	mein				false	part 4 measure 18	""	T601396:157	15.25	0.25
+T601396	158	p4		p4	explicit	18	18	31/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false	Gott				false	part 4 measure 18	""	T601396:158	15.5	0.25
+T601396	159	p4		p4	explicit	18	18	63/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false	will,				false	part 4 measure 18	""	T601396:159	15.75	0.25
+T601396	160	p4		p4	explicit	18	18	16/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false	das				false	part 4 measure 18	""	T601396:160	16.0	0.25
+T601396	161	p4		p4	explicit	19	19	65/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false	g'scheh'				false	part 4 measure 19	""	T601396:161	16.25	0.25
+T601396	162	p4		p4	explicit	19	19	33/2	1/4	1/4	false	false	false	C	1	5	73		""	""	false	all				false	part 4 measure 19	""	T601396:162	16.5	0.25
+T601396	163	p4		p4	explicit	19	19	67/4	1/4	1/2	false	false	false	D	0	5	74		""	""	true	zeit,				false	part 4 measure 19	""	T601396:163	16.75	0.25
+T601396	164	p4		p4	explicit	19	19	17/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false	sein				false	part 4 measure 19	""	T601396:164	17.0	0.25
+T601396	165	p4		p4	explicit	20	20	69/4	1/4	0/1	false	false	false	C	1	5	73		""	""	false	Will'				false	part 4 measure 20	""	T601396:165	17.25	0.25
+T601396	166	p4		p4	explicit	20	20	35/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false	der				false	part 4 measure 20	""	T601396:166	17.5	0.25
+T601396	167	p4		p4	explicit	20	20	71/4	1/4	1/2	false	false	false	E	0	5	76		""	""	false	ist				false	part 4 measure 20	""	T601396:167	17.75	0.25
+T601396	168	p4		p4	explicit	20	20	18/1	1/8	3/4	false	false	false	D	0	5	74		""	""	false	der				false	part 4 measure 20	""	T601396:168	18.0	0.125
+T601396	169	p4		p4	explicit	20	20	145/8	1/8	7/8	false	false	false	C	1	5	73		""	""	false					false	part 4 measure 20	""	T601396:169	18.125	0.125
+T601396	170	p4		p4	explicit	21	21	73/4	1/2	0/1	false	false	false	C	1	5	73		""	""	false	be				false	part 4 measure 21	""	T601396:170	18.25	0.5
+T601396	171	p4		p4	explicit	21	21	75/4	1/4	1/2	false	false	false	B	0	4	71		""	""	true	ste;				false	part 4 measure 21	""	T601396:171	18.75	0.25
+T601396	172	p4		p4	explicit	22	22	19/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false	er				false	part 4 measure 22	""	T601396:172	19.0	0.25
+T601396	173	p4		p4	explicit	23	23	77/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false	hilft				false	part 4 measure 23	""	T601396:173	19.25	0.25
+T601396	174	p4		p4	explicit	23	23	39/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false	aus				false	part 4 measure 23	""	T601396:174	19.5	0.25
+T601396	175	p4		p4	explicit	23	23	79/4	1/8	1/2	false	false	false	C	1	5	73		""	""	false	Noth,				false	part 4 measure 23	""	T601396:175	19.75	0.125
+T601396	176	p4		p4	explicit	23	23	159/8	1/8	5/8	false	false	false	B	0	4	71		""	""	false					false	part 4 measure 23	""	T601396:176	19.875	0.125
+T601396	177	p4		p4	explicit	23	23	20/1	1/4	3/4	false	false	false	A	0	4	69		""	""	false	der				false	part 4 measure 23	""	T601396:177	20.0	0.25
+T601396	178	p4		p4	explicit	24	24	81/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false	from-				false	part 4 measure 24	""	T601396:178	20.25	0.25
+T601396	179	p4		p4	explicit	24	24	41/2	1/4	1/4	false	false	false	G	1	4	68		""	""	false	me				false	part 4 measure 24	""	T601396:179	20.5	0.25
+T601396	180	p4		p4	explicit	24	24	83/4	1/4	1/2	false	false	false	A	0	4	69		""	""	true	Gott,				false	part 4 measure 24	""	T601396:180	20.75	0.25
+T601396	181	p4		p4	explicit	24	24	21/1	1/4	3/4	false	false	false	A	0	4	69		""	""	false	und				false	part 4 measure 24	""	T601396:181	21.0	0.25
+T601396	182	p4		p4	explicit	25	25	85/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false	züch				false	part 4 measure 25	""	T601396:182	21.25	0.25
+T601396	183	p4		p4	explicit	25	25	43/2	1/4	1/4	false	false	false	C	1	5	73		""	""	false	ti				false	part 4 measure 25	""	T601396:183	21.5	0.25
+T601396	184	p4		p4	explicit	25	25	87/4	1/4	1/2	false	false	false	D	0	5	74		""	""	false	get				false	part 4 measure 25	""	T601396:184	21.75	0.25
+T601396	185	p4		p4	explicit	25	25	22/1	1/4	3/4	false	false	false	C	1	5	73		""	""	false	mit				false	part 4 measure 25	""	T601396:185	22.0	0.25
+T601396	186	p4		p4	explicit	26	26	89/4	1/2	0/1	false	false	false	B	0	4	71		""	""	false	Ma				false	part 4 measure 26	""	T601396:186	22.25	0.5
+T601396	187	p4		p4	explicit	26	26	91/4	1/4	1/2	false	false	false	C	1	5	73		""	""	true	ßen,				false	part 4 measure 26	""	T601396:187	22.75	0.25
+T601396	188	p4		p4	explicit	26	26	23/1	1/8	3/4	false	false	false	F	1	4	66		""	""	false	Wer				false	part 4 measure 26	""	T601396:188	23.0	0.125
+T601396	189	p4		p4	explicit	26	26	185/8	1/8	7/8	false	false	false	G	0	4	67		""	""	false					false	part 4 measure 26	""	T601396:189	23.125	0.125
+T601396	190	p4		p4	explicit	27	27	93/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false	Gott				false	part 4 measure 27	""	T601396:190	23.25	0.25
+T601396	191	p4		p4	explicit	27	27	47/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false	ver				false	part 4 measure 27	""	T601396:191	23.5	0.25
+T601396	192	p4		p4	explicit	27	27	95/4	1/4	1/2	false	false	false	A	0	4	69		""	""	false	traut,				false	part 4 measure 27	""	T601396:192	23.75	0.25
+T601396	193	p4		p4	explicit	27	27	24/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false	fest				false	part 4 measure 27	""	T601396:193	24.0	0.25
+T601396	194	p4		p4	explicit	28	28	97/4	1/4	0/1	false	false	false	D	0	5	74		""	""	false	auf				false	part 4 measure 28	""	T601396:194	24.25	0.25
+T601396	195	p4		p4	explicit	28	28	49/2	1/4	1/4	false	false	false	C	1	5	73		""	""	false	ihn				false	part 4 measure 28	""	T601396:195	24.5	0.25
+T601396	196	p4		p4	explicit	28	28	99/4	1/4	1/2	false	false	false	D	0	5	74		""	""	true	baut,				false	part 4 measure 28	""	T601396:196	24.75	0.25
+T601396	197	p4		p4	explicit	28	28	25/1	1/4	3/4	false	false	false	D	0	5	74		""	""	false	den				false	part 4 measure 28	""	T601396:197	25.0	0.25
+T601396	198	p4		p4	explicit	29	29	101/4	1/4	0/1	false	false	false	C	1	5	73		""	""	false	will				false	part 4 measure 29	""	T601396:198	25.25	0.25
+T601396	199	p4		p4	explicit	29	29	51/2	1/4	1/4	false	false	false	B	0	4	71		""	""	false	er				false	part 4 measure 29	""	T601396:199	25.5	0.25
+T601396	200	p4		p4	explicit	29	29	103/4	1/4	1/2	false	false	false	E	0	5	76		""	""	false	nicht				false	part 4 measure 29	""	T601396:200	25.75	0.25
+T601396	201	p4		p4	explicit	29	29	26/1	1/8	3/4	false	false	false	D	0	5	74		""	""	false	ver				false	part 4 measure 29	""	T601396:201	26.0	0.125
+T601396	202	p4		p4	explicit	29	29	209/8	1/8	7/8	false	false	false	C	1	5	73		""	""	false					false	part 4 measure 29	""	T601396:202	26.125	0.125
+T601396	203	p4		p4	explicit	30	30	105/4	1/2	0/1	false	false	false	C	1	5	73		""	""	false	las				false	part 4 measure 30	""	T601396:203	26.25	0.5
+T601396	204	p4		p4	explicit	30	30	107/4	1/4	1/2	false	false	false	B	0	4	71		""	""	true	sen.				false	part 4 measure 30	""	T601396:204	26.75	0.25
+T601396	205	p5		p5	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 1	""	T601396:205	0.0	1.0
+T601396	206	p5		p5	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 2	""	T601396:206	1.0	1.0
+T601396	207	p5		p5	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 3	""	T601396:207	2.0	1.0
+T601396	208	p5		p5	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 4	""	T601396:208	3.0	1.0
+T601396	209	p5		p5	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 5	""	T601396:209	4.0	1.0
+T601396	210	p5		p5	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 6	""	T601396:210	5.0	1.0
+T601396	211	p5		p5	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 7	""	T601396:211	6.0	1.0
+T601396	212	p5		p5	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 8	""	T601396:212	7.0	1.0
+T601396	213	p5		p5	explicit	9	9	8/1	3/4	0/1	true	false	false						""	""	false					false	part 5 measure 9	""	T601396:213	8.0	0.75
+T601396	214	p5		p5	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 5 measure 10	""	T601396:214	8.75	0.25
+T601396	215	p5		p5	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 11	""	T601396:215	9.0	1.0
+T601396	216	p5		p5	explicit	12	12	10/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 12	""	T601396:216	10.0	1.0
+T601396	217	p5		p5	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 13	""	T601396:217	11.0	1.0
+T601396	218	p5		p5	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 14	""	T601396:218	12.0	1.0
+T601396	219	p5		p5	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 15	""	T601396:219	13.0	1.0
+T601396	220	p5		p5	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 5 measure 16	""	T601396:220	14.0	1.0
+T601396	221	p5		p5	explicit	17	17	15/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false	Was				false	part 5 measure 17	""	T601396:221	15.0	0.25
+T601396	222	p5		p5	explicit	18	18	61/4	1/4	0/1	false	false	false	D	0	4	62		""	""	false	mein				false	part 5 measure 18	""	T601396:222	15.25	0.25
+T601396	223	p5		p5	explicit	18	18	31/2	1/4	1/4	false	false	false	D	0	4	62		""	""	false	Gott				false	part 5 measure 18	""	T601396:223	15.5	0.25
+T601396	224	p5		p5	explicit	18	18	63/4	1/4	1/2	false	false	false	D	0	4	62		""	""	false	will,				false	part 5 measure 18	""	T601396:224	15.75	0.25
+T601396	225	p5		p5	explicit	18	18	16/1	1/8	3/4	false	false	false	D	0	4	62		""	""	false	das				false	part 5 measure 18	""	T601396:225	16.0	0.125
+T601396	226	p5		p5	explicit	18	18	129/8	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	part 5 measure 18	""	T601396:226	16.125	0.125
+T601396	227	p5		p5	explicit	19	19	65/4	1/8	0/1	false	false	false	F	1	4	66		""	""	false	g'scheh'				false	part 5 measure 19	""	T601396:227	16.25	0.125
+T601396	228	p5		p5	explicit	19	19	131/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	part 5 measure 19	""	T601396:228	16.375	0.125
+T601396	229	p5		p5	explicit	19	19	33/2	1/4	1/4	false	false	false	A	0	4	69		""	""	false	all				false	part 5 measure 19	""	T601396:229	16.5	0.25
+T601396	230	p5		p5	explicit	19	19	67/4	1/4	1/2	false	false	false	A	0	4	69		""	""	true	zeit,				false	part 5 measure 19	""	T601396:230	16.75	0.25
+T601396	231	p5		p5	explicit	19	19	17/1	1/4	3/4	false	false	false	G	1	4	68		""	""	false	sein				false	part 5 measure 19	""	T601396:231	17.0	0.25
+T601396	232	p5		p5	explicit	20	20	69/4	1/4	0/1	false	false	false	A	0	4	69		""	""	false	Will'				false	part 5 measure 20	""	T601396:232	17.25	0.25
+T601396	233	p5		p5	explicit	20	20	35/2	1/8	1/4	false	false	false	G	0	4	67		""	""	false	der				false	part 5 measure 20	""	T601396:233	17.5	0.125
+T601396	234	p5		p5	explicit	20	20	141/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 5 measure 20	""	T601396:234	17.625	0.125
+T601396	235	p5		p5	explicit	20	20	71/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false	ist				false	part 5 measure 20	""	T601396:235	17.75	0.25
+T601396	236	p5		p5	explicit	20	20	18/1	1/4	3/4	false	false	false	B	0	4	71		""	""	false	der				false	part 5 measure 20	""	T601396:236	18.0	0.25
+T601396	237	p5		p5	explicit	21	21	73/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false	be				false	part 5 measure 21	""	T601396:237	18.25	0.25
+T601396	238	p5		p5	explicit	21	21	37/2	1/4	1/4	false	false	false	A	1	4	70		""	""	false					false	part 5 measure 21	""	T601396:238	18.5	0.25
+T601396	239	p5		p5	explicit	21	21	75/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true	ste;				false	part 5 measure 21	""	T601396:239	18.75	0.25
+T601396	240	p5		p5	explicit	22	22	19/1	1/4	0/1	false	false	false	F	1	4	66		""	""	false	er				false	part 5 measure 22	""	T601396:240	19.0	0.25
+T601396	241	p5		p5	explicit	23	23	77/4	1/8	0/1	false	false	false	E	0	4	64		""	""	false	hilft				false	part 5 measure 23	""	T601396:241	19.25	0.125
+T601396	242	p5		p5	explicit	23	23	155/8	1/8	1/8	false	false	false	F	1	4	66		""	""	false					false	part 5 measure 23	""	T601396:242	19.375	0.125
+T601396	243	p5		p5	explicit	23	23	39/2	1/4	1/4	false	false	false	G	1	4	68		""	""	false	aus				false	part 5 measure 23	""	T601396:243	19.5	0.25
+T601396	244	p5		p5	explicit	23	23	79/4	1/4	1/2	false	false	false	G	1	4	68		""	""	false	Noth,				false	part 5 measure 23	""	T601396:244	19.75	0.25
+T601396	245	p5		p5	explicit	23	23	20/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	der				false	part 5 measure 23	""	T601396:245	20.0	0.25
+T601396	246	p5		p5	explicit	24	24	81/4	1/4	0/1	false	false	false	F	1	4	66		""	""	false	from				false	part 5 measure 24	""	T601396:246	20.25	0.25
+T601396	247	p5		p5	explicit	24	24	41/2	1/4	1/4	false	false	false	E	0	4	64		""	""	false	me				false	part 5 measure 24	""	T601396:247	20.5	0.25
+T601396	248	p5		p5	explicit	24	24	83/4	1/4	1/2	false	false	false	E	0	4	64		""	""	true	Gott,				false	part 5 measure 24	""	T601396:248	20.75	0.25
+T601396	249	p5		p5	explicit	24	24	21/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	und				false	part 5 measure 24	""	T601396:249	21.0	0.25
+T601396	250	p5		p5	explicit	25	25	85/4	1/8	0/1	false	false	false	F	1	4	66		""	""	false	züch				false	part 5 measure 25	""	T601396:250	21.25	0.125
+T601396	251	p5		p5	explicit	25	25	171/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	part 5 measure 25	""	T601396:251	21.375	0.125
+T601396	252	p5		p5	explicit	25	25	43/2	1/8	1/4	false	false	false	E	0	4	64		""	""	false	ti				false	part 5 measure 25	""	T601396:252	21.5	0.125
+T601396	253	p5		p5	explicit	25	25	173/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	part 5 measure 25	""	T601396:253	21.625	0.125
+T601396	254	p5		p5	explicit	25	25	87/4	1/4	1/2	false	false	false	D	0	4	62		""	""	false	get				false	part 5 measure 25	""	T601396:254	21.75	0.25
+T601396	255	p5		p5	explicit	25	25	22/1	1/4	3/4	false	false	false	E	0	4	64		""	""	false	mit				false	part 5 measure 25	""	T601396:255	22.0	0.25
+T601396	256	p5		p5	explicit	26	26	89/4	1/4	0/1	false	false	false	F	1	4	66		""	""	false	Ma				false	part 5 measure 26	""	T601396:256	22.25	0.25
+T601396	257	p5		p5	explicit	26	26	45/2	1/8	1/4	false	false	false	G	1	4	68		""	""	false					false	part 5 measure 26	""	T601396:257	22.5	0.125
+T601396	258	p5		p5	explicit	26	26	181/8	1/8	3/8	false	false	false	E	1	4	65		""	""	false					false	part 5 measure 26	""	T601396:258	22.625	0.125
+T601396	259	p5		p5	explicit	26	26	91/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true	ßen.				false	part 5 measure 26	""	T601396:259	22.75	0.25
+T601396	260	p5		p5	explicit	26	26	23/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	Wer				false	part 5 measure 26	""	T601396:260	23.0	0.25
+T601396	261	p5		p5	explicit	27	27	93/4	1/4	0/1	false	false	false	F	1	4	66		""	""	false	Gott				false	part 5 measure 27	""	T601396:261	23.25	0.25
+T601396	262	p5		p5	explicit	27	27	47/2	1/8	1/4	false	false	false	F	1	4	66		""	""	false	ver				false	part 5 measure 27	""	T601396:262	23.5	0.125
+T601396	263	p5		p5	explicit	27	27	189/8	1/8	3/8	false	false	false	E	1	4	65		""	""	false					false	part 5 measure 27	""	T601396:263	23.625	0.125
+T601396	264	p5		p5	explicit	27	27	95/4	1/4	1/2	false	false	false	F	1	4	66		""	""	false	traut,				false	part 5 measure 27	""	T601396:264	23.75	0.25
+T601396	265	p5		p5	explicit	27	27	24/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	fest				false	part 5 measure 27	""	T601396:265	24.0	0.25
+T601396	266	p5		p5	explicit	28	28	97/4	1/4	0/1	false	false	false	E	0	4	64		""	""	false	auf				false	part 5 measure 28	""	T601396:266	24.25	0.25
+T601396	267	p5		p5	explicit	28	28	49/2	1/8	1/4	false	false	false	F	1	4	66		""	""	false	ihn				false	part 5 measure 28	""	T601396:267	24.5	0.125
+T601396	268	p5		p5	explicit	28	28	197/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	part 5 measure 28	""	T601396:268	24.625	0.125
+T601396	269	p5		p5	explicit	28	28	99/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true	baut,				false	part 5 measure 28	""	T601396:269	24.75	0.25
+T601396	270	p5		p5	explicit	28	28	25/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	den				false	part 5 measure 28	""	T601396:270	25.0	0.25
+T601396	271	p5		p5	explicit	29	29	101/4	1/8	0/1	false	false	false	E	0	4	64		""	""	false	will				false	part 5 measure 29	""	T601396:271	25.25	0.125
+T601396	272	p5		p5	explicit	29	29	203/8	1/8	1/8	false	false	false	F	1	4	66		""	""	false					false	part 5 measure 29	""	T601396:272	25.375	0.125
+T601396	273	p5		p5	explicit	29	29	51/2	1/8	1/4	false	false	false	G	1	4	68		""	""	false	er				false	part 5 measure 29	""	T601396:273	25.5	0.125
+T601396	274	p5		p5	explicit	29	29	205/8	1/8	3/8	false	false	false	A	1	4	70		""	""	false					false	part 5 measure 29	""	T601396:274	25.625	0.125
+T601396	275	p5		p5	explicit	29	29	103/4	1/4	1/2	false	false	false	B	0	4	71		""	""	false	nicht				false	part 5 measure 29	""	T601396:275	25.75	0.25
+T601396	276	p5		p5	explicit	29	29	26/1	1/4	3/4	false	false	false	B	0	4	71		""	""	false	ver				false	part 5 measure 29	""	T601396:276	26.0	0.25
+T601396	277	p5		p5	explicit	30	30	105/4	1/4	0/1	false	false	false	B	0	4	71		""	""	false	las				false	part 5 measure 30	""	T601396:277	26.25	0.25
+T601396	278	p5		p5	explicit	30	30	53/2	1/4	1/4	false	false	false	A	1	4	70		""	""	false					false	part 5 measure 30	""	T601396:278	26.5	0.25
+T601396	279	p5		p5	explicit	30	30	107/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true	sen.				false	part 5 measure 30	""	T601396:279	26.75	0.25
+T601396	280	p6		p6	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 1	""	T601396:280	0.0	1.0
+T601396	281	p6		p6	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 2	""	T601396:281	1.0	1.0
+T601396	282	p6		p6	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 3	""	T601396:282	2.0	1.0
+T601396	283	p6		p6	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 4	""	T601396:283	3.0	1.0
+T601396	284	p6		p6	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 5	""	T601396:284	4.0	1.0
+T601396	285	p6		p6	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 6	""	T601396:285	5.0	1.0
+T601396	286	p6		p6	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 7	""	T601396:286	6.0	1.0
+T601396	287	p6		p6	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 8	""	T601396:287	7.0	1.0
+T601396	288	p6		p6	explicit	9	9	8/1	3/4	0/1	true	false	false						""	""	false					false	part 6 measure 9	""	T601396:288	8.0	0.75
+T601396	289	p6		p6	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 6 measure 10	""	T601396:289	8.75	0.25
+T601396	290	p6		p6	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 11	""	T601396:290	9.0	1.0
+T601396	291	p6		p6	explicit	12	12	10/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 12	""	T601396:291	10.0	1.0
+T601396	292	p6		p6	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 13	""	T601396:292	11.0	1.0
+T601396	293	p6		p6	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 14	""	T601396:293	12.0	1.0
+T601396	294	p6		p6	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 15	""	T601396:294	13.0	1.0
+T601396	295	p6		p6	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 6 measure 16	""	T601396:295	14.0	1.0
+T601396	296	p6		p6	explicit	17	17	15/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false	Was				false	part 6 measure 17	""	T601396:296	15.0	0.25
+T601396	297	p6		p6	explicit	18	18	61/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	mein				false	part 6 measure 18	""	T601396:297	15.25	0.25
+T601396	298	p6		p6	explicit	18	18	31/2	1/4	1/4	false	false	false	G	0	3	55		""	""	false	Gott				false	part 6 measure 18	""	T601396:298	15.5	0.25
+T601396	299	p6		p6	explicit	18	18	63/4	1/8	1/2	false	false	false	F	1	3	54		""	""	false	will,				false	part 6 measure 18	""	T601396:299	15.75	0.125
+T601396	300	p6		p6	explicit	18	18	127/8	1/8	5/8	false	false	false	G	0	3	55		""	""	false					false	part 6 measure 18	""	T601396:300	15.875	0.125
+T601396	301	p6		p6	explicit	18	18	16/1	1/8	3/4	false	false	false	A	0	3	57		""	""	false	das				false	part 6 measure 18	""	T601396:301	16.0	0.125
+T601396	302	p6		p6	explicit	18	18	129/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	part 6 measure 18	""	T601396:302	16.125	0.125
+T601396	303	p6		p6	explicit	19	19	65/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	g'scheh'				false	part 6 measure 19	""	T601396:303	16.25	0.25
+T601396	304	p6		p6	explicit	19	19	33/2	1/4	1/4	false	false	false	E	0	4	64		""	""	false	all				false	part 6 measure 19	""	T601396:304	16.5	0.25
+T601396	305	p6		p6	explicit	19	19	67/4	1/4	1/2	false	false	false	F	1	4	66		""	""	true	zeit				false	part 6 measure 19	""	T601396:305	16.75	0.25
+T601396	306	p6		p6	explicit	19	19	17/1	1/8	3/4	false	false	false	E	0	4	64		""	""	false	sein				false	part 6 measure 19	""	T601396:306	17.0	0.125
+T601396	307	p6		p6	explicit	19	19	137/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	part 6 measure 19	""	T601396:307	17.125	0.125
+T601396	308	p6		p6	explicit	20	20	69/4	1/8	0/1	false	false	false	E	0	4	64		""	""	false	Will'				false	part 6 measure 20	""	T601396:308	17.25	0.125
+T601396	309	p6		p6	explicit	20	20	139/8	1/8	1/8	false	false	false	F	1	4	66		""	""	false					false	part 6 measure 20	""	T601396:309	17.375	0.125
+T601396	310	p6		p6	explicit	20	20	35/2	1/4	1/4	false	false	false	G	0	4	67		""	""	false	der				false	part 6 measure 20	""	T601396:310	17.5	0.25
+T601396	311	p6		p6	explicit	20	20	71/4	1/4	1/2	false	false	false	G	0	4	67		""	""	false	ist				false	part 6 measure 20	""	T601396:311	17.75	0.25
+T601396	312	p6		p6	explicit	20	20	18/1	1/4	3/4	false	false	false	F	1	4	66		""	""	false	der				false	part 6 measure 20	""	T601396:312	18.0	0.25
+T601396	313	p6		p6	explicit	21	21	73/4	1/4	0/1	false	false	false	G	0	4	67		""	""	false	be				false	part 6 measure 21	""	T601396:313	18.25	0.25
+T601396	314	p6		p6	explicit	21	21	37/2	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	part 6 measure 21	""	T601396:314	18.5	0.125
+T601396	315	p6		p6	explicit	21	21	149/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 6 measure 21	""	T601396:315	18.625	0.125
+T601396	316	p6		p6	explicit	21	21	75/4	1/4	1/2	false	false	false	D	0	4	62		""	""	true	ste;				false	part 6 measure 21	""	T601396:316	18.75	0.25
+T601396	317	p6		p6	explicit	22	22	19/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false	er				false	part 6 measure 22	""	T601396:317	19.0	0.125
+T601396	318	p6		p6	explicit	22	22	153/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	part 6 measure 22	""	T601396:318	19.125	0.125
+T601396	319	p6		p6	explicit	23	23	77/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false	hilft				false	part 6 measure 23	""	T601396:319	19.25	0.25
+T601396	320	p6		p6	explicit	23	23	39/2	1/8	1/4	false	false	false	E	0	4	64		""	""	false	aus				false	part 6 measure 23	""	T601396:320	19.5	0.125
+T601396	321	p6		p6	explicit	23	23	157/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	part 6 measure 23	""	T601396:321	19.625	0.125
+T601396	322	p6		p6	explicit	23	23	79/4	1/4	1/2	false	false	false	C	1	4	61		""	""	false	Noth,				false	part 6 measure 23	""	T601396:322	19.75	0.25
+T601396	323	p6		p6	explicit	23	23	20/1	1/4	3/4	false	false	false	C	1	4	61		""	""	false	der				false	part 6 measure 23	""	T601396:323	20.0	0.25
+T601396	324	p6		p6	explicit	24	24	81/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false	from				false	part 6 measure 24	""	T601396:324	20.25	0.25
+T601396	325	p6		p6	explicit	24	24	41/2	1/8	1/4	false	false	false	C	1	4	61		""	""	false	me				false	part 6 measure 24	""	T601396:325	20.5	0.125
+T601396	326	p6		p6	explicit	24	24	165/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	part 6 measure 24	""	T601396:326	20.625	0.125
+T601396	327	p6		p6	explicit	24	24	83/4	1/4	1/2	false	false	false	C	1	4	61		""	""	true	Gott,				false	part 6 measure 24	""	T601396:327	20.75	0.25
+T601396	328	p6		p6	explicit	24	24	21/1	1/4	3/4	false	false	false	D	0	4	62		""	""	false	und				false	part 6 measure 24	""	T601396:328	21.0	0.25
+T601396	329	p6		p6	explicit	25	25	85/4	1/8	0/1	false	false	false	D	0	4	62		""	""	false	züch				false	part 6 measure 25	""	T601396:329	21.25	0.125
+T601396	330	p6		p6	explicit	25	25	171/8	1/8	1/8	false	false	false	C	1	4	61		""	""	false					false	part 6 measure 25	""	T601396:330	21.375	0.125
+T601396	331	p6		p6	explicit	25	25	43/2	1/8	1/4	false	false	false	C	1	4	61		""	""	false	ti				false	part 6 measure 25	""	T601396:331	21.5	0.125
+T601396	332	p6		p6	explicit	25	25	173/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	part 6 measure 25	""	T601396:332	21.625	0.125
+T601396	333	p6		p6	explicit	25	25	87/4	1/8	1/2	false	false	false	B	0	3	59		""	""	false	get				false	part 6 measure 25	""	T601396:333	21.75	0.125
+T601396	334	p6		p6	explicit	25	25	175/8	1/8	5/8	false	false	false	A	1	3	58		""	""	false					false	part 6 measure 25	""	T601396:334	21.875	0.125
+T601396	335	p6		p6	explicit	25	25	22/1	1/8	3/4	false	false	false	A	1	3	58		""	""	false	mit				false	part 6 measure 25	""	T601396:335	22.0	0.125
+T601396	336	p6		p6	explicit	25	25	177/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	part 6 measure 25	""	T601396:336	22.125	0.125
+T601396	337	p6		p6	explicit	26	26	89/4	1/8	0/1	false	false	false	F	1	3	54		""	""	false	Ma				false	part 6 measure 26	""	T601396:337	22.25	0.125
+T601396	338	p6		p6	explicit	26	26	179/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false					false	part 6 measure 26	""	T601396:338	22.375	0.125
+T601396	339	p6		p6	explicit	26	26	45/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	part 6 measure 26	""	T601396:339	22.5	0.125
+T601396	340	p6		p6	explicit	26	26	181/8	1/8	3/8	false	false	false	G	1	3	56		""	""	false					false	part 6 measure 26	""	T601396:340	22.625	0.125
+T601396	341	p6		p6	explicit	26	26	91/4	1/4	1/2	false	false	false	A	1	3	58		""	""	true	ßen.				false	part 6 measure 26	""	T601396:341	22.75	0.25
+T601396	342	p6		p6	explicit	26	26	23/1	1/4	3/4	false	false	false	D	0	4	62		""	""	false	Wer				false	part 6 measure 26	""	T601396:342	23.0	0.25
+T601396	343	p6		p6	explicit	27	27	93/4	1/4	0/1	false	false	false	C	1	4	61		""	""	false	Gott				false	part 6 measure 27	""	T601396:343	23.25	0.25
+T601396	344	p6		p6	explicit	27	27	47/2	1/8	1/4	false	false	false	D	0	4	62		""	""	false	ver				false	part 6 measure 27	""	T601396:344	23.5	0.125
+T601396	345	p6		p6	explicit	27	27	189/8	1/8	3/8	false	false	false	B	0	3	59		""	""	false					false	part 6 measure 27	""	T601396:345	23.625	0.125
+T601396	346	p6		p6	explicit	27	27	95/4	1/4	1/2	false	false	false	C	1	4	61		""	""	false	traut,				false	part 6 measure 27	""	T601396:346	23.75	0.25
+T601396	347	p6		p6	explicit	27	27	24/1	1/8	3/4	false	false	false	D	0	4	62		""	""	false	fest				false	part 6 measure 27	""	T601396:347	24.0	0.125
+T601396	348	p6		p6	explicit	27	27	193/8	1/8	7/8	false	false	false	C	1	4	61		""	""	false					false	part 6 measure 27	""	T601396:348	24.125	0.125
+T601396	349	p6		p6	explicit	28	28	97/4	1/4	0/1	false	false	false	B	0	3	59		""	""	false	auf				false	part 6 measure 28	""	T601396:349	24.25	0.25
+T601396	350	p6		p6	explicit	28	28	49/2	1/4	1/4	false	false	false	A	0	3	57		""	""	false	ihn				false	part 6 measure 28	""	T601396:350	24.5	0.25
+T601396	351	p6		p6	explicit	28	28	99/4	1/4	1/2	false	false	false	A	0	3	57		""	""	true	baut,				false	part 6 measure 28	""	T601396:351	24.75	0.25
+T601396	352	p6		p6	explicit	28	28	25/1	1/8	3/4	false	false	false	A	0	3	57		""	""	false	den				false	part 6 measure 28	""	T601396:352	25.0	0.125
+T601396	353	p6		p6	explicit	28	28	201/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	part 6 measure 28	""	T601396:353	25.125	0.125
+T601396	354	p6		p6	explicit	29	29	101/4	1/8	0/1	false	false	false	C	1	4	61		""	""	false	will				false	part 6 measure 29	""	T601396:354	25.25	0.125
+T601396	355	p6		p6	explicit	29	29	203/8	1/8	1/8	false	false	false	D	1	4	63		""	""	false					false	part 6 measure 29	""	T601396:355	25.375	0.125
+T601396	356	p6		p6	explicit	29	29	51/2	1/4	1/4	false	false	false	E	0	4	64		""	""	false	er				false	part 6 measure 29	""	T601396:356	25.5	0.25
+T601396	357	p6		p6	explicit	29	29	103/4	1/8	1/2	false	false	false	B	0	3	59		""	""	false	nicht				false	part 6 measure 29	""	T601396:357	25.75	0.125
+T601396	358	p6		p6	explicit	29	29	207/8	1/8	5/8	false	false	false	C	1	4	61		""	""	false					false	part 6 measure 29	""	T601396:358	25.875	0.125
+T601396	359	p6		p6	explicit	29	29	26/1	1/4	3/4	false	false	false	D	0	4	62		""	""	false	ver				false	part 6 measure 29	""	T601396:359	26.0	0.25
+T601396	360	p6		p6	explicit	30	30	105/4	1/4	0/1	false	false	false	G	1	3	56		""	""	false	las				false	part 6 measure 30	""	T601396:360	26.25	0.25
+T601396	361	p6		p6	explicit	30	30	53/2	1/4	1/4	false	false	false	C	1	4	61		""	""	false					false	part 6 measure 30	""	T601396:361	26.5	0.25
+T601396	362	p6		p6	explicit	30	30	107/4	1/4	1/2	false	false	false	D	1	4	63		""	""	true	sen.				false	part 6 measure 30	""	T601396:362	26.75	0.25
+T601396	363	p7		p7	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 1	""	T601396:363	0.0	1.0
+T601396	364	p7		p7	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 2	""	T601396:364	1.0	1.0
+T601396	365	p7		p7	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 3	""	T601396:365	2.0	1.0
+T601396	366	p7		p7	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 4	""	T601396:366	3.0	1.0
+T601396	367	p7		p7	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 5	""	T601396:367	4.0	1.0
+T601396	368	p7		p7	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 6	""	T601396:368	5.0	1.0
+T601396	369	p7		p7	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 7	""	T601396:369	6.0	1.0
+T601396	370	p7		p7	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 8	""	T601396:370	7.0	1.0
+T601396	371	p7		p7	explicit	9	9	8/1	3/4	0/1	true	false	false						""	""	false					false	part 7 measure 9	""	T601396:371	8.0	0.75
+T601396	372	p7		p7	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 7 measure 10	""	T601396:372	8.75	0.25
+T601396	373	p7		p7	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 11	""	T601396:373	9.0	1.0
+T601396	374	p7		p7	explicit	12	12	10/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 12	""	T601396:374	10.0	1.0
+T601396	375	p7		p7	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 13	""	T601396:375	11.0	1.0
+T601396	376	p7		p7	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 14	""	T601396:376	12.0	1.0
+T601396	377	p7		p7	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 15	""	T601396:377	13.0	1.0
+T601396	378	p7		p7	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 7 measure 16	""	T601396:378	14.0	1.0
+T601396	379	p7		p7	explicit	17	17	15/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false	Was				false	part 7 measure 17	""	T601396:379	15.0	0.25
+T601396	380	p7		p7	explicit	18	18	61/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false	mein				false	part 7 measure 18	""	T601396:380	15.25	0.25
+T601396	381	p7		p7	explicit	18	18	31/2	1/4	1/4	false	false	false	G	0	3	55		""	""	false	Gott				false	part 7 measure 18	""	T601396:381	15.5	0.25
+T601396	382	p7		p7	explicit	18	18	63/4	1/8	1/2	false	false	false	D	0	3	50		""	""	false	will,				false	part 7 measure 18	""	T601396:382	15.75	0.125
+T601396	383	p7		p7	explicit	18	18	127/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	part 7 measure 18	""	T601396:383	15.875	0.125
+T601396	384	p7		p7	explicit	18	18	16/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false	das				false	part 7 measure 18	""	T601396:384	16.0	0.125
+T601396	385	p7		p7	explicit	18	18	129/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false					false	part 7 measure 18	""	T601396:385	16.125	0.125
+T601396	386	p7		p7	explicit	19	19	65/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	g'scheh'				false	part 7 measure 19	""	T601396:386	16.25	0.25
+T601396	387	p7		p7	explicit	19	19	33/2	1/4	1/4	false	false	false	A	0	2	45		""	""	false	all				false	part 7 measure 19	""	T601396:387	16.5	0.25
+T601396	388	p7		p7	explicit	19	19	67/4	1/4	1/2	false	false	false	D	0	3	50		""	""	true	zeit				false	part 7 measure 19	""	T601396:388	16.75	0.25
+T601396	389	p7		p7	explicit	19	19	17/1	1/4	3/4	false	false	false	B	0	2	47		""	""	false	sein				false	part 7 measure 19	""	T601396:389	17.0	0.25
+T601396	390	p7		p7	explicit	20	20	69/4	1/4	0/1	false	false	false	A	0	2	45		""	""	false	Will'				false	part 7 measure 20	""	T601396:390	17.25	0.25
+T601396	391	p7		p7	explicit	20	20	35/2	1/8	1/4	false	false	false	E	0	3	52		""	""	false	der				false	part 7 measure 20	""	T601396:391	17.5	0.125
+T601396	392	p7		p7	explicit	20	20	141/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	part 7 measure 20	""	T601396:392	17.625	0.125
+T601396	393	p7		p7	explicit	20	20	71/4	1/8	1/2	false	false	false	G	0	3	55		""	""	false	ist				false	part 7 measure 20	""	T601396:393	17.75	0.125
+T601396	394	p7		p7	explicit	20	20	143/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	part 7 measure 20	""	T601396:394	17.875	0.125
+T601396	395	p7		p7	explicit	20	20	18/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false	der				false	part 7 measure 20	""	T601396:395	18.0	0.25
+T601396	396	p7		p7	explicit	21	21	73/4	1/4	0/1	false	false	false	E	0	3	52		""	""	false	be				false	part 7 measure 21	""	T601396:396	18.25	0.25
+T601396	397	p7		p7	explicit	21	21	37/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	part 7 measure 21	""	T601396:397	18.5	0.25
+T601396	398	p7		p7	explicit	21	21	75/4	1/4	1/2	false	false	false	B	0	2	47		""	""	true	ste;				false	part 7 measure 21	""	T601396:398	18.75	0.25
+T601396	399	p7		p7	explicit	22	22	19/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false	er				false	part 7 measure 22	""	T601396:399	19.0	0.125
+T601396	400	p7		p7	explicit	22	22	153/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	part 7 measure 22	""	T601396:400	19.125	0.125
+T601396	401	p7		p7	explicit	23	23	77/4	1/8	0/1	false	false	false	G	1	3	56		""	""	false	hilft				false	part 7 measure 23	""	T601396:401	19.25	0.125
+T601396	402	p7		p7	explicit	23	23	155/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	part 7 measure 23	""	T601396:402	19.375	0.125
+T601396	403	p7		p7	explicit	23	23	39/2	1/4	1/4	false	false	false	E	0	3	52		""	""	false	aus				false	part 7 measure 23	""	T601396:403	19.5	0.25
+T601396	404	p7		p7	explicit	23	23	79/4	1/4	1/2	false	false	false	E	1	3	53		""	""	false	Noth,				false	part 7 measure 23	""	T601396:404	19.75	0.25
+T601396	405	p7		p7	explicit	23	23	20/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false	der				false	part 7 measure 23	""	T601396:405	20.0	0.125
+T601396	406	p7		p7	explicit	23	23	161/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	part 7 measure 23	""	T601396:406	20.125	0.125
+T601396	407	p7		p7	explicit	24	24	81/4	1/4	0/1	false	false	false	D	1	3	51		""	""	false	from				false	part 7 measure 24	""	T601396:407	20.25	0.25
+T601396	408	p7		p7	explicit	24	24	41/2	1/4	1/4	false	false	false	E	0	3	52		""	""	false	me				false	part 7 measure 24	""	T601396:408	20.5	0.25
+T601396	409	p7		p7	explicit	24	24	83/4	1/4	1/2	false	false	false	A	0	2	45		""	""	true	Gott,				false	part 7 measure 24	""	T601396:409	20.75	0.25
+T601396	410	p7		p7	explicit	24	24	21/1	1/4	3/4	false	false	false	D	0	3	50		""	""	false	und				false	part 7 measure 24	""	T601396:410	21.0	0.25
+T601396	411	p7		p7	explicit	25	25	85/4	1/4	0/1	false	false	false	G	1	2	44		""	""	false	züch				false	part 7 measure 25	""	T601396:411	21.25	0.25
+T601396	412	p7		p7	explicit	25	25	43/2	1/4	1/4	false	false	false	A	1	2	46		""	""	false	ti				false	part 7 measure 25	""	T601396:412	21.5	0.25
+T601396	413	p7		p7	explicit	25	25	87/4	1/4	1/2	false	false	false	B	0	2	47		""	""	false	get				false	part 7 measure 25	""	T601396:413	21.75	0.25
+T601396	414	p7		p7	explicit	25	25	22/1	1/4	3/4	false	false	false	C	1	3	49		""	""	false	mit				false	part 7 measure 25	""	T601396:414	22.0	0.25
+T601396	415	p7		p7	explicit	26	26	89/4	1/4	0/1	false	false	false	D	0	3	50		""	""	false	Ma				false	part 7 measure 26	""	T601396:415	22.25	0.25
+T601396	416	p7		p7	explicit	26	26	45/2	1/4	1/4	false	false	false	B	0	2	47		""	""	false					false	part 7 measure 26	""	T601396:416	22.5	0.25
+T601396	417	p7		p7	explicit	26	26	91/4	1/4	1/2	false	false	false	F	1	3	54		""	""	true	ßen.				false	part 7 measure 26	""	T601396:417	22.75	0.25
+T601396	418	p7		p7	explicit	26	26	23/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false	Wer				false	part 7 measure 26	""	T601396:418	23.0	0.25
+T601396	419	p7		p7	explicit	27	27	93/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	Gott				false	part 7 measure 27	""	T601396:419	23.25	0.25
+T601396	420	p7		p7	explicit	27	27	47/2	1/4	1/4	false	false	false	G	1	3	56		""	""	false	ver				false	part 7 measure 27	""	T601396:420	23.5	0.25
+T601396	421	p7		p7	explicit	27	27	95/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false	traut,				false	part 7 measure 27	""	T601396:421	23.75	0.25
+T601396	422	p7		p7	explicit	27	27	24/1	1/8	3/4	false	false	false	B	0	3	59		""	""	false	fest				false	part 7 measure 27	""	T601396:422	24.0	0.125
+T601396	423	p7		p7	explicit	27	27	193/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	part 7 measure 27	""	T601396:423	24.125	0.125
+T601396	424	p7		p7	explicit	28	28	97/4	1/4	0/1	false	false	false	G	1	3	56		""	""	false	auf				false	part 7 measure 28	""	T601396:424	24.25	0.25
+T601396	425	p7		p7	explicit	28	28	49/2	1/4	1/4	false	false	false	A	0	3	57		""	""	false	ihn				false	part 7 measure 28	""	T601396:425	24.5	0.25
+T601396	426	p7		p7	explicit	28	28	99/4	1/4	1/2	false	false	false	D	0	3	50		""	""	true	baut,				false	part 7 measure 28	""	T601396:426	24.75	0.25
+T601396	427	p7		p7	explicit	28	28	25/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false	den				false	part 7 measure 28	""	T601396:427	25.0	0.125
+T601396	428	p7		p7	explicit	28	28	201/8	1/8	7/8	false	false	false	G	1	3	56		""	""	false					false	part 7 measure 28	""	T601396:428	25.125	0.125
+T601396	429	p7		p7	explicit	29	29	101/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	will				false	part 7 measure 29	""	T601396:429	25.25	0.25
+T601396	430	p7		p7	explicit	29	29	51/2	1/4	1/4	false	false	false	G	1	3	56		""	""	false	er				false	part 7 measure 29	""	T601396:430	25.5	0.25
+T601396	431	p7		p7	explicit	29	29	103/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false	nicht				false	part 7 measure 29	""	T601396:431	25.75	0.25
+T601396	432	p7		p7	explicit	29	29	26/1	1/4	3/4	false	false	false	F	1	3	54		""	""	false	ver				false	part 7 measure 29	""	T601396:432	26.0	0.25
+T601396	433	p7		p7	explicit	30	30	105/4	1/4	0/1	false	false	false	E	1	3	53		""	""	false	las				false	part 7 measure 30	""	T601396:433	26.25	0.25
+T601396	434	p7		p7	explicit	30	30	53/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false					false	part 7 measure 30	""	T601396:434	26.5	0.25
+T601396	435	p7		p7	explicit	30	30	107/4	1/4	1/2	false	false	false	B	0	2	47		""	""	true	sen.				false	part 7 measure 30	""	T601396:435	26.75	0.25
+T601396	436	p8		p8	explicit	1	1	0/1	1/4	0/1	true	false	false						""	""	false					false	part 8 measure 1	""	T601396:436	0.0	0.25
+T601396	437	p8		p8	explicit	1	1	1/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false	Und				false	part 8 measure 1	""	T601396:437	0.25	0.125
+T601396	438	p8		p8	explicit	1	1	3/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false	er				false	part 8 measure 1	""	T601396:438	0.375	0.125
+T601396	439	p8		p8	explicit	1	1	1/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false	kam				false	part 8 measure 1	""	T601396:439	0.5	0.125
+T601396	440	p8		p8	explicit	1	1	5/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false	zu				false	part 8 measure 1	""	T601396:440	0.625	0.125
+T601396	441	p8		p8	explicit	1	1	3/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false	sei				false	part 8 measure 1	""	T601396:441	0.75	0.125
+T601396	442	p8		p8	explicit	1	1	7/8	1/8	7/8	false	false	false	B	-1	3	58		""	""	false	nen				false	part 8 measure 1	""	T601396:442	0.875	0.125
+T601396	443	p8		p8	explicit	2	2	1/1	1/8	0/1	false	false	false	C	0	4	60		""	""	false	Jün				false	part 8 measure 2	""	T601396:443	1.0	0.125
+T601396	444	p8		p8	explicit	2	2	9/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false	gern,				false	part 8 measure 2	""	T601396:444	1.125	0.125
+T601396	445	p8		p8	explicit	2	2	5/4	1/8	1/4	true	false	false						""	""	false					false	part 8 measure 2	""	T601396:445	1.25	0.125
+T601396	446	p8		p8	explicit	2	2	11/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false	und				false	part 8 measure 2	""	T601396:446	1.375	0.125
+T601396	447	p8		p8	explicit	2	2	3/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false	fand				false	part 8 measure 2	""	T601396:447	1.5	0.125
+T601396	448	p8		p8	explicit	2	2	13/8	1/8	5/8	false	false	false	F	0	3	53		""	""	false	sie				false	part 8 measure 2	""	T601396:448	1.625	0.125
+T601396	449	p8		p8	explicit	2	2	7/4	1/8	3/4	false	false	false	E	0	3	52		""	""	false	schla				false	part 8 measure 2	""	T601396:449	1.75	0.125
+T601396	450	p8		p8	explicit	2	2	15/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false	fend,				false	part 8 measure 2	""	T601396:450	1.875	0.125
+T601396	451	p8		p8	explicit	3	3	2/1	1/8	0/1	true	false	false						""	""	false					false	part 8 measure 3	""	T601396:451	2.0	0.125
+T601396	452	p8		p8	explicit	3	3	17/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false	und				false	part 8 measure 3	""	T601396:452	2.125	0.125
+T601396	453	p8		p8	explicit	3	3	9/4	1/8	1/4	false	false	false	B	-1	3	58		""	""	false	sprach				false	part 8 measure 3	""	T601396:453	2.25	0.125
+T601396	454	p8		p8	explicit	3	3	19/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false	zu				false	part 8 measure 3	""	T601396:454	2.375	0.125
+T601396	455	p8		p8	explicit	3	3	5/2	1/8	1/2	false	false	false	A	0	3	57		""	""	false	ih				false	part 8 measure 3	""	T601396:455	2.5	0.125
+T601396	456	p8		p8	explicit	3	3	21/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false	nen:				false	part 8 measure 3	""	T601396:456	2.625	0.125
+T601396	457	p8		p8	explicit	3	3	11/4	1/4	3/4	true	false	false						""	""	false					false	part 8 measure 3	""	T601396:457	2.75	0.25
+T601396	458	p8		p8	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 4	""	T601396:458	3.0	1.0
+T601396	459	p8		p8	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 5	""	T601396:459	4.0	1.0
+T601396	460	p8		p8	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 6	""	T601396:460	5.0	1.0
+T601396	461	p8		p8	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 7	""	T601396:461	6.0	1.0
+T601396	462	p8		p8	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 8	""	T601396:462	7.0	1.0
+T601396	463	p8		p8	explicit	9	9	8/1	1/2	0/1	true	false	false						""	""	false					false	part 8 measure 9	""	T601396:463	8.0	0.5
+T601396	464	p8		p8	explicit	9	9	17/2	1/4	1/2	true	false	false						""	""	false					false	part 8 measure 9	""	T601396:464	8.5	0.25
+T601396	465	p8		p8	explicit	10	10	35/4	1/8	0/1	true	false	false						""	""	false					false	part 8 measure 10	""	T601396:465	8.75	0.125
+T601396	466	p8		p8	explicit	10	10	71/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false	Zum				false	part 8 measure 10	""	T601396:466	8.875	0.125
+T601396	467	p8		p8	explicit	11	11	9/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false	an				false	part 8 measure 11	""	T601396:467	9.0	0.125
+T601396	468	p8		p8	explicit	11	11	73/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false	dern				false	part 8 measure 11	""	T601396:468	9.125	0.125
+T601396	469	p8		p8	explicit	11	11	37/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false	Mal				false	part 8 measure 11	""	T601396:469	9.25	0.125
+T601396	470	p8		p8	explicit	11	11	75/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false	ging				false	part 8 measure 11	""	T601396:470	9.375	0.0625
+T601396	471	p8		p8	explicit	11	11	151/16	1/16	7/16	false	false	false	B	0	3	59		""	""	false	er				false	part 8 measure 11	""	T601396:471	9.4375	0.0625
+T601396	472	p8		p8	explicit	11	11	19/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false	hin,				false	part 8 measure 11	""	T601396:472	9.5	0.125
+T601396	473	p8		p8	explicit	11	11	77/8	1/8	5/8	true	false	false						""	""	false					false	part 8 measure 11	""	T601396:473	9.625	0.125
+T601396	474	p8		p8	explicit	11	11	39/4	1/4	3/4	false	false	false	D	1	4	63	start	""	""	false	be				false	part 8 measure 11	""	T601396:474	9.75	0.25
+T601396	475	p8		p8	explicit	12	12	10/1	1/8	0/1	false	false	false	D	1	4	63	stop	""	""	false					false	part 8 measure 12	""	T601396:475	10.0	0.125
+T601396	476	p8		p8	explicit	12	12	81/8	1/8	1/8	false	false	false	D	1	4	63		""	""	false	te				false	part 8 measure 12	""	T601396:476	10.125	0.125
+T601396	477	p8		p8	explicit	12	12	41/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false	te,				false	part 8 measure 12	""	T601396:477	10.25	0.125
+T601396	478	p8		p8	explicit	12	12	83/8	1/8	3/8	false	false	false	F	1	4	66		""	""	false	und				false	part 8 measure 12	""	T601396:478	10.375	0.125
+T601396	479	p8		p8	explicit	12	12	21/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false	sprach:				false	part 8 measure 12	""	T601396:479	10.5	0.25
+T601396	480	p8		p8	explicit	12	12	43/4	1/4	3/4	true	false	false						""	""	false					false	part 8 measure 12	""	T601396:480	10.75	0.25
+T601396	481	p8		p8	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 13	""	T601396:481	11.0	1.0
+T601396	482	p8		p8	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 14	""	T601396:482	12.0	1.0
+T601396	483	p8		p8	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 15	""	T601396:483	13.0	1.0
+T601396	484	p8		p8	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 16	""	T601396:484	14.0	1.0
+T601396	485	p8		p8	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 8 measure 17	""	T601396:485	15.0	0.25
+T601396	486	p8		p8	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 18	""	T601396:486	15.25	1.0
+T601396	487	p8		p8	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 19	""	T601396:487	16.25	1.0
+T601396	488	p8		p8	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 20	""	T601396:488	17.25	1.0
+T601396	489	p8		p8	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 8 measure 21	""	T601396:489	18.25	0.75
+T601396	490	p8		p8	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 8 measure 22	""	T601396:490	19.0	0.25
+T601396	491	p8		p8	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 23	""	T601396:491	19.25	1.0
+T601396	492	p8		p8	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 24	""	T601396:492	20.25	1.0
+T601396	493	p8		p8	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 25	""	T601396:493	21.25	1.0
+T601396	494	p8		p8	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 26	""	T601396:494	22.25	1.0
+T601396	495	p8		p8	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 27	""	T601396:495	23.25	1.0
+T601396	496	p8		p8	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 28	""	T601396:496	24.25	1.0
+T601396	497	p8		p8	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 8 measure 29	""	T601396:497	25.25	1.0
+T601396	498	p8		p8	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 8 measure 30	""	T601396:498	26.25	0.75
+T601396	499	p9		p9	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 1	""	T601396:499	0.0	1.0
+T601396	500	p9		p9	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 2	""	T601396:500	1.0	1.0
+T601396	501	p9		p9	explicit	3	3	2/1	1/2	0/1	true	false	false						""	""	false					false	part 9 measure 3	""	T601396:501	2.0	0.5
+T601396	502	p9		p9	explicit	3	3	5/2	1/4	1/2	true	false	false						""	""	false					false	part 9 measure 3	""	T601396:502	2.5	0.25
+T601396	503	p9		p9	explicit	3	3	11/4	1/8	3/4	true	false	false						""	""	false					false	part 9 measure 3	""	T601396:503	2.75	0.125
+T601396	504	p9		p9	explicit	3	3	23/8	1/16	7/8	false	false	false	C	0	3	48		""	""	false	Kön				false	part 9 measure 3	""	T601396:504	2.875	0.0625
+T601396	505	p9		p9	explicit	3	3	47/16	1/16	15/16	false	false	false	C	0	3	48		""	""	false	net				false	part 9 measure 3	""	T601396:505	2.9375	0.0625
+T601396	506	p9		p9	explicit	4	4	3/1	1/8	0/1	false	false	false	F	0	3	53		""	""	false	ihr				false	part 9 measure 4	""	T601396:506	3.0	0.125
+T601396	507	p9		p9	explicit	4	4	25/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false	denn				false	part 9 measure 4	""	T601396:507	3.125	0.125
+T601396	508	p9		p9	explicit	4	4	13/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false	nicht				false	part 9 measure 4	""	T601396:508	3.25	0.125
+T601396	509	p9		p9	explicit	4	4	27/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false	ei				false	part 9 measure 4	""	T601396:509	3.375	0.0625
+T601396	510	p9		p9	explicit	4	4	55/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false	ne				false	part 9 measure 4	""	T601396:510	3.4375	0.0625
+T601396	511	p9		p9	explicit	4	4	7/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false	Stun				false	part 9 measure 4	""	T601396:511	3.5	0.125
+T601396	512	p9		p9	explicit	4	4	29/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false	de				false	part 9 measure 4	""	T601396:512	3.625	0.125
+T601396	513	p9		p9	explicit	4	4	15/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false	mit				false	part 9 measure 4	""	T601396:513	3.75	0.125
+T601396	514	p9		p9	explicit	4	4	31/8	1/8	7/8	false	false	false	F	0	3	53		""	""	false	mir				false	part 9 measure 4	""	T601396:514	3.875	0.125
+T601396	515	p9		p9	explicit	5	5	4/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false	wa				false	part 9 measure 5	""	T601396:515	4.0	0.125
+T601396	516	p9		p9	explicit	5	5	33/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false	chen?				false	part 9 measure 5	""	T601396:516	4.125	0.125
+T601396	517	p9		p9	explicit	5	5	17/4	1/4	1/4	true	false	false						""	""	false					false	part 9 measure 5	""	T601396:517	4.25	0.25
+T601396	518	p9		p9	explicit	5	5	9/2	1/8	1/2	false	false	false	E	-1	4	63		""	""	false	Wa				false	part 9 measure 5	""	T601396:518	4.5	0.125
+T601396	519	p9		p9	explicit	5	5	37/8	1/8	5/8	false	false	false	C	0	4	60		""	""	false	chet				false	part 9 measure 5	""	T601396:519	4.625	0.125
+T601396	520	p9		p9	explicit	5	5	19/4	1/8	3/4	true	false	false						""	""	false					false	part 9 measure 5	""	T601396:520	4.75	0.125
+T601396	521	p9		p9	explicit	5	5	39/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false	und				false	part 9 measure 5	""	T601396:521	4.875	0.125
+T601396	522	p9		p9	explicit	6	6	5/1	1/8	0/1	false	false	false	F	1	3	54		""	""	false	be				false	part 9 measure 6	""	T601396:522	5.0	0.125
+T601396	523	p9		p9	explicit	6	6	41/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false	tet,				false	part 9 measure 6	""	T601396:523	5.125	0.125
+T601396	524	p9		p9	explicit	6	6	21/4	1/8	1/4	true	false	false						""	""	false					false	part 9 measure 6	""	T601396:524	5.25	0.125
+T601396	525	p9		p9	explicit	6	6	43/8	1/16	3/8	false	false	false	A	0	3	57		""	""	false	dass				false	part 9 measure 6	""	T601396:525	5.375	0.0625
+T601396	526	p9		p9	explicit	6	6	87/16	1/16	7/16	false	false	false	B	-1	3	58		""	""	false	ihr				false	part 9 measure 6	""	T601396:526	5.4375	0.0625
+T601396	527	p9		p9	explicit	6	6	11/2	1/8	1/2	false	false	false	C	0	4	60		""	""	false	nicht				false	part 9 measure 6	""	T601396:527	5.5	0.125
+T601396	528	p9		p9	explicit	6	6	45/8	1/8	5/8	false	false	false	C	0	3	48		""	""	false	in				false	part 9 measure 6	""	T601396:528	5.625	0.125
+T601396	529	p9		p9	explicit	6	6	23/4	1/8	3/4	false	false	false	E	-1	3	51		""	""	false	An				false	part 9 measure 6	""	T601396:529	5.75	0.125
+T601396	530	p9		p9	explicit	6	6	47/8	1/16	7/8	false	false	false	E	-1	3	51		""	""	false	fech				false	part 9 measure 6	""	T601396:530	5.875	0.0625
+T601396	531	p9		p9	explicit	6	6	95/16	1/16	15/16	false	false	false	D	0	3	50		""	""	false	tung				false	part 9 measure 6	""	T601396:531	5.9375	0.0625
+T601396	532	p9		p9	explicit	7	7	6/1	1/8	0/1	false	false	false	B	-1	2	46		""	""	false	fal				false	part 9 measure 7	""	T601396:532	6.0	0.125
+T601396	533	p9		p9	explicit	7	7	49/8	1/8	1/8	false	false	false	B	-1	2	46		""	""	false	let.				false	part 9 measure 7	""	T601396:533	6.125	0.125
+T601396	534	p9		p9	explicit	7	7	25/4	1/4	1/4	true	false	false						""	""	false					false	part 9 measure 7	""	T601396:534	6.25	0.25
+T601396	535	p9		p9	explicit	7	7	13/2	1/8	1/2	true	false	false						""	""	false					false	part 9 measure 7	""	T601396:535	6.5	0.125
+T601396	536	p9		p9	explicit	7	7	53/8	1/8	5/8	false	false	false	D	0	3	50		""	""	false	Der				false	part 9 measure 7	""	T601396:536	6.625	0.125
+T601396	537	p9		p9	explicit	7	7	27/4	1/8	3/4	false	false	false	G	0	3	55		""	""	false	Geist				false	part 9 measure 7	""	T601396:537	6.75	0.125
+T601396	538	p9		p9	explicit	7	7	55/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false	ist				false	part 9 measure 7	""	T601396:538	6.875	0.125
+T601396	539	p9		p9	explicit	8	8	7/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false	wil				false	part 9 measure 8	""	T601396:539	7.0	0.125
+T601396	540	p9		p9	explicit	8	8	57/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false	lig,				false	part 9 measure 8	""	T601396:540	7.125	0.125
+T601396	541	p9		p9	explicit	8	8	29/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false	a				false	part 9 measure 8	""	T601396:541	7.25	0.125
+T601396	542	p9		p9	explicit	8	8	59/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false	ber				false	part 9 measure 8	""	T601396:542	7.375	0.125
+T601396	543	p9		p9	explicit	8	8	15/2	1/8	1/2	true	false	false						""	""	false					false	part 9 measure 8	""	T601396:543	7.5	0.125
+T601396	544	p9		p9	explicit	8	8	61/8	1/8	5/8	false	false	false	B	0	3	59		""	""	false	das				false	part 9 measure 8	""	T601396:544	7.625	0.125
+T601396	545	p9		p9	explicit	8	8	31/4	1/8	3/4	false	false	false	G	1	3	56		""	""	false	Fleisch				false	part 9 measure 8	""	T601396:545	7.75	0.125
+T601396	546	p9		p9	explicit	8	8	63/8	1/8	7/8	false	false	false	C	0	4	60		""	""	false	ist				false	part 9 measure 8	""	T601396:546	7.875	0.125
+T601396	547	p9		p9	explicit	9	9	8/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false	schwach.				false	part 9 measure 9	""	T601396:547	8.0	0.25
+T601396	548	p9		p9	explicit	9	9	33/4	1/2	1/4	true	false	false						""	""	false					false	part 9 measure 9	""	T601396:548	8.25	0.5
+T601396	549	p9		p9	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 9 measure 10	""	T601396:549	8.75	0.25
+T601396	550	p9		p9	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 11	""	T601396:550	9.0	1.0
+T601396	551	p9		p9	explicit	12	12	10/1	1/2	0/1	true	false	false						""	""	false					false	part 9 measure 12	""	T601396:551	10.0	0.5
+T601396	552	p9		p9	explicit	12	12	21/2	1/4	1/2	true	false	false						""	""	false					false	part 9 measure 12	""	T601396:552	10.5	0.25
+T601396	553	p9		p9	explicit	12	12	43/4	1/8	3/4	true	false	false						""	""	false					false	part 9 measure 12	""	T601396:553	10.75	0.125
+T601396	554	p9		p9	explicit	12	12	87/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false	Mein				false	part 9 measure 12	""	T601396:554	10.875	0.125
+T601396	555	p9		p9	explicit	13	13	11/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false	Va				false	part 9 measure 13	""	T601396:555	11.0	0.125
+T601396	556	p9		p9	explicit	13	13	89/8	1/8	1/8	false	false	false	G	0	3	55		""	""	false	ter,				false	part 9 measure 13	""	T601396:556	11.125	0.125
+T601396	557	p9		p9	explicit	13	13	45/4	1/8	1/4	true	false	false						""	""	false					false	part 9 measure 13	""	T601396:557	11.25	0.125
+T601396	558	p9		p9	explicit	13	13	91/8	1/16	3/8	false	false	false	E	0	4	64		""	""	false	ist's				false	part 9 measure 13	""	T601396:558	11.375	0.0625
+T601396	559	p9		p9	explicit	13	13	183/16	1/16	7/16	false	false	false	C	1	4	61		""	""	false	nicht				false	part 9 measure 13	""	T601396:559	11.4375	0.0625
+T601396	560	p9		p9	explicit	13	13	23/2	1/8	1/2	false	false	false	A	1	3	58		""	""	false	mög				false	part 9 measure 13	""	T601396:560	11.5	0.125
+T601396	561	p9		p9	explicit	13	13	93/8	1/8	5/8	false	false	false	A	1	3	58		""	""	false	lich,				false	part 9 measure 13	""	T601396:561	11.625	0.125
+T601396	562	p9		p9	explicit	13	13	47/4	1/8	3/4	true	false	false						""	""	false					false	part 9 measure 13	""	T601396:562	11.75	0.125
+T601396	563	p9		p9	explicit	13	13	95/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false	dass				false	part 9 measure 13	""	T601396:563	11.875	0.125
+T601396	564	p9		p9	explicit	14	14	12/1	1/8	0/1	false	false	false	C	1	4	61		""	""	false	die				false	part 9 measure 14	""	T601396:564	12.0	0.125
+T601396	565	p9		p9	explicit	14	14	97/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false	ser				false	part 9 measure 14	""	T601396:565	12.125	0.125
+T601396	566	p9		p9	explicit	14	14	49/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false	Kelch				false	part 9 measure 14	""	T601396:566	12.25	0.125
+T601396	567	p9		p9	explicit	14	14	99/8	1/16	3/8	false	false	false	D	0	4	62		""	""	false	von				false	part 9 measure 14	""	T601396:567	12.375	0.0625
+T601396	568	p9		p9	explicit	14	14	199/16	1/16	7/16	false	false	false	C	1	4	61		""	""	false	mir				false	part 9 measure 14	""	T601396:568	12.4375	0.0625
+T601396	569	p9		p9	explicit	14	14	25/2	1/8	1/2	false	false	false	D	0	4	62		""	""	false	ge				false	part 9 measure 14	""	T601396:569	12.5	0.125
+T601396	570	p9		p9	explicit	14	14	101/8	1/8	5/8	false	false	false	D	0	4	62		""	""	false	he,				false	part 9 measure 14	""	T601396:570	12.625	0.125
+T601396	571	p9		p9	explicit	14	14	51/4	1/8	3/4	true	false	false						""	""	false					false	part 9 measure 14	""	T601396:571	12.75	0.125
+T601396	572	p9		p9	explicit	14	14	103/8	1/8	7/8	false	false	false	B	0	2	47		""	""	false	ich				false	part 9 measure 14	""	T601396:572	12.875	0.125
+T601396	573	p9		p9	explicit	15	15	13/1	1/8	0/1	false	false	false	F	1	3	54		""	""	false	trin				false	part 9 measure 15	""	T601396:573	13.0	0.125
+T601396	574	p9		p9	explicit	15	15	105/8	1/16	1/8	false	false	false	F	1	3	54		""	""	false	ke				false	part 9 measure 15	""	T601396:574	13.125	0.0625
+T601396	575	p9		p9	explicit	15	15	211/16	1/16	3/16	false	false	false	G	0	3	55		""	""	false	ihn				false	part 9 measure 15	""	T601396:575	13.1875	0.0625
+T601396	576	p9		p9	explicit	15	15	53/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false	denn;				false	part 9 measure 15	""	T601396:576	13.25	0.125
+T601396	577	p9		p9	explicit	15	15	107/8	1/8	3/8	true	false	false						""	""	false					false	part 9 measure 15	""	T601396:577	13.375	0.125
+T601396	578	p9		p9	explicit	15	15	27/2	1/8	1/2	true	false	false						""	""	false					false	part 9 measure 15	""	T601396:578	13.5	0.125
+T601396	579	p9		p9	explicit	15	15	109/8	1/16	5/8	false	false	false	G	0	3	55		""	""	false	so				false	part 9 measure 15	""	T601396:579	13.625	0.0625
+T601396	580	p9		p9	explicit	15	15	219/16	1/16	11/16	false	false	false	E	0	3	52		""	""	false	ge				false	part 9 measure 15	""	T601396:580	13.6875	0.0625
+T601396	581	p9		p9	explicit	15	15	55/4	1/8	3/4	false	false	false	A	1	3	58		""	""	false	sche				false	part 9 measure 15	""	T601396:581	13.75	0.125
+T601396	582	p9		p9	explicit	15	15	111/8	1/16	7/8	false	false	false	A	1	3	58		""	""	false	he				false	part 9 measure 15	""	T601396:582	13.875	0.0625
+T601396	583	p9		p9	explicit	15	15	223/16	1/16	15/16	false	false	false	D	0	4	62		""	""	false	dein				false	part 9 measure 15	""	T601396:583	13.9375	0.0625
+T601396	584	p9		p9	explicit	16	16	14/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false	Wil				false	part 9 measure 16	""	T601396:584	14.0	0.125
+T601396	585	p9		p9	explicit	16	16	113/8	1/8	1/8	false	false	false	B	0	3	59		""	""	false	le.				false	part 9 measure 16	""	T601396:585	14.125	0.125
+T601396	586	p9		p9	explicit	16	16	57/4	1/4	1/4	true	false	false						""	""	false					false	part 9 measure 16	""	T601396:586	14.25	0.25
+T601396	587	p9		p9	explicit	16	16	29/2	1/2	1/2	true	false	false						""	""	false					false	part 9 measure 16	""	T601396:587	14.5	0.5
+T601396	588	p9		p9	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 9 measure 17	""	T601396:588	15.0	0.25
+T601396	589	p9		p9	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 18	""	T601396:589	15.25	1.0
+T601396	590	p9		p9	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 19	""	T601396:590	16.25	1.0
+T601396	591	p9		p9	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 20	""	T601396:591	17.25	1.0
+T601396	592	p9		p9	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 9 measure 21	""	T601396:592	18.25	0.75
+T601396	593	p9		p9	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 9 measure 22	""	T601396:593	19.0	0.25
+T601396	594	p9		p9	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 23	""	T601396:594	19.25	1.0
+T601396	595	p9		p9	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 24	""	T601396:595	20.25	1.0
+T601396	596	p9		p9	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 25	""	T601396:596	21.25	1.0
+T601396	597	p9		p9	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 26	""	T601396:597	22.25	1.0
+T601396	598	p9		p9	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 27	""	T601396:598	23.25	1.0
+T601396	599	p9		p9	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 28	""	T601396:599	24.25	1.0
+T601396	600	p9		p9	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 9 measure 29	""	T601396:600	25.25	1.0
+T601396	601	p9		p9	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 9 measure 30	""	T601396:601	26.25	0.75
+T601396	602	p10		p10	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 1	""	T601396:602	0.0	1.0
+T601396	603	p10		p10	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 2	""	T601396:603	1.0	1.0
+T601396	604	p10		p10	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 3	""	T601396:604	2.0	1.0
+T601396	605	p10		p10	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 4	""	T601396:605	3.0	1.0
+T601396	606	p10		p10	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 5	""	T601396:606	4.0	1.0
+T601396	607	p10		p10	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 6	""	T601396:607	5.0	1.0
+T601396	608	p10		p10	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 7	""	T601396:608	6.0	1.0
+T601396	609	p10		p10	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 8	""	T601396:609	7.0	1.0
+T601396	610	p10		p10	explicit	9	9	8/1	3/4	0/1	true	false	false						""	""	false					false	part 10 measure 9	""	T601396:610	8.0	0.75
+T601396	611	p10		p10	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 10 measure 10	""	T601396:611	8.75	0.25
+T601396	612	p10		p10	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 11	""	T601396:612	9.0	1.0
+T601396	613	p10		p10	explicit	12	12	10/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 12	""	T601396:613	10.0	1.0
+T601396	614	p10		p10	explicit	13	13	11/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 13	""	T601396:614	11.0	1.0
+T601396	615	p10		p10	explicit	14	14	12/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 14	""	T601396:615	12.0	1.0
+T601396	616	p10		p10	explicit	15	15	13/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 15	""	T601396:616	13.0	1.0
+T601396	617	p10		p10	explicit	16	16	14/1	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 16	""	T601396:617	14.0	1.0
+T601396	618	p10		p10	explicit	17	17	15/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false	5 6				false	part 10 measure 17	""	T601396:618	15.0	0.25
+T601396	619	p10		p10	explicit	18	18	61/4	1/4	0/1	false	false	false	F	1	3	54		""	""	false	6				false	part 10 measure 18	""	T601396:619	15.25	0.25
+T601396	620	p10		p10	explicit	18	18	31/2	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 10 measure 18	""	T601396:620	15.5	0.25
+T601396	621	p10		p10	explicit	18	18	63/4	1/8	1/2	false	false	false	D	0	3	50		""	""	false					false	part 10 measure 18	""	T601396:621	15.75	0.125
+T601396	622	p10		p10	explicit	18	18	127/8	1/8	5/8	false	false	false	E	0	3	52		""	""	false					false	part 10 measure 18	""	T601396:622	15.875	0.125
+T601396	623	p10		p10	explicit	18	18	16/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false	6				false	part 10 measure 18	""	T601396:623	16.0	0.125
+T601396	624	p10		p10	explicit	18	18	129/8	1/8	7/8	false	false	false	G	0	3	55		""	""	false	6				false	part 10 measure 18	""	T601396:624	16.125	0.125
+T601396	625	p10		p10	explicit	19	19	65/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	6				false	part 10 measure 19	""	T601396:625	16.25	0.25
+T601396	626	p10		p10	explicit	19	19	33/2	1/4	1/4	false	false	false	A	0	2	45		""	""	false	5				false	part 10 measure 19	""	T601396:626	16.5	0.25
+T601396	627	p10		p10	explicit	19	19	67/4	1/4	1/2	false	false	false	D	0	3	50		""	""	true					false	part 10 measure 19	""	T601396:627	16.75	0.25
+T601396	628	p10		p10	explicit	19	19	17/1	1/4	3/4	false	false	false	B	0	2	47		""	""	false	&				false	part 10 measure 19	""	T601396:628	17.0	0.25
+T601396	629	p10		p10	explicit	20	20	69/4	1/4	0/1	false	false	false	A	0	2	45		""	""	false					false	part 10 measure 20	""	T601396:629	17.25	0.25
+T601396	630	p10		p10	explicit	20	20	35/2	1/8	1/4	false	false	false	E	0	3	52		""	""	false	Q				false	part 10 measure 20	""	T601396:630	17.5	0.125
+T601396	631	p10		p10	explicit	20	20	141/8	1/8	3/8	false	false	false	F	1	3	54		""	""	false					false	part 10 measure 20	""	T601396:631	17.625	0.125
+T601396	632	p10		p10	explicit	20	20	71/4	1/8	1/2	false	false	false	G	0	3	55		""	""	false	6				false	part 10 measure 20	""	T601396:632	17.75	0.125
+T601396	633	p10		p10	explicit	20	20	143/8	1/8	5/8	false	false	false	A	0	3	57		""	""	false					false	part 10 measure 20	""	T601396:633	17.875	0.125
+T601396	634	p10		p10	explicit	20	20	18/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	part 10 measure 20	""	T601396:634	18.0	0.25
+T601396	635	p10		p10	explicit	21	21	73/4	1/4	0/1	false	false	false	E	0	3	52		""	""	false	6				false	part 10 measure 21	""	T601396:635	18.25	0.25
+T601396	636	p10		p10	explicit	21	21	37/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false	#				false	part 10 measure 21	""	T601396:636	18.5	0.25
+T601396	637	p10		p10	explicit	21	21	75/4	1/4	1/2	false	false	false	B	0	2	47		""	""	true					false	part 10 measure 21	""	T601396:637	18.75	0.25
+T601396	638	p10		p10	explicit	22	22	19/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	part 10 measure 22	""	T601396:638	19.0	0.125
+T601396	639	p10		p10	explicit	22	22	153/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	part 10 measure 22	""	T601396:639	19.125	0.125
+T601396	640	p10		p10	explicit	23	23	77/4	1/8	0/1	false	false	false	G	1	3	56		""	""	false	6				false	part 10 measure 23	""	T601396:640	19.25	0.125
+T601396	641	p10		p10	explicit	23	23	155/8	1/8	1/8	false	false	false	F	1	3	54		""	""	false					false	part 10 measure 23	""	T601396:641	19.375	0.125
+T601396	642	p10		p10	explicit	23	23	39/2	1/4	1/4	false	false	false	E	0	3	52		""	""	false	8 7				false	part 10 measure 23	""	T601396:642	19.5	0.25
+T601396	643	p10		p10	explicit	23	23	79/4	1/4	1/2	false	false	false	E	1	3	53		""	""	false	6 5				false	part 10 measure 23	""	T601396:643	19.75	0.25
+T601396	644	p10		p10	explicit	23	23	20/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false					false	part 10 measure 23	""	T601396:644	20.0	0.125
+T601396	645	p10		p10	explicit	23	23	161/8	1/8	7/8	false	false	false	E	0	3	52		""	""	false					false	part 10 measure 23	""	T601396:645	20.125	0.125
+T601396	646	p10		p10	explicit	24	24	81/4	1/4	0/1	false	false	false	D	1	3	51		""	""	false	6				false	part 10 measure 24	""	T601396:646	20.25	0.25
+T601396	647	p10		p10	explicit	24	24	41/2	1/4	1/4	false	false	false	E	0	3	52		""	""	false	6 7				false	part 10 measure 24	""	T601396:647	20.5	0.25
+T601396	648	p10		p10	explicit	24	24	83/4	1/4	1/2	false	false	false	A	0	2	45		""	""	true					false	part 10 measure 24	""	T601396:648	20.75	0.25
+T601396	649	p10		p10	explicit	24	24	21/1	1/4	3/4	false	false	false	D	0	3	50		""	""	false					false	part 10 measure 24	""	T601396:649	21.0	0.25
+T601396	650	p10		p10	explicit	25	25	85/4	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 25	""	T601396:650	21.25	1.0
+T601396	651	p10		p10	explicit	26	26	89/4	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 26	""	T601396:651	22.25	1.0
+T601396	652	p10		p10	explicit	27	27	93/4	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 27	""	T601396:652	23.25	1.0
+T601396	653	p10		p10	explicit	28	28	97/4	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 28	""	T601396:653	24.25	1.0
+T601396	654	p10		p10	explicit	29	29	101/4	1/1	0/1	true	false	false						""	""	false					false	part 10 measure 29	""	T601396:654	25.25	1.0
+T601396	655	p10		p10	explicit	30	30	105/4	3/4	0/1	true	false	false						""	""	false					false	part 10 measure 30	""	T601396:655	26.25	0.75
+T601396	656	p11		p11	explicit	1	1	0/1	1/4	0/1	false	false	false	A	0	2	45		""	""	false	6				false	part 11 measure 1	""	T601396:656	0.0	0.25
+T601396	657	p11		p11	explicit	1	1	1/4	1/4	1/4	true	false	false						""	""	false					false	part 11 measure 1	""	T601396:657	0.25	0.25
+T601396	658	p11		p11	explicit	1	1	1/2	1/2	1/2	true	false	false						""	""	false					false	part 11 measure 1	""	T601396:658	0.5	0.5
+T601396	659	p11		p11	explicit	2	2	1/1	1/2	0/1	true	false	false						""	""	false					false	part 11 measure 2	""	T601396:659	1.0	0.5
+T601396	660	p11		p11	explicit	2	2	3/2	1/4	1/2	true	false	false						""	""	false					false	part 11 measure 2	""	T601396:660	1.5	0.25
+T601396	661	p11		p11	explicit	2	2	7/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false	z				false	part 11 measure 2	""	T601396:661	1.75	0.25
+T601396	662	p11		p11	explicit	3	3	2/1	1/2	0/1	true	false	false						""	""	false					false	part 11 measure 3	""	T601396:662	2.0	0.5
+T601396	663	p11		p11	explicit	3	3	5/2	1/2	1/2	false	false	false	F	0	2	41	start	""	""	false					false	part 11 measure 3	""	T601396:663	2.5	0.5
+T601396	664	p11		p11	explicit	4	4	3/1	1/1	0/1	false	false	false	F	0	2	41	stop	""	""	false					false	part 11 measure 4	""	T601396:664	3.0	1.0
+T601396	665	p11		p11	explicit	5	5	4/1	1/1	0/1	false	false	false	F	1	2	42		""	""	false	6       m				false	part 11 measure 5	""	T601396:665	4.0	1.0
+T601396	666	p11		p11	explicit	6	6	5/1	1/1	0/1	false	false	false	D	0	2	38		""	""	false	7				false	part 11 measure 6	""	T601396:666	5.0	1.0
+T601396	667	p11		p11	explicit	7	7	6/1	1/1	0/1	false	false	false	G	0	2	43		""	""	false					false	part 11 measure 7	""	T601396:667	6.0	1.0
+T601396	668	p11		p11	explicit	8	8	7/1	1/2	0/1	false	false	false	F	0	2	41		""	""	false	r				false	part 11 measure 8	""	T601396:668	7.0	0.5
+T601396	669	p11		p11	explicit	8	8	15/2	1/2	1/2	false	false	false	E	0	2	40		""	""	false	7				false	part 11 measure 8	""	T601396:669	7.5	0.5
+T601396	670	p11		p11	explicit	9	9	8/1	1/4	0/1	false	false	false	D	1	2	39		""	""	false	u				false	part 11 measure 9	""	T601396:670	8.0	0.25
+T601396	671	p11		p11	explicit	9	9	33/4	1/4	1/4	false	false	false	E	0	2	40		""	""	false	7				false	part 11 measure 9	""	T601396:671	8.25	0.25
+T601396	672	p11		p11	explicit	9	9	17/2	1/4	1/2	false	false	false	A	0	2	45		""	""	false	5				false	part 11 measure 9	""	T601396:672	8.5	0.25
+T601396	673	p11		p11	explicit	10	10	35/4	1/4	0/1	true	false	false						""	""	false					false	part 11 measure 10	""	T601396:673	8.75	0.25
+T601396	674	p11		p11	explicit	11	11	9/1	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 11	""	T601396:674	9.0	1.0
+T601396	675	p11		p11	explicit	12	12	10/1	1/4	0/1	false	false	false	F	1	2	42		""	""	false	&				false	part 11 measure 12	""	T601396:675	10.0	0.25
+T601396	676	p11		p11	explicit	12	12	41/4	1/4	1/4	true	false	false						""	""	false					false	part 11 measure 12	""	T601396:676	10.25	0.25
+T601396	677	p11		p11	explicit	12	12	21/2	1/2	1/2	false	false	false	E	0	2	40	start	""	""	false	5				false	part 11 measure 12	""	T601396:677	10.5	0.5
+T601396	678	p11		p11	explicit	13	13	11/1	1/2	0/1	false	false	false	E	0	2	40	stop	""	""	false					false	part 11 measure 13	""	T601396:678	11.0	0.5
+T601396	679	p11		p11	explicit	13	13	23/2	1/2	1/2	false	false	false	C	1	3	49		""	""	false	&				false	part 11 measure 13	""	T601396:679	11.5	0.5
+T601396	680	p11		p11	explicit	14	14	12/1	1/4	0/1	false	false	false	A	1	2	46		""	""	false	&				false	part 11 measure 14	""	T601396:680	12.0	0.25
+T601396	681	p11		p11	explicit	14	14	49/4	1/4	1/4	false	false	false	F	1	2	42		""	""	false	7				false	part 11 measure 14	""	T601396:681	12.25	0.25
+T601396	682	p11		p11	explicit	14	14	25/2	1/2	1/2	false	false	false	B	0	2	47	start	""	""	false	%				false	part 11 measure 14	""	T601396:682	12.5	0.5
+T601396	683	p11		p11	explicit	15	15	13/1	1/2	0/1	false	false	false	B	0	2	47		""	""	false	7				false	part 11 measure 15	""	T601396:683	13.0	0.5
+T601396	684	p11		p11	explicit	15	15	27/2	1/4	1/2	false	false	false	E	0	2	40		""	""	false					false	part 11 measure 15	""	T601396:684	13.5	0.25
+T601396	685	p11		p11	explicit	15	15	55/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false	6				false	part 11 measure 15	""	T601396:685	13.75	0.25
+T601396	686	p11		p11	explicit	16	16	14/1	1/4	0/1	true	false	false						""	""	false					false	part 11 measure 16	""	T601396:686	14.0	0.25
+T601396	687	p11		p11	explicit	16	16	57/4	1/4	1/4	false	false	false	F	1	2	42		""	""	false	7				false	part 11 measure 16	""	T601396:687	14.25	0.25
+T601396	688	p11		p11	explicit	16	16	29/2	1/2	1/2	false	false	false	B	0	2	47		""	""	false	%				false	part 11 measure 16	""	T601396:688	14.5	0.5
+T601396	689	p11		p11	explicit	17	17	15/1	1/4	0/1	true	false	false						""	""	false					false	part 11 measure 17	""	T601396:689	15.0	0.25
+T601396	690	p11		p11	explicit	18	18	61/4	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 18	""	T601396:690	15.25	1.0
+T601396	691	p11		p11	explicit	19	19	65/4	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 19	""	T601396:691	16.25	1.0
+T601396	692	p11		p11	explicit	20	20	69/4	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 20	""	T601396:692	17.25	1.0
+T601396	693	p11		p11	explicit	21	21	73/4	3/4	0/1	true	false	false						""	""	false					false	part 11 measure 21	""	T601396:693	18.25	0.75
+T601396	694	p11		p11	explicit	22	22	19/1	1/4	0/1	true	false	false						""	""	false					false	part 11 measure 22	""	T601396:694	19.0	0.25
+T601396	695	p11		p11	explicit	23	23	77/4	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 23	""	T601396:695	19.25	1.0
+T601396	696	p11		p11	explicit	24	24	81/4	1/1	0/1	true	false	false						""	""	false					false	part 11 measure 24	""	T601396:696	20.25	1.0
+T601396	697	p11		p11	explicit	25	25	85/4	1/4	0/1	false	false	false	G	1	2	44		""	""	false	7 6				false	part 11 measure 25	""	T601396:697	21.25	0.25
+T601396	698	p11		p11	explicit	25	25	43/2	1/4	1/4	false	false	false	A	1	2	46		""	""	false	6				false	part 11 measure 25	""	T601396:698	21.5	0.25
+T601396	699	p11		p11	explicit	25	25	87/4	1/4	1/2	false	false	false	B	0	2	47		""	""	false					false	part 11 measure 25	""	T601396:699	21.75	0.25
+T601396	700	p11		p11	explicit	25	25	22/1	1/4	3/4	false	false	false	C	1	3	49		""	""	false	&				false	part 11 measure 25	""	T601396:700	22.0	0.25
+T601396	701	p11		p11	explicit	26	26	89/4	1/4	0/1	false	false	false	D	0	3	50		""	""	false	6				false	part 11 measure 26	""	T601396:701	22.25	0.25
+T601396	702	p11		p11	explicit	26	26	45/2	1/4	1/4	false	false	false	B	0	2	47		""	""	false	&				false	part 11 measure 26	""	T601396:702	22.5	0.25
+T601396	703	p11		p11	explicit	26	26	91/4	1/4	1/2	false	false	false	F	1	3	54		""	""	true	#				false	part 11 measure 26	""	T601396:703	22.75	0.25
+T601396	704	p11		p11	explicit	26	26	23/1	1/4	3/4	false	false	false	B	0	3	59		""	""	false	5   6				false	part 11 measure 26	""	T601396:704	23.0	0.25
+T601396	705	p11		p11	explicit	27	27	93/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false	6				false	part 11 measure 27	""	T601396:705	23.25	0.25
+T601396	706	p11		p11	explicit	27	27	47/2	1/4	1/4	false	false	false	G	1	3	56		""	""	false	7    &				false	part 11 measure 27	""	T601396:706	23.5	0.25
+T601396	707	p11		p11	explicit	27	27	95/4	1/4	1/2	false	false	false	F	1	3	54		""	""	false					false	part 11 measure 27	""	T601396:707	23.75	0.25
+T601396	708	p11		p11	explicit	27	27	24/1	1/8	3/4	false	false	false	B	0	3	59		""	""	false					false	part 11 measure 27	""	T601396:708	24.0	0.125
+T601396	709	p11		p11	explicit	27	27	193/8	1/8	7/8	false	false	false	A	0	3	57		""	""	false					false	part 11 measure 27	""	T601396:709	24.125	0.125
+T601396	710	p11		p11	explicit	28	28	97/4	1/4	0/1	false	false	false	G	1	3	56		""	""	false	z				false	part 11 measure 28	""	T601396:710	24.25	0.25
+T601396	711	p11		p11	explicit	28	28	49/2	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	part 11 measure 28	""	T601396:711	24.5	0.25
+T601396	712	p11		p11	explicit	28	28	99/4	1/4	1/2	false	false	false	D	0	3	50		""	""	true					false	part 11 measure 28	""	T601396:712	24.75	0.25
+T601396	713	p11		p11	explicit	28	28	25/1	1/8	3/4	false	false	false	F	1	3	54		""	""	false	6				false	part 11 measure 28	""	T601396:713	25.0	0.125
+T601396	714	p11		p11	explicit	28	28	201/8	1/8	7/8	false	false	false	G	1	3	56		""	""	false					false	part 11 measure 28	""	T601396:714	25.125	0.125
+T601396	715	p11		p11	explicit	29	29	101/4	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	part 11 measure 29	""	T601396:715	25.25	0.25
+T601396	716	p11		p11	explicit	29	29	51/2	1/4	1/4	false	false	false	G	1	3	56		""	""	false	6				false	part 11 measure 29	""	T601396:716	25.5	0.25
+T601396	717	p11		p11	explicit	29	29	103/4	1/4	1/2	false	false	false	G	0	3	55		""	""	false	6				false	part 11 measure 29	""	T601396:717	25.75	0.25
+T601396	718	p11		p11	explicit	29	29	26/1	1/4	3/4	false	false	false	F	1	3	54		""	""	false	6				false	part 11 measure 29	""	T601396:718	26.0	0.25
+T601396	719	p11		p11	explicit	30	30	105/4	1/4	0/1	false	false	false	E	1	3	53		""	""	false	6				false	part 11 measure 30	""	T601396:719	26.25	0.25
+T601396	720	p11		p11	explicit	30	30	53/2	1/4	1/4	false	false	false	F	1	3	54		""	""	false	#				false	part 11 measure 30	""	T601396:720	26.5	0.25
+T601396	721	p11		p11	explicit	30	30	107/4	1/4	1/2	false	false	false	B	0	2	47		""	""	true	#				false	part 11 measure 30	""	T601396:721	26.75	0.25

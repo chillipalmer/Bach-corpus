@@ -48,5 +48,14 @@ attribution, so the files are open tier: the extracted MusicXML is committed und
 
 - Movements follow Tobi's files: some hold two numbers (e.g. BWV 1/3-4), and they are not yet matched to a
   movement list.
-- The 111 cantatas held only as chorales could take Tobi's full scores too (not done: not in the approved
-  scope).
+
+## Fill of works already in the catalogue (2026-12-13)
+
+Approved by the project owner before tagging v0.1. `make_tobi_config.py` also fills 120 works that already
+had movements: 103 cantatas catalogued with their chorales only, and 17 works held only in restricted
+sources (BWV 54, 106, 808-813, 815, 831, 898-902, 904, Anh. 78). Their files were downloaded with
+`fetch.py` (749 zips). Each plain, numbered Tobi file n goes to movement M<n>: as a second transcription
+when that movement exists (the chorales, and the restricted-only works' movements), otherwise as a new
+movement. A single file for a whole work becomes movement M00 "Complete work". Alternative versions
+(e.g. BWV_0106_01_Guilmant-ActusTragicus, an arrangement) and part extracts are left out. A cantata stub's
+note changes to say its chorales come from the chorale corpora and the rest from Tobi's files.
