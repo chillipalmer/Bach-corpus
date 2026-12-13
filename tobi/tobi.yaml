@@ -1,5 +1,6 @@
 version: 1
-description: 'Tobi''s Notenarchiv layer: works with no other transcription'
+description: 'Tobi''s Notenarchiv layer: works with no other transcription, and movements
+  other sources lack'
 sources:
   tobi:
     url: https://tobis-notenarchiv.de (Bach-Archiv)
@@ -9,6 +10,6576 @@ sources:
     tier: open_core
     lineage: tobi-capella
 movements:
+- id: W00068.V1.M01
+  bwv: '86'
+  title: 1. Arioso / Wahrlich, wahrlich ich sage euch [BWV_0086_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601235
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0086_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00068.V1.M02
+  bwv: '86'
+  title: 2. Aria / Ich will doch wohl Rosen brechen [BWV_0086_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601236
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0086_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00068.V1.M03
+  bwv: '86'
+  title: 3. Choral / Und was der ewig gütig Gott [BWV_0086_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601237
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0086_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00068.V1.M05
+  bwv: '86'
+  title: 5. Aria / Gott hilft gewiß [BWV_0086_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601238
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0086_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00068.V1.M06
+  bwv: '86'
+  title: 6. Choral / Die Hoffnung wart’t der rechten Zeit [BWV_0086_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601239
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0086_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M01
+  bwv: '17'
+  title: 1. Coro / Wer Dank opfert, der preiset mich [BWV_0017_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601240
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M02
+  bwv: '17'
+  title: 2. Recitativo / Es muss die ganze Welt [BWV_0017_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601241
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M03
+  bwv: '17'
+  title: 3. Aria / Herr deine Güte reicht so weit [BWV_0017_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601242
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M04
+  bwv: '17'
+  title: 4. Recitativo / Einer aber unter ihnen [BWV_0017_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601243
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M06
+  bwv: '17'
+  title: 6. Recitativo / Sieh‘ meinen Willen an [BWV_0017_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601244
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00071.V1.M07
+  bwv: '17'
+  title: 7. Choral / Wie sich ein Vat’r erbarmet [BWV_0017_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601245
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0017_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M01
+  bwv: '40'
+  title: 1. Coro / Dazu ist erschienen der Sohn Gottes [BWV_0040_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601246
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M02
+  bwv: '40'
+  title: 2. Recitativo / Das Wort ward Fleisch [BWV_0040_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601247
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M03
+  bwv: '40'
+  title: 3. Choral / Die Sünd‘ macht Leid [BWV_0040_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601248
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M04
+  bwv: '40'
+  title: 4. Aria / Höllische Schlange [BWV_0040_4-5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601249
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_4-5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M06
+  bwv: '40'
+  title: 6. Choral / Schüttle deinen Kopf und sprich [BWV_0040_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601250
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M07
+  bwv: '40'
+  title: 7. Aria / Christenkinder, freuet euch [BWV_0040_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601251
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00072.V1.M08
+  bwv: '40'
+  title: 8. Choral / Jesu, nimm dich deiner Glieder [BWV_0040_8]
+  nominal_voices: null
+  transcriptions:
+  - id: T601252
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0040_8.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00073.V1.M00
+  bwv: '248'
+  title: Complete work (one Tobi file) [BWV_0248-1-01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601253
+    source: tobi
+    item: 06-Oratorien/01-Weihnachtsoratorium/BWV_0248-1-01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00074.V1.M01
+  bwv: '38'
+  title: 1. Coro / Aus tiefer Not schrei ich zu dir [BWV_0038_1-2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601254
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0038_1-2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00074.V1.M03
+  bwv: '38'
+  title: 3. Aria / Ich höre mitten in dem Leiden [BWV_0038_3-4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601255
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0038_3-4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00074.V1.M05
+  bwv: '38'
+  title: 5. Terzetto / Wenn meine Trübsal als mit Ketten [BWV_0038_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601256
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0038_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00074.V1.M06
+  bwv: '38'
+  title: 6. Choral / Ob bei uns ist der Sünden viel [BWV_0038_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601257
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0038_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00075.V1.M01
+  bwv: '41'
+  title: 1. Coro / Jesu, nun sei gepreiset [BWV_0041_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601258
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0041_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00075.V1.M02
+  bwv: '41'
+  title: 2. Aria / Lass uns, o höchster Gott [BWV_0041_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601259
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0041_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00075.V1.M03
+  bwv: '41'
+  title: 3. Recitativo / Herr! Deine Hand [BWV_0041_03-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601260
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0041_03-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00075.V1.M06
+  bwv: '41'
+  title: 6. Choral / Dein ist allein die Ehre [BWV_0041_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601261
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0041_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M01
+  bwv: '65'
+  title: 1. Coro / Sie werden aus Saba alle kommen [BWV_0065_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601262
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M02
+  bwv: '65'
+  title: 2. Choral / Die Kön’ge aus Saba kommen dar [BWV_0065_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601263
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M03
+  bwv: '65'
+  title: 3. Recitativo / Was dort Jesaias verhergesehen [BWV_0065_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601264
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M04
+  bwv: '65'
+  title: 4. Aria / Gold un Ophir ist nicht zu schlecht [BWV_0065_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601265
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M05
+  bwv: '65'
+  title: 5. Recitativo / Verschmähe nicht, du meiner Seelen Licht [BWV_0065_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601266
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M06
+  bwv: '65'
+  title: 6. Aria / Nimm mich dir zu eigen hin [BWV_0065_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601267
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00076.V1.M07
+  bwv: '65'
+  title: 7. Choral / Ei nun, mein Gott, so fall‘ ich dir getrost [BWV_0065_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601268
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0065_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M01
+  bwv: '33'
+  title: 1. Coro / Allein zu dir, Herr Jesu Christ [BWV_0033_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601269
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M02
+  bwv: '33'
+  title: 2. Recitativo / Mein Gott und Richter [BWV_0033_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601270
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M03
+  bwv: '33'
+  title: 3. Aria / Wie furchtsam wankten meine Schritte [BWV_0033_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601271
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M04
+  bwv: '33'
+  title: 4. Recitativo / Mein Gott, verwirf micht nicht [BWV_0033_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601272
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M05
+  bwv: '33'
+  title: 5. Duetto / Gott, der Du die Liebe heißt [BWV_0033_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601273
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00077.V1.M06
+  bwv: '33'
+  title: 6. Choral / Ehr sei Gott in dem höchsten Thron [BWV_0033_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601274
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0033_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M01
+  bwv: '185'
+  title: 1. Aria Duetto / Barmherziges Herze der ewigen Liebe [BWV_0185_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601275
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M02
+  bwv: '185'
+  title: 2. Recitativo / Ihr Herzen, die ihr euch in Stein und Fels verkehret [BWV_0185_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601276
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M03
+  bwv: '185'
+  title: 3. Aria / Sei bemüht in dieser Zeit [BWV_0185_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601277
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M04
+  bwv: '185'
+  title: 4. Recitativo / Die Eigenliebe schmeichelt sich [BWV_0185_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601278
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M05
+  bwv: '185'
+  title: 5. Aria / Das ist der Christen Kunst [BWV_0185_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601279
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00078.V1.M06
+  bwv: '185'
+  title: 6. Choral / Ich ruf zu dir, Herr Jesus Christ [BWV_0185_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601280
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0185_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M01
+  bwv: '145'
+  title: 1. Choral / Auf, mein Herz, des Herren Tag [BWV_0145_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601281
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M02
+  bwv: '145'
+  title: 2. Coro / Uns ist ein Kind geboren [BWV_0145_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601282
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M03
+  bwv: '145'
+  title: 3. Aria / Ich lebe, mein Herze, zu deinem Ergötzen [BWV_0145_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601283
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M04
+  bwv: '145'
+  title: 4. Recitativo / Nun fordre, Moses, wie du willt [BWV_0145_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601284
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M05
+  bwv: '145'
+  title: 5. Aria / Merke, mein Herze, beständig nur dies [BWV_0145_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601285
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M06
+  bwv: '145'
+  title: 6. Recitativo / Mein Jesus lebt [BWV_0145_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601286
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00081.V1.M07
+  bwv: '145'
+  title: 7. Choral / Drum wir auch billig fröhlich sein [BWV_0145_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601287
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0145_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M01
+  bwv: '28'
+  title: 1. Aria / Gottlob! Nun geht das Jahr zu Ende [BWV_0028_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601288
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M02
+  bwv: '28'
+  title: 2. Coro / Nun lob‘ mein‘ Seel‘, den Herren [BWV_0028_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601289
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M03
+  bwv: '28'
+  title: 3. Arioso / So spricht der Herr [BWV_0028_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601290
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M04
+  bwv: '28'
+  title: 4. Recitativo / Gott ist ein Quell [BWV_0028_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601291
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M05
+  bwv: '28'
+  title: 5. Duetto / Gott hat uns im heurigen Jahre [BWV_0028_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601292
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00085.V1.M06
+  bwv: '28'
+  title: 6. Choral / All‘ solch‘ dein‘ Güt‘ wir preisen [BWV_0028_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601293
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0028_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00087.V1.M01
+  bwv: '148'
+  title: 1. Coro / Bringet dem Herrn Ehre seines Namens [BWV_0148_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601294
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0148_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00087.V1.M02
+  bwv: '148'
+  title: 2. Aria / Ich eile, die Lehren des Lebens zu hören [BWV_0148_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601295
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0148_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00087.V1.M03
+  bwv: '148'
+  title: 3. Recitativo / So wie der Hirsch nach frischem Wasser schreit [BWV_0148_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601296
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0148_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00087.V1.M04
+  bwv: '148'
+  title: 4. Aria / Mund und Herze steht dir offen [BWV_0148_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601297
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0148_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M01
+  bwv: '20'
+  title: 1. Coro / O Ewigkeit, du Donnerwort [BWV_0020_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601298
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M02
+  bwv: '20'
+  title: 2. Recitativo / Kein Unglück ist in aller Welt zu finden [BWV_0020_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601299
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M03
+  bwv: '20'
+  title: 3. Aria / Ewigkeit, du machst mir bange [BWV_0020_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601300
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M04
+  bwv: '20'
+  title: 4. Recitativo / Gesetzt, es daurte der Verdammten Qual [BWV_0020_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601301
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M05
+  bwv: '20'
+  title: 5. Aria / Gott ist gerecht [BWV_0020_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601302
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M06
+  bwv: '20'
+  title: 6. Aria / O Mensch, errette deine Seele [BWV_0020_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601303
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M07
+  bwv: '20'
+  title: 7. Choral / So lang ein Gott im Himmel lebt [BWV_0020_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601304
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M08
+  bwv: '20'
+  title: 8. Aria / Wacht auf, wacht auf [BWV_0020_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601305
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M09
+  bwv: '20'
+  title: 9. Recitativo / Verlass, o Mensch, die Wollust dieser Welt [BWV_0020_09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601306
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M10
+  bwv: '20'
+  title: 10. Recitativo / O Menschenkind, hör‘ auf geschwind [BWV_0020_10]
+  nominal_voices: null
+  transcriptions:
+  - id: T601307
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00088.V1.M11
+  bwv: '20'
+  title: 11. Choral / O Ewigkeit, du Donnerwort [BWV_0020_11]
+  nominal_voices: null
+  transcriptions:
+  - id: T601308
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0020_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M01
+  bwv: '36'
+  title: 1. Coro / Schwingt freudig euch empor [BWV_0036_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601309
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M02
+  bwv: '36'
+  title: 2. Choral / Nun komm, der Heiden Heiland [BWV_0036_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601310
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M03
+  bwv: '36'
+  title: 3. Aria / Die Liebe zieht mit sanften Schritten [BWV_0036_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601311
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M04
+  bwv: '36'
+  title: 4. Choral / Zwingt die Saiten in Cythara [BWV_0036_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601312
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M05
+  bwv: '36'
+  title: 5. Aria / Willkommen, willkommen, werter Schatz [BWV_0036_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601313
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M06
+  bwv: '36'
+  title: 6. Choral / Der du bist dem Vater [BWV_0036_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601314
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M07
+  bwv: '36'
+  title: 7. Aria / Auch mit gedämpften, schwachen Stimmen [BWV_0036_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601315
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00090.V1.M08
+  bwv: '36'
+  title: 8. Choral / Lob sei dem Vater g’ton [BWV_0036_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601316
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0036_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00091.V1.M01
+  bwv: '32'
+  title: 1. Aria / Liebster Jesu, mein Verlangen [BWV_0032_01_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601317
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0032_01_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00091.V1.M03
+  bwv: '32'
+  title: 3. Aria / Hier, in meines Vaters Stätte [BWV_0032_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601318
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0032_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00091.V1.M04
+  bwv: '32'
+  title: 4. Recitativo / Ach heiliger und großer Gott [BWV_0032_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601319
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0032_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00091.V1.M05
+  bwv: '32'
+  title: 5. Duetto / Nun verschwinden alle Plagen [BWV_0032_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601320
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0032_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00091.V1.M06
+  bwv: '32'
+  title: 6. Choral / Mein Gott, öffne mir die Pforten [BWV_0032_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601321
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0032_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00099.V1.M01
+  bwv: '67'
+  title: 1. Coro / Halt im Gedächtnis Jesum Christ [BWV_0067_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601322
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0067_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00099.V1.M02
+  bwv: '67'
+  title: 2. Aria / Mein Jesus ist erstanden [BWV_0067_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601323
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0067_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00099.V1.M03
+  bwv: '67'
+  title: 3. Recitativo / Mein Jesu, heißest Du des Todes Gift [BWV_0067_03-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601324
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0067_03-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00099.V1.M06
+  bwv: '67'
+  title: 6. Aria (mit Chor) / Friede sei mit euch [BWV_0067_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601325
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0067_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00099.V1.M07
+  bwv: '67'
+  title: 7. Choral / Du Friedefürst, Herr Jesu Christ [BWV_0067_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601326
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0067_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M01
+  bwv: '8'
+  title: 1. Coro / Liebster Gott, wann werd‘ ich sterben [BWV_0008_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601327
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M02
+  bwv: '8'
+  title: 2. Aria / Was willst Du dich, mein Geist, entsetzen [BWV_0008_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601328
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M03
+  bwv: '8'
+  title: 3. Recitativo / Zwar fühlt mein schwaches Herz [BWV_0008_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601329
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M04
+  bwv: '8'
+  title: 4. Aria / Doch weichet, ihr tollen vergeblichen Sorgen [BWV_0008_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601330
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M05
+  bwv: '8'
+  title: 5. Recitativo / Behalte nun, o Welt, das Meine! [BWV_0008_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601331
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00100.V1.M06
+  bwv: '8'
+  title: 6. Choral / Herrscher über Tod und Leben [BWV_0008_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601332
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0008_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00102.V1.M01
+  bwv: '108'
+  title: 1. Basso solo / Es ist euch gut, daß ich hingehe [BWV_0108_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601333
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0108_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00102.V1.M02
+  bwv: '108'
+  title: 2. Aria / Mich kann kein Zweifel stören [BWV_0108_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601334
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0108_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00102.V1.M04
+  bwv: '108'
+  title: 4. Coro / Wenn aber jener, der Geist der Wahrheit [BWV_0108_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601335
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0108_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00102.V1.M05
+  bwv: '108'
+  title: 5. Aria / Was mein Herz von dir begehrt [BWV_0108_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601336
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0108_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00102.V1.M06
+  bwv: '108'
+  title: 6. Choral / Dein Geist, den Gott vom Himmel gibt [BWV_0108_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601337
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0108_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M01
+  bwv: '245'
+  title: '01. Coro: / Herr, unser Herrscher [BWV_0245_01]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601338
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M02
+  bwv: '245'
+  title: '02a. Recitativo: / Jesus ging mit seinen Jüngern [BWV_0245_02]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601339
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M03
+  bwv: '245'
+  title: '03. Choral: / O große Lieb‘, o Lieb‘ ohn‘ alle Maße [BWV_0245_03]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601340
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M04
+  bwv: '245'
+  title: '04. Recitativo: / Auf dass das Wort erfüllet würde [BWV_0245_04]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601341
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M05
+  bwv: '245'
+  title: '05. Choral: / Dein Will‘ gescheh‘, Herr Gott, zugleich [BWV_0245_05]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601342
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M06
+  bwv: '245'
+  title: '06. Recitativo: / Die Schar aber und der Oberhauptmann [BWV_0245_06-08]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601343
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_06-08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M09
+  bwv: '245'
+  title: '09. Aria: / Ich folge dir gleichfalls mit freudigen Schritten [BWV_0245_09]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601344
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M10
+  bwv: '245'
+  title: '10. Recitativo: / Derselbige Jünger war dem Hohenpriester bekannt [BWV_0245_10]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601345
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M11
+  bwv: '245'
+  title: '11. Choral: / Wer hat dich so geschlagen [BWV_0245_11]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601346
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M12
+  bwv: '245'
+  title: '12a. Recitativo: / Und Hannas sandte ihn gebunden [BWV_0245_12]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601347
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_12.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M13
+  bwv: '245'
+  title: '13. Aria: / Ach, mein Sinn, wo willst du endlich hin [BWV_0245_13]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601348
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_13.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M14
+  bwv: '245'
+  title: '14. Choral: / Petrus, der nicht denkt zurück [BWV_0245_14]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601349
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_14.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M15
+  bwv: '245'
+  title: '15. Choral: / Christus, der uns selig macht [BWV_0245_15]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601350
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_15.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M16
+  bwv: '245'
+  title: '16a. Recitativo: / Da führeten sie Jesum [BWV_0245_16]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601351
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_16.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M17
+  bwv: '245'
+  title: '17. Choral: / Ach großer König [BWV_0245_17]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601352
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_17.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M18
+  bwv: '245'
+  title: '18a. Recitativo: / Da sprach Pilatus zu ihm: [BWV_0245_18]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601353
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_18.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M19
+  bwv: '245'
+  title: '19. Arioso: / Betrachte meine Seel‘, mit ängstlichem Vergnügen [BWV_0245_19]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601354
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_19.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M20
+  bwv: '245'
+  title: '20. Aria: / Erwäge, erwäge [BWV_0245_20]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601355
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_20.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M21
+  bwv: '245'
+  title: '21a. Recitativo: / Und die Kriegsknechet flochten eine Krone [BWV_0245_21]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601356
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_21.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M22
+  bwv: '245'
+  title: '22. Choral: / Durch dein Gefängnis, Gottes Sohn [BWV_0245_22]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601357
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_22.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M23
+  bwv: '245'
+  title: '23a. Recitativo: / Die Juden aber schrien und sprachen: [BWV_0245_23]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601358
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_23.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M24
+  bwv: '245'
+  title: '24. Aria con Coro: / Eilt ihr angefocht’nen Seelen [BWV_0245_24]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601359
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_24.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M25
+  bwv: '245'
+  title: '25a. Recitativo: / Allda kreuzigten sie ihn [BWV_0245_25]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601360
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_25.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M26
+  bwv: '245'
+  title: '26. Choral: / In meines Herzens Grunde [BWV_0245_26]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601361
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_26.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M27
+  bwv: '245'
+  title: '27a. Recitativo: / Die Kriegsknechte aber, da sie Jesus gekreuziget hatten
+    [BWV_0245_27]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601362
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_27.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M28
+  bwv: '245'
+  title: '28. Choral: / Er nahm alles wohl in Acht [BWV_0245_28]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601363
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_28.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M29
+  bwv: '245'
+  title: '29. Recitativo: / Und von Stund annahm sie der Jünger zu sich [BWV_0245_29]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601364
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_29.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M30
+  bwv: '245'
+  title: '30. Aria: / Es ist vollbracht [BWV_0245_30-31]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601365
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_30-31.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M32
+  bwv: '245'
+  title: '32. Aria: / Mein teurer Heiland lass dich fragen [BWV_0245_32-33]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601366
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_32-33.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M34
+  bwv: '245'
+  title: '34. Arioso: / Mein Herz! in dem die ganze Welt [BWV_0245_34]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601367
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_34.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M35
+  bwv: '245'
+  title: '35. Aria: / Zerfließe mein Herze, in Fluten der Zähren [BWV_0245_35]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601368
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_35.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M36
+  bwv: '245'
+  title: '36. Recitativo: / Die Juden aber, dieweil es der Rüsttag war [BWV_0245_36]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601369
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_36.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M37
+  bwv: '245'
+  title: '37. Choral: / O hilf‘, Christ, Gottes Sohn [BWV_0245_37]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601370
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_37.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M38
+  bwv: '245'
+  title: Tobi file BWV_0245_38
+  nominal_voices: null
+  transcriptions:
+  - id: T601371
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_38.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M39
+  bwv: '245'
+  title: '39. Coro: / Ruht wohl, ihr heiligen Gebeine [BWV_0245_39]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601372
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_39.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00103.V1.M40
+  bwv: '245'
+  title: '40. Choral: / Ach Herr, lass dein‘ lieb‘ Engelein [BWV_0245_40]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601373
+    source: tobi
+    item: 05-Passionen/02-Johannespassion/BWV_0245_40.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00104.V1.M01
+  bwv: '26'
+  title: 1. Coro / Ach wie flüchtig, ach wie nichtig [BWV_0026_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601374
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0026_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00104.V1.M02
+  bwv: '26'
+  title: 2. Aria / So schnell ein rauschend Wasser fließt [BWV_0026_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601375
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0026_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00104.V1.M03
+  bwv: '26'
+  title: 3. Recitativo / Die Freude wird zur Traurigkeit [BWV_0026_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601376
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0026_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00104.V1.M04
+  bwv: '26'
+  title: 4. Aria / An irdische Schätze das Herz zu hängen [BWV_0026_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601377
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0026_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00104.V1.M06
+  bwv: '26'
+  title: 6. Choral / Ach wie flüchtig, ach wie nichtig [BWV_0026_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601378
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0026_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M01
+  bwv: '244'
+  title: 1. Coro / Kommt ihr Töchter, helft mir klagen [BWV_0244_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601379
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M02
+  bwv: '244'
+  title: '02. Evangelist, Jesus: / Da Jesus diese Rede vollendet hatte [BWV_0244_02]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601380
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M03
+  bwv: '244'
+  title: '03. Choral: / Herzliebster Jesu, was hast du verbrochen [BWV_0244_03-04a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601381
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_03-04a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M04
+  bwv: '244'
+  title: '04b. Coro: / Ja nicht auf das Fest [BWV_0244_04b]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601382
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_04b.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M06
+  bwv: '244'
+  title: '06. Aria: / Buß und reu, knirscht das Sündenherz entzwei [BWV_0244_06]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601383
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M07
+  bwv: '244'
+  title: '07. Evangelist, Judas: / Da ging der Zwölfen einer [BWV_0244_07_08_09a_09b]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601384
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_07_08_09a_09b.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M09
+  bwv: '244'
+  title: '09c. Evangelist, Jesu: / Er sprach: Gehet hin in die Stadt [BWV_0244_09c_09d_09e]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601385
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_09c_09d_09e.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M10
+  bwv: '244'
+  title: '10. Choral: / Ich bin’s, ich sollte büßen [BWV_0244_10]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601386
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M11
+  bwv: '244'
+  title: '11. Evangelist, Jesus, Judas: / Er antwortete und sprach: Der mit der Hand
+    [BWV_0244_11]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601387
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M12
+  bwv: '244'
+  title: '12. Recitativo: / Wiewohl mein Herz in Tränen schwimmt [BWV_0244_12]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601388
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_12.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M13
+  bwv: '244'
+  title: '13. Aria: / Ich will dir mein Herze schenken [BWV_0244_13]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601389
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_13.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M14
+  bwv: '244'
+  title: '14. Evangelist, Jesus: / Und da sie den Lobgesang gesprochen hatten [BWV_0244_14_15]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601390
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_14_15.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M16
+  bwv: '244'
+  title: '16. Evangelist, Jesus, Petrus: / Petrus aber antwortete und sprach zu ihm
+    [BWV_0244_16_17]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601391
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_16_17.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M18
+  bwv: '244'
+  title: '18. Evangelist, Jesus: / Da kam Jesus mit Ihnen zu einem Hofe [BWV_0244_18-19]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601392
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_18-19.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M20
+  bwv: '244'
+  title: '20. Aria a doi Cori: / Ich will bei meinem Jesu wachen [BWV_0244_20]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601393
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_20.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M21
+  bwv: '244'
+  title: '21. Evangelist, Jesus: / Und ging hin ein wenig [BWV_0244_21_22]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601394
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_21_22.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M23
+  bwv: '244'
+  title: '23. Aria: / Gerne will ich mich bequemen [BWV_0244_23]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601395
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_23.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M24
+  bwv: '244'
+  title: '24. Evangelist, Jesus: / Und er kam zu seinen Jüngern [BWV_0244_24_25]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601396
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_24_25.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M26
+  bwv: '244'
+  title: '26. Evangelist, Jesus, Judas: / Und er kam und fand sie aber schlafend [BWV_0244_26]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601397
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_26.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M27
+  bwv: '244'
+  title: '27a. Aria: / So ist mein Jesus nun gefangen [BWV_0244_27a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601398
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_27a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M28
+  bwv: '244'
+  title: '28. Evangelist, Jesus: / Und siehe, Einer aus denen [BWV_0244_28]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601399
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_28.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M29
+  bwv: '244'
+  title: '29. Choral: / O Mensch, bewein‘ dein Sünde groß [BWV_0244_29]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601400
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_29.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M30
+  bwv: '244'
+  title: '30. Aria: / Ach nun ist mein Jesus hin [BWV_0244_30]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601401
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_30.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M31
+  bwv: '244'
+  title: '31. Evangelist: / Die aber Jesus gegriffen hatten [BWV_0244_31]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601402
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_31.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M32
+  bwv: '244'
+  title: '32. Choral: / Mir hat die Welt trüglich gericht’t [BWV_0244_32]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601403
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_32.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M33
+  bwv: '244'
+  title: '33. Evangelist, Pontifex, Testis I, II: / Und wie wohl viele falsche Zeugen
+    [BWV_0244_33]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601404
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_33.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M34
+  bwv: '244'
+  title: '34. Recitativo: / Mein Jesus schweigt zu falschen Lügen [BWV_0244_34]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601405
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_34.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M35
+  bwv: '244'
+  title: '35. Aria: / Geduld, Geduld! [BWV_0244_35]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601406
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_35.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M36
+  bwv: '244'
+  title: '36a. Evangelist, Pontifex, Jesus: / Und der Hohepriester antwortete [BWV_0244_36a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601407
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_36a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M37
+  bwv: '244'
+  title: '37. Choral: / Wer hat dich so geschlagen [BWV_0244_37]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601408
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_37.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M38
+  bwv: '244'
+  title: '38a. Evangelist, Ancilla I, II, Petrus: / Petrus aber saß draußen im Palast
+    [BWV_0244_38a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601409
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_38a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M39
+  bwv: '244'
+  title: '39. Aria: / Erbarme dich mein Gott [BWV_0244_39]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601410
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_39.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M40
+  bwv: '244'
+  title: '40. Choral: / Bin ich gleich von dir gewichen [BWV_0244_40]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601411
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_40.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M41
+  bwv: '244'
+  title: '41a. Evangelist, Judas: / Des Morgens aber hielten alle Hohepriester Rat
+    [BWV_0244_41a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601412
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_41a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M42
+  bwv: '244'
+  title: '42. Aria: / Gebt mir meinen Jesum wieder [BWV_0244_42]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601413
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_42.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M43
+  bwv: '244'
+  title: '43. Evangelist, Pilatus, Jesus: / Sie hielten aber einen Rat [BWV_0244_43_44]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601414
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_43_44.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M45
+  bwv: '244'
+  title: '45a. Evangelist, Pilatus, Uxor Pilati, Chori: / Auf das Fest aber hatte
+    der Landpfleger [BWV_0244_45a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601415
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_45a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M46
+  bwv: '244'
+  title: '46. Choral: / Wie wunderbarlich ist doch diese Strafe [BWV_0244_46_47]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601416
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_46_47.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M48
+  bwv: '244'
+  title: '48. Recitativo: / Er hat uns allen wohlgetan [BWV_0244_48]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601417
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_48.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M49
+  bwv: '244'
+  title: '49. Aria: / Aus Liebe will mein Heiland sterben [BWV_0244_49-50a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601418
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_49-50a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M50
+  bwv: '244'
+  title: '50b. Coro: / 50b. Chori: Laß ihn kreuzigen [BWV_0244_50b]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601419
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_50b.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M53
+  bwv: '244'
+  title: '53b. Coro: / Gegrüßet seist du, Jüdenkönig [BWV_0244_53b_53c]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601420
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_53b_53c.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M54
+  bwv: '244'
+  title: '54. Choral: / O Haupt voll Blut und Wunden [BWV_0244_54-56]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601421
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_54-56.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M57
+  bwv: '244'
+  title: '57. Aria: / Komm süßes Kreuz [BWV_0244_57_58a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601422
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_57_58a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M58
+  bwv: '244'
+  title: '58b. Coro: / Der du den Tempel Gottes zerbrichst [BWV_0244_58b_58c]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601423
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_58b_58c.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M60
+  bwv: '244'
+  title: '60. Aria: / Sehet! [BWV_0244_60]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601424
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_60.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M61
+  bwv: '244'
+  title: '61a. Evangelist, Jesus: / Und von der sechsten Stunde an [BWV_0244_61a_61b]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601425
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_61a_61b.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M62
+  bwv: '244'
+  title: '62. Choral: / Wenn ich einmal soll scheiden [BWV_0244_62]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601426
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_62.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M63
+  bwv: '244'
+  title: '63a. Evangelist: / Und siehe da, der Vorhang im Tempel [BWV_0244_63a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601427
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_63a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M65
+  bwv: '244'
+  title: '65. Aria: / Mache dich, mein Herze, rein [BWV_0244_65]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601428
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_65.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M66
+  bwv: '244'
+  title: '66a. Evangelist: / Und Joseph nahm den Leib [BWV_0244_66a]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601429
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_66a.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00106.V1.M68
+  bwv: '244'
+  title: '68. Coro: / Wir setzen uns mit Tränen nieder [BWV_0244_68]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601430
+    source: tobi
+    item: 05-Passionen/01-Matthaeuspassion/BWV_0244_68.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M01
+  bwv: '91'
+  title: 1. Coro / Gelobet seist du, Jesu Christ [BWV_0091_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601431
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M02
+  bwv: '91'
+  title: 2. Recitativo / Der Glanz der höchsten Herrlichkeit [BWV_0091_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601432
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M03
+  bwv: '91'
+  title: 3. Aria / Gott, dem der Erden Kreis zu klein [BWV_0091_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601433
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M04
+  bwv: '91'
+  title: 4. Recitativo / O Christenheit! Wohlan [BWV_0091_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601434
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M05
+  bwv: '91'
+  title: 5. Aria / Die Armut, so Gott auf sich nimmt [BWV_0091_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601435
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00107.V1.M06
+  bwv: '91'
+  title: 6. Choral / Das hat er alles uns getan [BWV_0091_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601436
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0091_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00109.V1.M01
+  bwv: '122'
+  title: 1. Choral / Das neugeborne Kindelein [BWV_0122_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601437
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0122_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00109.V1.M02
+  bwv: '122'
+  title: 2. Aria / O Menschen, die ihr täglich sündigt [BWV_0122_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601438
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0122_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00109.V1.M03
+  bwv: '122'
+  title: 3. Recitativo / Die Engel, welche sich zuvor [BWV_0122_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601439
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0122_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00109.V1.M04
+  bwv: '122'
+  title: 4. Aria / Ist Gott versöhnt und unser Freund [BWV_0122_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601440
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0122_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00109.V1.M05
+  bwv: '122'
+  title: 5. Recitativo / Dies ist ein Tag, den selbst der Herr gemacht [BWV_0122_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601441
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0122_05_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00110.V1.M01
+  bwv: '151'
+  title: 1. Aria / Süßer Trost, mein Jesus kömmt [BWV_0151_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601442
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0151_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00110.V1.M02
+  bwv: '151'
+  title: 2. Recitativo / Erfreue dich, mein Herzh [BWV_0151_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601443
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0151_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00110.V1.M03
+  bwv: '151'
+  title: 3. Aria / In Jesu Demut kann ich Trost [BWV_0151_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601444
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0151_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00110.V1.M04
+  bwv: '151'
+  title: 4. Recitativo / Du teurer Gottessohn [BWV_0151_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601445
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0151_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M01
+  bwv: '110'
+  title: 1. Chorus / Unser Mund sei voll Lachens [BWV_0110_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601446
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M02
+  bwv: '110'
+  title: 2. Aria / Ihr Gedanken und ihr Sinnen [BWV_0110_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601447
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M03
+  bwv: '110'
+  title: 3. Recitativo / Dir, Herr, ist niemand gleich [BWV_0110_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601448
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_03_04.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M05
+  bwv: '110'
+  title: 5. Duetto / Ehre sei Gott in der Höhe [BWV_0110_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601449
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M06
+  bwv: '110'
+  title: 6. Aria / Wacht auf, ihr Adern und ihr Glieder [BWV_0110_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601450
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00111.V1.M07
+  bwv: '110'
+  title: 7. Choral / Alleluja! Gelobt sei Gott [BWV_0110_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601451
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0110_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00112.V1.M01
+  bwv: '121'
+  title: 1. Coro / Christum wir sollen loben schon [BWV_0121_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601452
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0121_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00112.V1.M02
+  bwv: '121'
+  title: 2. Aria / O du von Gott erhöhte Kreatur [BWV_0121_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601453
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0121_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00112.V1.M04
+  bwv: '121'
+  title: 4. Aria / Johannis freudenvolles Springen [BWV_0121_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601454
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0121_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00112.V1.M06
+  bwv: '121'
+  title: 6. Choral / Lob, Ehr‘ und Dank sei dir gesagt [BWV_0121_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601455
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0121_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00114.V1.M00
+  bwv: '174'
+  title: Complete work (one Tobi file) [BWV_0174]
+  nominal_voices: null
+  transcriptions:
+  - id: T601456
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0174.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M01
+  bwv: '133'
+  title: 1. Chor / Ich freue mich in dir [BWV_0133_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601457
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M02
+  bwv: '133'
+  title: 2. Aria / Getrost, es fasst ein heil’ger Leib [BWV_0133_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601458
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M03
+  bwv: '133'
+  title: 3. Recitativo / Ein Adam mag sich voller Schrecken [BWV_0133_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601459
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M04
+  bwv: '133'
+  title: 4. Aria / Wie lieblich klingt es in den Ohren [BWV_0133_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601460
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M05
+  bwv: '133'
+  title: 5. Recitativo / Wohlan! Des Todes Furcht und Schmerz [BWV_0133_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601461
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00115.V1.M06
+  bwv: '133'
+  title: 6. Choral / Wohlan! So will ich mich an dich [BWV_0133_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601462
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0133_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00116.V1.M01
+  bwv: '159'
+  title: 1. Arioso und Recitativo / Sehet, wir gehn hinauf gen Jerusalem – Komm, schaue
+    doch, mein Sinn [BWV_0159_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601463
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0159_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00116.V1.M02
+  bwv: '159'
+  title: 2. Aria und Choral / Ich folge dir nach – Ich will hier bei dir stehen [BWV_0159_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601464
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0159_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00116.V1.M03
+  bwv: '159'
+  title: 3. Recitativo / Nun will ich mich, mein Jesu [BWV_0159_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601465
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0159_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00116.V1.M04
+  bwv: '159'
+  title: 4. Aria / Es ist vollbracht [BWV_0159_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601466
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0159_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00116.V1.M05
+  bwv: '159'
+  title: 5. Choral / Jesu, deine Passion ist mir lauter Freude [BWV_0159_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601467
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0159_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M01
+  bwv: '197'
+  title: 1. Coro / Gott ist unsre Zuversicht [BWV_0197_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601468
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M02
+  bwv: '197'
+  title: 2. Recitativo / Gott ist und bleibt der beste Sorger [BWV_0197_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601469
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M03
+  bwv: '197'
+  title: 3. Aria / Schläfert allen Sorgenkummer [BWV_0197_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601470
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M04
+  bwv: '197'
+  title: 4. Recitativo / Drum folget Gott und seinem Triebe [BWV_0197_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601471
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M05
+  bwv: '197'
+  title: 5. Choral / Du süße Lieb, schenk uns deine Gunst [BWV_0197_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601472
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M06
+  bwv: '197'
+  title: 6. Aria / O du angenehmes Paar [BWV_0197_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601473
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M07
+  bwv: '197'
+  title: 7. Recitativo / So wie es Gott mit dir [BWV_0197_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601474
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M08
+  bwv: '197'
+  title: 8. Aria / Vergnügen und Lust [BWV_0197_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601475
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M09
+  bwv: '197'
+  title: 9. Recitativo / Und dieser frohe Lebenslauf [BWV_0197_09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601476
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00117.V1.M10
+  bwv: '197'
+  title: 10. Choral / So wandelt froh auf Gottes Wegen [BWV_0197_10]
+  nominal_voices: null
+  transcriptions:
+  - id: T601477
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0197_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M01
+  bwv: '194'
+  title: 1. Coro / Höchsterwünschtes Freudenfest [BWV_0194_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601478
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M02
+  bwv: '194'
+  title: 2. Recitativo / Unendlich großer Gott, ach wende dich [BWV_0194_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601479
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M03
+  bwv: '194'
+  title: 3. Aria / Was des Höchsten Glanz erfüllt [BWV_0194_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601480
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M04
+  bwv: '194'
+  title: 4. Recitativo / Wie könnte dir, du höchstes Angesicht [BWV_0194_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601481
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M05
+  bwv: '194'
+  title: 5. Aria / Hilf, Gott, dass es uns gelingt [BWV_0194_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601482
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M06
+  bwv: '194'
+  title: 6. Choral / Heilger Geist ins Himmels Throne [BWV_0194_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601483
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M07
+  bwv: '194'
+  title: 7. Recitativo / Ihr Heiligen, erfreuet euch [BWV_0194_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601484
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M08
+  bwv: '194'
+  title: 8. Aria / Des Höchsten Gegenwart allein [BWV_0194_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601485
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M09
+  bwv: '194'
+  title: 9. Duetto Recitativo / Kann wohl ein Mensch zu Gott [BWV_0194_09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601486
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M10
+  bwv: '194'
+  title: 10. Duetto Aria / O wie wohl ist uns geschehn [BWV_0194_10]
+  nominal_voices: null
+  transcriptions:
+  - id: T601487
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M11
+  bwv: '194'
+  title: 11. Recitativo / Wohlan demnach, du heilige Gemeine [BWV_0194_11]
+  nominal_voices: null
+  transcriptions:
+  - id: T601488
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00118.V1.M12
+  bwv: '194'
+  title: 12. Choral / Sprich Ja zu meinen Taten [BWV_0194_12]
+  nominal_voices: null
+  transcriptions:
+  - id: T601489
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0194_12.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00119.V1.M01
+  bwv: '144'
+  title: 1. Coro / Nimm, was dein ist, und gehe hin [BWV_0144_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601490
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0144_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00119.V1.M02
+  bwv: '144'
+  title: 2. Coro / So du mit deinem Munde bekennest Jesum [BWV_0144_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601491
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0144_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00119.V1.M03
+  bwv: '144'
+  title: 3. Choral / Was Gott tut, das ist wohlgetan [BWV_0144_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601492
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0144_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00119.V1.M04
+  bwv: '144'
+  title: 4. Recitativo / Wo die Genügsamkeit regiert [BWV_0144_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601493
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0144_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00119.V1.M06
+  bwv: '144'
+  title: 6. Choral / Was mein Gott will, das g’scheh allzeit [BWV_0144_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601494
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0144_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M01
+  bwv: '39'
+  title: 1. Coro / Brich dem Hungrigen dein Brot [BWV_0039_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601495
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M02
+  bwv: '39'
+  title: 2. Recitativo / Der reiche Gott [BWV_0039_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601496
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M03
+  bwv: '39'
+  title: 3. Aria / Seinem Schöpfer noch auf Erden [BWV_0039_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601497
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M04
+  bwv: '39'
+  title: 4. Aria / Wohlzutun und mitzuteilen [BWV_0039_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601498
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M05
+  bwv: '39'
+  title: 5. Aria / Höchster, was ich habe [BWV_0039_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601499
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M06
+  bwv: '39'
+  title: 6. Recitativo / Wie soll ich dir, o Herr [BWV_0039_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601500
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00121.V1.M07
+  bwv: '39'
+  title: 7. Choral / Selig sind, die aus Erbarmen [BWV_0039_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601501
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0039_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00124.V1.M01
+  bwv: '177'
+  title: 1. Coro / Ich ruf zu dir, Herr Jesu Christ [BWV_0177_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601502
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0177_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00124.V1.M02
+  bwv: '177'
+  title: 2. Aria / Ich bitt noch mehr, o Herre Gott [BWV_0177_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601503
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0177_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00124.V1.M03
+  bwv: '177'
+  title: 3. Aria / Verleih, dass ich aus Herzensgrund [BWV_0177_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601504
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0177_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00124.V1.M04
+  bwv: '177'
+  title: 4. Aria / Laß mich kein Lust noch Furcht von dir [BWV_0177_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601505
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0177_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00124.V1.M05
+  bwv: '177'
+  title: 5. Choral / Ich liege im Streit und widerstreb [BWV_0177_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601506
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0177_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M01
+  bwv: '6'
+  title: 1. Coro / Bleib‘ bei uns, denn es will Abend werden [BWV_0006_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601507
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M02
+  bwv: '6'
+  title: 2. Aria / Hochgelobter Gottessohn [BWV_0006_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601508
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M03
+  bwv: '6'
+  title: 3. Choral / Ach bleib‘ bei uns, Herr Jesu Christ [BWV_0006_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601509
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M04
+  bwv: '6'
+  title: 4. Recitativo / Es hat die Dunkelheit an vielen Orten [BWV_0006_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601510
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M05
+  bwv: '6'
+  title: 5. Aria / Jesu, laß uns auf dich sehen [BWV_0006_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601511
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00125.V1.M06
+  bwv: '6'
+  title: 6. Choral / Beweis‘ dein Macht, Herr Jesu Christ [BWV_0006_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601512
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0006_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00128.V1.M00
+  bwv: '30'
+  title: Complete work (one Tobi file) [BWV_0030]
+  nominal_voices: null
+  transcriptions:
+  - id: T601513
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0030.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M01
+  bwv: '46'
+  title: 1. Chor / Schauet doch und sehet [BWV_0046_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601514
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M02
+  bwv: '46'
+  title: 2. Recitativo / So klage du, zerstörte Gottesstadt [BWV_0046_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601515
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M03
+  bwv: '46'
+  title: 3. Aria / Dein Wetter zog sich auf von Weitem [BWV_0046_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601516
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M04
+  bwv: '46'
+  title: 4. Recitativo / Doch bildet euch, o Sünder [BWV_0046_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601517
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M05
+  bwv: '46'
+  title: 5. Aria / Doch Jesu will Euch bei der Strafe [BWV_0046_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601518
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00130.V1.M06
+  bwv: '46'
+  title: 6. Choral / O großer Gott der Treu‘ [BWV_0046_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601519
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0046_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00131.V1.M01
+  bwv: '45'
+  title: 1. Coro / Es ist dir gesagt, Mensch, was gut ist [BWV_0045_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601520
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0045_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00131.V1.M02
+  bwv: '45'
+  title: 2. Recitativo / Der Höchste lässt mich [BWV_0045_02-03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601521
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0045_02-03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00131.V1.M04
+  bwv: '45'
+  title: 4. Arioso / Es werden viele zu mir sagen [BWV_0045_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601522
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0045_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00131.V1.M05
+  bwv: '45'
+  title: 5. Aria / Wer Gott bekennt [BWV_0045_05-06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601523
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0045_05-06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00131.V1.M07
+  bwv: '45'
+  title: 7. Choral / Gib, dass ich tu‘ mit Fleiß [BWV_0045_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601524
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0045_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00132.V1.M01
+  bwv: '56'
+  title: 1. Aria / Ich will den Kreuzstab gerne tragen [BWV_0056_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601525
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0056_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00132.V1.M02
+  bwv: '56'
+  title: 2. Recitativo / Mein Wandel auf der Welt [BWV_0056_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601526
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0056_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00132.V1.M03
+  bwv: '56'
+  title: 3. Aria / Endlich, endlich wird mein Joch [BWV_0056_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601527
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0056_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00132.V1.M04
+  bwv: '56'
+  title: 4. Recitativo und Arioso / Ich stehe fertig und bereit [BWV_0056_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601528
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0056_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00132.V1.M05
+  bwv: '56'
+  title: 5. Choral / Komm, o Tod, du Schlafes Bruder [BWV_0056_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601529
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0056_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M01
+  bwv: '57'
+  title: 1. Aria / Selig ist der Mann [BWV_0057_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601530
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M02
+  bwv: '57'
+  title: 2. Recitativo / Ach! dieser süße Trost [BWV_0057_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601531
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M03
+  bwv: '57'
+  title: 3. Aria / Ich wünschte mir den Tod, den Tod [BWV_0057_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601532
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M05
+  bwv: '57'
+  title: 5. Aria / Ja, ja, ich kann die Feinde schlagen [BWV_0057_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601533
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_05_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M07
+  bwv: '57'
+  title: 7. Aria / Ich ende behende mein irdisches Leben [BWV_0057_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601534
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00133.V1.M08
+  bwv: '57'
+  title: 8. Choral / Richte dich, Liebste [BWV_0057_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601535
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0057_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M01
+  bwv: '42'
+  title: 1. Sinfonia [BWV_0042_01-02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601536
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_01-02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M03
+  bwv: '42'
+  title: 3. Aria / Wo Zwei und Drei versammelt sind [BWV_0042_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601537
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_03.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M04
+  bwv: '42'
+  title: 4. Choral / Verzage nicht [BWV_0042_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601538
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_04.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M05
+  bwv: '42'
+  title: 5. Recitativo / Man kann hiervon ein schönes Exempel [BWV_0042_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601539
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M06
+  bwv: '42'
+  title: 6. Aria / Jesus ist ein Schild der Seinen [BWV_0042_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601540
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00134.V1.M07
+  bwv: '42'
+  title: 7. Choral / Verleih‘ uns Frieden gnädiglich [BWV_0042_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601541
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0042_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M01
+  bwv: '168'
+  title: 1. Aria / Tue Rechnung! Donnerwort [BWV_0168_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601542
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M02
+  bwv: '168'
+  title: 2. Recitativo / Es ist nur fremdes Gut [BWV_0168_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601543
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M03
+  bwv: '168'
+  title: 3. Aria / Kapital und Interessen [BWV_0168_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601544
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M04
+  bwv: '168'
+  title: 4. Recitativo / Jedoch, erschrocknes Herz, leb und verzage nicht [BWV_0168_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601545
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M05
+  bwv: '168'
+  title: 5. Aria / Herz, zerreiß des Mammons Kette [BWV_0168_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601546
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00135.V1.M06
+  bwv: '168'
+  title: 6. Choral / Stärk mich mit deinem Freudengeist [BWV_0168_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601547
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0168_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00136.V1.M00
+  bwv: '47'
+  title: Complete work (one Tobi file) [BWV_0047-1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601548
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0047-1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00137.V1.M01
+  bwv: '55'
+  title: 1. Aria / Ich armer Mensch, ich Sündenknecht [BWV_0055_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601549
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0055_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00137.V1.M02
+  bwv: '55'
+  title: 2. Recitativo / Ich habe wider Gott gehandelt [BWV_0055_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601550
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0055_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00137.V1.M03
+  bwv: '55'
+  title: 3. Aria / Erbarme dich [BWV_0055_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601551
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0055_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00137.V1.M04
+  bwv: '55'
+  title: 4. Recitativo / Erbarme dich! Jedoch nun tröst‘ ich mich [BWV_0055_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601552
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0055_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00137.V1.M05
+  bwv: '55'
+  title: 5. Choral / Bin ich gleich von dir gewichen [BWV_0055_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601553
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0055_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M01
+  bwv: '87'
+  title: 1. Arioso / Bisher habt ihr nichts gebeten [BWV_0087_01_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601554
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_01_02.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M03
+  bwv: '87'
+  title: 3. Aria / Vergib, o Vater, unsre Schuld [BWV_0087_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601555
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M04
+  bwv: '87'
+  title: 4. Recitativo / Wenn unsre Schuld bis an den Himmel steigt [BWV_0087_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601556
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M05
+  bwv: '87'
+  title: 5. Arioso / In der Welt habt ihr Angst [BWV_0087_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601557
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M06
+  bwv: '87'
+  title: 6. Aria / Ich will leiden, ich will schweigen [BWV_0087_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601558
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00138.V1.M07
+  bwv: '87'
+  title: 7. Choral / Muß ich sein betrübet? [BWV_0087_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601559
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0087_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00139.V1.M01
+  bwv: '169'
+  title: 1. Sinfonia [BWV_0169_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601560
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0169_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00139.V1.M02
+  bwv: '169'
+  title: 2. Arioso / Gott soll allein mein Herze haben [BWV_0169_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601561
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0169_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00139.V1.M03
+  bwv: '169'
+  title: 3. Aria / Gott soll allein mein Herze haben [BWV_0169_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601562
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0169_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00139.V1.M05
+  bwv: '169'
+  title: 5. Aria / Stirb in mir [BWV_0169_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601563
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0169_05_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00139.V1.M07
+  bwv: '169'
+  title: 7. Choral / Du süße Liebe [BWV_0169_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601564
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0169_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M01
+  bwv: '16'
+  title: 1. Coro / Herr Gott, dich loben wir [BWV_0016_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601565
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M02
+  bwv: '16'
+  title: 2. Recitativo / So stimmen wir bei dieser frohen Zeit [BWV_0016_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601566
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M03
+  bwv: '16'
+  title: 3. Aria / Lasst uns jauchzen [BWV_0016_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601567
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M04
+  bwv: '16'
+  title: 4. Recitativo / Ach, treuer Hort [BWV_0016_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601568
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M05
+  bwv: '16'
+  title: 5. Aria / Geliebter Jesu, du allein [BWV_0016_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601569
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00140.V1.M06
+  bwv: '16'
+  title: 6. Choral / All‘ solch‘ dein‘ Güt‘ wir preisen [BWV_0016_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601570
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0016_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00141.V1.M01
+  bwv: '18'
+  title: 1. Sinfonia / – [BWV_0018_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601571
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0018_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00141.V1.M02
+  bwv: '18'
+  title: 2. Recitativo / Gleich wie der Regen und Schnee [BWV_0018_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601572
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0018_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00141.V1.M03
+  bwv: '18'
+  title: 3. Recitativo e Coro / Mein Gott, hier wird mein Herze sein [BWV_0018_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601573
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0018_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00141.V1.M04
+  bwv: '18'
+  title: 4. Aria / Mein Seelenschatz ist Gottes Wort [BWV_0018_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601574
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0018_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00141.V1.M05
+  bwv: '18'
+  title: 5. Choral / Ich bitt‘, o Herr, aus Herzens Grund [BWV_0018_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601575
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0018_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M01
+  bwv: '43'
+  title: 1. Coro / Gott fähret auf mit Jauchzen [BWV_0043_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601576
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M02
+  bwv: '43'
+  title: 2. Recitativo / Es will der Höchste [BWV_0043_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601577
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M03
+  bwv: '43'
+  title: 3. Aria / Ja tausend mal Tausend [BWV_0043_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601578
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M05
+  bwv: '43'
+  title: 5. Aria / Mein Jesus hat nunmehr [BWV_0043_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601579
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M06
+  bwv: '43'
+  title: 6. Recitativo / Es kommt der Helden Held [BWV_0043_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601580
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M07
+  bwv: '43'
+  title: 7. Aria / Er ist’s der ganz allein [BWV_0043_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601581
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M08
+  bwv: '43'
+  title: 8. Recitativo / Der Vater hat ihm ja [BWV_0043_08_09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601582
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_08_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00142.V1.M10
+  bwv: '43'
+  title: 10. Recitativo / Er will mir neben sich [BWV_0043_10_11]
+  nominal_voices: null
+  transcriptions:
+  - id: T601583
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0043_10_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00143.V1.M01
+  bwv: '13'
+  title: 1. Aria / Meine Seufzer, meine Tränen [BWV_0013_1-2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601584
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0013_1-2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00143.V1.M03
+  bwv: '13'
+  title: 3. Choral / Der Gott, der mir hat versprochen [BWV_0013_3-4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601585
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0013_3-4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00143.V1.M05
+  bwv: '13'
+  title: 5. Aria / Ächzen und erbärmliches Weinen [BWV_0013_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601586
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0013_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00143.V1.M06
+  bwv: '13'
+  title: 6. Choral / So sei nun, Seele, deine [BWV_0013_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601587
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0013_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M01
+  bwv: '88'
+  title: 1. Arioso / Siehe, ich will viel Fischer aussenden [BWV_0088_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601588
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M02
+  bwv: '88'
+  title: 2. Recitativo / Wie leichtlich könnte doch der Höchste [BWV_0088_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601589
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M04
+  bwv: '88'
+  title: '4. Arioso / Jesus sprach zu Simon: Fürchte dich nicht [BWV_0088_04]'
+  nominal_voices: null
+  transcriptions:
+  - id: T601590
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M05
+  bwv: '88'
+  title: 5. Aria duetto / Beruft Gott selbst, so muss der Segen [BWV_0088_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601591
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M06
+  bwv: '88'
+  title: 6. Recitativo / Was kann dich denn in deinem Wandel [BWV_0088_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601592
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00144.V1.M07
+  bwv: '88'
+  title: 7. Choral / Sing, bet und geh auf Gottes Wegen [BWV_0088_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601593
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0088_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M01
+  bwv: '187'
+  title: 1. Coro / Es wartet alles auf dich [BWV_0187_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601594
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M02
+  bwv: '187'
+  title: 2. Recitativo / Was Kreaturen hält, das große Rund der Welt [BWV_0187_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601595
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M03
+  bwv: '187'
+  title: 3. Aria / Du, Herr, du krönst allein das Jahr [BWV_0187_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601596
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M04
+  bwv: '187'
+  title: 4. Aria / Darum sollt ihr nicht sorgen [BWV_0187_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601597
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M05
+  bwv: '187'
+  title: 5. Aria / Gott versorget alles Leben [BWV_0187_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601598
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M06
+  bwv: '187'
+  title: 6. Recitativo / Halt ich nur fest an ihm [BWV_0187_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601599
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00145.V1.M07
+  bwv: '187'
+  title: 7. Choral / Gott hat die Erde zugericht [BWV_0187_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601600
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0187_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M01
+  bwv: '102'
+  title: 1. Coro / Herr, deine Augen sehen nach dem Glauben [BWV_0102_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601601
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M02
+  bwv: '102'
+  title: 2. Recitativo / Wo ist das Ebenbild, das Gott uns eingepräget [BWV_0102_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601602
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M04
+  bwv: '102'
+  title: 4. Arioso / Verachtest du den Reichtum seiner Gnade [BWV_0102_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601603
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M05
+  bwv: '102'
+  title: 5. Aria / Erschrecke doch, du allzu sichre Seele [BWV_0102_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601604
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M06
+  bwv: '102'
+  title: 6. Recitativo / Beim Warten ist Gefahr [BWV_0102_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601605
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00146.V1.M07
+  bwv: '102'
+  title: 7. Choral / Heut lebst du, heut bekehre dich [BWV_0102_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601606
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0102_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00147.V1.M01
+  bwv: '84'
+  title: 1. Aria / Ich bin vergnügt mit meinem Glücke [BWV_0084_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601607
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0084_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00147.V1.M02
+  bwv: '84'
+  title: 2. Recitativo / Gott ist mir ja nichts schuldig [BWV_0084_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601608
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0084_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00147.V1.M03
+  bwv: '84'
+  title: 3. Aria / Ich esse mit Freuden mein weniges Brot [BWV_0084_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601609
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0084_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00147.V1.M04
+  bwv: '84'
+  title: 4. Recitativo / Im Schweiße meines Angesichts [BWV_0084_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601610
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0084_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00147.V1.M05
+  bwv: '84'
+  title: 5. Choral / Ich leb indes in dir vergnüget [BWV_0084_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601611
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0084_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M01
+  bwv: '29'
+  title: 1. Sinfonia [BWV_0029_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601612
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M02
+  bwv: '29'
+  title: 2. Coro / Wir danken dir Gott, wir danken dir [BWV_0029_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601613
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M03
+  bwv: '29'
+  title: 3. Aria / Halleluja, Stärk‘ und Macht [BWV_0029_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601614
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M04
+  bwv: '29'
+  title: 4. Recitativo / Gottlob, es geht uns wohl [BWV_0029_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601615
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M05
+  bwv: '29'
+  title: 5. Aria / Gedenk‘ an uns mit deiner Liebe [BWV_0029_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601616
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M06
+  bwv: '29'
+  title: 6. Recitativo / Vergiss es ferner nicht [BWV_0029_06_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601617
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_06_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00149.V1.M08
+  bwv: '29'
+  title: 8. Choral / Sei Lob und Preis mit Ehren [BWV_0029_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601618
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0029_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00150.V1.M01
+  bwv: '103'
+  title: 1. Coro e arioso / Ihr werdet weinen und heulen [BWV_0103_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601619
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0103_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00150.V1.M02
+  bwv: '103'
+  title: 2. Recitativo / Wer sollte nicht in Klagen untergehn [BWV_0103_02-04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601620
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0103_02-04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00150.V1.M05
+  bwv: '103'
+  title: 5. Aria / Erholet euch, betrübte Sinnen [BWV_0103_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601621
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0103_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00150.V1.M06
+  bwv: '103'
+  title: 6. Choral / Ich hab dich einen Augenblick [BWV_0103_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601622
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0103_06.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M01
+  bwv: '85'
+  title: 1. Aria / Ich bin ein guter Hirt [BWV_0085_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601623
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M02
+  bwv: '85'
+  title: 2. Aria / Jesus ist ein guter Hirt [BWV_0085_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601624
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M03
+  bwv: '85'
+  title: 3. Choral / Der Herr ist mein getreuer Hirt [BWV_0085_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601625
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M04
+  bwv: '85'
+  title: 4. Recitativo / Wenn die Mietlinge schlafen [BWV_0085_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601626
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M05
+  bwv: '85'
+  title: 5. Aria / Seht, was die Liebe tut [BWV_0085_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601627
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00151.V1.M06
+  bwv: '85'
+  title: 6. Choral / Ist Gott mein Schutz und treuer Hirt [BWV_0085_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601628
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0085_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00152.V1.M01
+  bwv: '183'
+  title: 1. Recitativo / Sie werden euch in den Bann tun [BWV_0183_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601629
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0183_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00152.V1.M02
+  bwv: '183'
+  title: 2. Aria / Ich fürchte nicht des Todes Schrecken [BWV_0183_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601630
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0183_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00152.V1.M03
+  bwv: '183'
+  title: 3. Recitativo / Ich bin bereit, mein Blut und armes Leben [BWV_0183_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601631
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0183_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00152.V1.M04
+  bwv: '183'
+  title: 4. Recitativo / Höchster Tröster, Heilger Geist [BWV_0183_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601632
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0183_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00152.V1.M05
+  bwv: '183'
+  title: 5. Choral / Du bist ein Geist, der lehret [BWV_0183_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601633
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0183_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00153.V1.M01
+  bwv: '104'
+  title: 1. Chor / Du Hirte Israel, höre [BWV_0104_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601634
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0104_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00153.V1.M02
+  bwv: '104'
+  title: 2. Recitativo / Der höchste Hüter sorgt für mich [BWV_0104_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601635
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0104_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00153.V1.M04
+  bwv: '104'
+  title: 4. Recitativo / Ja, dieses Wort ist meiner Seelen Speise [BWV_0104_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601636
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0104_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00153.V1.M06
+  bwv: '104'
+  title: 6. Choral / Der Herr ist mein getreuer Hirt [BWV_0104_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601637
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0104_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00165.V1.M01
+  bwv: '64'
+  title: 1. Coro / Sehet, welch eine Liebe [BWV_0064_01-03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601638
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0064_01-03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00165.V1.M04
+  bwv: '64'
+  title: 4. Choral / Was frag ich nach der Welt [BWV_0064_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601639
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0064_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00165.V1.M05
+  bwv: '64'
+  title: 5. Aria / Was die Welt in sich hält [BWV_0064_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601640
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0064_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00165.V1.M06
+  bwv: '64'
+  title: 6. Recitativo / Der Himmel bleibet mir gewiss [BWV_0064_06-07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601641
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0064_06-07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00165.V1.M08
+  bwv: '64'
+  title: 8. Choral / Gute Nacht, o Wesen [BWV_0064_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601642
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0064_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M01
+  bwv: '3'
+  title: 1. Coro / Ach Gott, wie manches Herzeleid [BWV_0003_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601643
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M02
+  bwv: '3'
+  title: 2. Recitativo / Wie schwerlich lässt sich Fleisch und Blut [BWV_0003_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601644
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M03
+  bwv: '3'
+  title: 3. Aria / Empfind‘ ich Höllenangst und Pein [BWV_0003_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601645
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M04
+  bwv: '3'
+  title: 4. Recitativo / Es mag mir Leib und Geist verschmachten [BWV_0003_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601646
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M05
+  bwv: '3'
+  title: 5. Duetto / Wenn Sorgen auf mich dringen [BWV_0003_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601647
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00179.V1.M06
+  bwv: '3'
+  title: 6. Choral / Erhalt‘ mein Herz im Glauben rein [BWV_0003_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601648
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0003_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00192.V1.M01
+  bwv: '62'
+  title: 1. Coro / Nun komm, der Heiden Heiland [BWV_0062_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601649
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0062_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00192.V1.M02
+  bwv: '62'
+  title: 2. Aria / Bewundert, o Menschen [BWV_0062_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601650
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0062_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00192.V1.M04
+  bwv: '62'
+  title: 4. Aria / Streite, siege, starker Held! [BWV_0062_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601651
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0062_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00192.V1.M05
+  bwv: '62'
+  title: 5. Recitativo / Wir ehren diese Herrlichkeit [BWV_0062_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601652
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0062_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00192.V1.M06
+  bwv: '62'
+  title: 6. Choral / Lob sei Gott, dem Vater, g’tan [BWV_0062_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601653
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0062_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M01
+  bwv: '140'
+  title: 1. Coro / Wachet auf! ruft uns die Stimme [BWV_0140_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601654
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M02
+  bwv: '140'
+  title: 2. Recitativo / Er kommt, er kommt [BWV_0140_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601655
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M03
+  bwv: '140'
+  title: 3. Aria / Wann kommst du, mein Heil? [BWV_0140_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601656
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M04
+  bwv: '140'
+  title: 4. Choral / Zion hört die Wächter singen [BWV_0140_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601657
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M05
+  bwv: '140'
+  title: 5. Recitativo / So geh‘ herein zu mir [BWV_0140_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601658
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M06
+  bwv: '140'
+  title: 6. Aria / Mein Freund ist mein! [BWV_0140_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601659
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00200.V1.M07
+  bwv: '140'
+  title: 7. Choral / Gloria sei dir gesungen [BWV_0140_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601660
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0140_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00203.V1.M01
+  bwv: '14'
+  title: 1. Coro / Wär‘ Gott nicht mit uns diese Zeit [BWV_0014_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601661
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0014_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00203.V1.M02
+  bwv: '14'
+  title: 2. Aria / Unsre Stärke heißt zu schwach [BWV_0014_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601662
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0014_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00203.V1.M03
+  bwv: '14'
+  title: 3. Recitativo / Ja hätt‘ es Gott nicht zugegeben [BWV_0014_3_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601663
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0014_3_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00203.V1.M05
+  bwv: '14'
+  title: 5. Choral / Gott Lob und Dank [BWV_0014_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601664
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0014_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M01
+  bwv: '4'
+  title: 1. Sinfonia [BWV_0004_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601665
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M02
+  bwv: '4'
+  title: 2. Coro / Christ lag in Todesbanden [BWV_0004_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601666
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_2.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M03
+  bwv: '4'
+  title: 3. Versus / Den Tod niemand zwingen kunnt [BWV_0004_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601667
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M04
+  bwv: '4'
+  title: 4. Versus / Jesus Christus, Gottes Sohn [BWV_0004_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601668
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M05
+  bwv: '4'
+  title: 5. Coro / Es war ein wunderlicher Krieg [BWV_0004_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601669
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M06
+  bwv: '4'
+  title: 6. Versus / Hier ist das rechte Osterlamm [BWV_0004_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601670
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M07
+  bwv: '4'
+  title: 7. Versus / So feiern wir das hohe Fest [BWV_0004_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601671
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00205.V1.M08
+  bwv: '4'
+  title: 8. Choral / Wir essen und leben wohl [BWV_0004_8]
+  nominal_voices: null
+  transcriptions:
+  - id: T601672
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0004_8.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00212.V1.M01
+  bwv: '73'
+  title: 1. Chor / Herr, wie du willt, so schicks mit mir [BWV_0073_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601673
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0073_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00212.V1.M02
+  bwv: '73'
+  title: 2. Aria / Ach, senke doch den Geist der Freuden [BWV_0073_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601674
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0073_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00212.V1.M04
+  bwv: '73'
+  title: 4. Aria / Herr, so du willt [BWV_0073_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601675
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0073_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00212.V1.M05
+  bwv: '73'
+  title: 5. Choral / Das ist des Vaters Wille [BWV_0073_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601676
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0073_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00214.V1.M01
+  bwv: '123'
+  title: 1. Coro / Liebster Immanuel, Herzog der Frommen [BWV_0123_01_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601677
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0123_01_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00214.V1.M03
+  bwv: '123'
+  title: 3. Aria / Auch die harte Kreuzesreise [BWV_0123_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601678
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0123_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00214.V1.M05
+  bwv: '123'
+  title: 5. Aria / Laß, o Welt, mich aus Verachtung [BWV_0123_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601679
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0123_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00214.V1.M06
+  bwv: '123'
+  title: 6. Choral / Drum fahrt nur immer hin, ihr Eitelkeiten [BWV_0123_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601680
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0123_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M01
+  bwv: '166'
+  title: 1. Aria / Wo gehest Du hin? [BWV_0166_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601681
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M02
+  bwv: '166'
+  title: 2. Aria / Ich will an den Himmel denken [BWV_0166_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601682
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M03
+  bwv: '166'
+  title: 3. Choral / Ich bitte dich, Herr Jesu Christ [BWV_0166_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601683
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M04
+  bwv: '166'
+  title: 4. Recitativo / Gleich wie die Regenwasser bald verfließen [BWV_0166_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601684
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M05
+  bwv: '166'
+  title: 5. Aria / Man nehme sich in acht [BWV_0166_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601685
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00223.V1.M06
+  bwv: '166'
+  title: 6. Choral / Wer weiß, wie nahe mir mein Ende [BWV_0166_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601686
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0166_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00234.V1.M01
+  bwv: '126'
+  title: 1. Coro / Erhalt uns, Herr, bei deinem Wort [BWV_0126_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601687
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0126_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00234.V1.M02
+  bwv: '126'
+  title: 2. Aria / Sende deine Macht von oben [BWV_0126_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601688
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0126_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00234.V1.M04
+  bwv: '126'
+  title: 4. Aria / Stürze zu Boden, schwülstige Stolze! [BWV_0126_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601689
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0126_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00234.V1.M05
+  bwv: '126'
+  title: 5. Recitativo / So wird dein Wort und Wahrheit offenbar [BWV_0126_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601690
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0126_05_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00235.V1.M01
+  bwv: '60'
+  title: 1. Aria / O Ewigkeit, du Donnerwort [BWV_0060_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601691
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0060_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00235.V1.M02
+  bwv: '60'
+  title: 2. Recitativo / O schwerer Gang zum letzten Kampf [BWV_0060_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601692
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0060_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00235.V1.M03
+  bwv: '60'
+  title: 3. Aria / Mein letztes Lager will mich schrecken [BWV_0060_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601693
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0060_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00235.V1.M04
+  bwv: '60'
+  title: 4. Recitativo / Der Tod bleibt doch der menschlichen Natur [BWV_0060_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601694
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0060_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00235.V1.M05
+  bwv: '60'
+  title: 5. Choral / Es ist genug [BWV_0060_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601695
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0060_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M01
+  bwv: '117'
+  title: 1. Choral / Sei Lob und Ehr dem höchsten Gut [BWV_0117_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601696
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M02
+  bwv: '117'
+  title: 2. Recitativo / Es danken dir die Himmelsheer [BWV_0117_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601697
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M03
+  bwv: '117'
+  title: 3. Aria / War unser Gott geschaffen hat [BWV_0117_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601698
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M04
+  bwv: '117'
+  title: 4. Choral / Ich rief den Herrn in meiner Not [BWV_0117_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601699
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M05
+  bwv: '117'
+  title: 5. Recitativo / Der Herr ist noch und nimmer nicht [BWV_0117_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601700
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M06
+  bwv: '117'
+  title: 6. Aria / Wenn Trost und Hülf ermangeln muss [BWV_0117_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601701
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M07
+  bwv: '117'
+  title: 7. Aria / Ich will dich alle mein Leben lang [BWV_0117_07_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601702
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_07_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00264.V1.M09
+  bwv: '117'
+  title: 9. Choral / Also kommet vor sein Angesicht [BWV_0117_09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601703
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0117_09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00269.V1.M01
+  bwv: '77'
+  title: 1. Coro / Du sollt Gott, deinen Herren, lieben [BWV_0077_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601704
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0077_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00269.V1.M02
+  bwv: '77'
+  title: 2. Recitativo / So muss es sein! [BWV_0077_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601705
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0077_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00269.V1.M04
+  bwv: '77'
+  title: 4. Recitativo / Gib mir dabei, mein Gott! ein Samariterherz [BWV_0077_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601706
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0077_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00269.V1.M05
+  bwv: '77'
+  title: 5. Aria / Ach, es bleibt in meiner Liebe [BWV_0077_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601707
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0077_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00269.V1.M06
+  bwv: '77'
+  title: 6. Choral / Ach Gott, vom Himmel sieh darein [BWV_0077_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601708
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0077_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M01
+  bwv: '25'
+  title: 1. Coro / Es ist nichts Gesundes an meinem Leibe [BWV_0025_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601709
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M02
+  bwv: '25'
+  title: 2. Recitativo / Die ganze Welt ist nur ein Hospital [BWV_0025_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601710
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M03
+  bwv: '25'
+  title: 3. Aria / Ach, wo hol‘ ich Armer Rat [BWV_0025_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601711
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M04
+  bwv: '25'
+  title: 4. Recitativo / O Jesu, lieber Meister [BWV_0025_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601712
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M05
+  bwv: '25'
+  title: 5. Aria / Öffne meinen schlechten Liedern [BWV_0025_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601713
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00270.V1.M06
+  bwv: '25'
+  title: 6. Choral / Ich will alle meine Tage [BWV_0025_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601714
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0025_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00273.V1.M01
+  bwv: '158'
+  title: 1. Recitativo / Der Friede sei mit dir [BWV_0158_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601715
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0158_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00273.V1.M02
+  bwv: '158'
+  title: 2. Aria und Choral / Welt, ade, ich bin dein müde [BWV_0158_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601716
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0158_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00273.V1.M03
+  bwv: '158'
+  title: 3. Recitativo und Arioso / Nun, Herr, regiere meinen Sinn [BWV_0158_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601717
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0158_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00273.V1.M04
+  bwv: '158'
+  title: 4. Choral / Hier ist das rechte Osterlamm [BWV_0158_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601718
+    source: tobi
+    item: 01-Kantaten/BWV_0141/BWV_0158_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00274.V1.M00
+  bwv: '2'
+  title: Complete work (one Tobi file) [BWV_0002]
+  nominal_voices: null
+  transcriptions:
+  - id: T601719
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0002.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00274.V1.M06
+  bwv: '2'
+  title: 6. Choral / Das woll’st du, Gott, bewahren rein [BWV_0002_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601720
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0002_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M01
+  bwv: '48'
+  title: 1. Coro / Ich elender Mensch, wer wird mich erlösen [BWV_0048_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601721
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M02
+  bwv: '48'
+  title: 2. Recitativo / O Schmerz, o Elend, so mich trifft [BWV_0048_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601722
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M03
+  bwv: '48'
+  title: 3. Choral / Soll’s ja so sein [BWV_0048_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601723
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M04
+  bwv: '48'
+  title: 4. Aria / Ach, lege das Sodom der sündlichen Glieder [BWV_0048_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601724
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M06
+  bwv: '48'
+  title: 6. Aria / Vergibt mir Jesus meine Sünden [BWV_0048_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601725
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00275.V1.M07
+  bwv: '48'
+  title: 7. Choral / Soll’s ja so sein [BWV_0048_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601726
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0048_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00276.V1.M00
+  bwv: '90'
+  title: Complete work (one Tobi file) [BWV_0090]
+  nominal_voices: null
+  transcriptions:
+  - id: T601727
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0090.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M01
+  bwv: '161'
+  title: 1. Aria / Komm, du süße Todesstunde [BWV_0161_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601728
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M02
+  bwv: '161'
+  title: 2. Recitativo / Welt, deine Lust ist Last [BWV_0161_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601729
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M03
+  bwv: '161'
+  title: 3. Aria / Mein Verlangen ist, den Heiland zu umfangen [BWV_0161_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601730
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M04
+  bwv: '161'
+  title: 4. Recitativo / Der Schluss ist schon gemacht [BWV_0161_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601731
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M05
+  bwv: '161'
+  title: 5. Coro / Wenn es meines Gottes Wille [BWV_0161_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601732
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00279.V1.M06
+  bwv: '161'
+  title: 6. Choral / Der Leib in der Erde zwar [BWV_0161_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601733
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0161_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M01
+  bwv: '80'
+  title: 1. Coro / Ein feste Burg ist unser Gott [BWV_0080_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601734
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M02
+  bwv: '80'
+  title: 2. Aria / Alles, was von Gott geboren [BWV_0080_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601735
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M03
+  bwv: '80'
+  title: 3. Recitativo / Erwäge doch [BWV_0080_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601736
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M04
+  bwv: '80'
+  title: 4. Aria / Komm in mein Herzenhaus [BWV_0080_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601737
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M05
+  bwv: '80'
+  title: 5. Choral / Und wenn die Welt voll Teufel wär [BWV_0080_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601738
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M06
+  bwv: '80'
+  title: 6. Recitativo / So stehe dann [BWV_0080_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601739
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M07
+  bwv: '80'
+  title: 7. Duetto / Wie selig sind doch die, die Gott im Munde tragen [BWV_0080_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601740
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00282.V1.M08
+  bwv: '80'
+  title: 8. Choral / Das Wort sie sollen lassen stahn [BWV_0080_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601741
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0080_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00288.V1.M01
+  bwv: '89'
+  title: 1. Aria / Was soll ich aus dir machen, Ephraim [BWV_0089_01_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601742
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0089_01_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00288.V1.M03
+  bwv: '89'
+  title: 3. Aria / Ein unbarmherziges Gerichte [BWV_0089_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601743
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0089_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00288.V1.M05
+  bwv: '89'
+  title: 5. Aria / Gerechter Gott, ach, rechnest du [BWV_0089_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601744
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0089_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00288.V1.M06
+  bwv: '89'
+  title: 6. Choral / Mir mangelt zwar sehr viel [BWV_0089_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601745
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0089_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00289.V1.M01
+  bwv: '127'
+  title: 1. Choral / Herr Jesu Christ, wahr’r Mensch und Gott [BWV_0127_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601746
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0127_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00289.V1.M02
+  bwv: '127'
+  title: 2. Recitativo / Wenn alles sich zur letzten Zeit entsetzet [BWV_0127_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601747
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0127_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00289.V1.M03
+  bwv: '127'
+  title: 3. Aria / Die Seele ruht in Jesu Händen [BWV_0127_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601748
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0127_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00289.V1.M04
+  bwv: '127'
+  title: 4. Recitativo e Aria / Wenn einstens die Posaunen schallen [BWV_0127_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601749
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0127_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00289.V1.M05
+  bwv: '127'
+  title: 5. Choral / Ach, Herr, vergib all unsre Schuld [BWV_0127_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601750
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0127_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M01
+  bwv: '101'
+  title: 1. Coro / Nimm von uns, Herr, du treuer Gott [BWV_0101_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601751
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M02
+  bwv: '101'
+  title: 2. Aria / Handle nicht nach deinen Rechten [BWV_0101_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601752
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M03
+  bwv: '101'
+  title: 3. Recitativo e chorale / Ach! Herr Gott, durch die Treue dein [BWV_0101_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601753
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M04
+  bwv: '101'
+  title: 4. Aria / Warum willst du so zornig sein? [BWV_0101_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601754
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M05
+  bwv: '101'
+  title: 5. Recitativo e chorale / Die Sünd‘ hat uns verderbet sehr [BWV_0101_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601755
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M06
+  bwv: '101'
+  title: 6. Aria / Gedenk an Jesu bittern Tod [BWV_0101_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601756
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00296.V1.M07
+  bwv: '101'
+  title: 7. Choral / Leit uns mit deiner rechten Hand [BWV_0101_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601757
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0101_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M01
+  bwv: '12'
+  title: 1. Sinfonia [BWV_0012_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601758
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M02
+  bwv: '12'
+  title: 2. Coro / Weinen, Klagen, Sorgen, Zagen [BWV_0012_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601759
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M03
+  bwv: '12'
+  title: 3. Recitativo / Wir müssen durch viel Trübsal [BWV_0012_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601760
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M04
+  bwv: '12'
+  title: 4. Aria / Kreuz und Krone sind verbunden [BWV_0012_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601761
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M05
+  bwv: '12'
+  title: 5. Aria / Ich folge Christo nach [BWV_0012_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601762
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M06
+  bwv: '12'
+  title: 6. Aria / Sei getreu [BWV_0012_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601763
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00297.V1.M07
+  bwv: '12'
+  title: 7. Choral / Was Gott tut, das ist wohlgetan [BWV_0012_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601764
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0012_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M01
+  bwv: '113'
+  title: 1. Choral / Herr Jesu Christ, du höchstes Gut [BWV_0113_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601765
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M02
+  bwv: '113'
+  title: 2. Choral / Erbarm dich mein in solcher Last [BWV_0113_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601766
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M03
+  bwv: '113'
+  title: 3. Aria / Fürwahr, wenn mir das kömmet ein [BWV_0113_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601767
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M04
+  bwv: '113'
+  title: 4. Recitativo e chorale / Jedoch dein heilsam Wort, das macht [BWV_0113_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601768
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M05
+  bwv: '113'
+  title: 5. Aria / Jesus nimmt die Sünder an [BWV_0113_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601769
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M06
+  bwv: '113'
+  title: 6. Recitativo / Der Heiland nimmt die Sünder an [BWV_0113_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601770
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M07
+  bwv: '113'
+  title: 7. Aria / Ach Herr, mein Gott, vergib mir’s doch [BWV_0113_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601771
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00298.V1.M08
+  bwv: '113'
+  title: 8. Choral / Stärk mich mit deinem Freudengeist [BWV_0113_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601772
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0113_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M01
+  bwv: '78'
+  title: 1. Coro / Jesu, der du meine Seele [BWV_0078_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601773
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M02
+  bwv: '78'
+  title: 2. Aria / Wir eilen mit schwachen, doch emsigen Schritten [BWV_0078_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601774
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M03
+  bwv: '78'
+  title: 3. Recitativo / Ach! ich bin ein Kind der Sünden [BWV_0078_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601775
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M04
+  bwv: '78'
+  title: 4. Aria / Das Blut, so meine Schuld durchstreicht [BWV_0078_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601776
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M05
+  bwv: '78'
+  title: 5. Recitativo / Die Wunden, Nägel, Kron und Grab [BWV_0078_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601777
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M06
+  bwv: '78'
+  title: 6. Aria / Nur du wirst mein Gewissen stillen [BWV_0078_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601778
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00300.V1.M07
+  bwv: '78'
+  title: 7. Choral / Herr, ich glaube, hilf mir Schwachen [BWV_0078_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601779
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0078_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00301.V1.M01
+  bwv: '19'
+  title: 1. Coro / Es erhub sich ein Streit [BWV_0019_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601780
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0019_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00301.V1.M02
+  bwv: '19'
+  title: 2. Recitativo / Gottlob! Der Drache liegt [BWV_0019_2-3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601781
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0019_2-3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00301.V1.M04
+  bwv: '19'
+  title: 4. Recitativo / Was ist der schnöde Mensch [BWV_0019_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601782
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0019_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00301.V1.M05
+  bwv: '19'
+  title: 5. Aria / Bleibt Ihr Engel, bleibt bei mir [BWV_0019_5-6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601783
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0019_5-6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00301.V1.M07
+  bwv: '19'
+  title: 7. Choral / Lass dein‘ Engel mit mir fahren [BWV_0019_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601784
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0019_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M01
+  bwv: '114'
+  title: 1. Coro / Ach liebe Christen, seid getrost [BWV_0114_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601785
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M02
+  bwv: '114'
+  title: 2. Aria / Wo wird diesem Jammertale [BWV_0114_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601786
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M03
+  bwv: '114'
+  title: 3. Recitativo / O Sünder, trage mit Geduld [BWV_0114_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601787
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M04
+  bwv: '114'
+  title: 4. Choral / Kein Frucht das Weizenkörnlein bringt [BWV_0114_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601788
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M05
+  bwv: '114'
+  title: 5. Aria / Du machst, o Tod, mir nun nicht ferner bange [BWV_0114_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601789
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_05_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00304.V1.M07
+  bwv: '114'
+  title: 7. Coro / Ach, lieben Christen, seid getrost [BWV_0114_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601790
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0114_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00305.V1.M01
+  bwv: '96'
+  title: 1. Coro / Herr Christ, der ein’ge Gottes Sohn [BWV_0096_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601791
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0096_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00305.V1.M02
+  bwv: '96'
+  title: 2. Recitativo / O Wunderkraft der Liebe [BWV_0096_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601792
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0096_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00305.V1.M03
+  bwv: '96'
+  title: 3. Aria / Ach, ziehe die Seele mit Seilen der Liebe [BWV_0096_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601793
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0096_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00305.V1.M04
+  bwv: '96'
+  title: 4. Recitativo / Ach, führe mich, o Gott, zum rechten Wege [BWV_0096_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601794
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0096_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00305.V1.M06
+  bwv: '96'
+  title: 6. Choral / Ertöt uns durch dein Güte [BWV_0096_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601795
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0096_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00306.V1.M00
+  bwv: '5'
+  title: Complete work (one Tobi file) [BWV_0005]
+  nominal_voices: null
+  transcriptions:
+  - id: T601796
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0005.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00306.V1.M07
+  bwv: '5'
+  title: 7. Choral [BWV_0005_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601797
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0005_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00308.V1.M01
+  bwv: '112'
+  title: 1. Choral / Der Herr ist mein getreuer Hirt [BWV_0112_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601798
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0112_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00308.V1.M02
+  bwv: '112'
+  title: 2. Aria / Zum reinen Wasser er mich weist [BWV_0112_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601799
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0112_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00308.V1.M03
+  bwv: '112'
+  title: 3. Recitativo / Und ob ich wandelt im finstern Tal [BWV_0112_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601800
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0112_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00308.V1.M04
+  bwv: '112'
+  title: 4. Duetto / Du bereitest für mir einen Tisch [BWV_0112_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601801
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0112_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00308.V1.M05
+  bwv: '112'
+  title: 5. Choral / Gutes und die Barmherzigkeit [BWV_0112_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601802
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0112_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M01
+  bwv: '172'
+  title: 1. Coro / Gott will sich die Seelen zu Tempeln bereiten [BWV_0172_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601803
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M02
+  bwv: '172'
+  title: 2. Recitativo / Wer mich liebet, der wird mein Wort halten [BWV_0172_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601804
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M03
+  bwv: '172'
+  title: 3. Aria / Heiligste Dreieinigkeit [BWV_0172_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601805
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M04
+  bwv: '172'
+  title: 4. Aria / O Seelen-Paradies [BWV_0172_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601806
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M05
+  bwv: '172'
+  title: 5. Aria Duet / Komm, lass mich nicht länger warten [BWV_0172_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601807
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00313.V1.M06
+  bwv: '172'
+  title: 6. Chorale / Von Gott kommt mir ein Freudenschein [BWV_0172_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601808
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0172_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00314.V1.M00
+  bwv: '81'
+  title: Complete work (one Tobi file) [BWV_0081]
+  nominal_voices: null
+  transcriptions:
+  - id: T601809
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0081.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00315.V1.M01
+  bwv: '83'
+  title: 1. Aria / Erfreute Zeit im neuen Bunde [BWV_0083_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601810
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0083_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00315.V1.M02
+  bwv: '83'
+  title: 2. Aria / Herr, nun lässest du deinen Diener [BWV_0083_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601811
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0083_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00315.V1.M03
+  bwv: '83'
+  title: 3. Aria / Eile, Herz, voll Freudigkeit [BWV_0083_03_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601812
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0083_03_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00315.V1.M05
+  bwv: '83'
+  title: 5. Choral / Es ist das Heil und selig‘ Licht [BWV_0083_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601813
+    source: tobi
+    item: 01-Kantaten/BWV_0081/BWV_0083_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M01
+  bwv: '190'
+  title: 1. Coro / Singet dem Herrn ein neues Lied [BWV_0190_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601814
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M02
+  bwv: '190'
+  title: 2. Choral e Recitativo / Herr Gott, dich loben wir [BWV_0190_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601815
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M03
+  bwv: '190'
+  title: 3. Aria / Lobe, Zion, deinen Gott [BWV_0190_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601816
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M04
+  bwv: '190'
+  title: 4. Recitativo / Es wünsche sich die Welt [BWV_0190_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601817
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M05
+  bwv: '190'
+  title: 5. Aria / Jesus soll mein alles sein [BWV_0190_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601818
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M06
+  bwv: '190'
+  title: 6. Recitativo / Nun, Jesus gebe [BWV_0190_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601819
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00316.V1.M07
+  bwv: '190'
+  title: 7. Choral / Laß uns das Jahr vollbringen [BWV_0190_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601820
+    source: tobi
+    item: 01-Kantaten/BWV_0181/BWV_0190_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00319.V1.M01
+  bwv: '136'
+  title: 1. Coro / Erforsche mich, Gott, und erfahre mein Herz [BWV_0136_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601821
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0136_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00319.V1.M02
+  bwv: '136'
+  title: 2. Recitativo / Ach, daß der Fluch, so dort die Erde schlägt [BWV_0136_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601822
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0136_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00319.V1.M03
+  bwv: '136'
+  title: 3. Aria / Es kömmt ein Tag [BWV_0136_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601823
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0136_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00319.V1.M04
+  bwv: '136'
+  title: 4. Recitativo / Die Himmel selber sind nicht rein [BWV_0136_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601824
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0136_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00319.V1.M06
+  bwv: '136'
+  title: 6. Choral / Dein Blut, der edle Saft [BWV_0136_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601825
+    source: tobi
+    item: 01-Kantaten/BWV_0121/BWV_0136_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00321.V1.M01
+  bwv: '69'
+  title: 1. Coro / Lobe den Herrn, meine Seele [BWV_0069_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601826
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0069_01.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00321.V1.M02
+  bwv: '69'
+  title: 2. Recitativo / Wie groß ist Gottes Güte [BWV_0069_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601827
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0069_02_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00321.V1.M04
+  bwv: '69'
+  title: 4. Recitativo / Der Herr hat große Ding‘ an uns getan [BWV_0069_04_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601828
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0069_04_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00321.V1.M06
+  bwv: '69'
+  title: 6. Choral / Es danke, Gott, und lobe dich [BWV_0069_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601829
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0069_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M01
+  bwv: '24'
+  title: 1. Aria / Ein ungefärbt Gemüte [BWV_0024_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601830
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M02
+  bwv: '24'
+  title: 2. Recitativo / Die Redlichkeit ist eine von den Gottesgaben [BWV_0024_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601831
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M03
+  bwv: '24'
+  title: 3. Coro / Alles, alles [BWV_0024_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601832
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M04
+  bwv: '24'
+  title: 4. Recitativo / Die Heuchelei ist eine Brut [BWV_0024_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601833
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M05
+  bwv: '24'
+  title: 5. Aria / Treu und Wahrheit sei der Grund [BWV_0024_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601834
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00324.V1.M06
+  bwv: '24'
+  title: 6. Choral / O Gott, du frommer Gott [BWV_0024_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601835
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0024_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M01
+  bwv: '179'
+  title: 1. Coro / Siehe zu, daß deine Gottesfurcht nicht Heuchelei sei [BWV_0179_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601836
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M02
+  bwv: '179'
+  title: 2. Recitativo / Das heutge Christentum ist leider schlecht bestellt [BWV_0179_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601837
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M03
+  bwv: '179'
+  title: 3. Aria / Falscher Heuchler Ebenbild [BWV_0179_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601838
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M04
+  bwv: '179'
+  title: 4. Recitativo / Wer so von innen wie von außen ist [BWV_0179_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601839
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M05
+  bwv: '179'
+  title: 5. Aria / Liebster Gott, erbarme dich [BWV_0179_05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601840
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00325.V1.M06
+  bwv: '179'
+  title: 6. Choral / Ich armer Mensch, ich armer Sünder [BWV_0179_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601841
+    source: tobi
+    item: 01-Kantaten/BWV_0161/BWV_0179_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00327.V1.M00
+  bwv: '37'
+  title: Complete work (one Tobi file) [BWV_0037-1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601842
+    source: tobi
+    item: 01-Kantaten/BWV_0021/BWV_0037-1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M01
+  bwv: '11'
+  title: 1. Coro / Lobet Gott in seinen Reichen [BWV_0011_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601843
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M02
+  bwv: '11'
+  title: 2. Recitativo / Der Herr Jesu hub seine Hände auf [BWV_0011_02-03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601844
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_02-03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M04
+  bwv: '11'
+  title: 4. Aria / Ach bleibe doch, mein liebstes Leben [BWV_0011_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601845
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M06
+  bwv: '11'
+  title: 6. Choral / Nun lieget Alles unter dir [BWV_0011_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601846
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M07
+  bwv: '11'
+  title: 7. Recitativo / Und da sie ihm nachsahen [BWV_0011_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601847
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M08
+  bwv: '11'
+  title: 8. Recitativo / Ach ja! so komme bald zurück [BWV_0011_08-09]
+  nominal_voices: null
+  transcriptions:
+  - id: T601848
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_08-09.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M10
+  bwv: '11'
+  title: 10. Aria / Jesu, deine Gnadenblicke [BWV_0011_10]
+  nominal_voices: null
+  transcriptions:
+  - id: T601849
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_10.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00329.V1.M11
+  bwv: '11'
+  title: 11. Choral / Wann soll es doch geschehen [BWV_0011_11]
+  nominal_voices: null
+  transcriptions:
+  - id: T601850
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0011_11.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M01
+  bwv: '44'
+  title: 1. Coro / Sie werden euch in den Bann tun [BWV_0044_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601851
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M02
+  bwv: '44'
+  title: 2. Coro / Es kommt aber die Zeit [BWV_0044_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601852
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M03
+  bwv: '44'
+  title: 3. Aria / Christen müssen auf der Erden [BWV_0044_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601853
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M04
+  bwv: '44'
+  title: 4. Choral / Ach Gott, wie manches Herzeleid [BWV_0044_04-05]
+  nominal_voices: null
+  transcriptions:
+  - id: T601854
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_04-05.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M06
+  bwv: '44'
+  title: 6. Aria / Es ist und bleibt der Christen Trost [BWV_0044_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601855
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_06.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00336.V1.M07
+  bwv: '44'
+  title: 7. Choral / So sei nun Seele, deine [BWV_0044_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601856
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0044_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M01
+  bwv: '10'
+  title: 1. Coro / Meine Seel‘ erhebt den Herren! [BWV_0010_1]
+  nominal_voices: null
+  transcriptions:
+  - id: T601857
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_1.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M02
+  bwv: '10'
+  title: 2. Aria / Herr, der du stark und mächtig bist [BWV_0010_2]
+  nominal_voices: null
+  transcriptions:
+  - id: T601858
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_2.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M03
+  bwv: '10'
+  title: 3. Recitativo / Des Höchsten Güt‘ und Treu [BWV_0010_3]
+  nominal_voices: null
+  transcriptions:
+  - id: T601859
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_3.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M04
+  bwv: '10'
+  title: 4. Aria / Gewaltige stößt Gott vom Stuhl [BWV_0010_4]
+  nominal_voices: null
+  transcriptions:
+  - id: T601860
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_4.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M05
+  bwv: '10'
+  title: 5. Duetto / Er denket der Barmherzigkeit [BWV_0010_5]
+  nominal_voices: null
+  transcriptions:
+  - id: T601861
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_5.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M06
+  bwv: '10'
+  title: 6. Recitativo / Was Gott den Vätern alter Zeiten [BWV_0010_6]
+  nominal_voices: null
+  transcriptions:
+  - id: T601862
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_6.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00339.V1.M07
+  bwv: '10'
+  title: 7. Choral / Lob und Preis sei Gott dem Vater [BWV_0010_7]
+  nominal_voices: null
+  transcriptions:
+  - id: T601863
+    source: tobi
+    item: 01-Kantaten/BWV_0001/BWV_0010_7.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M01
+  bwv: '74'
+  title: 1. Chor / Wer mich liebet, der wird mein Wort halten [BWV_0074_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601864
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M02
+  bwv: '74'
+  title: 2. Aria / Komm, komm mein Herze steht dir offen [BWV_0074_02_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601865
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_02_03.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M04
+  bwv: '74'
+  title: 4. Aria / Ich gehe hin und komme wieder zu euch [BWV_0074_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601866
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_04.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M05
+  bwv: '74'
+  title: 5. Aria / Kommt, kommt, eilet [BWV_0074_05_06]
+  nominal_voices: null
+  transcriptions:
+  - id: T601867
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_05_06.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M07
+  bwv: '74'
+  title: 7. Aria / Nichts kann mich erretten [BWV_0074_07]
+  nominal_voices: null
+  transcriptions:
+  - id: T601868
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_07.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00346.V1.M08
+  bwv: '74'
+  title: 8. Choral / Kein Menschenkind hier auf der Erd [BWV_0074_08]
+  nominal_voices: null
+  transcriptions:
+  - id: T601869
+    source: tobi
+    item: 01-Kantaten/BWV_0061/BWV_0074_08.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00391.V1.M00
+  bwv: '808'
+  title: Complete work (one Tobi file) [BWV_0808]
+  nominal_voices: null
+  transcriptions:
+  - id: T601870
+    source: tobi
+    item: 10-Klavierwerke/04-Englische_Suiten/BWV_0808.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00392.V1.M00
+  bwv: '809'
+  title: Complete work (one Tobi file) [BWV_0809]
+  nominal_voices: null
+  transcriptions:
+  - id: T601871
+    source: tobi
+    item: 10-Klavierwerke/04-Englische_Suiten/BWV_0809.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00393.V1.M00
+  bwv: '810'
+  title: Complete work (one Tobi file) [BWV_0810]
+  nominal_voices: null
+  transcriptions:
+  - id: T601872
+    source: tobi
+    item: 10-Klavierwerke/04-Englische_Suiten/BWV_0810.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00394.V1.M00
+  bwv: '811'
+  title: Complete work (one Tobi file) [BWV_0811]
+  nominal_voices: null
+  transcriptions:
+  - id: T601873
+    source: tobi
+    item: 10-Klavierwerke/04-Englische_Suiten/BWV_0811.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00395.V1.M00
+  bwv: '812'
+  title: Complete work (one Tobi file) [BWV_0812]
+  nominal_voices: null
+  transcriptions:
+  - id: T601874
+    source: tobi
+    item: 10-Klavierwerke/05-Franzoesische_Suiten/BWV_0812.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00396.V1.M00
+  bwv: '813'
+  title: Complete work (one Tobi file) [BWV_0813]
+  nominal_voices: null
+  transcriptions:
+  - id: T601875
+    source: tobi
+    item: 10-Klavierwerke/05-Franzoesische_Suiten/BWV_0813.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00398.V1.M00
+  bwv: '815'
+  title: Complete work (one Tobi file) [BWV_0815]
+  nominal_voices: null
+  transcriptions:
+  - id: T601876
+    source: tobi
+    item: 10-Klavierwerke/05-Franzoesische_Suiten/BWV_0815.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00597.V1.M01
+  bwv: '106'
+  title: 1. Sonatina [BWV_0106_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601877
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0106_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00597.V1.M02
+  bwv: '106'
+  title: 2. Coro con Choral/Arioso/Aria/Coro / Gottes Zeit ist die allerbeste Zeit
+    [BWV_0106_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601878
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0106_02.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00597.V1.M03
+  bwv: '106'
+  title: 3. Aria/Duetto con Choral/Arioso und Choral / In deine Hände befehl ich meinen
+    Geist [BWV_0106_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601879
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0106_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00597.V1.M04
+  bwv: '106'
+  title: 4. Coro (Choral) / Glorie, Lob, Ehr und Herrlichkeit [BWV_0106_04]
+  nominal_voices: null
+  transcriptions:
+  - id: T601880
+    source: tobi
+    item: 01-Kantaten/BWV_0101/BWV_0106_04.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00598.V1.M01
+  bwv: '54'
+  title: 1. Aria / Widerstehe doch der Sünde [BWV_0054_01]
+  nominal_voices: null
+  transcriptions:
+  - id: T601881
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0054_01.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00598.V1.M02
+  bwv: '54'
+  title: 2. Recitativo / Die Art verruchter Sünden [BWV_0054_02]
+  nominal_voices: null
+  transcriptions:
+  - id: T601882
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0054_02.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00598.V1.M03
+  bwv: '54'
+  title: 3. Aria / Wer Sünde tut, der ist vom Teufel [BWV_0054_03]
+  nominal_voices: null
+  transcriptions:
+  - id: T601883
+    source: tobi
+    item: 01-Kantaten/BWV_0041/BWV_0054_03.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00599.V1.M00
+  bwv: '904'
+  title: Complete work (one Tobi file) [BWV_0904]
+  nominal_voices: null
+  transcriptions:
+  - id: T601884
+    source: tobi
+    item: 10-Klavierwerke/12-Fantasien_Fugen/BWV_0904.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00600.V1.M00
+  bwv: '831'
+  title: Complete work (one Tobi file) [BWV_0831]
+  nominal_voices: null
+  transcriptions:
+  - id: T601885
+    source: tobi
+    item: 10-Klavierwerke/07-Partiten/BWV_0831.musicxml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00601.V1.M00
+  bwv: '898'
+  title: Complete work (one Tobi file) [BWV_0898]
+  nominal_voices: null
+  transcriptions:
+  - id: T601886
+    source: tobi
+    item: 10-Klavierwerke/11-Praeludien_Fugen/BWV_0898.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00602.V1.M00
+  bwv: '899'
+  title: Complete work (one Tobi file) [BWV_0899]
+  nominal_voices: null
+  transcriptions:
+  - id: T601887
+    source: tobi
+    item: 10-Klavierwerke/11-Praeludien_Fugen/BWV_0899.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00603.V1.M00
+  bwv: '900'
+  title: Complete work (one Tobi file) [BWV_0900]
+  nominal_voices: null
+  transcriptions:
+  - id: T601888
+    source: tobi
+    item: 10-Klavierwerke/11-Praeludien_Fugen/BWV_0900.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00604.V1.M00
+  bwv: '901'
+  title: Complete work (one Tobi file) [BWV_0901]
+  nominal_voices: null
+  transcriptions:
+  - id: T601889
+    source: tobi
+    item: 10-Klavierwerke/11-Praeludien_Fugen/BWV_0901.xml
+    format: musicxml
+    lineage: tobi-capella
+- id: W00605.V1.M00
+  bwv: '902'
+  title: Complete work (one Tobi file) [BWV_0902]
+  nominal_voices: null
+  transcriptions:
+  - id: T601890
+    source: tobi
+    item: 10-Klavierwerke/11-Praeludien_Fugen/BWV_0902.xml
+    format: musicxml
+    lineage: tobi-capella
 - id: W00606.V1.M01
   bwv: '1'
   title: 1. Coro / Wie schön leuchtet der Morgenstern [BWV_0001_1]
