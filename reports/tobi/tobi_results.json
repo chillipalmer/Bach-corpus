@@ -17919,7 +17919,53 @@
      "source": "tobi",
      "format": "musicxml",
      "lineage": "tobi-capella",
-     "error": "ValueError: invalid literal for int() with base 10: '3/2'"
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 4317,
+      "n_notes": 3816,
+      "n_voices_all": 11,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 3816
+      },
+      "n_ornaments": 2,
+      "n_ties": 186,
+      "n_grace": 5,
+      "length": "70",
+      "overlaps": 0,
+      "broken_ties": 2,
+      "errors": [
+       "voice p4: tie from D4 at 969/16 has no continuation",
+       "voice p5: tie from C5 at 235/16 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [
+      "1 tuplet ratio(s) with a fractional normal-notes value rewritten as integers"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 9
+     }
     }
    ],
    "comparisons": []
@@ -89307,7 +89353,50 @@
      "source": "tobi",
      "format": "musicxml",
      "lineage": "tobi-capella",
-     "error": "ValueError: invalid literal for int() with base 10: '3/2'"
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 5229,
+      "n_notes": 3682,
+      "n_voices_all": 23,
+      "main_voices": [
+       "p1",
+       "p4",
+       "p5",
+       "p7",
+       "p9",
+       "p9v1"
+      ],
+      "voice_source": {
+       "explicit": 3682
+      },
+      "n_ornaments": 70,
+      "n_ties": 186,
+      "n_grace": 108,
+      "length": "411/8",
+      "overlaps": 0,
+      "broken_ties": 2,
+      "errors": [
+       "voice p7: tie from F5 at 207/64 has no continuation",
+       "voice p9: tie from F5 at 207/64 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [
+      "2 tuplet ratio(s) with a fractional normal-notes value rewritten as integers"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 6
+     }
     }
    ],
    "comparisons": []
@@ -96972,7 +97061,47 @@
      "source": "tobi",
      "format": "musicxml",
      "lineage": "tobi-capella",
-     "error": "ValueError: invalid literal for int() with base 10: '3/2'"
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2177,
+      "n_notes": 2049,
+      "n_voices_all": 9,
+      "main_voices": [
+       "p1",
+       "p1v1",
+       "p1v2",
+       "p2",
+       "p2v3",
+       "p2v4"
+      ],
+      "voice_source": {
+       "explicit": 2049
+      },
+      "n_ornaments": 1,
+      "n_ties": 95,
+      "n_grace": 4,
+      "length": "157/2",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "1 tuplet ratio(s) with a fractional normal-notes value rewritten as integers"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 6
+     }
     }
    ],
    "comparisons": []

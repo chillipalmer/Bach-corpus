@@ -83,3 +83,10 @@ def test_compare_tolerates_timeline_drift():
     c = compare(a, b)
     assert c["strict_agreement"] <= 0.2
     assert c["pitch_onset_agreement"] == 1.0 and c["alignment"] == "drift-tolerant" and c["drift_segments"] == 2
+
+
+def test_fractional_tuplet_ratio_is_rewritten():
+    from bachcorpus.m21 import _fix_fraction_tuplets
+    text = "<actual-notes>2</actual-notes>\n<normal-notes>3/2</normal-notes>"
+    fixed, n = _fix_fraction_tuplets(text)
+    assert n == 1 and fixed == "<actual-notes>4</actual-notes>\n<normal-notes>3</normal-notes>"
