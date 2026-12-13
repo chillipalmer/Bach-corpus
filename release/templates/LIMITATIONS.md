@@ -16,6 +16,7 @@ in this release. The numbers below say what that leaves out.
 | ... of which only some movements (cantatas with chorales only, passions) | {{works_partial_open}} |
 | ... of which only from optical music recognition (section 3) | {{works_omr_only}} |
 | Held only in restricted-tier sources, so **not in this release** | {{works_restricted_only}} |
+| Transcription exists but failed to convert | {{works_failed}} |
 | Catalogued with no transcription in any tier | {{works_none}} |
 | **Total catalogue works** | {{works_total}} |
 
@@ -39,9 +40,8 @@ spurious or lost works). Many of these survive only as fragments or are lost.
 
 ## 2. Partial works
 
-For many cantatas only the four-part chorale movements are present (`coverage = partial` in
-`release/work_status.csv`). For works marked `full`, every movement found in the sources is present,
-but movement completeness has not yet been checked against an authoritative movement list.
+{{partial_text}}For works marked `full`, every movement found in the sources is present, but
+movement completeness has not yet been checked against an authoritative movement list.
 
 ## 3. Optical music recognition (OMR) still to review
 
@@ -70,6 +70,7 @@ known to be wrong. The list is also in `release/omr_review.csv`.
 
 ## 5. Event tables
 
+- {{failed_text}}
 - Lyrics are not carried into the event tables in this release, and the `editorial` flag is not yet
   set by any converter.
 - `key_sig`, `time_sig` and `clef` are filled only where the converter reports them for that event. An
