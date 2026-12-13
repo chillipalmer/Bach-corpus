@@ -25,7 +25,7 @@ any file traces back to a restricted source, has a restricted manifest row, or f
 
 ## Re-cutting after the open tier changes
 
-- **A source becomes open** (for example Tobi's Notenarchiv, if its maintainer grants permission):
+- **A source becomes open** (as Tobi's Notenarchiv did when its maintainer gave permission):
   switch its tier in the source's config script and in `sources/source_registry.json`, re-run its
   pipeline so its manifest rows say `open_core` and its event tables are committed, remove it from
   `restricted_sources` in `release/release.yaml`, then bump the version and rebuild.

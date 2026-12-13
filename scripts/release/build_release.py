@@ -251,10 +251,7 @@ def build_blocks(cfg: dict, date: str, ws: list[dict], omr: list[dict], trans: d
     ro_note = ""
     if ro:
         top, n = ro_src.most_common(1)[0]
-        ro_note = (f"The source that holds most of these is `{top}` ({n} works). "
-                   + ("Tobi's Notenarchiv is CC BY-NC-SA 4.0; permission to release it openly is being sought. "
-                      "If it is given, a later release moves those works into the open tier."
-                      if top == "tobi" else ""))
+        ro_note = f"The source that holds most of these is `{top}` ({n} works)."
     ro_table = md_table(["Genre", "Works held only in the restricted tier"],
                         [[g, n] for g, n in ro_g.most_common()] + [["**Total**", len(ro)]]) if ro else \
         "None: every work with data has at least one open transcription."

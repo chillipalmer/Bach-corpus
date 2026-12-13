@@ -223,7 +223,7 @@ continuity. It never applies style rules such as parallel fifths.
 | `notes`, `bars` | Notes and bars recognised |
 | `bar_fill` | Share of bars whose length matches the time signature |
 | `quality_grade` | Grade (above), from agreement with an independent transcription where one exists |
-| `agreement_tobi` | Pitch/onset agreement with the Tobi's Notenarchiv transcription (restricted, used only as a check) |
+| `agreement_tobi` | Pitch/onset agreement with the Tobi's Notenarchiv transcription of the same work |
 | `broken_ties`, `overlaps` | Validation counts |
 | `validation_ok` | `True` if validation found no errors |
 
