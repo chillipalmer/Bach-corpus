@@ -4,7 +4,7 @@ Usage:
     python scripts/release/build_release.py            # regenerate docs in release/ and build dist/*.zip
     python scripts/release/build_release.py --docs     # regenerate docs only (no bundle)
     python scripts/release/build_release.py --check    # run the tier guards only; exit 1 on any problem
-    python scripts/release/build_release.py --draft    # build dist/*-draft.zip before the citation is filled in
+    python scripts/release/build_release.py --draft    # build dist/*-draft.zip for a preview
 
 What it does (configuration in release/release.yaml):
 1. Gives every transcription id its tier from the pipeline results files, and every raw file its tier
@@ -330,25 +330,6 @@ def write_docs(cfg: dict, date: str, trans: dict, movements: list[dict], files: 
     return blocks
 
 
-# --------------------------------------------------------------------------- citation metadata
-
-PLACEHOLDER = "_TBC"
-
-
-def sync_citation(cfg: dict, date: str) -> list[str]:
-    """Keep CITATION.cff at the release version and date; return unfilled fields."""
-    cff = ROOT / "CITATION.cff"
-    text = cff.read_text()
-    text = re.sub(r"(?m)^version: .*$", f"version: {cfg['version']}", text)
-    text = re.sub(r'(?m)^date-released: .*$', f'date-released: "{date}"', text)
-    text = re.sub(r'(?m)^title: .*$', f'title: "{cfg["title"]}"', text)
-    cff.write_text(text)
-    todo = []
-    if PLACEHOLDER in text:
-        todo.append("CITATION.cff authors")
-    return todo
-
-
 # --------------------------------------------------------------------------- bundle
 
 def collect(cfg: dict, tracked: list[str]) -> list[str]:
@@ -429,7 +410,7 @@ def main(argv=None) -> int:
     ap.add_argument("--docs", action="store_true", help="regenerate release documents only")
     ap.add_argument("--check", action="store_true", help="run the tier guards only")
     ap.add_argument("--draft", action="store_true",
-                    help="build a bundle named -draft even if the citation metadata is incomplete")
+                    help="name the bundle -draft (a preview, not for publishing)")
     args = ap.parse_args(argv)
     cfg = load_config()
     date = str(cfg.get("date") or dt.date.today().isoformat())
@@ -446,14 +427,10 @@ def main(argv=None) -> int:
     if args.check:
         print(f"guards passed: {len(files)} files")
         return 0
-    todo = sync_citation(cfg, date)
     blocks = write_docs(cfg, date, trans, movements, tracked)
     print("docs written: release/LIMITATIONS.md, RELEASE_NOTES.md, work_status.csv, omr_review.csv")
     if args.docs:
         return 0
-    if todo and not args.draft:
-        print("not building the bundle: fill in " + ", ".join(todo), file=sys.stderr)
-        return 1
     zpath = build_bundle(cfg, date, files, manifests, trans, blocks, draft=args.draft)
     print(f"bundle: {zpath.relative_to(ROOT)} ({zpath.stat().st_size / 1e6:.1f} MB)")
     return 0

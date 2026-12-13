@@ -38,5 +38,3 @@ pytest -q
 python scripts/release/build_release.py --check   # tier guards only
 python scripts/release/build_release.py           # regenerate release/ docs and build dist/bach-corpus-v<version>.zip
 ```
-
-Cite the corpus with [CITATION.cff](CITATION.cff).

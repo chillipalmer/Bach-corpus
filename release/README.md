@@ -9,7 +9,6 @@ any file traces back to a restricted source, has a restricted manifest row, or f
 | `release/release.yaml` | Yes: version, date, excluded sources, what goes in the bundle |
 | `release/templates/*.md` | Yes: wording of the limitations, release notes and bundle README |
 | `docs/DATA_DICTIONARY.md` | Yes (a test fails if a column is missing from it) |
-| `CITATION.cff` | Authors, abstract and keywords by hand; version, title and date are set by the build |
 | `release/LIMITATIONS.md`, `RELEASE_NOTES.md`, `work_status.csv`, `omr_review.csv` | No: generated |
 
 ## Steps
@@ -19,7 +18,7 @@ any file traces back to a restricted source, has a restricted manifest row, or f
 2. Set `version` and `date` in `release/release.yaml`.
 3. `python scripts/release/build_release.py` regenerates the release documents and writes
    `dist/bach-corpus-v<version>.zip` (git-ignored). `--check` runs only the guards, `--docs` only the
-   documents, `--draft` builds before the citation authors are filled in.
+   documents, `--draft` builds a preview bundle named `-draft`.
 4. Commit the regenerated documents, merge to the default branch, and tag `v<version>`.
 5. Publish a GitHub release from the tag and attach the zip. Releases have no DOI for now (decided
    2026-12-13); one can be added for a later version through Zenodo's GitHub integration.
