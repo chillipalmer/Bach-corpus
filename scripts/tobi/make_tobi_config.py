@@ -1,4 +1,4 @@
-"""Build the Tobi's Notenarchiv layer (restricted tier) and its manifest.
+"""Build the Tobi's Notenarchiv layer (open tier since 2026-12-13, see sources/permissions) and its manifest.
 
     python scripts/tobi/make_tobi_config.py
 
@@ -24,15 +24,16 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / "data/restricted/raw/tobi"
+RAW = ROOT / "data/raw/tobi"
 DOWNLOADS = ROOT / "sources/tobi/downloads.jsonl"
 MANIFEST = ROOT / "sources/manifests/tobi.jsonl"
 CONFIG = ROOT / "tobi/tobi.yaml"
 CAT = ROOT / "catalogue"
-SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv, Tobias Schölkopf)",
+SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv)",
           "commit": "http-download",
-          "licence": "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)",
-          "tier": "restricted_local", "lineage": "tobi-capella"}
+          "licence": ("Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; "
+            "any use, attribution not required)"),
+          "tier": "open_core", "lineage": "tobi-capella"}
 
 
 # Instrument part extracts duplicate a part of the full score in the same work (e.g. BWV_1023_Vl next to
@@ -135,11 +136,11 @@ def main():
                                   "nominal_voices": None,
                                   "other_ids": {"tobi": Path(f["path"]).stem}})
         work["acquisition_status"] = "complete"
-        work["notes"] = ("Transcribed from Tobi's Notenarchiv (restricted tier: CC BY-NC-SA 4.0). Movements "
+        work["notes"] = ("Transcribed from Tobi's Notenarchiv (open tier by permission, 2026-12-13). Movements "
                          "follow Tobi's files, so a movement may hold several numbers or an alternative version. "
                          "Grade Unverified until checked against an independent source.")
     cfg = {"version": 1,
-           "description": "Tobi's Notenarchiv layer (restricted, local only): works with no other transcription",
+           "description": "Tobi's Notenarchiv layer: works with no other transcription",
            "sources": {"tobi": SOURCE}, "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
            "report_dir": "reports/tobi", "results_file": "tobi_results.json"}
     CONFIG.parent.mkdir(exist_ok=True)

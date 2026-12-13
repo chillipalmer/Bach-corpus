@@ -7,3 +7,6 @@ __pycache__/
 data/cache/
 reports/*/restricted/
 *.egg-info/
+
+# Tobi archive: the zips as downloaded are rebuildable from sources/tobi/downloads.jsonl; the extracted MusicXML is committed
+data/raw/tobi/**/*.zip

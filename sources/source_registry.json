@@ -839,7 +839,7 @@
     {
       "id": "tobi",
       "name": "Tobi's Notenarchiv, Bach-Archiv",
-      "maintainer": "Tobias Schölkopf",
+      "maintainer": "Tobi's Notenarchiv",
       "url": "https://tobis-notenarchiv.de/wp/bach-archiv/",
       "formats": [
         "MusicXML 2.0 (zip, converted from CapellaXML by CapToMusic.py)",
@@ -865,14 +865,14 @@
         "Anhang"
       ],
       "editorial_basis": "Bach autographs and copies, and the Bach-Gesellschaft Ausgabe (as stated on the site)",
-      "licence": "CC BY-NC-SA 4.0; derived works must carry 'Quelle: www.tobis-notenarchiv.de'",
-      "tier": "restricted_local",
+      "licence": "Public Domain for this project: permission from the maintainer, 2026-12-13 (any use, attribution not required); the site itself states CC BY-NC-SA 4.0",
+      "tier": "open_core",
       "version": "site as crawled 2026-12-13 (sources/tobi/index.csv)",
       "voice_identity": "B: one part per instrument or voice; keyboard and organ voices per staff",
       "verified_by": "index crawl of all Bach-Archiv pages; sample files opened; licence from the site's Nutzungsbedingungen page",
       "download": "scripts/tobi/crawl_index.py then scripts/tobi/fetch.py (4 parallel connections, 0.2 s pause per worker)",
       "access_date": "2026-12-13",
-      "notes": "Used for works with no other transcription and as the independent check on the OMR layer. Permission to move it to the open tier has been requested from the maintainer by the project owner; until then it stays restricted and is never committed."
+      "notes": "Used for works with no other transcription and as the independent check on the OMR layer. Open tier by permission (sources/permissions/2026-12-13-tobi.md); the extracted MusicXML is committed under data/raw/tobi."
     }
   ]
 }

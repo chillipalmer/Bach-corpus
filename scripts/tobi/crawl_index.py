@@ -6,7 +6,8 @@ Walks the WordPress pages under /wp/bach-archiv/ (index pages only, no score dow
 for every table row with an "XML" link, the zip URL, the BWV number taken from the file name, and the
 row label (movement number and title as Tobi's page gives them). One zip can serve several rows
 (e.g. BWV_0001_3_4.zip for movements 3 and 4); those labels are joined with " | ".
-Licence of the files: CC BY-NC-SA 4.0 ("Quelle: www.tobis-notenarchiv.de"), so restricted tier.
+Licence: published as CC BY-NC-SA 4.0; the maintainer allowed this project any use without attribution
+(2026-12-13, sources/permissions/2026-12-13-tobi.md), so open tier.
 """
 from __future__ import annotations
 
