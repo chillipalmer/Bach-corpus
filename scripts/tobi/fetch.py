@@ -1,9 +1,9 @@
-"""Download Tobi's Notenarchiv MusicXML zips for selected works into the restricted layer.
+"""Download Tobi's Notenarchiv MusicXML zips for selected works into the raw archive (open tier).
 
     python scripts/tobi/fetch.py reports/bulk/missing_bwv.csv     # works listed in a CSV with a bwv column
 
 Reads sources/tobi/index.csv (scripts/tobi/crawl_index.py). Each zip is stored once under
-data/restricted/raw/tobi/<path on the site> (git-ignored) and its .musicxml member is extracted next to it.
+data/raw/tobi/<path on the site> (zip git-ignored, MusicXML committed) and its .musicxml member is extracted next to it.
 One row per zip goes to the download log sources/tobi/downloads.jsonl (url, path, SHA-256, size, licence, tier,
 acquired_at). Re-running skips files already in the manifest with the same checksum.
 """
@@ -22,10 +22,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / "data" / "restricted" / "raw" / "tobi"
+RAW = ROOT / "data" / "raw" / "tobi"
 # download log; scripts/tobi/make_tobi_config.py builds the manifest from it
 MANIFEST = ROOT / "sources" / "tobi" / "downloads.jsonl"
-LICENCE = "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)"
+LICENCE = ("Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; "
+            "any use, attribution not required)")
 UA = "bach-corpus-fetch/0.1 (research corpus; polite)"
 ADAPTER = "http-index/0.1"
 
@@ -75,7 +76,7 @@ def main(sel_csv: Path):
             print("BADZIP", r["url"], file=sys.stderr)
         row = {"source_id": "tobi", "url": r["url"], "path": rel, "archive_path": str(dest.relative_to(ROOT)),
                "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data), "members": members,
-               "bwv": r["bwv"], "label": r["label"], "licence": LICENCE, "tier": "restricted_local",
+               "bwv": r["bwv"], "label": r["label"], "licence": LICENCE, "tier": "open_core",
                "acquired_at": datetime.now(UTC).isoformat(timespec="seconds"), "adapter": ADAPTER}
         if r["url"] in done and done[r["url"]]["sha256"] != row["sha256"]:
             print("CHANGED", r["url"], file=sys.stderr)

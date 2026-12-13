@@ -1,4 +1,4 @@
-"""Build the Tobi's Notenarchiv layer (restricted tier) and its manifest.
+"""Build the Tobi's Notenarchiv layer (open tier since 2026-12-13, see sources/permissions) and its manifest.
 
     python scripts/tobi/make_tobi_config.py
 
@@ -24,15 +24,16 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / "data/restricted/raw/tobi"
+RAW = ROOT / "data/raw/tobi"
 DOWNLOADS = ROOT / "sources/tobi/downloads.jsonl"
 MANIFEST = ROOT / "sources/manifests/tobi.jsonl"
 CONFIG = ROOT / "tobi/tobi.yaml"
 CAT = ROOT / "catalogue"
-SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv, Tobias Schölkopf)",
+SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv)",
           "commit": "http-download",
-          "licence": "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)",
-          "tier": "restricted_local", "lineage": "tobi-capella"}
+          "licence": ("Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; "
+            "any use, attribution not required)"),
+          "tier": "open_core", "lineage": "tobi-capella"}
 
 
 # Instrument part extracts duplicate a part of the full score in the same work (e.g. BWV_1023_Vl next to
@@ -60,7 +61,7 @@ def sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def file_sets() -> dict[str, list[dict]]:
+def file_sets(parts: bool = False) -> dict[str, list[dict]]:
     """bwv -> list of {path, label, url} for each extracted MusicXML file, in natural file order."""
     rows = {}
     for x in DOWNLOADS.read_text().splitlines():
@@ -69,7 +70,7 @@ def file_sets() -> dict[str, list[dict]]:
     by_bwv: dict[str, list[dict]] = {}
     for r in rows.values():
         for m in r["members"]:
-            if PART_EXTRACT.search(Path(m).stem):
+            if PART_EXTRACT.search(Path(m).stem) and not parts:
                 continue
             by_bwv.setdefault(r["bwv"], []).append({"path": m, "label": r["label"], "url": r["url"],
                                                     "zip_sha256": r["sha256"], "acquired_at": r["acquired_at"]})
@@ -79,14 +80,17 @@ def file_sets() -> dict[str, list[dict]]:
 
 
 def write_manifest(sets: dict[str, list[dict]]) -> set[str]:
+    """Every extracted file gets a row (part extracts too: they are archived, just not used)."""
     out = []
+    every = file_sets(parts=True)
     for bwv, files in sorted(sets.items(), key=lambda kv: natkey(kv[0])):
-        for f in files:
+        for f in every[bwv]:
             p = RAW / f["path"]
             out.append({"source_id": "tobi", "url": f["url"], "commit": SOURCE["commit"], "path": f["path"],
                         "archive_path": str(p.relative_to(ROOT)), "sha256": sha(p), "bytes": p.stat().st_size,
                         "zip_sha256": f["zip_sha256"], "licence": SOURCE["licence"], "tier": SOURCE["tier"],
                         "bwv": bwv, "acquired_at": f["acquired_at"], "adapter": "http-index/0.1"})
+        files = [f for f in files if not PART_EXTRACT.search(Path(f["path"]).stem)]
         plain = [f for f in files if not VARIANT.search(Path(f["path"]).stem)] or files
         idx = RAW / "sets" / f"{bwv}.json"
         idx.parent.mkdir(parents=True, exist_ok=True)
@@ -135,11 +139,11 @@ def main():
                                   "nominal_voices": None,
                                   "other_ids": {"tobi": Path(f["path"]).stem}})
         work["acquisition_status"] = "complete"
-        work["notes"] = ("Transcribed from Tobi's Notenarchiv (restricted tier: CC BY-NC-SA 4.0). Movements "
+        work["notes"] = ("Transcribed from Tobi's Notenarchiv (open tier by permission, 2026-12-13). Movements "
                          "follow Tobi's files, so a movement may hold several numbers or an alternative version. "
                          "Grade Unverified until checked against an independent source.")
     cfg = {"version": 1,
-           "description": "Tobi's Notenarchiv layer (restricted, local only): works with no other transcription",
+           "description": "Tobi's Notenarchiv layer: works with no other transcription",
            "sources": {"tobi": SOURCE}, "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
            "report_dir": "reports/tobi", "results_file": "tobi_results.json"}
     CONFIG.parent.mkdir(exist_ok=True)

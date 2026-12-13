@@ -1,0 +1,874 @@
+transcription_id	seq	part_id	staff	voice_id	voice_source	measure_label	measure_index	onset	duration	metric_position	is_rest	is_grace	is_chord_member	step	alter	octave	midi	tie	ornaments	articulations	fermata	lyric	key_sig	time_sig	clef	editorial	provenance	warnings	event_id	onset_float	duration_float
+T601162	0	p1		p1v1	explicit	1	1	0/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 1	""	T601162:0	0.0	0.5
+T601162	1	p1		p1v1	explicit	1	1	1/2	1/2	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 1	""	T601162:1	0.5	0.5
+T601162	2	p1		p1v2	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 1	""	T601162:2	0.0	1.0
+T601162	3	p1		p1v1	explicit	2	2	1/1	3/4	0/1	false	false	false	G	0	4	67		trill	""	false					false	part 1 measure 2	""	T601162:3	1.0	0.75
+T601162	4	p1		p1v1	explicit	2	2	7/4	1/8	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 2	""	T601162:4	1.75	0.125
+T601162	5	p1		p1v1	explicit	2	2	15/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 2	""	T601162:5	1.875	0.125
+T601162	6	p1		p1v2	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 2	""	T601162:6	1.0	1.0
+T601162	7	p1		p1v1	explicit	3	3	2/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 3	""	T601162:7	2.0	0.25
+T601162	8	p1		p1v1	explicit	3	3	9/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 3	""	T601162:8	2.25	0.25
+T601162	9	p1		p1v1	explicit	3	3	5/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 3	""	T601162:9	2.5	0.25
+T601162	10	p1		p1v1	explicit	3	3	11/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 3	""	T601162:10	2.75	0.25
+T601162	11	p1		p1v2	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 3	""	T601162:11	2.0	1.0
+T601162	12	p1		p1v1	explicit	4	4	3/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 4	""	T601162:12	3.0	0.25
+T601162	13	p1		p1v1	explicit	4	4	13/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 4	""	T601162:13	3.25	0.25
+T601162	14	p1		p1v1	explicit	4	4	7/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 4	""	T601162:14	3.5	0.25
+T601162	15	p1		p1v1	explicit	4	4	15/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 4	""	T601162:15	3.75	0.25
+T601162	16	p1		p1v2	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 4	""	T601162:16	3.0	1.0
+T601162	17	p1		p1v1	explicit	5	5	4/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 5	""	T601162:17	4.0	0.25
+T601162	18	p1		p1v1	explicit	5	5	17/4	1/4	1/4	false	false	false	B	-1	4	70		""	""	false					false	part 1 measure 5	""	T601162:18	4.25	0.25
+T601162	19	p1		p1v1	explicit	5	5	9/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 5	""	T601162:19	4.5	0.25
+T601162	20	p1		p1v1	explicit	5	5	19/4	1/4	3/4	false	false	false	A	-1	4	68		""	""	false					false	part 1 measure 5	""	T601162:20	4.75	0.25
+T601162	21	p1		p1v2	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 5	""	T601162:21	4.0	1.0
+T601162	22	p1		p1v1	explicit	6	6	5/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 6	""	T601162:22	5.0	0.125
+T601162	23	p1		p1v1	explicit	6	6	41/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 6	""	T601162:23	5.125	0.125
+T601162	24	p1		p1v1	explicit	6	6	21/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 6	""	T601162:24	5.25	0.125
+T601162	25	p1		p1v1	explicit	6	6	43/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 6	""	T601162:25	5.375	0.125
+T601162	26	p1		p1v1	explicit	6	6	11/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 6	""	T601162:26	5.5	0.25
+T601162	27	p1		p1v1	explicit	6	6	23/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 6	""	T601162:27	5.75	0.25
+T601162	28	p1		p1v2	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 6	""	T601162:28	5.0	1.0
+T601162	29	p1		p1v1	explicit	7	7	6/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false					false	part 1 measure 7	""	T601162:29	6.0	0.25
+T601162	30	p1		p1v1	explicit	7	7	25/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 7	""	T601162:30	6.25	0.25
+T601162	31	p1		p1v1	explicit	7	7	13/2	1/4	1/2	false	false	false	G	-1	4	66		""	""	false					false	part 1 measure 7	""	T601162:31	6.5	0.25
+T601162	32	p1		p1v1	explicit	7	7	27/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 7	""	T601162:32	6.75	0.25
+T601162	33	p1		p1v2	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 7	""	T601162:33	6.0	1.0
+T601162	34	p1		p1v1	explicit	8	8	7/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 8	""	T601162:34	7.0	0.125
+T601162	35	p1		p1v1	explicit	8	8	57/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 8	""	T601162:35	7.125	0.125
+T601162	36	p1		p1v1	explicit	8	8	29/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 8	""	T601162:36	7.25	0.125
+T601162	37	p1		p1v1	explicit	8	8	59/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 8	""	T601162:37	7.375	0.125
+T601162	38	p1		p1v1	explicit	8	8	15/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 8	""	T601162:38	7.5	0.25
+T601162	39	p1		p1v1	explicit	8	8	31/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 8	""	T601162:39	7.75	0.25
+T601162	40	p1		p1v2	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 8	""	T601162:40	7.0	1.0
+T601162	41	p1		p1v1	explicit	9	9	8/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 9	""	T601162:41	8.0	0.25
+T601162	42	p1		p1v1	explicit	9	9	33/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 9	""	T601162:42	8.25	0.25
+T601162	43	p1		p1v1	explicit	9	9	17/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 9	""	T601162:43	8.5	0.25
+T601162	44	p1		p1v1	explicit	9	9	35/4	1/4	3/4	false	false	false	D	-1	4	61		""	""	false					false	part 1 measure 9	""	T601162:44	8.75	0.25
+T601162	45	p1		p1v2	explicit	9	9	8/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 9	""	T601162:45	8.0	1.0
+T601162	46	p1		p1v1	explicit	10	10	9/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 10	""	T601162:46	9.0	0.25
+T601162	47	p1		p1v1	explicit	10	10	37/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 10	""	T601162:47	9.25	0.25
+T601162	48	p1		p1v1	explicit	10	10	19/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 10	""	T601162:48	9.5	0.25
+T601162	49	p1		p1v1	explicit	10	10	39/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 10	""	T601162:49	9.75	0.25
+T601162	50	p1		p1v2	explicit	10	10	9/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 10	""	T601162:50	9.0	1.0
+T601162	51	p1		p1v1	explicit	11	11	10/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 11	""	T601162:51	10.0	0.25
+T601162	52	p1		p1v1	explicit	11	11	41/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 11	""	T601162:52	10.25	0.125
+T601162	53	p1		p1v1	explicit	11	11	83/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 11	""	T601162:53	10.375	0.125
+T601162	54	p1		p1v1	explicit	11	11	21/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 11	""	T601162:54	10.5	0.25
+T601162	55	p1		p1v1	explicit	11	11	43/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 11	""	T601162:55	10.75	0.25
+T601162	56	p1		p1v2	explicit	11	11	10/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 11	""	T601162:56	10.0	0.5
+T601162	57	p1		p1v2	explicit	11	11	21/2	1/2	1/2	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 11	""	T601162:57	10.5	0.5
+T601162	58	p1		p1v1	explicit	12	12	11/1	1/4	0/1	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 12	""	T601162:58	11.0	0.25
+T601162	59	p1		p1v1	explicit	12	12	45/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 12	""	T601162:59	11.25	0.25
+T601162	60	p1		p1v1	explicit	12	12	23/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 12	""	T601162:60	11.5	0.25
+T601162	61	p1		p1v1	explicit	12	12	47/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 12	""	T601162:61	11.75	0.25
+T601162	62	p1		p1v2	explicit	12	12	11/1	3/4	0/1	false	false	false	D	0	4	62		trill	""	false					false	part 1 measure 12	""	T601162:62	11.0	0.75
+T601162	63	p1		p1v2	explicit	12	12	47/4	1/8	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 12	""	T601162:63	11.75	0.125
+T601162	64	p1		p1v2	explicit	12	12	95/8	1/8	7/8	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 12	""	T601162:64	11.875	0.125
+T601162	65	p1		p1v1	explicit	13	13	12/1	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 13	""	T601162:65	12.0	0.5
+T601162	66	p1		p1v1	explicit	13	13	25/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 13	""	T601162:66	12.5	0.25
+T601162	67	p1		p1v1	explicit	13	13	51/4	1/8	3/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 13	""	T601162:67	12.75	0.125
+T601162	68	p1		p1v1	explicit	13	13	103/8	1/8	7/8	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 13	""	T601162:68	12.875	0.125
+T601162	69	p1		p1v2	explicit	13	13	12/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 13	""	T601162:69	12.0	0.25
+T601162	70	p1		p1v2	explicit	13	13	49/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 13	""	T601162:70	12.25	0.25
+T601162	71	p1		p1v2	explicit	13	13	25/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 13	""	T601162:71	12.5	0.25
+T601162	72	p1		p1v2	explicit	13	13	51/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 13	""	T601162:72	12.75	0.25
+T601162	73	p1		p1v1	explicit	14	14	13/1	1/8	0/1	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 14	""	T601162:73	13.0	0.125
+T601162	74	p1		p1v1	explicit	14	14	105/8	1/8	1/8	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 14	""	T601162:74	13.125	0.125
+T601162	75	p1		p1v1	explicit	14	14	53/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 14	""	T601162:75	13.25	0.125
+T601162	76	p1		p1v1	explicit	14	14	107/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 14	""	T601162:76	13.375	0.125
+T601162	77	p1		p1v1	explicit	14	14	27/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 14	""	T601162:77	13.5	0.25
+T601162	78	p1		p1v1	explicit	14	14	55/4	1/8	3/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 14	""	T601162:78	13.75	0.125
+T601162	79	p1		p1v1	explicit	14	14	111/8	1/8	7/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 14	""	T601162:79	13.875	0.125
+T601162	80	p1		p1v2	explicit	14	14	13/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 14	""	T601162:80	13.0	0.25
+T601162	81	p1		p1v2	explicit	14	14	27/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 14	""	T601162:81	13.5	0.25
+T601162	82	p1		p1v2	explicit	14	14	55/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 14	""	T601162:82	13.75	0.25
+T601162	83	p1		p1v1	explicit	15	15	14/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 15	""	T601162:83	14.0	0.25
+T601162	84	p1		p1v1	explicit	15	15	57/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 15	""	T601162:84	14.25	0.25
+T601162	85	p1		p1v1	explicit	15	15	29/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 15	""	T601162:85	14.5	0.25
+T601162	86	p1		p1v1	explicit	15	15	59/4	1/4	3/4	false	false	false	C	1	5	73		""	""	false					false	part 1 measure 15	""	T601162:86	14.75	0.25
+T601162	87	p1		p1v2	explicit	15	15	14/1	1/4	0/1	false	false	false	G	-1	4	66		""	""	false					false	part 1 measure 15	""	T601162:87	14.0	0.25
+T601162	88	p1		p1v2	explicit	15	15	57/4	1/4	1/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 15	""	T601162:88	14.25	0.25
+T601162	89	p1		p1v2	explicit	15	15	29/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 15	""	T601162:89	14.5	0.25
+T601162	90	p1		p1v2	explicit	15	15	59/4	1/4	3/4	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 15	""	T601162:90	14.75	0.25
+T601162	91	p1		p1v1	explicit	16	16	15/1	1/2	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 16	""	T601162:91	15.0	0.5
+T601162	92	p1		p1v1	explicit	16	16	31/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 16	""	T601162:92	15.5	0.25
+T601162	93	p1		p1v1	explicit	16	16	63/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 16	""	T601162:93	15.75	0.25
+T601162	94	p1		p1v2	explicit	16	16	15/1	1/8	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 16	""	T601162:94	15.0	0.125
+T601162	95	p1		p1v2	explicit	16	16	121/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 16	""	T601162:95	15.125	0.125
+T601162	96	p1		p1v2	explicit	16	16	61/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 16	""	T601162:96	15.25	0.125
+T601162	97	p1		p1v2	explicit	16	16	123/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 16	""	T601162:97	15.375	0.125
+T601162	98	p1		p1v2	explicit	16	16	31/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 16	""	T601162:98	15.5	0.25
+T601162	99	p1		p1v2	explicit	16	16	63/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 16	""	T601162:99	15.75	0.25
+T601162	100	p1		p1v1	explicit	17	17	16/1	1/2	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 17	""	T601162:100	16.0	0.5
+T601162	101	p1		p1v1	explicit	17	17	33/2	1/2	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 17	""	T601162:101	16.5	0.5
+T601162	102	p1		p1v2	explicit	17	17	16/1	1/4	0/1	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 17	""	T601162:102	16.0	0.25
+T601162	103	p1		p1v2	explicit	17	17	65/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 17	""	T601162:103	16.25	0.25
+T601162	104	p1		p1v2	explicit	17	17	33/2	1/4	1/2	false	false	false	D	-1	4	61		""	""	false					false	part 1 measure 17	""	T601162:104	16.5	0.25
+T601162	105	p1		p1v2	explicit	17	17	67/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 17	""	T601162:105	16.75	0.25
+T601162	106	p1		p1v1	explicit	18	18	17/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 18	""	T601162:106	17.0	0.5
+T601162	107	p1		p1v1	explicit	18	18	35/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 18	""	T601162:107	17.5	0.25
+T601162	108	p1		p1v1	explicit	18	18	71/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 18	""	T601162:108	17.75	0.25
+T601162	109	p1		p1v2	explicit	18	18	17/1	1/8	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 18	""	T601162:109	17.0	0.125
+T601162	110	p1		p1v2	explicit	18	18	137/8	1/8	1/8	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 18	""	T601162:110	17.125	0.125
+T601162	111	p1		p1v2	explicit	18	18	69/4	1/8	1/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 18	""	T601162:111	17.25	0.125
+T601162	112	p1		p1v2	explicit	18	18	139/8	1/8	3/8	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 18	""	T601162:112	17.375	0.125
+T601162	113	p1		p1v2	explicit	18	18	35/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 18	""	T601162:113	17.5	0.25
+T601162	114	p1		p1v2	explicit	18	18	71/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 18	""	T601162:114	17.75	0.25
+T601162	115	p1		p1v1	explicit	19	19	18/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 19	""	T601162:115	18.0	0.5
+T601162	116	p1		p1v1	explicit	19	19	37/2	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 19	""	T601162:116	18.5	0.5
+T601162	117	p1		p1v2	explicit	19	19	18/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 19	""	T601162:117	18.0	0.25
+T601162	118	p1		p1v2	explicit	19	19	73/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false					false	part 1 measure 19	""	T601162:118	18.25	0.25
+T601162	119	p1		p1v2	explicit	19	19	37/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	part 1 measure 19	""	T601162:119	18.5	0.25
+T601162	120	p1		p1v2	explicit	19	19	75/4	1/4	3/4	false	false	false	A	-1	3	56		""	""	false					false	part 1 measure 19	""	T601162:120	18.75	0.25
+T601162	121	p1		p1v1	explicit	20	20	19/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 20	""	T601162:121	19.0	0.25
+T601162	122	p1		p1v1	explicit	20	20	77/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 20	""	T601162:122	19.25	0.25
+T601162	123	p1		p1v1	explicit	20	20	39/2	1/2	1/2	false	false	false	G	0	4	67	start	""	""	false					false	part 1 measure 20	""	T601162:123	19.5	0.5
+T601162	124	p1		p1v2	explicit	20	20	19/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 20	""	T601162:124	19.0	0.25
+T601162	125	p1		p1v2	explicit	20	20	77/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	part 1 measure 20	""	T601162:125	19.25	0.25
+T601162	126	p1		p1v2	explicit	20	20	39/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 20	""	T601162:126	19.5	0.25
+T601162	127	p1		p1v2	explicit	20	20	79/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 20	""	T601162:127	19.75	0.25
+T601162	128	p1		p1v1	explicit	21	21	20/1	1/4	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	part 1 measure 21	""	T601162:128	20.0	0.25
+T601162	129	p1		p1v1	explicit	21	21	81/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 21	""	T601162:129	20.25	0.125
+T601162	130	p1		p1v1	explicit	21	21	163/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 21	""	T601162:130	20.375	0.125
+T601162	131	p1		p1v1	explicit	21	21	41/2	1/2	1/2	false	false	false	F	0	4	65	start	""	""	false					false	part 1 measure 21	""	T601162:131	20.5	0.5
+T601162	132	p1		p1v2	explicit	21	21	20/1	3/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 21	""	T601162:132	20.0	0.75
+T601162	133	p1		p1v2	explicit	21	21	83/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 21	""	T601162:133	20.75	0.25
+T601162	134	p1		p1v1	explicit	22	22	21/1	1/4	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	part 1 measure 22	""	T601162:134	21.0	0.25
+T601162	135	p1		p1v1	explicit	22	22	85/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 22	""	T601162:135	21.25	0.125
+T601162	136	p1		p1v1	explicit	22	22	171/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 22	""	T601162:136	21.375	0.125
+T601162	137	p1		p1v1	explicit	22	22	43/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 22	""	T601162:137	21.5	0.25
+T601162	138	p1		p1v1	explicit	22	22	87/4	1/4	3/4	false	false	false	F	0	4	65	start	""	""	false					false	part 1 measure 22	""	T601162:138	21.75	0.25
+T601162	139	p1		p1v2	explicit	22	22	21/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 22	""	T601162:139	21.0	0.25
+T601162	140	p1		p1v2	explicit	22	22	85/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 22	""	T601162:140	21.25	0.25
+T601162	141	p1		p1v2	explicit	22	22	43/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	part 1 measure 22	""	T601162:141	21.5	0.25
+T601162	142	p1		p1v2	explicit	22	22	87/4	1/4	3/4	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 22	""	T601162:142	21.75	0.25
+T601162	143	p1		p1v1	explicit	23	23	22/1	1/4	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	part 1 measure 23	""	T601162:143	22.0	0.25
+T601162	144	p1		p1v1	explicit	23	23	89/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 23	""	T601162:144	22.25	0.125
+T601162	145	p1		p1v1	explicit	23	23	179/8	1/8	3/8	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 23	""	T601162:145	22.375	0.125
+T601162	146	p1		p1v1	explicit	23	23	45/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 23	""	T601162:146	22.5	0.25
+T601162	147	p1		p1v1	explicit	23	23	91/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 23	""	T601162:147	22.75	0.125
+T601162	148	p1		p1v1	explicit	23	23	183/8	1/8	7/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 23	""	T601162:148	22.875	0.125
+T601162	149	p1		p1v2	explicit	23	23	22/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 23	""	T601162:149	22.0	0.25
+T601162	150	p1		p1v2	explicit	23	23	89/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 23	""	T601162:150	22.25	0.25
+T601162	151	p1		p1v2	explicit	23	23	45/2	1/2	1/2	false	false	false	C	0	4	60	start	""	""	false					false	part 1 measure 23	""	T601162:151	22.5	0.5
+T601162	152	p1		p1v1	explicit	24	24	23/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 24	""	T601162:152	23.0	0.25
+T601162	153	p1		p1v1	explicit	24	24	93/4	1/8	1/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 24	""	T601162:153	23.25	0.125
+T601162	154	p1		p1v1	explicit	24	24	187/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 24	""	T601162:154	23.375	0.125
+T601162	155	p1		p1v1	explicit	24	24	47/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 24	""	T601162:155	23.5	0.25
+T601162	156	p1		p1v1	explicit	24	24	95/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 24	""	T601162:156	23.75	0.25
+T601162	157	p1		p1v2	explicit	24	24	23/1	1/2	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	part 1 measure 24	""	T601162:157	23.0	0.5
+T601162	158	p1		p1v2	explicit	24	24	47/2	1/2	1/2	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 24	""	T601162:158	23.5	0.5
+T601162	159	p1		p1v1	explicit	25	25	24/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 25	""	T601162:159	24.0	0.25
+T601162	160	p1		p1v1	explicit	25	25	97/4	1/4	1/4	true	false	false						""	""	false					false	part 1 measure 25	""	T601162:160	24.25	0.25
+T601162	161	p1		p1v1	explicit	25	25	49/2	1/2	1/2	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 25	""	T601162:161	24.5	0.5
+T601162	162	p1		p1v2	explicit	25	25	24/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 25	""	T601162:162	24.0	0.25
+T601162	163	p1		p1v2	explicit	25	25	97/4	1/2	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 25	""	T601162:163	24.25	0.5
+T601162	164	p1		p1v2	explicit	25	25	99/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 25	""	T601162:164	24.75	0.25
+T601162	165	p1		p1v1	explicit	26	26	25/1	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 26	""	T601162:165	25.0	0.25
+T601162	166	p1		p1v1	explicit	26	26	101/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 26	""	T601162:166	25.25	0.125
+T601162	167	p1		p1v1	explicit	26	26	203/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 26	""	T601162:167	25.375	0.125
+T601162	168	p1		p1v1	explicit	26	26	51/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 26	""	T601162:168	25.5	0.25
+T601162	169	p1		p1v1	explicit	26	26	103/4	1/8	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 26	""	T601162:169	25.75	0.125
+T601162	170	p1		p1v1	explicit	26	26	207/8	1/8	7/8	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 26	""	T601162:170	25.875	0.125
+T601162	171	p1		p1v2	explicit	26	26	25/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 26	""	T601162:171	25.0	0.5
+T601162	172	p1		p1v2	explicit	26	26	51/2	1/2	1/2	true	false	false						""	""	false					false	part 1 measure 26	""	T601162:172	25.5	0.5
+T601162	173	p1		p1v1	explicit	27	27	26/1	1/2	0/1	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 27	""	T601162:173	26.0	0.5
+T601162	174	p1		p1v1	explicit	27	27	53/2	1/2	1/2	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 27	""	T601162:174	26.5	0.5
+T601162	175	p1		p1v2	explicit	27	27	26/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 27	""	T601162:175	26.0	0.25
+T601162	176	p1		p1v2	explicit	27	27	105/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 27	""	T601162:176	26.25	0.25
+T601162	177	p1		p1v2	explicit	27	27	53/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 27	""	T601162:177	26.5	0.25
+T601162	178	p1		p1v2	explicit	27	27	107/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 27	""	T601162:178	26.75	0.25
+T601162	179	p1		p1v1	explicit	28	28	27/1	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 28	""	T601162:179	27.0	0.25
+T601162	180	p1		p1v1	explicit	28	28	109/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 28	""	T601162:180	27.25	0.125
+T601162	181	p1		p1v1	explicit	28	28	219/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 28	""	T601162:181	27.375	0.125
+T601162	182	p1		p1v1	explicit	28	28	55/2	1/2	1/2	false	false	false	G	0	4	67	start	""	""	false					false	part 1 measure 28	""	T601162:182	27.5	0.5
+T601162	183	p1		p1v2	explicit	28	28	27/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 28	""	T601162:183	27.0	0.5
+T601162	184	p1		p1v2	explicit	28	28	55/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 28	""	T601162:184	27.5	0.25
+T601162	185	p1		p1v2	explicit	28	28	111/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 28	""	T601162:185	27.75	0.25
+T601162	186	p1		p1v1	explicit	29	29	28/1	1/2	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	part 1 measure 29	""	T601162:186	28.0	0.5
+T601162	187	p1		p1v1	explicit	29	29	57/2	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 29	""	T601162:187	28.5	0.5
+T601162	188	p1		p1v2	explicit	29	29	28/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 29	""	T601162:188	28.0	0.5
+T601162	189	p1		p1v2	explicit	29	29	57/2	1/2	1/2	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 29	""	T601162:189	28.5	0.5
+T601162	190	p1		p1v1	explicit	30	30	29/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 30	""	T601162:190	29.0	0.5
+T601162	191	p1		p1v1	explicit	30	30	59/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 30	""	T601162:191	29.5	0.25
+T601162	192	p1		p1v1	explicit	30	30	119/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 30	""	T601162:192	29.75	0.25
+T601162	193	p1		p1v2	explicit	30	30	29/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 30	""	T601162:193	29.0	0.5
+T601162	194	p1		p1v2	explicit	30	30	59/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 30	""	T601162:194	29.5	0.25
+T601162	195	p1		p1v2	explicit	30	30	119/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 30	""	T601162:195	29.75	0.25
+T601162	196	p1		p1v1	explicit	31	31	30/1	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 31	""	T601162:196	30.0	0.5
+T601162	197	p1		p1v1	explicit	31	31	61/2	1/2	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 31	""	T601162:197	30.5	0.5
+T601162	198	p1		p1v2	explicit	31	31	30/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 31	""	T601162:198	30.0	0.5
+T601162	199	p1		p1v2	explicit	31	31	61/2	1/2	1/2	false	false	false	A	0	3	57		""	""	false					false	part 1 measure 31	""	T601162:199	30.5	0.5
+T601162	200	p1		p1v1	explicit	32	32	31/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 32	""	T601162:200	31.0	0.5
+T601162	201	p1		p1v1	explicit	32	32	63/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 32	""	T601162:201	31.5	0.25
+T601162	202	p1		p1v1	explicit	32	32	127/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 32	""	T601162:202	31.75	0.25
+T601162	203	p1		p1v2	explicit	32	32	31/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 32	""	T601162:203	31.0	0.5
+T601162	204	p1		p1v2	explicit	32	32	63/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 32	""	T601162:204	31.5	0.25
+T601162	205	p1		p1v2	explicit	32	32	127/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 32	""	T601162:205	31.75	0.25
+T601162	206	p1		p1v1	explicit	33	33	32/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 33	""	T601162:206	32.0	0.5
+T601162	207	p1		p1v1	explicit	33	33	65/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 33	""	T601162:207	32.5	0.5
+T601162	208	p1		p1v2	explicit	33	33	32/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 33	""	T601162:208	32.0	0.5
+T601162	209	p1		p1v2	explicit	33	33	65/2	1/2	1/2	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 33	""	T601162:209	32.5	0.5
+T601162	210	p1		p1v1	explicit	34	34	33/1	1/1	0/1	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 34	""	T601162:210	33.0	1.0
+T601162	211	p1		p1v2	explicit	34	34	33/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 34	""	T601162:211	33.0	0.25
+T601162	212	p1		p1v2	explicit	34	34	133/4	1/4	1/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 34	""	T601162:212	33.25	0.25
+T601162	213	p1		p1v2	explicit	34	34	67/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 34	""	T601162:213	33.5	0.25
+T601162	214	p1		p1v2	explicit	34	34	135/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 34	""	T601162:214	33.75	0.25
+T601162	215	p1		p1v1	explicit	35	35	34/1	1/2	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 35	""	T601162:215	34.0	0.5
+T601162	216	p1		p1v1	explicit	35	35	69/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 35	""	T601162:216	34.5	0.5
+T601162	217	p1		p1v2	explicit	35	35	34/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 35	""	T601162:217	34.0	0.5
+T601162	218	p1		p1v2	explicit	35	35	69/2	1/2	1/2	false	false	false	G	0	4	67	start	""	""	false					false	part 1 measure 35	""	T601162:218	34.5	0.5
+T601162	219	p1		p1v1	explicit	36	36	35/1	1/1	0/1	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 36	""	T601162:219	35.0	1.0
+T601162	220	p1		p1v2	explicit	36	36	35/1	1/2	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	part 1 measure 36	""	T601162:220	35.0	0.5
+T601162	221	p1		p1v2	explicit	36	36	71/2	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 36	""	T601162:221	35.5	0.5
+T601162	222	p1		p1v1	explicit	37	37	36/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 37	""	T601162:222	36.0	0.25
+T601162	223	p1		p1v1	explicit	37	37	145/4	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 37	""	T601162:223	36.25	0.25
+T601162	224	p1		p1v1	explicit	37	37	73/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 37	""	T601162:224	36.5	0.25
+T601162	225	p1		p1v1	explicit	37	37	147/4	1/4	3/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 37	""	T601162:225	36.75	0.25
+T601162	226	p1		p1v2	explicit	37	37	36/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 37	""	T601162:226	36.0	0.5
+T601162	227	p1		p1v2	explicit	37	37	73/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 37	""	T601162:227	36.5	0.25
+T601162	228	p1		p1v2	explicit	37	37	147/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 37	""	T601162:228	36.75	0.25
+T601162	229	p1		p1v1	explicit	38	38	37/1	1/1	0/1	false	false	false	E	0	5	76	start	""	""	false					false	part 1 measure 38	""	T601162:229	37.0	1.0
+T601162	230	p1		p1v2	explicit	38	38	37/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 38	""	T601162:230	37.0	0.25
+T601162	231	p1		p1v2	explicit	38	38	149/4	1/8	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 38	""	T601162:231	37.25	0.125
+T601162	232	p1		p1v2	explicit	38	38	299/8	1/8	3/8	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 38	""	T601162:232	37.375	0.125
+T601162	233	p1		p1v2	explicit	38	38	75/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 38	""	T601162:233	37.5	0.25
+T601162	234	p1		p1v2	explicit	38	38	151/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 38	""	T601162:234	37.75	0.25
+T601162	235	p1		p1v1	explicit	39	39	38/1	1/4	0/1	false	false	false	E	0	5	76	stop	""	""	false					false	part 1 measure 39	""	T601162:235	38.0	0.25
+T601162	236	p1		p1v1	explicit	39	39	153/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 39	""	T601162:236	38.25	0.125
+T601162	237	p1		p1v1	explicit	39	39	307/8	1/8	3/8	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 39	""	T601162:237	38.375	0.125
+T601162	238	p1		p1v1	explicit	39	39	77/2	1/4	1/2	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 39	""	T601162:238	38.5	0.25
+T601162	239	p1		p1v1	explicit	39	39	155/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 39	""	T601162:239	38.75	0.25
+T601162	240	p1		p1v2	explicit	39	39	38/1	1/1	0/1	false	false	false	A	0	4	69	start	""	""	false					false	part 1 measure 39	""	T601162:240	38.0	1.0
+T601162	241	p1		p1v1	explicit	40	40	39/1	1/1	0/1	false	false	false	D	0	5	74	start	""	""	false					false	part 1 measure 40	""	T601162:241	39.0	1.0
+T601162	242	p1		p1v2	explicit	40	40	39/1	1/4	0/1	false	false	false	A	0	4	69	stop	""	""	false					false	part 1 measure 40	""	T601162:242	39.0	0.25
+T601162	243	p1		p1v2	explicit	40	40	157/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 40	""	T601162:243	39.25	0.125
+T601162	244	p1		p1v2	explicit	40	40	315/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 40	""	T601162:244	39.375	0.125
+T601162	245	p1		p1v2	explicit	40	40	79/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 40	""	T601162:245	39.5	0.25
+T601162	246	p1		p1v2	explicit	40	40	159/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 40	""	T601162:246	39.75	0.25
+T601162	247	p1		p1v1	explicit	41	41	40/1	1/4	0/1	false	false	false	D	0	5	74	stop	""	""	false					false	part 1 measure 41	""	T601162:247	40.0	0.25
+T601162	248	p1		p1v1	explicit	41	41	161/4	1/8	1/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 41	""	T601162:248	40.25	0.125
+T601162	249	p1		p1v1	explicit	41	41	323/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 41	""	T601162:249	40.375	0.125
+T601162	250	p1		p1v1	explicit	41	41	81/2	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 41	""	T601162:250	40.5	0.25
+T601162	251	p1		p1v1	explicit	41	41	163/4	1/4	3/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 41	""	T601162:251	40.75	0.25
+T601162	252	p1		p1v2	explicit	41	41	40/1	1/1	0/1	false	false	false	G	0	4	67	start	""	""	false					false	part 1 measure 41	""	T601162:252	40.0	1.0
+T601162	253	p1		p1v1	explicit	42	42	41/1	1/1	0/1	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 42	""	T601162:253	41.0	1.0
+T601162	254	p1		p1v2	explicit	42	42	41/1	1/4	0/1	false	false	false	G	0	4	67	stop	""	""	false					false	part 1 measure 42	""	T601162:254	41.0	0.25
+T601162	255	p1		p1v2	explicit	42	42	165/4	1/8	1/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 42	""	T601162:255	41.25	0.125
+T601162	256	p1		p1v2	explicit	42	42	331/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 42	""	T601162:256	41.375	0.125
+T601162	257	p1		p1v2	explicit	42	42	83/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 42	""	T601162:257	41.5	0.25
+T601162	258	p1		p1v2	explicit	42	42	167/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 42	""	T601162:258	41.75	0.25
+T601162	259	p1		p1v1	explicit	43	43	42/1	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 43	""	T601162:259	42.0	0.25
+T601162	260	p1		p1v1	explicit	43	43	169/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 43	""	T601162:260	42.25	0.125
+T601162	261	p1		p1v1	explicit	43	43	339/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 43	""	T601162:261	42.375	0.125
+T601162	262	p1		p1v1	explicit	43	43	85/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 43	""	T601162:262	42.5	0.25
+T601162	263	p1		p1v1	explicit	43	43	171/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 43	""	T601162:263	42.75	0.25
+T601162	264	p1		p1v2	explicit	43	43	42/1	1/1	0/1	false	false	false	F	0	4	65	start	""	""	false					false	part 1 measure 43	""	T601162:264	42.0	1.0
+T601162	265	p1		p1v1	explicit	44	44	43/1	1/1	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 44	""	T601162:265	43.0	1.0
+T601162	266	p1		p1v2	explicit	44	44	43/1	1/4	0/1	false	false	false	F	0	4	65	stop	""	""	false					false	part 1 measure 44	""	T601162:266	43.0	0.25
+T601162	267	p1		p1v2	explicit	44	44	173/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 44	""	T601162:267	43.25	0.125
+T601162	268	p1		p1v2	explicit	44	44	347/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 44	""	T601162:268	43.375	0.125
+T601162	269	p1		p1v2	explicit	44	44	87/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 44	""	T601162:269	43.5	0.25
+T601162	270	p1		p1v2	explicit	44	44	175/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 44	""	T601162:270	43.75	0.25
+T601162	271	p1		p1v1	explicit	45	45	44/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 45	""	T601162:271	44.0	0.5
+T601162	272	p1		p1v1	explicit	45	45	89/2	1/2	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 45	""	T601162:272	44.5	0.5
+T601162	273	p1		p1v2	explicit	45	45	44/1	1/2	0/1	false	false	true	E	0	4	64		""	""	false					false	part 1 measure 45	""	T601162:273	44.0	0.5
+T601162	274	p1		p1v2	explicit	45	45	44/1	1/2	0/1	false	false	true	G	0	4	67		""	""	false					false	part 1 measure 45	""	T601162:274	44.0	0.5
+T601162	275	p1		p1v2	explicit	45	45	89/2	1/2	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 45	""	T601162:275	44.5	0.5
+T601162	276	p1		p1	explicit	46	46	45/1	3/4	0/1	false	false	false	G	0	5	79		trill	""	false					false	part 1 measure 46	""	T601162:276	45.0	0.75
+T601162	277	p1		p1	explicit	46	46	183/4	1/8	3/4	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 46	""	T601162:277	45.75	0.125
+T601162	278	p1		p1	explicit	46	46	367/8	1/8	7/8	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 46	""	T601162:278	45.875	0.125
+T601162	279	p1		p1v1	explicit	47	47	46/1	1/4	0/1	false	false	false	C	0	6	84		""	""	false					false	part 1 measure 47	""	T601162:279	46.0	0.25
+T601162	280	p1		p1v1	explicit	47	47	185/4	1/4	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 47	""	T601162:280	46.25	0.25
+T601162	281	p1		p1v1	explicit	47	47	93/2	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 47	""	T601162:281	46.5	0.25
+T601162	282	p1		p1v1	explicit	47	47	187/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 47	""	T601162:282	46.75	0.25
+T601162	283	p1		p1v2	explicit	47	47	93/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 47	""	T601162:283	46.5	0.25
+T601162	284	p1		p1v2	explicit	47	47	187/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 47	""	T601162:284	46.75	0.25
+T601162	285	p1		p1v1	explicit	48	48	47/1	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 48	""	T601162:285	47.0	0.25
+T601162	286	p1		p1v1	explicit	48	48	189/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 48	""	T601162:286	47.25	0.25
+T601162	287	p1		p1v1	explicit	48	48	95/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 48	""	T601162:287	47.5	0.25
+T601162	288	p1		p1v1	explicit	48	48	191/4	1/4	3/4	false	false	false	C	0	6	84		""	""	false					false	part 1 measure 48	""	T601162:288	47.75	0.25
+T601162	289	p1		p1v2	explicit	48	48	189/4	1/2	1/4	true	false	false						""	""	false					false	part 1 measure 48	""	T601162:289	47.25	0.5
+T601162	290	p1		p1	explicit	49	49	48/1	1/4	0/1	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 49	""	T601162:290	48.0	0.25
+T601162	291	p1		p1	explicit	49	49	193/4	1/4	1/4	false	false	false	B	-1	5	82		""	""	false					false	part 1 measure 49	""	T601162:291	48.25	0.25
+T601162	292	p1		p1	explicit	49	49	97/2	1/4	1/2	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 49	""	T601162:292	48.5	0.25
+T601162	293	p1		p1	explicit	49	49	195/4	1/4	3/4	false	false	false	A	-1	5	80		""	""	false					false	part 1 measure 49	""	T601162:293	48.75	0.25
+T601162	294	p1		p1v1	explicit	50	50	49/1	1/8	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 50	""	T601162:294	49.0	0.125
+T601162	295	p1		p1v1	explicit	50	50	393/8	1/8	1/8	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 50	""	T601162:295	49.125	0.125
+T601162	296	p1		p1v1	explicit	50	50	197/4	1/8	1/4	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 50	""	T601162:296	49.25	0.125
+T601162	297	p1		p1v1	explicit	50	50	395/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 50	""	T601162:297	49.375	0.125
+T601162	298	p1		p1v1	explicit	50	50	99/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 50	""	T601162:298	49.5	0.25
+T601162	299	p1		p1v1	explicit	50	50	199/4	1/4	3/4	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 50	""	T601162:299	49.75	0.25
+T601162	300	p1		p1v2	explicit	50	50	99/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 50	""	T601162:300	49.5	0.25
+T601162	301	p1		p1	explicit	51	51	50/1	1/4	0/1	false	false	false	A	-1	5	80		""	""	false					false	part 1 measure 51	""	T601162:301	50.0	0.25
+T601162	302	p1		p1	explicit	51	51	201/4	1/4	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 51	""	T601162:302	50.25	0.25
+T601162	303	p1		p1	explicit	51	51	101/2	1/4	1/2	false	false	false	G	-1	5	78		""	""	false					false	part 1 measure 51	""	T601162:303	50.5	0.25
+T601162	304	p1		p1	explicit	51	51	203/4	1/4	3/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 51	""	T601162:304	50.75	0.25
+T601162	305	p1		p1v1	explicit	52	52	51/1	1/8	0/1	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 52	""	T601162:305	51.0	0.125
+T601162	306	p1		p1v1	explicit	52	52	409/8	1/8	1/8	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 52	""	T601162:306	51.125	0.125
+T601162	307	p1		p1v1	explicit	52	52	205/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 52	""	T601162:307	51.25	0.125
+T601162	308	p1		p1v1	explicit	52	52	411/8	1/8	3/8	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 52	""	T601162:308	51.375	0.125
+T601162	309	p1		p1v1	explicit	52	52	103/2	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 52	""	T601162:309	51.5	0.25
+T601162	310	p1		p1v1	explicit	52	52	207/4	1/4	3/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 52	""	T601162:310	51.75	0.25
+T601162	311	p1		p1v2	explicit	52	52	103/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 52	""	T601162:311	51.5	0.25
+T601162	312	p1		p1v1	explicit	53	53	52/1	1/4	0/1	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 53	""	T601162:312	52.0	0.25
+T601162	313	p1		p1v1	explicit	53	53	209/4	1/4	1/4	false	false	false	E	-1	5	75		""	""	false					false	part 1 measure 53	""	T601162:313	52.25	0.25
+T601162	314	p1		p1v1	explicit	53	53	105/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 53	""	T601162:314	52.5	0.25
+T601162	315	p1		p1v1	explicit	53	53	211/4	1/4	3/4	false	false	false	D	-1	5	73		""	""	false					false	part 1 measure 53	""	T601162:315	52.75	0.25
+T601162	316	p1		p1v2	explicit	53	53	52/1	1/1	0/1	false	false	false	C	0	4	60	start	""	""	false					false	part 1 measure 53	""	T601162:316	52.0	1.0
+T601162	317	p1		p1v1	explicit	54	54	53/1	1/1	0/1	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 54	""	T601162:317	53.0	1.0
+T601162	318	p1		p1v2	explicit	54	54	53/1	1/4	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	part 1 measure 54	""	T601162:318	53.0	0.25
+T601162	319	p1		p1v2	explicit	54	54	213/4	1/4	1/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 54	""	T601162:319	53.25	0.25
+T601162	320	p1		p1v2	explicit	54	54	107/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 54	""	T601162:320	53.5	0.25
+T601162	321	p1		p1v2	explicit	54	54	215/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 54	""	T601162:321	53.75	0.25
+T601162	322	p1		p1v1	explicit	55	55	54/1	1/2	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 55	""	T601162:322	54.0	0.5
+T601162	323	p1		p1v1	explicit	55	55	109/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 55	""	T601162:323	54.5	0.5
+T601162	324	p1		p1v2	explicit	55	55	54/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 55	""	T601162:324	54.0	0.5
+T601162	325	p1		p1v2	explicit	55	55	109/2	1/2	1/2	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 55	""	T601162:325	54.5	0.5
+T601162	326	p1		p1v1	explicit	56	56	55/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 56	""	T601162:326	55.0	0.25
+T601162	327	p1		p1v1	explicit	56	56	221/4	1/4	1/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 56	""	T601162:327	55.25	0.25
+T601162	328	p1		p1v1	explicit	56	56	111/2	1/4	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 56	""	T601162:328	55.5	0.25
+T601162	329	p1		p1v1	explicit	56	56	223/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 56	""	T601162:329	55.75	0.25
+T601162	330	p1		p1v2	explicit	56	56	55/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 56	""	T601162:330	55.0	0.25
+T601162	331	p1		p1v2	explicit	56	56	221/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 56	""	T601162:331	55.25	0.25
+T601162	332	p1		p1v2	explicit	56	56	111/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 56	""	T601162:332	55.5	0.25
+T601162	333	p1		p1v2	explicit	56	56	223/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 56	""	T601162:333	55.75	0.25
+T601162	334	p1		p1v1	explicit	57	57	56/1	1/2	0/1	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 57	""	T601162:334	56.0	0.5
+T601162	335	p1		p1v1	explicit	57	57	113/2	1/2	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 57	""	T601162:335	56.5	0.5
+T601162	336	p1		p1v2	explicit	57	57	56/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 57	""	T601162:336	56.0	0.5
+T601162	337	p1		p1v2	explicit	57	57	113/2	1/2	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 57	""	T601162:337	56.5	0.5
+T601162	338	p1		p1v1	explicit	58	58	57/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 58	""	T601162:338	57.0	0.25
+T601162	339	p1		p1v1	explicit	58	58	229/4	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 58	""	T601162:339	57.25	0.25
+T601162	340	p1		p1v1	explicit	58	58	115/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 58	""	T601162:340	57.5	0.25
+T601162	341	p1		p1v1	explicit	58	58	231/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 58	""	T601162:341	57.75	0.25
+T601162	342	p1		p1v2	explicit	58	58	57/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 58	""	T601162:342	57.0	0.25
+T601162	343	p1		p1v2	explicit	58	58	229/4	1/4	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 58	""	T601162:343	57.25	0.25
+T601162	344	p1		p1v2	explicit	58	58	115/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 58	""	T601162:344	57.5	0.25
+T601162	345	p1		p1v2	explicit	58	58	231/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 58	""	T601162:345	57.75	0.25
+T601162	346	p1		p1v1	explicit	59	59	58/1	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 59	""	T601162:346	58.0	0.5
+T601162	347	p1		p1v1	explicit	59	59	117/2	1/2	1/2	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 59	""	T601162:347	58.5	0.5
+T601162	348	p1		p1v2	explicit	59	59	58/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 59	""	T601162:348	58.0	0.5
+T601162	349	p1		p1v2	explicit	59	59	117/2	1/2	1/2	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 59	""	T601162:349	58.5	0.5
+T601162	350	p1		p1v1	explicit	60	60	59/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 60	""	T601162:350	59.0	0.25
+T601162	351	p1		p1v1	explicit	60	60	237/4	1/4	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 60	""	T601162:351	59.25	0.25
+T601162	352	p1		p1v1	explicit	60	60	119/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 60	""	T601162:352	59.5	0.25
+T601162	353	p1		p1v1	explicit	60	60	239/4	1/4	3/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 60	""	T601162:353	59.75	0.25
+T601162	354	p1		p1v2	explicit	60	60	59/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 60	""	T601162:354	59.0	0.25
+T601162	355	p1		p1v2	explicit	60	60	237/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 60	""	T601162:355	59.25	0.25
+T601162	356	p1		p1v2	explicit	60	60	119/2	1/4	1/2	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 60	""	T601162:356	59.5	0.25
+T601162	357	p1		p1v2	explicit	60	60	239/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 60	""	T601162:357	59.75	0.25
+T601162	358	p1		p1v1	explicit	61	61	60/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 61	""	T601162:358	60.0	0.5
+T601162	359	p1		p1v1	explicit	61	61	121/2	1/2	1/2	false	false	false	G	0	5	79	start	""	""	false					false	part 1 measure 61	""	T601162:359	60.5	0.5
+T601162	360	p1		p1v2	explicit	61	61	60/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 61	""	T601162:360	60.0	0.5
+T601162	361	p1		p1v2	explicit	61	61	121/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 61	""	T601162:361	60.5	0.5
+T601162	362	p1		p1v1	explicit	62	62	61/1	1/4	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	part 1 measure 62	""	T601162:362	61.0	0.25
+T601162	363	p1		p1v1	explicit	62	62	245/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 62	""	T601162:363	61.25	0.125
+T601162	364	p1		p1v1	explicit	62	62	491/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 62	""	T601162:364	61.375	0.125
+T601162	365	p1		p1v1	explicit	62	62	123/2	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 62	""	T601162:365	61.5	0.25
+T601162	366	p1		p1v1	explicit	62	62	247/4	1/8	3/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 62	""	T601162:366	61.75	0.125
+T601162	367	p1		p1v1	explicit	62	62	495/8	1/8	7/8	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 62	""	T601162:367	61.875	0.125
+T601162	368	p1		p1v2	explicit	62	62	61/1	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 62	""	T601162:368	61.0	0.75
+T601162	369	p1		p1v2	explicit	62	62	247/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 62	""	T601162:369	61.75	0.125
+T601162	370	p1		p1v2	explicit	62	62	495/8	1/8	7/8	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 62	""	T601162:370	61.875	0.125
+T601162	371	p1		p1v1	explicit	63	63	62/1	1/2	0/1	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 63	""	T601162:371	62.0	0.5
+T601162	372	p1		p1v1	explicit	63	63	125/2	1/2	1/2	false	false	false	G	0	5	79	start	""	""	false					false	part 1 measure 63	""	T601162:372	62.5	0.5
+T601162	373	p1		p1v2	explicit	63	63	62/1	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 63	""	T601162:373	62.0	0.25
+T601162	374	p1		p1v2	explicit	63	63	249/4	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 63	""	T601162:374	62.25	0.25
+T601162	375	p1		p1v2	explicit	63	63	125/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 63	""	T601162:375	62.5	0.25
+T601162	376	p1		p1v2	explicit	63	63	251/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 63	""	T601162:376	62.75	0.25
+T601162	377	p1		p1v1	explicit	64	64	63/1	1/4	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	part 1 measure 64	""	T601162:377	63.0	0.25
+T601162	378	p1		p1v1	explicit	64	64	253/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 64	""	T601162:378	63.25	0.125
+T601162	379	p1		p1v1	explicit	64	64	507/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 64	""	T601162:379	63.375	0.125
+T601162	380	p1		p1v1	explicit	64	64	127/2	1/4	1/2	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 64	""	T601162:380	63.5	0.25
+T601162	381	p1		p1v1	explicit	64	64	255/4	1/4	3/4	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 64	""	T601162:381	63.75	0.25
+T601162	382	p1		p1v2	explicit	64	64	63/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 64	""	T601162:382	63.0	0.25
+T601162	383	p1		p1v2	explicit	64	64	253/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 64	""	T601162:383	63.25	0.25
+T601162	384	p1		p1v2	explicit	64	64	127/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 64	""	T601162:384	63.5	0.25
+T601162	385	p1		p1v2	explicit	64	64	255/4	1/4	3/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 64	""	T601162:385	63.75	0.25
+T601162	386	p1		p1v1	explicit	65	65	64/1	1/4	0/1	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 65	""	T601162:386	64.0	0.25
+T601162	387	p1		p1v1	explicit	65	65	257/4	1/2	1/4	false	false	false	D	0	6	86		""	""	false					false	part 1 measure 65	""	T601162:387	64.25	0.5
+T601162	388	p1		p1v1	explicit	65	65	259/4	1/4	3/4	false	false	false	C	1	6	85		""	""	false					false	part 1 measure 65	""	T601162:388	64.75	0.25
+T601162	389	p1		p1v2	explicit	65	65	64/1	1/4	0/1	false	false	false	G	-1	5	78		""	""	false					false	part 1 measure 65	""	T601162:389	64.0	0.25
+T601162	390	p1		p1v2	explicit	65	65	257/4	1/4	1/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 65	""	T601162:390	64.25	0.25
+T601162	391	p1		p1v2	explicit	65	65	129/2	1/4	1/2	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 65	""	T601162:391	64.5	0.25
+T601162	392	p1		p1v2	explicit	65	65	259/4	1/4	3/4	false	false	false	E	-1	5	75		""	""	false					false	part 1 measure 65	""	T601162:392	64.75	0.25
+T601162	393	p1		p1v1	explicit	66	66	65/1	1/2	0/1	false	false	false	D	0	6	86		""	""	false					false	part 1 measure 66	""	T601162:393	65.0	0.5
+T601162	394	p1		p1v1	explicit	66	66	131/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 66	""	T601162:394	65.5	0.25
+T601162	395	p1		p1v1	explicit	66	66	263/4	1/4	3/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 66	""	T601162:395	65.75	0.25
+T601162	396	p1		p1v2	explicit	66	66	65/1	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 66	""	T601162:396	65.0	0.125
+T601162	397	p1		p1v2	explicit	66	66	521/8	1/8	1/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 66	""	T601162:397	65.125	0.125
+T601162	398	p1		p1v2	explicit	66	66	261/4	1/8	1/4	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 66	""	T601162:398	65.25	0.125
+T601162	399	p1		p1v2	explicit	66	66	523/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 66	""	T601162:399	65.375	0.125
+T601162	400	p1		p1v2	explicit	66	66	131/2	1/4	1/2	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 66	""	T601162:400	65.5	0.25
+T601162	401	p1		p1v2	explicit	66	66	263/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 66	""	T601162:401	65.75	0.25
+T601162	402	p1		p1v1	explicit	67	67	66/1	1/4	0/1	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 67	""	T601162:402	66.0	0.25
+T601162	403	p1		p1v1	explicit	67	67	265/4	1/2	1/4	false	false	false	B	0	5	83		""	""	false					false	part 1 measure 67	""	T601162:403	66.25	0.5
+T601162	404	p1		p1v1	explicit	67	67	267/4	1/4	3/4	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 67	""	T601162:404	66.75	0.25
+T601162	405	p1		p1v2	explicit	67	67	66/1	1/4	0/1	false	false	false	E	-1	5	75		""	""	false					false	part 1 measure 67	""	T601162:405	66.0	0.25
+T601162	406	p1		p1v2	explicit	67	67	265/4	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 67	""	T601162:406	66.25	0.25
+T601162	407	p1		p1v2	explicit	67	67	133/2	1/4	1/2	false	false	false	D	-1	5	73		""	""	false					false	part 1 measure 67	""	T601162:407	66.5	0.25
+T601162	408	p1		p1v2	explicit	67	67	267/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 67	""	T601162:408	66.75	0.25
+T601162	409	p1		p1v1	explicit	68	68	67/1	1/2	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 68	""	T601162:409	67.0	0.5
+T601162	410	p1		p1v1	explicit	68	68	135/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 68	""	T601162:410	67.5	0.25
+T601162	411	p1		p1v1	explicit	68	68	271/4	1/4	3/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 68	""	T601162:411	67.75	0.25
+T601162	412	p1		p1v2	explicit	68	68	67/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 68	""	T601162:412	67.0	0.125
+T601162	413	p1		p1v2	explicit	68	68	537/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 68	""	T601162:413	67.125	0.125
+T601162	414	p1		p1v2	explicit	68	68	269/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 68	""	T601162:414	67.25	0.125
+T601162	415	p1		p1v2	explicit	68	68	539/8	1/8	3/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 68	""	T601162:415	67.375	0.125
+T601162	416	p1		p1v2	explicit	68	68	135/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 68	""	T601162:416	67.5	0.25
+T601162	417	p1		p1v2	explicit	68	68	271/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 68	""	T601162:417	67.75	0.25
+T601162	418	p1		p1v1	explicit	69	69	68/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 69	""	T601162:418	68.0	0.25
+T601162	419	p1		p1v1	explicit	69	69	273/4	1/2	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 69	""	T601162:419	68.25	0.5
+T601162	420	p1		p1v1	explicit	69	69	275/4	1/4	3/4	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 69	""	T601162:420	68.75	0.25
+T601162	421	p1		p1v2	explicit	69	69	68/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 69	""	T601162:421	68.0	0.25
+T601162	422	p1		p1v2	explicit	69	69	273/4	1/4	1/4	false	false	false	B	-1	4	70		""	""	false					false	part 1 measure 69	""	T601162:422	68.25	0.25
+T601162	423	p1		p1v2	explicit	69	69	137/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 69	""	T601162:423	68.5	0.25
+T601162	424	p1		p1v2	explicit	69	69	275/4	1/4	3/4	false	false	false	A	-1	4	68		""	""	false					false	part 1 measure 69	""	T601162:424	68.75	0.25
+T601162	425	p1		p1v1	explicit	70	70	69/1	1/4	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 70	""	T601162:425	69.0	0.25
+T601162	426	p1		p1v1	explicit	70	70	277/4	1/4	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 70	""	T601162:426	69.25	0.25
+T601162	427	p1		p1v1	explicit	70	70	139/2	1/2	1/2	false	false	false	G	0	5	79	start	""	""	false					false	part 1 measure 70	""	T601162:427	69.5	0.5
+T601162	428	p1		p1v2	explicit	70	70	69/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 70	""	T601162:428	69.0	0.25
+T601162	429	p1		p1v2	explicit	70	70	277/4	1/4	1/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 70	""	T601162:429	69.25	0.25
+T601162	430	p1		p1v2	explicit	70	70	139/2	1/4	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 70	""	T601162:430	69.5	0.25
+T601162	431	p1		p1v2	explicit	70	70	279/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 70	""	T601162:431	69.75	0.25
+T601162	432	p1		p1v1	explicit	71	71	70/1	1/4	0/1	false	false	false	G	0	5	79	stop	""	""	false					false	part 1 measure 71	""	T601162:432	70.0	0.25
+T601162	433	p1		p1v1	explicit	71	71	281/4	1/8	1/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 71	""	T601162:433	70.25	0.125
+T601162	434	p1		p1v1	explicit	71	71	563/8	1/8	3/8	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 71	""	T601162:434	70.375	0.125
+T601162	435	p1		p1v1	explicit	71	71	141/2	1/2	1/2	false	false	false	F	0	5	77	start	""	""	false					false	part 1 measure 71	""	T601162:435	70.5	0.5
+T601162	436	p1		p1v2	explicit	71	71	70/1	3/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 71	""	T601162:436	70.0	0.75
+T601162	437	p1		p1v2	explicit	71	71	283/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 71	""	T601162:437	70.75	0.25
+T601162	438	p1		p1v1	explicit	72	72	71/1	1/4	0/1	false	false	false	F	0	5	77	stop	""	""	false					false	part 1 measure 72	""	T601162:438	71.0	0.25
+T601162	439	p1		p1v1	explicit	72	72	285/4	1/8	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 72	""	T601162:439	71.25	0.125
+T601162	440	p1		p1v1	explicit	72	72	571/8	1/8	3/8	false	false	false	A	0	5	81		""	""	false					false	part 1 measure 72	""	T601162:440	71.375	0.125
+T601162	441	p1		p1v1	explicit	72	72	143/2	1/4	1/2	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 72	""	T601162:441	71.5	0.25
+T601162	442	p1		p1v1	explicit	72	72	287/4	1/4	3/4	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 72	""	T601162:442	71.75	0.25
+T601162	443	p1		p1v2	explicit	72	72	71/1	3/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 72	""	T601162:443	71.0	0.75
+T601162	444	p1		p1v2	explicit	72	72	287/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 72	""	T601162:444	71.75	0.25
+T601162	445	p1		p1v1	explicit	73	73	72/1	1/4	0/1	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 73	""	T601162:445	72.0	0.25
+T601162	446	p1		p1v1	explicit	73	73	289/4	1/2	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 73	""	T601162:446	72.25	0.5
+T601162	447	p1		p1v1	explicit	73	73	291/4	1/4	3/4	false	false	false	C	0	5	72	start	""	""	false					false	part 1 measure 73	""	T601162:447	72.75	0.25
+T601162	448	p1		p1v2	explicit	73	73	72/1	1/4	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 73	""	T601162:448	72.0	0.25
+T601162	449	p1		p1v2	explicit	73	73	289/4	1/2	1/4	false	false	true	E	0	4	64		""	""	false					false	part 1 measure 73	""	T601162:449	72.25	0.5
+T601162	450	p1		p1v2	explicit	73	73	289/4	1/2	1/4	false	false	true	G	0	4	67		""	""	false					false	part 1 measure 73	""	T601162:450	72.25	0.5
+T601162	451	p1		p1v2	explicit	73	73	291/4	1/4	3/4	false	false	true	E	0	4	64		""	""	false					false	part 1 measure 73	""	T601162:451	72.75	0.25
+T601162	452	p1		p1v2	explicit	73	73	291/4	1/4	3/4	false	false	true	G	0	4	67		""	""	false					false	part 1 measure 73	""	T601162:452	72.75	0.25
+T601162	453	p1		p1v1	explicit	74	74	73/1	1/4	0/1	false	false	false	C	0	5	72	stop	""	""	false					false	part 1 measure 74	""	T601162:453	73.0	0.25
+T601162	454	p1		p1v1	explicit	74	74	293/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 74	""	T601162:454	73.25	0.125
+T601162	455	p1		p1v1	explicit	74	74	587/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 74	""	T601162:455	73.375	0.125
+T601162	456	p1		p1v1	explicit	74	74	147/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 74	""	T601162:456	73.5	0.25
+T601162	457	p1		p1v1	explicit	74	74	295/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 74	""	T601162:457	73.75	0.25
+T601162	458	p1		p1v2	explicit	74	74	73/1	3/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 74	""	T601162:458	73.0	0.75
+T601162	459	p1		p1v2	explicit	74	74	295/4	1/4	3/4	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 74	""	T601162:459	73.75	0.25
+T601162	460	p1		p1v1	explicit	75	75	74/1	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 75	""	T601162:460	74.0	0.5
+T601162	461	p1		p1v1	explicit	75	75	149/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 75	""	T601162:461	74.5	0.25
+T601162	462	p1		p1v1	explicit	75	75	299/4	1/4	3/4	false	false	true	C	0	5	72		""	""	false					false	part 1 measure 75	""	T601162:462	74.75	0.25
+T601162	463	p1		p1v1	explicit	75	75	299/4	1/4	3/4	false	false	true	E	0	5	76		""	""	false					false	part 1 measure 75	""	T601162:463	74.75	0.25
+T601162	464	p1		p1v2	explicit	75	75	74/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 75	""	T601162:464	74.0	0.5
+T601162	465	p1		p1v2	explicit	75	75	149/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 75	""	T601162:465	74.5	0.25
+T601162	466	p1		p1v2	explicit	75	75	299/4	1/4	3/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 75	""	T601162:466	74.75	0.25
+T601162	467	p1		p1v1	explicit	76	76	75/1	1/8	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 76	""	T601162:467	75.0	0.125
+T601162	468	p1		p1v1	explicit	76	76	601/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 76	""	T601162:468	75.125	0.125
+T601162	469	p1		p1v1	explicit	76	76	301/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 76	""	T601162:469	75.25	0.125
+T601162	470	p1		p1v1	explicit	76	76	603/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 76	""	T601162:470	75.375	0.125
+T601162	471	p1		p1v1	explicit	76	76	151/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 76	""	T601162:471	75.5	0.25
+T601162	472	p1		p1v1	explicit	76	76	303/4	1/8	3/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 76	""	T601162:472	75.75	0.125
+T601162	473	p1		p1v1	explicit	76	76	607/8	1/8	7/8	false	false	false	F	0	5	77		""	""	false					false	part 1 measure 76	""	T601162:473	75.875	0.125
+T601162	474	p1		p1v2	explicit	76	76	75/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 76	""	T601162:474	75.0	0.25
+T601162	475	p1		p1v2	explicit	76	76	301/4	1/2	1/4	true	false	false						""	""	false					false	part 1 measure 76	""	T601162:475	75.25	0.5
+T601162	476	p1		p1v2	explicit	76	76	303/4	1/4	3/4	false	false	true	G	0	4	67		""	""	false					false	part 1 measure 76	""	T601162:476	75.75	0.25
+T601162	477	p1		p1v2	explicit	76	76	303/4	1/4	3/4	false	false	true	C	0	5	72		""	""	false					false	part 1 measure 76	""	T601162:477	75.75	0.25
+T601162	478	p1		p1v1	explicit	77	77	76/1	1/4	0/1	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 77	""	T601162:478	76.0	0.25
+T601162	479	p1		p1v1	explicit	77	77	305/4	1/2	1/4	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 77	""	T601162:479	76.25	0.5
+T601162	480	p1		p1v1	explicit	77	77	307/4	1/4	3/4	false	false	false	F	1	5	78		""	""	false					false	part 1 measure 77	""	T601162:480	76.75	0.25
+T601162	481	p1		p1v2	explicit	77	77	76/1	1/2	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 77	""	T601162:481	76.0	0.5
+T601162	482	p1		p1v2	explicit	77	77	153/2	1/2	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 77	""	T601162:482	76.5	0.5
+T601162	483	p1		p1v1	explicit	78	78	77/1	1/2	0/1	false	false	false	G	0	5	79		""	""	false					false	part 1 measure 78	""	T601162:483	77.0	0.5
+T601162	484	p1		p1v1	explicit	78	78	155/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 78	""	T601162:484	77.5	0.25
+T601162	485	p1		p1v1	explicit	78	78	311/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 78	""	T601162:485	77.75	0.25
+T601162	486	p1		p1v2	explicit	78	78	77/1	1/8	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 78	""	T601162:486	77.0	0.125
+T601162	487	p1		p1v2	explicit	78	78	617/8	1/8	1/8	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 78	""	T601162:487	77.125	0.125
+T601162	488	p1		p1v2	explicit	78	78	309/4	1/8	1/4	false	false	false	D	0	5	74		""	""	false					false	part 1 measure 78	""	T601162:488	77.25	0.125
+T601162	489	p1		p1v2	explicit	78	78	619/8	1/8	3/8	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 78	""	T601162:489	77.375	0.125
+T601162	490	p1		p1v2	explicit	78	78	155/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 78	""	T601162:490	77.5	0.25
+T601162	491	p1		p1v2	explicit	78	78	311/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 78	""	T601162:491	77.75	0.25
+T601162	492	p1		p1v1	explicit	79	79	78/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 79	""	T601162:492	78.0	0.25
+T601162	493	p1		p1v1	explicit	79	79	313/4	1/2	1/4	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 79	""	T601162:493	78.25	0.5
+T601162	494	p1		p1v1	explicit	79	79	315/4	1/4	3/4	false	false	false	D	1	5	75		""	""	false					false	part 1 measure 79	""	T601162:494	78.75	0.25
+T601162	495	p1		p1v2	explicit	79	79	78/1	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 79	""	T601162:495	78.0	0.5
+T601162	496	p1		p1v2	explicit	79	79	157/2	1/2	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 79	""	T601162:496	78.5	0.5
+T601162	497	p1		p1v1	explicit	80	80	79/1	1/2	0/1	false	false	false	E	0	5	76		""	""	false					false	part 1 measure 80	""	T601162:497	79.0	0.5
+T601162	498	p1		p1v1	explicit	80	80	159/2	1/4	1/2	true	false	false						""	""	false					false	part 1 measure 80	""	T601162:498	79.5	0.25
+T601162	499	p1		p1v1	explicit	80	80	319/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 80	""	T601162:499	79.75	0.25
+T601162	500	p1		p1v2	explicit	80	80	79/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 80	""	T601162:500	79.0	0.125
+T601162	501	p1		p1v2	explicit	80	80	633/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 80	""	T601162:501	79.125	0.125
+T601162	502	p1		p1v2	explicit	80	80	317/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 80	""	T601162:502	79.25	0.125
+T601162	503	p1		p1v2	explicit	80	80	635/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 80	""	T601162:503	79.375	0.125
+T601162	504	p1		p1v2	explicit	80	80	159/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 80	""	T601162:504	79.5	0.25
+T601162	505	p1		p1v2	explicit	80	80	319/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 80	""	T601162:505	79.75	0.25
+T601162	506	p1		p1v1	explicit	81	81	80/1	1/4	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 81	""	T601162:506	80.0	0.25
+T601162	507	p1		p1v1	explicit	81	81	321/4	1/2	1/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 81	""	T601162:507	80.25	0.5
+T601162	508	p1		p1v1	explicit	81	81	323/4	1/4	3/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 81	""	T601162:508	80.75	0.25
+T601162	509	p1		p1v2	explicit	81	81	80/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 81	""	T601162:509	80.0	0.5
+T601162	510	p1		p1v2	explicit	81	81	161/2	1/2	1/2	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 81	""	T601162:510	80.5	0.5
+T601162	511	p1		p1v1	explicit	82	82	81/1	1/2	0/1	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 82	""	T601162:511	81.0	0.5
+T601162	512	p1		p1v1	explicit	82	82	163/2	1/2	1/2	true	false	false						""	""	false					false	part 1 measure 82	""	T601162:512	81.5	0.5
+T601162	513	p1		p1v2	explicit	82	82	81/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 82	""	T601162:513	81.0	0.125
+T601162	514	p1		p1v2	explicit	82	82	649/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 82	""	T601162:514	81.125	0.125
+T601162	515	p1		p1v2	explicit	82	82	325/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 82	""	T601162:515	81.25	0.125
+T601162	516	p1		p1v2	explicit	82	82	651/8	1/8	3/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 82	""	T601162:516	81.375	0.125
+T601162	517	p1		p1v2	explicit	82	82	163/2	1/4	1/2	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 82	""	T601162:517	81.5	0.25
+T601162	518	p1		p1v2	explicit	82	82	327/4	1/4	3/4	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 82	""	T601162:518	81.75	0.25
+T601162	519	p1		p1v1	explicit	83	83	82/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 83	""	T601162:519	82.0	1.0
+T601162	520	p1		p1v2	explicit	83	83	82/1	1/4	0/1	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 83	""	T601162:520	82.0	0.25
+T601162	521	p1		p1v2	explicit	83	83	329/4	1/4	1/4	false	false	false	B	-1	4	70		""	""	false					false	part 1 measure 83	""	T601162:521	82.25	0.25
+T601162	522	p1		p1v2	explicit	83	83	165/2	1/4	1/2	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 83	""	T601162:522	82.5	0.25
+T601162	523	p1		p1v2	explicit	83	83	331/4	1/4	3/4	false	false	false	G	1	4	68		""	""	false					false	part 1 measure 83	""	T601162:523	82.75	0.25
+T601162	524	p1		p1v1	explicit	84	84	83/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 84	""	T601162:524	83.0	1.0
+T601162	525	p1		p1v2	explicit	84	84	83/1	1/8	0/1	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 84	""	T601162:525	83.0	0.125
+T601162	526	p1		p1v2	explicit	84	84	665/8	1/8	1/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 84	""	T601162:526	83.125	0.125
+T601162	527	p1		p1v2	explicit	84	84	333/4	1/8	1/4	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 84	""	T601162:527	83.25	0.125
+T601162	528	p1		p1v2	explicit	84	84	667/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 84	""	T601162:528	83.375	0.125
+T601162	529	p1		p1v2	explicit	84	84	167/2	1/4	1/2	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 84	""	T601162:529	83.5	0.25
+T601162	530	p1		p1v2	explicit	84	84	335/4	1/4	3/4	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 84	""	T601162:530	83.75	0.25
+T601162	531	p1		p1v1	explicit	85	85	84/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 85	""	T601162:531	84.0	1.0
+T601162	532	p1		p1v2	explicit	85	85	84/1	1/4	0/1	false	false	false	A	-1	4	68		""	""	false					false	part 1 measure 85	""	T601162:532	84.0	0.25
+T601162	533	p1		p1v2	explicit	85	85	337/4	1/4	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 85	""	T601162:533	84.25	0.25
+T601162	534	p1		p1v2	explicit	85	85	169/2	1/4	1/2	false	false	false	G	-1	4	66		""	""	false					false	part 1 measure 85	""	T601162:534	84.5	0.25
+T601162	535	p1		p1v2	explicit	85	85	339/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 85	""	T601162:535	84.75	0.25
+T601162	536	p1		p1v1	explicit	86	86	85/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 86	""	T601162:536	85.0	1.0
+T601162	537	p1		p1v2	explicit	86	86	85/1	1/8	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 86	""	T601162:537	85.0	0.125
+T601162	538	p1		p1v2	explicit	86	86	681/8	1/8	1/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 86	""	T601162:538	85.125	0.125
+T601162	539	p1		p1v2	explicit	86	86	341/4	1/8	1/4	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 86	""	T601162:539	85.25	0.125
+T601162	540	p1		p1v2	explicit	86	86	683/8	1/8	3/8	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 86	""	T601162:540	85.375	0.125
+T601162	541	p1		p1v2	explicit	86	86	171/2	1/4	1/2	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 86	""	T601162:541	85.5	0.25
+T601162	542	p1		p1v2	explicit	86	86	343/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 86	""	T601162:542	85.75	0.25
+T601162	543	p1		p1v1	explicit	87	87	86/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 87	""	T601162:543	86.0	1.0
+T601162	544	p1		p1v2	explicit	87	87	86/1	1/4	0/1	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 87	""	T601162:544	86.0	0.25
+T601162	545	p1		p1v2	explicit	87	87	345/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 87	""	T601162:545	86.25	0.25
+T601162	546	p1		p1v2	explicit	87	87	173/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 87	""	T601162:546	86.5	0.25
+T601162	547	p1		p1v2	explicit	87	87	347/4	1/4	3/4	false	false	false	D	-1	4	61		""	""	false					false	part 1 measure 87	""	T601162:547	86.75	0.25
+T601162	548	p1		p1v1	explicit	88	88	87/1	1/1	0/1	true	false	false						""	""	false					false	part 1 measure 88	""	T601162:548	87.0	1.0
+T601162	549	p1		p1v2	explicit	88	88	87/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 88	""	T601162:549	87.0	0.25
+T601162	550	p1		p1v2	explicit	88	88	349/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false					false	part 1 measure 88	""	T601162:550	87.25	0.25
+T601162	551	p1		p1v2	explicit	88	88	175/2	1/4	1/2	false	false	false	A	-1	3	56		""	""	false					false	part 1 measure 88	""	T601162:551	87.5	0.25
+T601162	552	p1		p1v2	explicit	88	88	351/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	part 1 measure 88	""	T601162:552	87.75	0.25
+T601162	553	p1		p1v1	explicit	89	89	88/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 89	""	T601162:553	88.0	0.25
+T601162	554	p1		p1v1	explicit	89	89	353/4	1/4	1/4	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 89	""	T601162:554	88.25	0.25
+T601162	555	p1		p1v1	explicit	89	89	177/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 89	""	T601162:555	88.5	0.25
+T601162	556	p1		p1v1	explicit	89	89	355/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 89	""	T601162:556	88.75	0.25
+T601162	557	p1		p1v2	explicit	89	89	88/1	1/1	0/1	false	false	false	G	-1	3	54		""	""	false					false	part 1 measure 89	""	T601162:557	88.0	1.0
+T601162	558	p1		p1	explicit	90	90	89/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 1 measure 90	""	T601162:558	89.0	0.25
+T601162	559	p1		p1	explicit	90	90	357/4	1/4	1/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 90	""	T601162:559	89.25	0.25
+T601162	560	p1		p1	explicit	90	90	179/2	1/4	1/2	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 90	""	T601162:560	89.5	0.25
+T601162	561	p1		p1	explicit	90	90	359/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 1 measure 90	""	T601162:561	89.75	0.25
+T601162	562	p1		p1	explicit	91	91	90/1	1/8	0/1	true	false	false						""	""	false					false	part 1 measure 91	""	T601162:562	90.0	0.125
+T601162	563	p1		p1	explicit	91	91	721/8	1/8	1/8	false	false	false	E	0	4	64		""	""	false					false	part 1 measure 91	""	T601162:563	90.125	0.125
+T601162	564	p1		p1	explicit	91	91	361/4	1/8	1/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 91	""	T601162:564	90.25	0.125
+T601162	565	p1		p1	explicit	91	91	723/8	1/8	3/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 91	""	T601162:565	90.375	0.125
+T601162	566	p1		p1	explicit	91	91	181/2	1/8	1/2	false	false	false	C	0	5	72		""	""	false					false	part 1 measure 91	""	T601162:566	90.5	0.125
+T601162	567	p1		p1	explicit	91	91	725/8	1/8	5/8	false	false	false	A	0	4	69		""	""	false					false	part 1 measure 91	""	T601162:567	90.625	0.125
+T601162	568	p1		p1	explicit	91	91	363/4	1/8	3/4	false	false	false	F	1	4	66		""	""	false					false	part 1 measure 91	""	T601162:568	90.75	0.125
+T601162	569	p1		p1	explicit	91	91	727/8	1/8	7/8	false	false	false	E	-1	4	63		""	""	false					false	part 1 measure 91	""	T601162:569	90.875	0.125
+T601162	570	p1		p1	explicit	92	92	91/1	1/8	0/1	true	false	false						""	""	false					false	part 1 measure 92	""	T601162:570	91.0	0.125
+T601162	571	p1		p1	explicit	92	92	729/8	1/8	1/8	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 92	""	T601162:571	91.125	0.125
+T601162	572	p1		p1	explicit	92	92	365/4	1/8	1/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 92	""	T601162:572	91.25	0.125
+T601162	573	p1		p1	explicit	92	92	731/8	1/8	3/8	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 92	""	T601162:573	91.375	0.125
+T601162	574	p1		p1	explicit	92	92	183/2	1/8	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 92	""	T601162:574	91.5	0.125
+T601162	575	p1		p1	explicit	92	92	733/8	1/8	5/8	false	false	false	G	0	4	67		""	""	false					false	part 1 measure 92	""	T601162:575	91.625	0.125
+T601162	576	p1		p1	explicit	92	92	367/4	1/8	3/4	false	false	false	F	0	4	65		""	""	false					false	part 1 measure 92	""	T601162:576	91.75	0.125
+T601162	577	p1		p1	explicit	92	92	735/8	1/8	7/8	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 92	""	T601162:577	91.875	0.125
+T601162	578	p1		p1v1	explicit	93	93	92/1	1/1	0/1	false	false	true	E	-1	4	63		""	""	false					false	part 1 measure 93	""	T601162:578	92.0	1.0
+T601162	579	p1		p1v1	explicit	93	93	92/1	1/1	0/1	false	false	true	C	0	5	72		""	""	false					false	part 1 measure 93	""	T601162:579	92.0	1.0
+T601162	580	p1		p1v2	explicit	93	93	92/1	1/4	0/1	true	false	false						""	""	false					false	part 1 measure 93	""	T601162:580	92.0	0.25
+T601162	581	p1		p1	explicit	94	94	93/1	1/2	0/1	false	false	true	D	0	4	62		""	""	false					false	part 1 measure 94	""	T601162:581	93.0	0.5
+T601162	582	p1		p1	explicit	94	94	93/1	1/2	0/1	false	false	true	B	0	4	71		""	""	false					false	part 1 measure 94	""	T601162:582	93.0	0.5
+T601162	583	p1		p1	explicit	94	94	187/2	1/2	1/2	false	false	true	E	0	4	64		""	""	false					false	part 1 measure 94	""	T601162:583	93.5	0.5
+T601162	584	p1		p1	explicit	94	94	187/2	1/2	1/2	false	false	true	C	0	5	72		""	""	false					false	part 1 measure 94	""	T601162:584	93.5	0.5
+T601162	585	p1		p1	explicit	95	95	94/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 1 measure 95	""	T601162:585	94.0	0.5
+T601162	586	p1		p1	explicit	95	95	189/2	1/2	1/2	false	false	false	B	0	4	71		""	""	false					false	part 1 measure 95	""	T601162:586	94.5	0.5
+T601162	587	p1		p1	explicit	96	96	95/1	1/1	0/1	false	false	true	E	0	4	64		""	""	false					false	part 1 measure 96	""	T601162:587	95.0	1.0
+T601162	588	p1		p1	explicit	96	96	95/1	1/1	0/1	false	false	true	C	0	5	72		""	""	false					false	part 1 measure 96	""	T601162:588	95.0	1.0
+T601162	589	p2		p2	explicit	1	1	0/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 1	""	T601162:589	0.0	1.0
+T601162	590	p2		p2	explicit	2	2	1/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 2	""	T601162:590	1.0	1.0
+T601162	591	p2		p2	explicit	3	3	2/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 3	""	T601162:591	2.0	1.0
+T601162	592	p2		p2	explicit	4	4	3/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 4	""	T601162:592	3.0	1.0
+T601162	593	p2		p2	explicit	5	5	4/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 5	""	T601162:593	4.0	1.0
+T601162	594	p2		p2	explicit	6	6	5/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 6	""	T601162:594	5.0	1.0
+T601162	595	p2		p2	explicit	7	7	6/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 7	""	T601162:595	6.0	1.0
+T601162	596	p2		p2	explicit	8	8	7/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 8	""	T601162:596	7.0	1.0
+T601162	597	p2		p2	explicit	9	9	8/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 9	""	T601162:597	8.0	1.0
+T601162	598	p2		p2	explicit	10	10	9/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 10	""	T601162:598	9.0	1.0
+T601162	599	p2		p2	explicit	11	11	10/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 11	""	T601162:599	10.0	1.0
+T601162	600	p2		p2	explicit	12	12	11/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 12	""	T601162:600	11.0	1.0
+T601162	601	p2		p2	explicit	13	13	12/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 13	""	T601162:601	12.0	1.0
+T601162	602	p2		p2v2	explicit	14	14	53/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 14	""	T601162:602	13.25	0.25
+T601162	603	p2		p2v3	explicit	14	14	13/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 14	""	T601162:603	13.0	1.0
+T601162	604	p2		p2	explicit	15	15	14/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 15	""	T601162:604	14.0	1.0
+T601162	605	p2		p2	explicit	16	16	15/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 16	""	T601162:605	15.0	1.0
+T601162	606	p2		p2	explicit	17	17	16/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 17	""	T601162:606	16.0	1.0
+T601162	607	p2		p2	explicit	18	18	17/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 18	""	T601162:607	17.0	1.0
+T601162	608	p2		p2	explicit	19	19	18/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 19	""	T601162:608	18.0	1.0
+T601162	609	p2		p2	explicit	20	20	19/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 20	""	T601162:609	19.0	1.0
+T601162	610	p2		p2	explicit	21	21	20/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 21	""	T601162:610	20.0	1.0
+T601162	611	p2		p2	explicit	22	22	21/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 22	""	T601162:611	21.0	1.0
+T601162	612	p2		p2	explicit	23	23	22/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 23	""	T601162:612	22.0	1.0
+T601162	613	p2		p2	explicit	24	24	23/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 24	""	T601162:613	23.0	1.0
+T601162	614	p2		p2	explicit	25	25	24/1	1/2	0/1	false	false	true	C	0	3	48		""	""	false					false	part 2 measure 25	""	T601162:614	24.0	0.5
+T601162	615	p2		p2	explicit	25	25	24/1	1/2	0/1	false	false	true	C	0	4	60		""	""	false					false	part 2 measure 25	""	T601162:615	24.0	0.5
+T601162	616	p2		p2	explicit	25	25	49/2	1/2	1/2	false	false	true	E	0	3	52		""	""	false					false	part 2 measure 25	""	T601162:616	24.5	0.5
+T601162	617	p2		p2	explicit	25	25	49/2	1/2	1/2	false	false	true	C	0	4	60		""	""	false					false	part 2 measure 25	""	T601162:617	24.5	0.5
+T601162	618	p2		p2	explicit	26	26	25/1	3/4	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 26	""	T601162:618	25.0	0.75
+T601162	619	p2		p2	explicit	26	26	103/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 26	""	T601162:619	25.75	0.125
+T601162	620	p2		p2	explicit	26	26	207/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 26	""	T601162:620	25.875	0.125
+T601162	621	p2		p2	explicit	27	27	26/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 27	""	T601162:621	26.0	0.25
+T601162	622	p2		p2	explicit	27	27	105/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 27	""	T601162:622	26.25	0.25
+T601162	623	p2		p2	explicit	27	27	53/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 27	""	T601162:623	26.5	0.25
+T601162	624	p2		p2	explicit	27	27	107/4	1/4	3/4	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 27	""	T601162:624	26.75	0.25
+T601162	625	p2		p2	explicit	28	28	27/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 28	""	T601162:625	27.0	0.25
+T601162	626	p2		p2	explicit	28	28	109/4	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 28	""	T601162:626	27.25	0.25
+T601162	627	p2		p2	explicit	28	28	55/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 28	""	T601162:627	27.5	0.25
+T601162	628	p2		p2	explicit	28	28	111/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 28	""	T601162:628	27.75	0.25
+T601162	629	p2		p2	explicit	29	29	28/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 29	""	T601162:629	28.0	0.25
+T601162	630	p2		p2	explicit	29	29	113/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false					false	part 2 measure 29	""	T601162:630	28.25	0.25
+T601162	631	p2		p2	explicit	29	29	57/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 29	""	T601162:631	28.5	0.25
+T601162	632	p2		p2	explicit	29	29	115/4	1/4	3/4	false	false	false	A	-1	3	56		""	""	false					false	part 2 measure 29	""	T601162:632	28.75	0.25
+T601162	633	p2		p2	explicit	30	30	29/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 30	""	T601162:633	29.0	0.125
+T601162	634	p2		p2	explicit	30	30	233/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 30	""	T601162:634	29.125	0.125
+T601162	635	p2		p2	explicit	30	30	117/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 30	""	T601162:635	29.25	0.125
+T601162	636	p2		p2	explicit	30	30	235/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 30	""	T601162:636	29.375	0.125
+T601162	637	p2		p2	explicit	30	30	59/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 30	""	T601162:637	29.5	0.25
+T601162	638	p2		p2	explicit	30	30	119/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 30	""	T601162:638	29.75	0.25
+T601162	639	p2		p2	explicit	31	31	30/1	1/4	0/1	false	false	false	A	-1	3	56		""	""	false					false	part 2 measure 31	""	T601162:639	30.0	0.25
+T601162	640	p2		p2	explicit	31	31	121/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 31	""	T601162:640	30.25	0.25
+T601162	641	p2		p2	explicit	31	31	61/2	1/4	1/2	false	false	false	G	-1	3	54		""	""	false					false	part 2 measure 31	""	T601162:641	30.5	0.25
+T601162	642	p2		p2	explicit	31	31	123/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 31	""	T601162:642	30.75	0.25
+T601162	643	p2		p2	explicit	32	32	31/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 32	""	T601162:643	31.0	0.125
+T601162	644	p2		p2	explicit	32	32	249/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 32	""	T601162:644	31.125	0.125
+T601162	645	p2		p2	explicit	32	32	125/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 32	""	T601162:645	31.25	0.125
+T601162	646	p2		p2	explicit	32	32	251/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 32	""	T601162:646	31.375	0.125
+T601162	647	p2		p2	explicit	32	32	63/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 32	""	T601162:647	31.5	0.25
+T601162	648	p2		p2	explicit	32	32	127/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 32	""	T601162:648	31.75	0.25
+T601162	649	p2		p2	explicit	33	33	32/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 33	""	T601162:649	32.0	0.25
+T601162	650	p2		p2	explicit	33	33	129/4	1/4	1/4	false	false	false	E	-1	3	51		""	""	false					false	part 2 measure 33	""	T601162:650	32.25	0.25
+T601162	651	p2		p2	explicit	33	33	65/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 33	""	T601162:651	32.5	0.25
+T601162	652	p2		p2	explicit	33	33	131/4	1/4	3/4	false	false	false	D	-1	3	49		""	""	false					false	part 2 measure 33	""	T601162:652	32.75	0.25
+T601162	653	p2		p2	explicit	34	34	33/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 34	""	T601162:653	33.0	0.25
+T601162	654	p2		p2	explicit	34	34	133/4	1/4	1/4	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 34	""	T601162:654	33.25	0.25
+T601162	655	p2		p2	explicit	34	34	67/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 34	""	T601162:655	33.5	0.25
+T601162	656	p2		p2	explicit	34	34	135/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 34	""	T601162:656	33.75	0.25
+T601162	657	p2		p2	explicit	35	35	34/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 35	""	T601162:657	34.0	0.25
+T601162	658	p2		p2	explicit	35	35	137/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 35	""	T601162:658	34.25	0.25
+T601162	659	p2		p2	explicit	35	35	69/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 35	""	T601162:659	34.5	0.25
+T601162	660	p2		p2	explicit	35	35	139/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 35	""	T601162:660	34.75	0.25
+T601162	661	p2		p2	explicit	36	36	35/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 36	""	T601162:661	35.0	0.25
+T601162	662	p2		p2	explicit	36	36	141/4	1/4	1/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 36	""	T601162:662	35.25	0.25
+T601162	663	p2		p2	explicit	36	36	71/2	1/4	1/2	false	false	false	D	0	4	62		""	""	false					false	part 2 measure 36	""	T601162:663	35.5	0.25
+T601162	664	p2		p2	explicit	36	36	143/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 36	""	T601162:664	35.75	0.25
+T601162	665	p2		p2	explicit	37	37	36/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 37	""	T601162:665	36.0	0.25
+T601162	666	p2		p2	explicit	37	37	145/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 37	""	T601162:666	36.25	0.25
+T601162	667	p2		p2	explicit	37	37	73/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 37	""	T601162:667	36.5	0.25
+T601162	668	p2		p2	explicit	37	37	147/4	1/12	3/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 37	""	T601162:668	36.75	0.08333333333333333
+T601162	669	p2		p2	explicit	37	37	221/6	1/12	5/6	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 37	""	T601162:669	36.833333333333336	0.08333333333333333
+T601162	670	p2		p2	explicit	37	37	443/12	1/12	11/12	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 37	""	T601162:670	36.916666666666664	0.08333333333333333
+T601162	671	p2		p2	explicit	38	38	37/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 38	""	T601162:671	37.0	0.25
+T601162	672	p2		p2	explicit	38	38	149/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 38	""	T601162:672	37.25	0.25
+T601162	673	p2		p2	explicit	38	38	75/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 38	""	T601162:673	37.5	0.25
+T601162	674	p2		p2	explicit	38	38	151/4	1/4	3/4	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 38	""	T601162:674	37.75	0.25
+T601162	675	p2		p2	explicit	39	39	38/1	1/4	0/1	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 39	""	T601162:675	38.0	0.25
+T601162	676	p2		p2	explicit	39	39	153/4	1/4	1/4	false	false	false	F	0	2	41		""	""	false					false	part 2 measure 39	""	T601162:676	38.25	0.25
+T601162	677	p2		p2	explicit	39	39	77/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 39	""	T601162:677	38.5	0.25
+T601162	678	p2		p2	explicit	39	39	155/4	1/12	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 39	""	T601162:678	38.75	0.08333333333333333
+T601162	679	p2		p2	explicit	39	39	233/6	1/12	5/6	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 39	""	T601162:679	38.833333333333336	0.08333333333333333
+T601162	680	p2		p2	explicit	39	39	467/12	1/12	11/12	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 39	""	T601162:680	38.916666666666664	0.08333333333333333
+T601162	681	p2		p2	explicit	40	40	39/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 40	""	T601162:681	39.0	0.25
+T601162	682	p2		p2	explicit	40	40	157/4	1/4	1/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 40	""	T601162:682	39.25	0.25
+T601162	683	p2		p2	explicit	40	40	79/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 40	""	T601162:683	39.5	0.25
+T601162	684	p2		p2	explicit	40	40	159/4	1/4	3/4	false	false	false	B	0	2	47		""	""	false					false	part 2 measure 40	""	T601162:684	39.75	0.25
+T601162	685	p2		p2	explicit	41	41	40/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 41	""	T601162:685	40.0	0.25
+T601162	686	p2		p2	explicit	41	41	161/4	1/4	1/4	false	false	false	E	0	2	40		""	""	false					false	part 2 measure 41	""	T601162:686	40.25	0.25
+T601162	687	p2		p2	explicit	41	41	81/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 41	""	T601162:687	40.5	0.25
+T601162	688	p2		p2	explicit	41	41	163/4	1/12	3/4	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 41	""	T601162:688	40.75	0.08333333333333333
+T601162	689	p2		p2	explicit	41	41	245/6	1/12	5/6	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 41	""	T601162:689	40.833333333333336	0.08333333333333333
+T601162	690	p2		p2	explicit	41	41	491/12	1/12	11/12	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 41	""	T601162:690	40.916666666666664	0.08333333333333333
+T601162	691	p2		p2	explicit	42	42	41/1	1/4	0/1	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 42	""	T601162:691	41.0	0.25
+T601162	692	p2		p2	explicit	42	42	165/4	1/4	1/4	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 42	""	T601162:692	41.25	0.25
+T601162	693	p2		p2	explicit	42	42	83/2	1/4	1/2	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 42	""	T601162:693	41.5	0.25
+T601162	694	p2		p2	explicit	42	42	167/4	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	part 2 measure 42	""	T601162:694	41.75	0.25
+T601162	695	p2		p2	explicit	43	43	42/1	1/4	0/1	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 43	""	T601162:695	42.0	0.25
+T601162	696	p2		p2	explicit	43	43	169/4	1/4	1/4	false	false	false	D	0	2	38		""	""	false					false	part 2 measure 43	""	T601162:696	42.25	0.25
+T601162	697	p2		p2	explicit	43	43	85/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 43	""	T601162:697	42.5	0.25
+T601162	698	p2		p2	explicit	43	43	171/4	1/12	3/4	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 43	""	T601162:698	42.75	0.08333333333333333
+T601162	699	p2		p2	explicit	43	43	257/6	1/12	5/6	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 43	""	T601162:699	42.833333333333336	0.08333333333333333
+T601162	700	p2		p2	explicit	43	43	515/12	1/12	11/12	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 43	""	T601162:700	42.916666666666664	0.08333333333333333
+T601162	701	p2		p2	explicit	44	44	43/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 44	""	T601162:701	43.0	0.5
+T601162	702	p2		p2	explicit	44	44	87/2	1/2	1/2	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 44	""	T601162:702	43.5	0.5
+T601162	703	p2		p2	explicit	45	45	44/1	1/2	0/1	false	false	false	C	0	2	36		""	""	false					false	part 2 measure 45	""	T601162:703	44.0	0.5
+T601162	704	p2		p2	explicit	45	45	89/2	1/2	1/2	true	false	false						""	""	false					false	part 2 measure 45	""	T601162:704	44.5	0.5
+T601162	705	p2		p2v2	explicit	46	46	45/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 46	""	T601162:705	45.0	0.5
+T601162	706	p2		p2v2	explicit	46	46	91/2	1/2	1/2	false	false	true	B	0	3	59		""	""	false					false	part 2 measure 46	""	T601162:706	45.5	0.5
+T601162	707	p2		p2v2	explicit	46	46	91/2	1/2	1/2	false	false	true	D	0	4	62		""	""	false					false	part 2 measure 46	""	T601162:707	45.5	0.5
+T601162	708	p2		p2v3	explicit	46	46	45/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 46	""	T601162:708	45.0	0.5
+T601162	709	p2		p2v3	explicit	46	46	91/2	1/2	1/2	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 46	""	T601162:709	45.5	0.5
+T601162	710	p2		p2v2	explicit	47	47	46/1	1/2	0/1	false	false	true	G	0	3	55		""	""	false					false	part 2 measure 47	""	T601162:710	46.0	0.5
+T601162	711	p2		p2v2	explicit	47	47	46/1	1/2	0/1	false	false	true	C	0	4	60		""	""	false					false	part 2 measure 47	""	T601162:711	46.0	0.5
+T601162	712	p2		p2v3	explicit	47	47	46/1	1/2	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 47	""	T601162:712	46.0	0.5
+T601162	713	p2		p2v3	explicit	47	47	93/2	1/2	1/2	true	false	false						""	""	false					false	part 2 measure 47	""	T601162:713	46.5	0.5
+T601162	714	p2		p2v2	explicit	48	48	47/1	1/4	0/1	false	false	false	D	0	4	62		""	""	false					false	part 2 measure 48	""	T601162:714	47.0	0.25
+T601162	715	p2		p2v2	explicit	48	48	191/4	1/4	3/4	false	false	false	E	0	4	64		""	""	false					false	part 2 measure 48	""	T601162:715	47.75	0.25
+T601162	716	p2		p2v3	explicit	48	48	47/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 48	""	T601162:716	47.0	0.25
+T601162	717	p2		p2v3	explicit	48	48	189/4	1/4	1/4	false	false	false	D	0	4	62		""	""	false					false	part 2 measure 48	""	T601162:717	47.25	0.25
+T601162	718	p2		p2v3	explicit	48	48	95/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 48	""	T601162:718	47.5	0.25
+T601162	719	p2		p2v3	explicit	48	48	191/4	1/4	3/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 48	""	T601162:719	47.75	0.25
+T601162	720	p2		p2v2	explicit	49	49	48/1	1/2	0/1	false	false	false	D	0	4	62		""	""	false					false	part 2 measure 49	""	T601162:720	48.0	0.5
+T601162	721	p2		p2v2	explicit	49	49	97/2	1/2	1/2	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 49	""	T601162:721	48.5	0.5
+T601162	722	p2		p2v3	explicit	49	49	48/1	1/1	0/1	false	false	false	G	0	3	55	start	""	""	false					false	part 2 measure 49	""	T601162:722	48.0	1.0
+T601162	723	p2		p2v2	explicit	50	50	49/1	1/2	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 50	""	T601162:723	49.0	0.5
+T601162	724	p2		p2v2	explicit	50	50	199/4	1/4	3/4	false	false	false	F	0	4	65		""	""	false					false	part 2 measure 50	""	T601162:724	49.75	0.25
+T601162	725	p2		p2v3	explicit	50	50	49/1	1/1	0/1	false	false	false	G	0	3	55	continue	""	""	false					false	part 2 measure 50	""	T601162:725	49.0	1.0
+T601162	726	p2		p2v2	explicit	51	51	50/1	1/2	0/1	false	false	false	E	0	4	64		""	""	false					false	part 2 measure 51	""	T601162:726	50.0	0.5
+T601162	727	p2		p2v2	explicit	51	51	101/2	1/2	1/2	false	false	false	D	0	4	62		""	""	false					false	part 2 measure 51	""	T601162:727	50.5	0.5
+T601162	728	p2		p2v3	explicit	51	51	50/1	1/1	0/1	false	false	false	G	0	3	55	continue	""	""	false					false	part 2 measure 51	""	T601162:728	50.0	1.0
+T601162	729	p2		p2v2	explicit	52	52	51/1	1/2	0/1	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 52	""	T601162:729	51.0	0.5
+T601162	730	p2		p2v2	explicit	52	52	207/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 52	""	T601162:730	51.75	0.25
+T601162	731	p2		p2v3	explicit	52	52	51/1	1/2	0/1	false	false	false	G	0	3	55	stop	""	""	false					false	part 2 measure 52	""	T601162:731	51.0	0.5
+T601162	732	p2		p2v3	explicit	52	52	103/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 52	""	T601162:732	51.5	0.25
+T601162	733	p2		p2v3	explicit	52	52	207/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 52	""	T601162:733	51.75	0.25
+T601162	734	p2		p2	explicit	53	53	52/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 53	""	T601162:734	52.0	0.5
+T601162	735	p2		p2	explicit	53	53	105/2	1/2	1/2	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 53	""	T601162:735	52.5	0.5
+T601162	736	p2		p2	explicit	54	54	53/1	1/2	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 54	""	T601162:736	53.0	0.5
+T601162	737	p2		p2	explicit	54	54	107/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 54	""	T601162:737	53.5	0.25
+T601162	738	p2		p2	explicit	54	54	215/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 54	""	T601162:738	53.75	0.25
+T601162	739	p2		p2	explicit	55	55	54/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 55	""	T601162:739	54.0	0.25
+T601162	740	p2		p2	explicit	55	55	217/4	1/4	1/4	false	false	false	E	-1	3	51		""	""	false					false	part 2 measure 55	""	T601162:740	54.25	0.25
+T601162	741	p2		p2	explicit	55	55	109/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 55	""	T601162:741	54.5	0.25
+T601162	742	p2		p2	explicit	55	55	219/4	1/4	3/4	false	false	false	D	-1	3	49		""	""	false					false	part 2 measure 55	""	T601162:742	54.75	0.25
+T601162	743	p2		p2	explicit	56	56	55/1	1/2	0/1	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 56	""	T601162:743	55.0	0.5
+T601162	744	p2		p2	explicit	56	56	111/2	1/2	1/2	false	false	false	C	0	4	60	start	""	""	false					false	part 2 measure 56	""	T601162:744	55.5	0.5
+T601162	745	p2		p2	explicit	57	57	56/1	1/4	0/1	false	false	false	C	0	4	60	stop	""	""	false					false	part 2 measure 57	""	T601162:745	56.0	0.25
+T601162	746	p2		p2	explicit	57	57	225/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 57	""	T601162:746	56.25	0.125
+T601162	747	p2		p2	explicit	57	57	451/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 57	""	T601162:747	56.375	0.125
+T601162	748	p2		p2	explicit	57	57	113/2	1/4	1/2	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 57	""	T601162:748	56.5	0.25
+T601162	749	p2		p2	explicit	57	57	227/4	1/4	3/4	false	false	false	B	0	2	47		""	""	false					false	part 2 measure 57	""	T601162:749	56.75	0.25
+T601162	750	p2		p2	explicit	58	58	57/1	1/1	0/1	false	false	false	B	0	3	59	start	""	""	false					false	part 2 measure 58	""	T601162:750	57.0	1.0
+T601162	751	p2		p2	explicit	59	59	58/1	1/4	0/1	false	false	false	B	0	3	59	stop	""	""	false					false	part 2 measure 59	""	T601162:751	58.0	0.25
+T601162	752	p2		p2	explicit	59	59	233/4	1/8	1/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 59	""	T601162:752	58.25	0.125
+T601162	753	p2		p2	explicit	59	59	467/8	1/8	3/8	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 59	""	T601162:753	58.375	0.125
+T601162	754	p2		p2	explicit	59	59	117/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 59	""	T601162:754	58.5	0.25
+T601162	755	p2		p2	explicit	59	59	235/4	1/4	3/4	false	false	false	A	0	2	45		""	""	false					false	part 2 measure 59	""	T601162:755	58.75	0.25
+T601162	756	p2		p2	explicit	60	60	59/1	1/1	0/1	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 60	""	T601162:756	59.0	1.0
+T601162	757	p2		p2	explicit	61	61	60/1	1/2	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 61	""	T601162:757	60.0	0.5
+T601162	758	p2		p2	explicit	61	61	121/2	1/2	1/2	true	false	false						""	""	false					false	part 2 measure 61	""	T601162:758	60.5	0.5
+T601162	759	p2		p2	explicit	62	62	61/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 62	""	T601162:759	61.0	1.0
+T601162	760	p2		p2	explicit	63	63	62/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 63	""	T601162:760	62.0	1.0
+T601162	761	p2		p2	explicit	64	64	63/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 64	""	T601162:761	63.0	1.0
+T601162	762	p2		p2	explicit	65	65	64/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 65	""	T601162:762	64.0	1.0
+T601162	763	p2		p2	explicit	66	66	65/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 66	""	T601162:763	65.0	1.0
+T601162	764	p2		p2	explicit	67	67	66/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 67	""	T601162:764	66.0	1.0
+T601162	765	p2		p2	explicit	68	68	67/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 68	""	T601162:765	67.0	1.0
+T601162	766	p2		p2	explicit	69	69	68/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 69	""	T601162:766	68.0	1.0
+T601162	767	p2		p2	explicit	70	70	69/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 70	""	T601162:767	69.0	1.0
+T601162	768	p2		p2	explicit	71	71	70/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 71	""	T601162:768	70.0	1.0
+T601162	769	p2		p2	explicit	72	72	71/1	1/1	0/1	true	false	false						""	""	false					false	part 2 measure 72	""	T601162:769	71.0	1.0
+T601162	770	p2		p2	explicit	73	73	72/1	1/2	0/1	false	false	true	C	0	2	36		""	""	false					false	part 2 measure 73	""	T601162:770	72.0	0.5
+T601162	771	p2		p2	explicit	73	73	72/1	1/2	0/1	false	false	true	C	0	3	48		""	""	false					false	part 2 measure 73	""	T601162:771	72.0	0.5
+T601162	772	p2		p2	explicit	73	73	145/2	1/2	1/2	false	false	true	E	0	2	40		""	""	false					false	part 2 measure 73	""	T601162:772	72.5	0.5
+T601162	773	p2		p2	explicit	73	73	145/2	1/2	1/2	false	false	true	E	0	3	52		""	""	false					false	part 2 measure 73	""	T601162:773	72.5	0.5
+T601162	774	p2		p2	explicit	74	74	73/1	3/4	0/1	false	false	true	G	0	2	43		""	""	false					false	part 2 measure 74	""	T601162:774	73.0	0.75
+T601162	775	p2		p2	explicit	74	74	73/1	3/4	0/1	false	false	true	G	0	3	55		""	""	false					false	part 2 measure 74	""	T601162:775	73.0	0.75
+T601162	776	p2		p2	explicit	74	74	295/4	1/8	3/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 74	""	T601162:776	73.75	0.125
+T601162	777	p2		p2	explicit	74	74	591/8	1/8	7/8	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 74	""	T601162:777	73.875	0.125
+T601162	778	p2		p2	explicit	75	75	74/1	1/4	0/1	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 75	""	T601162:778	74.0	0.25
+T601162	779	p2		p2	explicit	75	75	297/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 75	""	T601162:779	74.25	0.25
+T601162	780	p2		p2	explicit	75	75	149/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 75	""	T601162:780	74.5	0.25
+T601162	781	p2		p2	explicit	75	75	299/4	1/4	3/4	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 75	""	T601162:781	74.75	0.25
+T601162	782	p2		p2	explicit	76	76	75/1	1/4	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 76	""	T601162:782	75.0	0.25
+T601162	783	p2		p2	explicit	76	76	301/4	1/4	1/4	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 76	""	T601162:783	75.25	0.25
+T601162	784	p2		p2	explicit	76	76	151/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 76	""	T601162:784	75.5	0.25
+T601162	785	p2		p2	explicit	76	76	303/4	1/4	3/4	false	false	true	C	0	3	48		""	""	false					false	part 2 measure 76	""	T601162:785	75.75	0.25
+T601162	786	p2		p2	explicit	76	76	303/4	1/4	3/4	false	false	true	C	0	4	60		""	""	false					false	part 2 measure 76	""	T601162:786	75.75	0.25
+T601162	787	p2		p2	explicit	77	77	76/1	1/4	0/1	false	false	true	B	0	2	47		""	""	false					false	part 2 measure 77	""	T601162:787	76.0	0.25
+T601162	788	p2		p2	explicit	77	77	76/1	1/4	0/1	false	false	true	B	0	3	59		""	""	false					false	part 2 measure 77	""	T601162:788	76.0	0.25
+T601162	789	p2		p2	explicit	77	77	305/4	1/4	1/4	false	false	true	B	-1	2	46		""	""	false					false	part 2 measure 77	""	T601162:789	76.25	0.25
+T601162	790	p2		p2	explicit	77	77	305/4	1/4	1/4	false	false	true	B	-1	3	58		""	""	false					false	part 2 measure 77	""	T601162:790	76.25	0.25
+T601162	791	p2		p2	explicit	77	77	153/2	1/4	1/2	false	false	true	A	0	2	45		""	""	false					false	part 2 measure 77	""	T601162:791	76.5	0.25
+T601162	792	p2		p2	explicit	77	77	153/2	1/4	1/2	false	false	true	A	0	3	57		""	""	false					false	part 2 measure 77	""	T601162:792	76.5	0.25
+T601162	793	p2		p2	explicit	77	77	307/4	1/4	3/4	false	false	true	A	-1	2	44		""	""	false					false	part 2 measure 77	""	T601162:793	76.75	0.25
+T601162	794	p2		p2	explicit	77	77	307/4	1/4	3/4	false	false	true	A	-1	3	56		""	""	false					false	part 2 measure 77	""	T601162:794	76.75	0.25
+T601162	795	p2		p2	explicit	78	78	77/1	1/2	0/1	false	false	true	G	0	2	43		""	""	false					false	part 2 measure 78	""	T601162:795	77.0	0.5
+T601162	796	p2		p2	explicit	78	78	77/1	1/2	0/1	false	false	true	G	0	3	55		""	""	false					false	part 2 measure 78	""	T601162:796	77.0	0.5
+T601162	797	p2		p2	explicit	78	78	155/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 78	""	T601162:797	77.5	0.25
+T601162	798	p2		p2	explicit	78	78	311/4	1/4	3/4	false	false	true	A	0	2	45		""	""	false					false	part 2 measure 78	""	T601162:798	77.75	0.25
+T601162	799	p2		p2	explicit	78	78	311/4	1/4	3/4	false	false	true	A	0	3	57		""	""	false					false	part 2 measure 78	""	T601162:799	77.75	0.25
+T601162	800	p2		p2	explicit	79	79	78/1	1/4	0/1	false	false	true	A	-1	2	44		""	""	false					false	part 2 measure 79	""	T601162:800	78.0	0.25
+T601162	801	p2		p2	explicit	79	79	78/1	1/4	0/1	false	false	true	A	-1	3	56		""	""	false					false	part 2 measure 79	""	T601162:801	78.0	0.25
+T601162	802	p2		p2	explicit	79	79	313/4	1/4	1/4	false	false	true	G	0	2	43		""	""	false					false	part 2 measure 79	""	T601162:802	78.25	0.25
+T601162	803	p2		p2	explicit	79	79	313/4	1/4	1/4	false	false	true	G	0	3	55		""	""	false					false	part 2 measure 79	""	T601162:803	78.25	0.25
+T601162	804	p2		p2	explicit	79	79	157/2	1/4	1/2	false	false	true	G	-1	2	42		""	""	false					false	part 2 measure 79	""	T601162:804	78.5	0.25
+T601162	805	p2		p2	explicit	79	79	157/2	1/4	1/2	false	false	true	G	-1	3	54		""	""	false					false	part 2 measure 79	""	T601162:805	78.5	0.25
+T601162	806	p2		p2	explicit	79	79	315/4	1/4	3/4	false	false	true	F	0	2	41		""	""	false					false	part 2 measure 79	""	T601162:806	78.75	0.25
+T601162	807	p2		p2	explicit	79	79	315/4	1/4	3/4	false	false	true	F	0	3	53		""	""	false					false	part 2 measure 79	""	T601162:807	78.75	0.25
+T601162	808	p2		p2	explicit	80	80	79/1	1/2	0/1	false	false	true	E	0	2	40		""	""	false					false	part 2 measure 80	""	T601162:808	79.0	0.5
+T601162	809	p2		p2	explicit	80	80	79/1	1/2	0/1	false	false	true	E	0	3	52		""	""	false					false	part 2 measure 80	""	T601162:809	79.0	0.5
+T601162	810	p2		p2	explicit	80	80	159/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 80	""	T601162:810	79.5	0.25
+T601162	811	p2		p2	explicit	80	80	319/4	1/4	3/4	false	false	true	F	0	2	41		""	""	false					false	part 2 measure 80	""	T601162:811	79.75	0.25
+T601162	812	p2		p2	explicit	80	80	319/4	1/4	3/4	false	false	true	F	0	3	53		""	""	false					false	part 2 measure 80	""	T601162:812	79.75	0.25
+T601162	813	p2		p2	explicit	81	81	80/1	1/4	0/1	false	false	true	E	0	2	40		""	""	false					false	part 2 measure 81	""	T601162:813	80.0	0.25
+T601162	814	p2		p2	explicit	81	81	80/1	1/4	0/1	false	false	true	E	0	3	52		""	""	false					false	part 2 measure 81	""	T601162:814	80.0	0.25
+T601162	815	p2		p2	explicit	81	81	321/4	1/4	1/4	false	false	true	E	-1	2	39		""	""	false					false	part 2 measure 81	""	T601162:815	80.25	0.25
+T601162	816	p2		p2	explicit	81	81	321/4	1/4	1/4	false	false	true	E	-1	3	51		""	""	false					false	part 2 measure 81	""	T601162:816	80.25	0.25
+T601162	817	p2		p2	explicit	81	81	161/2	1/4	1/2	false	false	true	D	0	2	38		""	""	false					false	part 2 measure 81	""	T601162:817	80.5	0.25
+T601162	818	p2		p2	explicit	81	81	161/2	1/4	1/2	false	false	true	D	0	3	50		""	""	false					false	part 2 measure 81	""	T601162:818	80.5	0.25
+T601162	819	p2		p2	explicit	81	81	323/4	1/4	3/4	false	false	true	D	-1	2	37		""	""	false					false	part 2 measure 81	""	T601162:819	80.75	0.25
+T601162	820	p2		p2	explicit	81	81	323/4	1/4	3/4	false	false	true	D	-1	3	49		""	""	false					false	part 2 measure 81	""	T601162:820	80.75	0.25
+T601162	821	p2		p2	explicit	82	82	81/1	1/2	0/1	false	false	true	C	0	2	36		""	""	false					false	part 2 measure 82	""	T601162:821	81.0	0.5
+T601162	822	p2		p2	explicit	82	82	81/1	1/2	0/1	false	false	true	C	0	3	48		""	""	false					false	part 2 measure 82	""	T601162:822	81.0	0.5
+T601162	823	p2		p2	explicit	82	82	163/2	1/4	1/2	true	false	false						""	""	false					false	part 2 measure 82	""	T601162:823	81.5	0.25
+T601162	824	p2		p2	explicit	82	82	327/4	1/4	3/4	false	false	false	C	0	4	60		""	""	false					false	part 2 measure 82	""	T601162:824	81.75	0.25
+T601162	825	p2		p2	explicit	83	83	82/1	1/4	0/1	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 83	""	T601162:825	82.0	0.25
+T601162	826	p2		p2	explicit	83	83	329/4	1/4	1/4	false	false	false	B	-1	3	58		""	""	false					false	part 2 measure 83	""	T601162:826	82.25	0.25
+T601162	827	p2		p2	explicit	83	83	165/2	1/4	1/2	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 83	""	T601162:827	82.5	0.25
+T601162	828	p2		p2	explicit	83	83	331/4	1/4	3/4	false	false	false	G	1	3	56		""	""	false					false	part 2 measure 83	""	T601162:828	82.75	0.25
+T601162	829	p2		p2	explicit	84	84	83/1	1/8	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 84	""	T601162:829	83.0	0.125
+T601162	830	p2		p2	explicit	84	84	665/8	1/8	1/8	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 84	""	T601162:830	83.125	0.125
+T601162	831	p2		p2	explicit	84	84	333/4	1/8	1/4	false	false	false	B	0	3	59		""	""	false					false	part 2 measure 84	""	T601162:831	83.25	0.125
+T601162	832	p2		p2	explicit	84	84	667/8	1/8	3/8	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 84	""	T601162:832	83.375	0.125
+T601162	833	p2		p2	explicit	84	84	167/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 84	""	T601162:833	83.5	0.25
+T601162	834	p2		p2	explicit	84	84	335/4	1/4	3/4	false	false	false	A	0	3	57		""	""	false					false	part 2 measure 84	""	T601162:834	83.75	0.25
+T601162	835	p2		p2	explicit	85	85	84/1	1/4	0/1	false	false	false	A	-1	3	56		""	""	false					false	part 2 measure 85	""	T601162:835	84.0	0.25
+T601162	836	p2		p2	explicit	85	85	337/4	1/4	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 85	""	T601162:836	84.25	0.25
+T601162	837	p2		p2	explicit	85	85	169/2	1/4	1/2	false	false	false	G	-1	3	54		""	""	false					false	part 2 measure 85	""	T601162:837	84.5	0.25
+T601162	838	p2		p2	explicit	85	85	339/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 85	""	T601162:838	84.75	0.25
+T601162	839	p2		p2	explicit	86	86	85/1	1/8	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 86	""	T601162:839	85.0	0.125
+T601162	840	p2		p2	explicit	86	86	681/8	1/8	1/8	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 86	""	T601162:840	85.125	0.125
+T601162	841	p2		p2	explicit	86	86	341/4	1/8	1/4	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 86	""	T601162:841	85.25	0.125
+T601162	842	p2		p2	explicit	86	86	683/8	1/8	3/8	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 86	""	T601162:842	85.375	0.125
+T601162	843	p2		p2	explicit	86	86	171/2	1/4	1/2	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 86	""	T601162:843	85.5	0.25
+T601162	844	p2		p2	explicit	86	86	343/4	1/4	3/4	false	false	false	F	0	3	53		""	""	false					false	part 2 measure 86	""	T601162:844	85.75	0.25
+T601162	845	p2		p2	explicit	87	87	86/1	1/4	0/1	false	false	false	E	0	3	52		""	""	false					false	part 2 measure 87	""	T601162:845	86.0	0.25
+T601162	846	p2		p2	explicit	87	87	345/4	1/4	1/4	false	false	false	E	-1	3	51		""	""	false					false	part 2 measure 87	""	T601162:846	86.25	0.25
+T601162	847	p2		p2	explicit	87	87	173/2	1/4	1/2	false	false	false	D	0	3	50		""	""	false					false	part 2 measure 87	""	T601162:847	86.5	0.25
+T601162	848	p2		p2	explicit	87	87	347/4	1/4	3/4	false	false	false	D	-1	3	49		""	""	false					false	part 2 measure 87	""	T601162:848	86.75	0.25
+T601162	849	p2		p2	explicit	88	88	87/1	1/4	0/1	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 88	""	T601162:849	87.0	0.25
+T601162	850	p2		p2	explicit	88	88	349/4	1/4	1/4	false	false	false	B	-1	2	46		""	""	false					false	part 2 measure 88	""	T601162:850	87.25	0.25
+T601162	851	p2		p2	explicit	88	88	175/2	1/4	1/2	false	false	false	A	-1	2	44		""	""	false					false	part 2 measure 88	""	T601162:851	87.5	0.25
+T601162	852	p2		p2	explicit	88	88	351/4	1/4	3/4	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 88	""	T601162:852	87.75	0.25
+T601162	853	p2		p2	explicit	89	89	88/1	1/1	0/1	false	false	false	G	-1	2	42		""	""	false					false	part 2 measure 89	""	T601162:853	88.0	1.0
+T601162	854	p2		p2v2	explicit	90	90	89/1	1/1	0/1	false	false	false	G	-1	3	54		""	""	false					false	part 2 measure 90	""	T601162:854	89.0	1.0
+T601162	855	p2		p2v3	explicit	90	90	89/1	1/1	0/1	false	false	false	G	-1	2	42		""	""	false					false	part 2 measure 90	""	T601162:855	89.0	1.0
+T601162	856	p2		p2v2	explicit	91	91	90/1	1/1	0/1	false	false	false	G	-1	3	54		""	""	false					false	part 2 measure 91	""	T601162:856	90.0	1.0
+T601162	857	p2		p2v3	explicit	91	91	90/1	1/1	0/1	false	false	false	G	-1	2	42		""	""	false					false	part 2 measure 91	""	T601162:857	90.0	1.0
+T601162	858	p2		p2v2	explicit	92	92	91/1	1/1	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 92	""	T601162:858	91.0	1.0
+T601162	859	p2		p2v3	explicit	92	92	91/1	1/1	0/1	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 92	""	T601162:859	91.0	1.0
+T601162	860	p2		p2v2	explicit	93	93	369/4	1/4	1/4	false	false	false	A	-1	3	56		""	""	false					false	part 2 measure 93	""	T601162:860	92.25	0.25
+T601162	861	p2		p2v2	explicit	93	93	185/2	1/4	1/2	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 93	""	T601162:861	92.5	0.25
+T601162	862	p2		p2v2	explicit	93	93	371/4	1/4	3/4	false	false	false	G	-1	3	54		""	""	false					false	part 2 measure 93	""	T601162:862	92.75	0.25
+T601162	863	p2		p2v3	explicit	93	93	92/1	1/4	0/1	true	false	false						""	""	false					false	part 2 measure 93	""	T601162:863	92.0	0.25
+T601162	864	p2		p2v3	explicit	93	93	369/4	1/4	1/4	false	false	false	A	-1	2	44		""	""	false					false	part 2 measure 93	""	T601162:864	92.25	0.25
+T601162	865	p2		p2v3	explicit	93	93	185/2	1/4	1/2	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 93	""	T601162:865	92.5	0.25
+T601162	866	p2		p2v3	explicit	93	93	371/4	1/4	3/4	false	false	false	G	-1	2	42		""	""	false					false	part 2 measure 93	""	T601162:866	92.75	0.25
+T601162	867	p2		p2v2	explicit	94	94	93/1	1/1	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 94	""	T601162:867	93.0	1.0
+T601162	868	p2		p2v3	explicit	94	94	93/1	1/1	0/1	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 94	""	T601162:868	93.0	1.0
+T601162	869	p2		p2v2	explicit	95	95	94/1	1/1	0/1	false	false	false	G	0	3	55		""	""	false					false	part 2 measure 95	""	T601162:869	94.0	1.0
+T601162	870	p2		p2v3	explicit	95	95	94/1	1/1	0/1	false	false	false	G	0	2	43		""	""	false					false	part 2 measure 95	""	T601162:870	94.0	1.0
+T601162	871	p2		p2v2	explicit	96	96	95/1	1/1	0/1	false	false	false	C	0	3	48		""	""	false					false	part 2 measure 96	""	T601162:871	95.0	1.0
+T601162	872	p2		p2v3	explicit	96	96	95/1	1/1	0/1	false	false	false	C	0	2	36		""	""	false					false	part 2 measure 96	""	T601162:872	95.0	1.0

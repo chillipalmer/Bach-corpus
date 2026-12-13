@@ -23,8 +23,9 @@ SOURCE = {"url": "https://digital.blb-karlsruhe.de (Bach-Gesellschaft Ausgabe, s
           "commit": "homr-0.7.1",
           "licence": "Public Domain Mark 1.0 (scans); OMR output CC BY-SA 4.0 (this project)",
           "tier": "open_core", "lineage": "omr:homr"}
-TOBI = {"url": "https://tobis-notenarchiv.de (Bach-Archiv, Tobias Schölkopf)", "commit": "http-download",
-        "licence": "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)", "tier": "restricted_local",
+TOBI = {"url": "https://tobis-notenarchiv.de (Bach-Archiv)", "commit": "http-download",
+        "licence": ("Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; "
+            "any use, attribution not required)"), "tier": "open_core",
         "lineage": "tobi-capella"}
 MV_TITLE = "Complete work (OMR page set; movements not yet split)"
 
@@ -44,7 +45,7 @@ def main(map_path: Path):
     old = yaml.safe_load(CONFIG.read_text()) if CONFIG.exists() else {"movements": []}
     old_t = {mv["id"]: mv["transcriptions"][0]["id"] for mv in old["movements"]}
     next_t = max([int(t[1:]) for t in old_t.values()] + [500000]) + 1
-    # Tobi's file sets (restricted tier) as cross-checks; IDs from T690001+ (see scripts/tobi)
+    # Tobi's file sets (open tier) as cross-checks; IDs from T690001+ (see scripts/tobi)
     tobi_mf = ROOT / "sources/manifests/tobi.jsonl"
     tobi_sets = {json.loads(x)["path"] for x in tobi_mf.read_text().splitlines()} if tobi_mf.exists() else set()
     old_x = {mv["id"]: t["id"] for mv in old["movements"] for t in mv["transcriptions"] if t["source"] == "tobi"}
