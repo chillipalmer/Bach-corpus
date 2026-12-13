@@ -9,7 +9,7 @@
 
 version: "0.1.0"
 title: "Bach corpus: catalogue and open-core symbolic data"
-date: null            # set on the day of release (YYYY-MM-DD); null = today when building
+date: "2026-12-13"   # release date (YYYY-MM-DD); null = today when building
 
 # Sources that must never appear in a release bundle, whatever their manifest rows say. The build
 # fails if any bundled file traces back to one of them. Mixed sources (Mutopia, which has both open
