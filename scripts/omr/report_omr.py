@@ -63,11 +63,12 @@ def main(map_path: Path):
                      "notes": v.get("n_notes"), "bars": tot,
                      "bar_fill": round(ok / tot, 3) if tot else None,
                      "quality_grade": (t.get("grades") or {}).get("quality"),
+                     "agreement_tobi": (t.get("grades") or {}).get("best_agreement"),
                      "broken_ties": v.get("broken_ties"), "overlaps": v.get("overlaps"),
                      "validation_ok": v.get("ok")})
     out = ROOT / "reports/omr"
     fields = ["bwv", "bga", "section", "batch", "status", "transcription", "pages", "pages_without_output",
-              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "broken_ties", "overlaps", "validation_ok"]
+              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "agreement_tobi", "broken_ties", "overlaps", "validation_ok"]
     with open(out / "omr_works.csv", "w", newline="", encoding="utf-8") as fh:
         wr = csv.DictWriter(fh, fieldnames=fields)
         wr.writeheader()
@@ -79,19 +80,26 @@ def main(map_path: Path):
     fill = sum((r["bar_fill"] or 0) * r["bars"] for r in done) / bars if bars else 0
     lines = ["# OMR scale-up: works transcribed", "",
              f"{len(done)} works, {pages} BGA pages, {notes:,} notes, {bars:,} bars; bar fill {fill:.1%} overall.",
-             "No OMR transcription has an independent source to check it against, so none is graded above Unverified.",
+             "Each work is checked against Tobi's Notenarchiv (restricted tier, an independent hand encoding;",
+             "its movement files are joined end to end): the grade follows pitch/onset agreement with it",
+             "(A >= 99.5%, B >= 97%, C >= 90%, D below; validation errors cap at C). Low agreement can also",
+             "come from the comparison itself (repeats written out on one side, alternative versions or",
+             "page splits in Tobi's files), so D marks works to look at, not proof of a bad transcription.",
+             "Grades: " + ", ".join(f"{g} {sum(1 for r in done if r['quality_grade'] == g)}" for g in "ABCD")
+             + f"; {sum(1 for r in done if r['quality_grade'] == 'Unverified')} Unverified.",
              "Bar fill = share of bars whose content fills exactly one bar (a screen for rhythm errors, blind to",
              "pitch). Full table: omr_works.csv.", "",
-             f"Validation: {sum(1 for r in done if r['validation_ok'])} pass (grade Unverified); "
-             f"{sum(1 for r in done if not r['validation_ok'])} fail (grade C), almost all on ties that lead "
+             f"Validation: {sum(1 for r in done if r['validation_ok'])} pass; "
+             f"{sum(1 for r in done if not r['validation_ok'])} fail (grade at most C), almost all on ties that lead "
              f"nowhere ({sum(r['broken_ties'] or 0 for r in done):,} in all; homr often reads a slur as a tie).",
              "",
-             "| BWV | BGA | Section | Pages | Notes | Bar fill | Broken ties | Grade |",
-             "|---|---|---|---|---|---|---|---|"]
+             "| BWV | BGA | Section | Pages | Notes | Bar fill | Broken ties | Agreement with Tobi | Grade |",
+             "|---|---|---|---|---|---|---|---|---|"]
     for r in sorted(done, key=lambda r: (r["bar_fill"] or 0)):
         fill = "" if r["bar_fill"] is None else format(r["bar_fill"], ".0%")
         lines.append(f"| {r['bwv']} | {r['bga']} | {r['section']} | {r['bga_pages']} | {r['notes'] or ''} | "
-                     f"{fill} | {r['broken_ties']} | {r['quality_grade']} |")
+                     f"{fill} | {r['broken_ties']} | "
+                     f"{'' if r['agreement_tobi'] is None else format(r['agreement_tobi'], '.1%')} | {r['quality_grade']} |")
     other = [r for r in rows if r["status"] != "done"]
     if other:
         lines += ["", "Not transcribed yet:", ""] + [f"- BWV {r['bwv']} (BGA {r['bga']}): {r['status']}" for r in other]

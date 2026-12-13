@@ -766,6 +766,44 @@
       "download": "OAI-PMH GetRecord (metadataPrefix=mets) + /download/webcache/0/<page id>, at most 1 request per 1.5 s",
       "access_date": "2026-12-10",
       "notes": "IMSLP holds the same edition, but its file downloads sit behind a browser check, so they are not fetched by script. Page scans are cached locally (data/cache, not committed); omr/blb_scans_manifest.csv pins every scan by URL and SHA-256."
+    },
+    {
+      "id": "tobi",
+      "name": "Tobi's Notenarchiv, Bach-Archiv",
+      "maintainer": "Tobias Schölkopf",
+      "url": "https://tobis-notenarchiv.de/wp/bach-archiv/",
+      "formats": [
+        "MusicXML 2.0 (zip, converted from CapellaXML by CapToMusic.py)",
+        "CapellaXML",
+        "PDF",
+        "MIDI"
+      ],
+      "counts": {
+        "musicxml_zips_indexed": 2965,
+        "zips_downloaded_2026_12_13": 1414
+      },
+      "genres": [
+        "cantatas",
+        "masses",
+        "passions",
+        "motets",
+        "songs and arias",
+        "organ",
+        "keyboard",
+        "chamber",
+        "concertos",
+        "canons",
+        "Anhang"
+      ],
+      "editorial_basis": "Bach autographs and copies, and the Bach-Gesellschaft Ausgabe (as stated on the site)",
+      "licence": "CC BY-NC-SA 4.0; derived works must carry 'Quelle: www.tobis-notenarchiv.de'",
+      "tier": "restricted_local",
+      "version": "site as crawled 2026-12-13 (sources/tobi/index.csv)",
+      "voice_identity": "B: one part per instrument or voice; keyboard and organ voices per staff",
+      "verified_by": "index crawl of all Bach-Archiv pages; sample files opened; licence from the site's Nutzungsbedingungen page",
+      "download": "scripts/tobi/crawl_index.py then scripts/tobi/fetch.py (4 parallel connections, 0.2 s pause per worker)",
+      "access_date": "2026-12-13",
+      "notes": "Used for works with no other transcription and as the independent check on the OMR layer. Permission to move it to the open tier has been requested from the maintainer by the project owner; until then it stays restricted and is never committed."
     }
   ]
 }
