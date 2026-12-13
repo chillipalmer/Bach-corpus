@@ -90,7 +90,8 @@ def main(map_path: Path):
                              + (" Bach's arrangement of another composer's concerto." if w.get("arrangement") else ""))
     cfg = {"version": 1,
            "description": "OMR layer: homr transcriptions of Bach-Gesellschaft pages (BLB Karlsruhe scans)",
-           "sources": {"omr_homr": SOURCE, **({"tobi": TOBI} if tobi_sets else {})}, "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
+           "sources": {"omr_homr": SOURCE, **({"tobi": TOBI} if tobi_sets else {})},
+           "movements": sorted(cfg_mvs, key=lambda x: x["id"]),
            "report_dir": "reports/omr", "results_file": "omr_results.json"}
     CONFIG.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True))
     save("works", works)

@@ -23,7 +23,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "restricted" / "raw" / "tobi"
-MANIFEST = ROOT / "sources" / "tobi" / "downloads.jsonl"  # download log; scripts/tobi/make_tobi_config.py builds the manifest
+# download log; scripts/tobi/make_tobi_config.py builds the manifest from it
+MANIFEST = ROOT / "sources" / "tobi" / "downloads.jsonl"
 LICENCE = "CC BY-NC-SA 4.0 (Quelle: www.tobis-notenarchiv.de)"
 UA = "bach-corpus-fetch/0.1 (research corpus; polite)"
 ADAPTER = "http-index/0.1"

@@ -68,7 +68,8 @@ def main(map_path: Path):
                      "validation_ok": v.get("ok")})
     out = ROOT / "reports/omr"
     fields = ["bwv", "bga", "section", "batch", "status", "transcription", "pages", "pages_without_output",
-              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "agreement_tobi", "broken_ties", "overlaps", "validation_ok"]
+              "bga_pages", "notes", "bars", "bar_fill", "quality_grade", "agreement_tobi",
+              "broken_ties", "overlaps", "validation_ok"]
     with open(out / "omr_works.csv", "w", newline="", encoding="utf-8") as fh:
         wr = csv.DictWriter(fh, fieldnames=fields)
         wr.writeheader()
@@ -99,7 +100,8 @@ def main(map_path: Path):
         fill = "" if r["bar_fill"] is None else format(r["bar_fill"], ".0%")
         lines.append(f"| {r['bwv']} | {r['bga']} | {r['section']} | {r['bga_pages']} | {r['notes'] or ''} | "
                      f"{fill} | {r['broken_ties']} | "
-                     f"{'' if r['agreement_tobi'] is None else format(r['agreement_tobi'], '.1%')} | {r['quality_grade']} |")
+                     f"{'' if r['agreement_tobi'] is None else format(r['agreement_tobi'], '.1%')} | "
+                     f"{r['quality_grade']} |")
     other = [r for r in rows if r["status"] != "done"]
     if other:
         lines += ["", "Not transcribed yet:", ""] + [f"- BWV {r['bwv']} (BGA {r['bga']}): {r['status']}" for r in other]
