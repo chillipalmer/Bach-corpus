@@ -336,22 +336,16 @@ PLACEHOLDER = "_TBC"
 
 
 def sync_citation(cfg: dict, date: str) -> list[str]:
-    """Keep CITATION.cff and .zenodo.json at the release version and date; return unfilled fields."""
+    """Keep CITATION.cff at the release version and date; return unfilled fields."""
     cff = ROOT / "CITATION.cff"
     text = cff.read_text()
     text = re.sub(r"(?m)^version: .*$", f"version: {cfg['version']}", text)
     text = re.sub(r'(?m)^date-released: .*$', f'date-released: "{date}"', text)
     text = re.sub(r'(?m)^title: .*$', f'title: "{cfg["title"]}"', text)
     cff.write_text(text)
-    zp = ROOT / ".zenodo.json"
-    z = json.loads(zp.read_text())
-    z.update(version=cfg["version"], title=cfg["title"], publication_date=date)
-    zp.write_text(json.dumps(z, indent=2, ensure_ascii=False) + "\n")
     todo = []
     if PLACEHOLDER in text:
         todo.append("CITATION.cff authors")
-    if PLACEHOLDER in json.dumps(z["creators"]):
-        todo.append(".zenodo.json creators")
     return todo
 
 

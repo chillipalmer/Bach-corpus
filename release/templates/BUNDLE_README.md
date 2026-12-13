@@ -22,7 +22,7 @@ Works: {{works_total}} catalogued, {{works_open}} with open data, {{works_restri
 under non-commercial licences (not included), {{missing_main}} listed works with no known source.
 Read `release/LIMITATIONS.md` before relying on the data.
 
-Cite this release using `CITATION.cff` or the DOI on its Zenodo record.
+Cite this release using `CITATION.cff` (version {{version}}).
 
 Licences: code MIT; catalogue and data CC BY-SA 4.0, with per-file upstream licences in
 `sources/manifests/`.

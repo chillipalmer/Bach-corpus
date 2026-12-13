@@ -1,6 +1,6 @@
 # 05 — Roadmap with measurable milestones
 
-Status: M0 approved 2026-12-07. Pilot (M3–M6) done, see [06-pilot-report](06-pilot-report.md). M1 done 2026-12-10: every BWV work is catalogued (see [08-omr-pilot](08-omr-pilot.md)). M9 OMR pilot done 2026-12-10: homr recommended. M9b OMR scale-up done 2026-12-10: 148 gap works transcribed from BGA scans (BLB Karlsruhe), see [09-omr-scaleup](09-omr-scaleup.md). M2: Noah is contacting Craig Sapp. Bulk (M7) approved 2026-12-08 and run for priorities 1-2, see [07-bulk-report](07-bulk-report.md). M10 release tooling added 2026-12-13 (`scripts/release/build_release.py`, see [release/README](../../release/README.md)); v0.1 not yet published.
+Status: M0 approved 2026-12-07. Pilot (M3–M6) done, see [06-pilot-report](06-pilot-report.md). M1 done 2026-12-10: every BWV work is catalogued (see [08-omr-pilot](08-omr-pilot.md)). M9 OMR pilot done 2026-12-10: homr recommended. M9b OMR scale-up done 2026-12-10: 148 gap works transcribed from BGA scans (BLB Karlsruhe), see [09-omr-scaleup](09-omr-scaleup.md). M2: Noah is contacting Craig Sapp. Bulk (M7) approved 2026-12-08 and run for priorities 1-2, see [07-bulk-report](07-bulk-report.md). M10 release tooling added 2026-12-13 (`scripts/release/build_release.py`, see [release/README](../../release/README.md)); v0.1 not yet published; released without a DOI (Noah, 2026-12-13).
 
 | # | Milestone | Depends on | Done when (measurable) |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Status: M0 approved 2026-12-07. Pilot (M3–M6) done, see [06-pilot-report](06-p
 | **M7** | Priority-1 bulk | gate | All chorales, Inventions/Sinfonias, WTC, AoF, Musical Offering acquired from audited sources; coverage report shows work, movement and content level; open core has ≥1 grade A/B transcription for **≥90%** of Inventions/Sinfonias and Goldberg, with WTC gaps listed |
 | **M8** | Priority-2 bulk | M7 | Goldberg, suites, partitas, organ, solo strings ingested; Mutopia fully catalogued (originals vs arrangements separated) |
 | **M9** | OMR pilot for gaps | M4 | Audiveris/homr/oemer benchmarked on 10 BGA pages with ground truth (kern); error rates published; OMR candidate list in `reports/missing_works/` |
-| **M10** | Priority-3 and first release | M8, M9 | Cantatas and large vocal works catalogued, with symbolic coverage wherever an open source or verified OMR exists; v0.1 release with DOI: catalogue, open-core canonical data, manifests, reports, data dictionary, limitations |
+| **M10** | Priority-3 and first release | M8, M9 | Cantatas and large vocal works catalogued, with symbolic coverage wherever an open source or verified OMR exists; v0.1 release (DOI dropped 2026-12-13): catalogue, open-core canonical data, manifests, reports, data dictionary, limitations |
 
 ## Dependencies and risks
 
