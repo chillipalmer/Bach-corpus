@@ -59,8 +59,10 @@ def main(clone: Path):
     res = json.loads((ROOT / "reports/bulk/bulk_results.json").read_text())
     omr_path = ROOT / "reports/omr/omr_results.json"  # OMR layer (scripts/omr), open tier, Unverified
     omr = json.loads(omr_path.read_text())["movements"] if omr_path.exists() else []
+    tobi_path = ROOT / "reports/tobi/tobi_results.json"  # Tobi's Notenarchiv layer (scripts/tobi), restricted
+    tobi = json.loads(tobi_path.read_text())["movements"] if tobi_path.exists() else []
     by_work = defaultdict(list)
-    for m in res["movements"] + omr:
+    for m in res["movements"] + omr + tobi:
         by_work[m["movement_id"].split(".")[0]].append(m)
     status: dict[str, str] = {}
     omr_only = set()
@@ -74,7 +76,8 @@ def main(clone: Path):
         s = ("partial" if partial else "full") + ("+open" if has_open else "+restricted only")
         key = norm(w["bwv"])
         status[key] = max(status.get(key, ""), s)
-        if all(t.get("source") == "omr_homr" for m in mvs for t in m["transcriptions"]):
+        if all(t.get("source") in ("omr_homr", "tobi") for m in mvs for t in m["transcriptions"]) and \
+                any(t.get("source") == "omr_homr" for m in mvs for t in m["transcriptions"]):
             omr_only.add(key)
     per = defaultdict(Counter)
     missing = []
@@ -109,7 +112,8 @@ def main(clone: Path):
                  f"{c['partial+restricted only']} | {c['missing']} |")
     omr_listed = sum(1 for b, g in ref if g != anh and b in omr_only)
     lines += ["", f"Of the full, open works, {omr_listed} come only from OMR of the Bach-Gesellschaft Ausgabe "
-              "(homr; graded Unverified, or C where validation finds errors, until cross-checked); "
+              "(homr; graded by agreement with Tobi's Notenarchiv, a restricted-tier transcription, "
+              "where it has the work); "
               "see reports/omr/omr_scaleup.md."]
     keys = {norm(w["bwv"]) for w in works}
     uncatalogued = [b for b, _ in ref if b not in keys and re.sub(r"[a-z]$", "", b) not in keys]
