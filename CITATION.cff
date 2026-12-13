@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite it using these metadata."
+type: dataset
+title: "Bach corpus: catalogue and open-core symbolic data"
+version: 0.1.0
+# date-released is set by scripts/release/build_release.py when the release is cut
+date-released: "2026-12-13"
+authors:
+  - family-names: "FAMILY_NAME_TBC"
+    given-names: "GIVEN_NAME_TBC"
+repository-code: "https://github.com/chillipalmer/bach-corpus"
+license: CC-BY-SA-4.0
+abstract: >-
+  A machine-readable corpus of Johann Sebastian Bach's works: a catalogue of every BWV work with
+  versions and movements, open-tier symbolic transcriptions with per-file provenance and checksums,
+  canonical note-event tables that keep contrapuntal voice identity, cross-source quality and voice
+  grades, and coverage reports. Material under non-commercial licences is excluded.
+keywords:
+  - Johann Sebastian Bach
+  - symbolic music
+  - music corpus
+  - counterpoint
+  - Humdrum
+  - MusicXML
+  - BWV catalogue
