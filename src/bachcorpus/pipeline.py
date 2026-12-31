@@ -79,7 +79,7 @@ def convert(fmt: str, path: Path, tid: str, opts: dict | None = None):
         return parse_file_set(path, tid)
     if fmt in ("musicxml", "mxl"):
         from .m21 import parse_music21
-        return parse_music21(path, tid)
+        return parse_music21(path, tid, sounding_pitch=bool(opts.get("sounding_pitch")))
     raise ValueError(f"unknown format {fmt}")
 
 

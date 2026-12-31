@@ -116,6 +116,8 @@ VOCAL_WORDS = ("voice", "choir", "satb", "soprano", "alto", "tenor", "bass", "ch
 # Main files the heuristics cannot find (the file builds include names from variables)
 # Partita 1: the release file builds include names from a Makefile variable; the per-movement violin
 # scores N-violin.ly are the same music (the viola/cello files are arrangements).
+# Items that hold one known movement of a larger work: (movement number, title)
+SINGLE_MOVEMENT = {"ftp/BachJS/BWV232/BachBMinorMass": (10, "Quoniam tu solus sanctus")}
 MAIN_OVERRIDES = {"BWV1002/partita-1": [f"partita-1-lys/{i}-violin.ly" for i in range(1, 9)]}
 PART_WORDS = (r"violin|viola|cello|violone|continuo|oboe|flute|flauto|corno|tromba|fagotto|bass|part|cembalo|"
               r"harpsichord|soprano|alto|tenor|keyboard")
@@ -571,6 +573,8 @@ def place_ly(cat, sid, root, d, ly, bwvs, hdr, arr, lineage, lily_cache, refs, l
             if order_hint and len(scores) == 1 and f"{wid}.V1.M{int(order_hint.group(1)):02d}" not in cat.mv_cfg:
                 order = int(order_hint.group(1))
             name = hdr.get("piece") or hdr.get("subtitle") or hdr.get("title") or f"Movement {order}"
+            if rel_dir in SINGLE_MOVEMENT:
+                order, name = SINGLE_MOVEMENT[rel_dir]
             mv = cat.movement(wid, order, name, None, f"{bwv}/{order}", provisional=True)
             tid = cat.add_t(mv, sid, rel_dir, "lilypond", **extra)
             FPS[mv["id"]] = fp

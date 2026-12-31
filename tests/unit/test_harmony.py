@@ -117,7 +117,7 @@ def test_index_matches_files_and_catalogue():
     movements = {x.split('"')[3] for x in (ROOT / "catalogue/movements.jsonl").read_text().splitlines()}
     for r in INDEX:
         assert r["tier"] == "open_core" and r["attribution"] and r["licence"]
-        assert r["status"] == "aligned" or (r["harmony_id"], r["status"]) == ("H03002", "no_score")
+        assert r["status"] == "aligned"
         assert not r["movement_id"] or r["movement_id"] in movements
 
 

@@ -77,6 +77,9 @@ known to be wrong. The list is also in `release/omr_review.csv`.
   empty value does not mean "no key signature".
 - Pitches are as encoded. Where a LilyPond source wrote a transposing instrument at written pitch, it
   was shifted to concert pitch and the event's `warnings` say so.
+- About 190 transcriptions from Tobi's Notenarchiv have transposing parts (trumpets, timpani, horns, oboe
+  d'amore and others) still at written pitch, so those parts do not match the rest of the score. BWV 232 is
+  converted.
 - Ornaments are recorded as written, never realised.
 - The design in `docs/phase1/04-pipeline-schema-validation.md` lists more fields (tuplets, slurs,
   figured bass, repeat context) than this release carries. `docs/DATA_DICTIONARY.md` describes what is
@@ -85,7 +88,7 @@ known to be wrong. The list is also in `release/omr_review.csv`.
 ## 6. Harmony
 
 - `data/harmony/` covers the four-part chorales, the preludes and seven fugues of the Well-Tempered
-  Clavier, the Ciaccona and the Crucifixus only. The Crucifixus analysis has no score in the corpus yet.
+  Clavier, the Ciaccona and the Crucifixus only.
 - The analyses are their authors' readings and are not corrected here. `weak_bars` in
   `data/harmony/index.csv` lists stretches where the chords disagree with most of the notes.
 - Onsets are given on one reference transcription. `data/harmony/alignments.csv` says in which other
