@@ -1,0 +1,158 @@
+"""Build the harmony layer from harmony/harmony.yaml.
+
+    python scripts/harmony/build_harmony.py            # fetch the pinned files, then build
+    python scripts/harmony/build_harmony.py --offline  # build from files already archived
+
+Outputs, per tier (open_core -> data/harmony, restricted_local -> data/restricted/harmony, git-ignored):
+- <harmony id>.tsv      one row per chord, on the reference transcription's timeline
+- index.csv             one row per analysis: movement, source, licence, analyst, how it was aligned
+- alignments.csv        one row per analysis and open transcription: do the same onsets hold there?
+and reports/harmony/summary.md (statistics for both tiers; no chord content).
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import statistics
+from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import yaml
+
+from bachcorpus.acquire import GitSource, acquire, load_manifest
+from bachcorpus.events import frac_str, read_events
+from bachcorpus.harmony import align, fit_elsewhere, parse_romantext, to_rows, write_harmony
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = {"open_core": ROOT / "data/harmony", "restricted_local": ROOT / "data/restricted/harmony"}
+INDEX = ["harmony_id", "movement_id", "bwv", "title", "source", "tier", "licence", "attribution", "analyst",
+         "proofreader", "raw_path", "reference_transcription", "status", "method", "note_value_scale", "chord_fit",
+         "weak_bars", "problems", "chords", "alternative_chords", "keys", "parse_warnings"]
+ALIGN = ["harmony_id", "transcription", "source", "is_reference", "onset_offset", "transposition",
+         "chord_fit", "usable"]
+
+
+def open_transcriptions() -> dict[str, list[tuple[str, str]]]:
+    out = defaultdict(list)
+    for layer in ("bulk", "omr", "tobi"):
+        for m in json.loads((ROOT / f"reports/{layer}/{layer}_results.json").read_text())["movements"]:
+            for t in m["transcriptions"]:
+                if t.get("tier") == "open_core" and not t.get("arrangement"):
+                    out[m["movement_id"]].append((t["id"], t["source"]))
+    return out
+
+
+def ranges(xs) -> str:
+    return ";".join(f"{a}-{b}" if a != b else str(a) for a, b in xs)
+
+
+def build(a: dict, src: dict, row: dict, others_open: list) -> tuple[dict, list[dict]]:
+    text = (ROOT / row["archive_path"]).read_text(encoding="utf-8", errors="replace")
+    harmonies, meta = parse_romantext(text)
+    events = {}
+
+    def load(tid):
+        if tid not in events:
+            events[tid] = read_events(ROOT / f"data/canonical/events/{tid}.tsv")
+        return events[tid]
+
+    if a["reference"]:
+        placed, r = align(harmonies, load(a["reference"]))
+    else:
+        placed, r = harmonies, {"status": "no_score", "method": "", "scale": None, "fit": None, "weak": [],
+                                "problems": []}
+    write_harmony(to_rows(a["id"], placed), OUT[src["tier"]] / f"{a['id']}.tsv")
+    others = []
+    for tid, source in others_open if a["reference"] else []:
+        f = fit_elsewhere(placed, load(tid), r["fit"])
+        others.append({"harmony_id": a["id"], "transcription": tid, "source": source,
+                       "is_reference": str(tid == a["reference"]).lower(), "onset_offset": frac_str(f["offset"]),
+                       "transposition": f["transposition"], "chord_fit": f["fit"], "usable": str(f["usable"]).lower()})
+    main = [h for h in harmonies if h.variant == 0]
+    keys = [h.key for i, h in enumerate(main) if i == 0 or main[i - 1].key != h.key]
+    return {"harmony_id": a["id"], "movement_id": a["movement_id"] or "", "bwv": a["bwv"], "title": a["title"],
+            "source": a["source"], "tier": src["tier"], "licence": src["licence"], "attribution": src["attribution"],
+            "analyst": meta["header"].get("analyst", ""), "proofreader": meta["header"].get("proofreader", ""),
+            "raw_path": row["archive_path"], "reference_transcription": a["reference"] or "", "status": r["status"],
+            "method": r["method"], "note_value_scale": "" if r["scale"] is None else str(r["scale"]),
+            "chord_fit": "" if r["fit"] is None else r["fit"], "weak_bars": ranges(r["weak"]),
+            "problems": ";".join(r["problems"]), "chords": len(main), "alternative_chords": len(harmonies) - len(main),
+            "keys": " ".join(keys), "parse_warnings": len(meta["warnings"])}, others
+
+
+def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def summary(cfg: dict, index: list[dict], aligns: list[dict]) -> str:
+    lines = ["# Harmony layer: results", "", "Generated by `scripts/harmony/build_harmony.py`.", "",
+             "| Source | Tier | Analyses | Chords | By bar number | Realigned | To check | No score | "
+             "Median chord fit |", "|---|---|---|---|---|---|---|---|---|"]
+    for sid, s in cfg["sources"].items():
+        rows = [r for r in index if r["source"] == sid]
+        ok = Counter(r["method"] for r in rows if r["status"] == "aligned")
+        st = Counter(r["status"] for r in rows)
+        fits = [r["chord_fit"] for r in rows if r["chord_fit"] != ""]
+        lines.append(f"| `{sid}` | {s['tier']} | {len(rows)} | {sum(r['chords'] for r in rows):,} | "
+                     f"{ok['bar-numbers']} | {ok['realigned']} | {st['check']} | {st['no_score']} | "
+                     f"{statistics.median(fits):.1%} |")
+    n = sum(a["usable"] == "true" for a in aligns)
+    lines += ["", f"The placed onsets also hold in {n} of the {len(aligns)} open transcriptions of the same movements "
+              "(`alignments.csv`, `usable`).", "", "## Not placed by plain bar numbers, or with stretches that fit "
+              "the notes poorly", "", "| Analysis | Movement | BWV | Status | Method | Fit | Weak bars |",
+              "|---|---|---|---|---|---|---|"]
+    lines += [f"| {r['harmony_id']} {r['title']} | {r['movement_id']} | {r['bwv']} | {r['status']} | {r['method']} | "
+              f"{r['chord_fit']} | {r['weak_bars']} |" for r in index
+              if r["status"] != "aligned" or r["method"] != "bar-numbers" or r["weak_bars"]]
+    return "\n".join(lines) + "\n"
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--jobs", type=int, default=4)
+    args = ap.parse_args(argv)
+    cfg = yaml.safe_load((ROOT / "harmony/harmony.yaml").read_text())
+    if not args.offline:
+        for sid, s in cfg["sources"].items():
+            items = [a["item"] for a in cfg["analyses"] if a["source"] == sid]
+            rep = acquire(GitSource(sid, s["url"], s["commit"], s["licence"], s["tier"], items), ROOT,
+                          ROOT / "data/cache/git")
+            print(json.dumps(rep))
+            if rep["failed"]:
+                raise SystemExit(1)
+    manifest, trans = load_manifest(ROOT), open_transcriptions()
+    index, aligns = [], []
+    todo = cfg["analyses"]
+    with ProcessPoolExecutor(max_workers=args.jobs) as ex:
+        built = ex.map(build, todo, [cfg["sources"][a["source"]] for a in todo],
+                       [manifest[(a["source"], a["item"])] for a in todo],
+                       [trans.get(a["movement_id"], []) for a in todo], chunksize=4)
+    for row, others in built:
+        index.append(row)
+        aligns += others
+    for tier, folder in OUT.items():
+        rows = [r for r in index if r["tier"] == tier]
+        if not rows:
+            continue
+        ids = {r["harmony_id"] for r in rows}
+        write_csv(folder / "index.csv", rows, INDEX)
+        write_csv(folder / "alignments.csv", [x for x in aligns if x["harmony_id"] in ids], ALIGN)
+        for old in folder.glob("H*.tsv"):
+            if old.stem not in ids:
+                old.unlink()
+    rep = ROOT / "reports/harmony/summary.md"
+    rep.parent.mkdir(parents=True, exist_ok=True)
+    rep.write_text(summary(cfg, index, aligns))
+    print(Counter((r["source"], r["status"], r["method"]) for r in index))
+
+
+if __name__ == "__main__":
+    main()

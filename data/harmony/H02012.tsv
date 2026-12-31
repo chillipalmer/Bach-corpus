@@ -1,0 +1,91 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H02012	0	0	1	1	1	0/1	1/4	0/1	f	i	i	F	F	F,Ab,C	minor triad	0		false	false		0.0	0.25
+H02012	1	0	1	2	1	1/4	1/4	1/4	f	viio64	viio64	E	Bb	Bb,E,G	diminished triad	2		false	false		0.25	0.25
+H02012	2	0	1	3	1	1/2	1/2	1/2	f	i	i	F	F	F,Ab,C	minor triad	0		false	false		0.5	0.5
+H02012	3	0	2	1	2	1/1	1/4	0/1	f	iiø42	iiø42	G	F	F,G,Bb,Db	half-diminished seventh chord	3		false	false		1.0	0.25
+H02012	4	0	2	2	2	5/4	1/4	1/4	f	viio65	viio65	E	G	G,Bb,Db,E	diminished seventh chord	1		false	false		1.25	0.25
+H02012	5	0	2	3	2	3/2	1/4	1/2	f	i	i	F	F	F,Ab,C	minor triad	0		false	false		1.5	0.25
+H02012	6	0	2	4	2	7/4	1/4	3/4	f	viio63	viio63	E	G	G,Bb,E	diminished triad	1		false	false		1.75	0.25
+H02012	7	0	3	1	3	2/1	1/4	0/1	f	i6	i6	F	Ab	Ab,C,F	minor triad	1		false	false		2.0	0.25
+H02012	8	0	3	2	3	9/4	1/4	1/4	f	iio6	iio6	G	Bb	Bb,Db,G	diminished triad	1		false	false		2.25	0.25
+H02012	9	0	3	3	3	5/2	1/4	1/2	f	V	V	C	C	C,E,G	major triad	0		false	false		2.5	0.25
+H02012	10	0	3	4	3	11/4	1/4	3/4	f	iv6	iv6	Bb	Db	Db,F,Bb	minor triad	1		false	false		2.75	0.25
+H02012	11	0	4	1	4	3/1	1/4	0/1	f	viio7	viio7	E	E	E,G,Bb,Db	diminished seventh chord	0		false	false		3.0	0.25
+H02012	12	0	4	2	4	13/4	1/4	1/4	f	V7[no5]	V7[no5]	C	C	C,E,Bb	incomplete dominant-seventh chord	0		false	false		3.25	0.25
+H02012	13	0	4	3	4	7/2	1/4	1/2	bb	V7	V7	F	F	F,A,C,Eb	dominant seventh chord	0		false	false		3.5	0.25
+H02012	14	0	4	4	4	15/4	1/4	3/4	bb	iv6b5	iv6b5	Eb	Gb	Gb,Bb,Dbb,Eb	enharmonic equivalent to half-diminished seventh chord	1		false	false		3.75	0.25
+H02012	15	0	5	1	5	4/1	1/4	0/1	bb	viio7	viio7	A	A	A,C,Eb,Gb	diminished seventh chord	0		false	false		4.0	0.25
+H02012	16	0	5	2	5	17/4	1/4	1/4	bb	V7	V7	F	F	F,A,C,Eb	dominant seventh chord	0		false	false		4.25	0.25
+H02012	17	0	5	3	5	9/2	1/4	1/2	bb	ib3	ib3	Bb	Bb	Bb,Dbb,F	quartal trichord	0		false	false		4.5	0.25
+H02012	18	0	5	4	5	19/4	1/4	3/4	Ab	viio6	viio6	G	Bb	Bb,Db,G	diminished triad	1		false	false		4.75	0.25
+H02012	19	0	6	1	6	5/1	1/8	0/1	Ab	viio	viio	G	G	G,Bb,Db	diminished triad	0		false	false		5.0	0.125
+H02012	20	0	6	1.5	6	41/8	1/8	1/8	Ab	ii	ii	Bb	Bb	Bb,Db,F	minor triad	0		false	false		5.125	0.125
+H02012	21	0	6	2	6	21/4	1/4	1/4	Ab	v5	v5	Eb	Eb	Eb,Gb,Bb	minor triad	0		false	false		5.25	0.25
+H02012	22	0	6	3	6	11/2	1/4	1/2	Ab	I	I	Ab	Ab	Ab,C,Eb	major triad	0		false	false		5.5	0.25
+H02012	23	0	6	4	6	23/4	1/4	3/4	Ab	viio6	viio6	G	Bb	Bb,Db,G	diminished triad	1		false	false		5.75	0.25
+H02012	24	0	7	1	7	6/1	1/4	0/1	Ab	iii	iii	C	C	C,Eb,G	minor triad	0		false	false		6.0	0.25
+H02012	25	0	7	2	7	25/4	1/4	1/4	Ab	ii6	ii6	Bb	Db	Db,F,Bb	minor triad	1		false	false		6.25	0.25
+H02012	26	0	7	3	7	13/2	1/4	1/2	Ab	V	V	Eb	Eb	Eb,G,Bb	major triad	0		false	false		6.5	0.25
+H02012	27	0	7	4	7	27/4	1/4	3/4	Ab	IV6	IV6	Db	F	F,Ab,Db	major triad	1		false	false		6.75	0.25
+H02012	28	0	8	1	8	7/1	1/4	0/1	Ab	viiø7	viiø7	G	G	G,Bb,Db,F	half-diminished seventh chord	0		false	false		7.0	0.25
+H02012	29	0	8	2	8	29/4	1/4	1/4	Ab	I532	I532	Ab	Ab	Ab,Bb,C,Eb	major-second major tetrachord	0		false	false		7.25	0.25
+H02012	30	0	8	3	8	15/2	1/4	1/2	Ab	IV7	IV7	Db	Db	Db,F,Ab,C	major seventh chord	0		false	false		7.5	0.25
+H02012	31	0	8	4	8	31/4	1/4	3/4	Ab	V	V	Eb	Eb	Eb,G,Bb	major triad	0		false	false		7.75	0.25
+H02012	32	0	9	1	9	8/1	1/8	0/1	Ab	I	I	Ab	Ab	Ab,C,Eb	major triad	0		false	false		8.0	0.125
+H02012	33	0	9	1.5	9	65/8	1/8	1/8	f	III+	III+	Ab	Ab	Ab,C,E	augmented triad	0		false	false		8.125	0.125
+H02012	34	0	9	2	9	33/4	1/4	1/4	f	i6	i6	F	Ab	Ab,C,F	minor triad	1		false	false		8.25	0.25
+H02012	35	0	9	3	9	17/2	1/2	1/2	f	V9	V9	C	C	C,E,G,Bb,Db	flat-ninth pentachord	0		false	false		8.5	0.5
+H02012	36	0	10	1	10	9/1	1/4	0/1	f	i	i	F	F	F,Ab,C	minor triad	0		false	false		9.0	0.25
+H02012	37	0	10	2	10	37/4	1/2	1/4	c	V43	V43	G	D	D,F,G,B	dominant seventh chord	2		false	false		9.25	0.5
+H02012	38	0	10	4	10	39/4	1/4	3/4	c	iv6	iv6	F	Ab	Ab,C,F	minor triad	1		false	false		9.75	0.25
+H02012	39	0	11	1	11	10/1	1/2	0/1	c	V9	V9	G	G	G,B,D,F,Ab	flat-ninth pentachord	0		false	false		10.0	0.5
+H02012	40	0	11	3	11	21/2	1/8	1/2	c	i	i	C	C	C,Eb,G	minor triad	0		false	false		10.5	0.125
+H02012	41	0	11	3.5	11	85/8	1/8	5/8	c	viio42	viio42	B	Ab	Ab,B,D,F	diminished seventh chord	3		false	false		10.625	0.125
+H02012	42	0	11	4	11	43/4	1/8	3/4	c	i6	i6	C	Eb	Eb,G,C	minor triad	1		false	false		10.75	0.125
+H02012	43	0	11	4.5	11	87/8	1/8	7/8	c	iv	iv	F	F	F,Ab,C	minor triad	0		false	false		10.875	0.125
+H02012	44	0	12	1	12	11/1	1/4	0/1	c	i64	i64	C	G	G,C,Eb	minor triad	2		false	false		11.0	0.25
+H02012	45	0	12	2	12	45/4	1/4	1/4	c	V	V	G	G	G,B,D	major triad	0		false	false		11.25	0.25
+H02012	46	0	12	3	12	23/2	1/2	1/2	c	I	I	C	C	C,E,G	major triad	0		false	false		11.5	0.5
+H02012	47	0	13	1	13	12/1	1/2	0/1	bb	V9	V9	F	F	F,A,C,Eb,Gb	flat-ninth pentachord	0		false	false		12.0	0.5
+H02012	48	0	13	3	13	25/2	1/4	1/2	bb	i	i	Bb	Bb	Bb,Db,F	minor triad	0		false	false		12.5	0.25
+H02012	49	0	13	4	13	51/4	1/4	3/4	f	III+6	III+6	Ab	C	C,E,Ab	augmented triad	1		false	false		12.75	0.25
+H02012	50	0	14	1	14	13/1	1/8	0/1	f	IV6	IV6	Bb	D	D,F,Bb	major triad	1		false	false		13.0	0.125
+H02012	51	0	14	1.5	14	105/8	1/8	1/8	f	vii	vii	E	E	E,G,B	minor triad	0		false	false		13.125	0.125
+H02012	52	0	14	2	14	53/4	1/8	1/4	f	iv7/v	iv7/v	F	F	F,Ab,C,Eb	minor seventh chord	0	v	false	false		13.25	0.125
+H02012	53	0	14	2.5	14	107/8	1/8	3/8	f	viio43/v	viio43/v	B	F	F,Ab,B,D	diminished seventh chord	2	v	false	false		13.375	0.125
+H02012	54	0	14	3	14	27/2	1/2	1/2	f	V	V	C	C	C,E,G	major triad	0		false	false		13.5	0.5
+H02012	55	0	15	1	15	14/1	1/4	0/1	f	V42/iv	V42/iv	F	Eb	Eb,F,A,C	dominant seventh chord	3	iv	false	false		14.0	0.25
+H02012	56	0	15	2	15	57/4	1/8	1/4	f	iv6	iv6	Bb	Db	Db,F,Bb	minor triad	1		false	false		14.25	0.125
+H02012	57	0	15	2.5	15	115/8	1/8	3/8	f	viio63/iv	viio63/iv	A	C	C,Eb,A	diminished triad	1	iv	false	false		14.375	0.125
+H02012	58	0	15	3	15	29/2	1/4	1/2	f	iv7	iv7	Bb	Bb	Bb,Db,F,Ab	minor seventh chord	0		false	false		14.5	0.25
+H02012	59	0	15	4	15	59/4	1/4	3/4	f	V6432	V6432	C	Bb	Bb,C,Db,E,G	flat-ninth pentachord	3		false	false		14.75	0.25
+H02012	60	1	15	1	15	14/1	1/4	0/1	f	V42/iv	V42/iv	F	Eb	Eb,F,A,C	dominant seventh chord	3	iv	false	false		14.0	0.25
+H02012	61	1	15	2	15	57/4	1/8	1/4	f	iv6	iv6	Bb	Db	Db,F,Bb	minor triad	1		false	false		14.25	0.125
+H02012	62	1	15	2.5	15	115/8	1/8	3/8	f	viio63/iv	viio63/iv	A	C	C,Eb,A	diminished triad	1	iv	false	false		14.375	0.125
+H02012	63	1	15	3	15	29/2	1/4	1/2	f	iv7	iv7	Bb	Bb	Bb,Db,F,Ab	minor seventh chord	0		false	false		14.5	0.25
+H02012	64	1	15	4	15	59/4	1/4	3/4	f	V42	V42	C	Bb	Bb,C,E,G	dominant seventh chord	3		false	false		14.75	0.25
+H02012	65	0	16	1	16	15/1	1/4	0/1	f	V	V	C	C	C,E,G	major triad	0		false	false		15.0	0.25
+H02012	66	0	16	2	16	61/4	1/4	1/4	f	i64	i64	F	C	C,F,Ab	minor triad	2		false	false		15.25	0.25
+H02012	67	0	16	3	16	31/2	1/4	1/2	f	bVI7	bVI7	Dbb	Dbb	Dbb,Fb,Abb,C	enharmonic equivalent to major triad	0		false	false		15.5	0.25
+H02012	68	0	16	4	16	63/4	1/4	3/4	f	viio42	viio42	E	Db	Db,E,G,Bb	diminished seventh chord	3		false	false		15.75	0.25
+H02012	69	0	17	1	17	16/1	1/4	0/1	f	III+6	III+6	Ab	C	C,E,Ab	augmented triad	1		false	false		16.0	0.25
+H02012	70	0	17	2	17	65/4	1/4	1/4	f	i64	i64	F	C	C,F,Ab	minor triad	2		false	false		16.25	0.25
+H02012	71	0	17	3	17	33/2	1/4	1/2	f	iiø42	iiø42	G	F	F,G,Bb,Db	half-diminished seventh chord	3		false	false		16.5	0.25
+H02012	72	0	17	4	17	67/4	1/4	3/4	f	V9	V9	C	C	C,E,G,Bb,Db	flat-ninth pentachord	0		false	false		16.75	0.25
+H02012	73	0	18	1	18	17/1	1/4	0/1	f	vio64	vio64	D	Ab	Ab,D,F	diminished triad	2		false	false		17.0	0.25
+H02012	74	0	18	2	18	69/4	1/4	1/4	f	viio43/v	viio43/v	B	F	F,Ab,B,D	diminished seventh chord	2	v	false	false		17.25	0.25
+H02012	75	0	18	3	18	35/2	1/4	1/2	f	V7	V7	C	C	C,E,G,Bb	dominant seventh chord	0		false	false		17.5	0.25
+H02012	76	0	18	4	18	71/4	1/4	3/4	f	V9	V9	C	C	C,E,G,Bb,Db	flat-ninth pentachord	0		false	false		17.75	0.25
+H02012	77	0	19	1	19	18/1	1/4	0/1	f	i64	i64	F	C	C,F,Ab	minor triad	2		false	false		18.0	0.25
+H02012	78	0	19	2	19	73/4	1/4	1/4	f	V9	V9	C	C	C,E,G,Bb,Db	flat-ninth pentachord	0		false	false		18.25	0.25
+H02012	79	0	19	3	19	37/2	1/4	1/2	f	i64	i64	F	C	C,F,Ab	minor triad	2		false	false		18.5	0.25
+H02012	80	0	19	4	19	75/4	1/4	3/4	f	viio43/v	viio43/v	B	F	F,Ab,B,D	diminished seventh chord	2	v	false	false		18.75	0.25
+H02012	81	0	20	1	20	19/1	1/4	0/1	f	V7	V7	C	C	C,E,G,Bb	dominant seventh chord	0		false	false		19.0	0.25
+H02012	82	0	20	2	20	77/4	1/4	1/4	f	V9	V9	C	C	C,E,G,Bb,Db	flat-ninth pentachord	0		false	false		19.25	0.25
+H02012	83	0	20	3	20	39/2	1/4	1/2	f	i64	i64	F	C	C,F,Ab	minor triad	2		false	false		19.5	0.25
+H02012	84	0	20	4	20	79/4	1/4	3/4	f	viio43/v	viio43/v	B	F	F,Ab,B,D	diminished seventh chord	2	v	false	false		19.75	0.25
+H02012	85	0	21	1	21	20/1	1/4	0/1	f	V7	V7	C	C	C,E,G,Bb	dominant seventh chord	0		false	false		20.0	0.25
+H02012	86	0	21	2	21	81/4	1/4	1/4	f	viio7/v	viio7/v	B	B	B,D,F,Ab	diminished seventh chord	0	v	false	false		20.25	0.25
+H02012	87	0	21	3	21	41/2	1/4	1/2	f	V42/v	V42/v	G	F	F,G,B,D	dominant seventh chord	3	v	false	false		20.5	0.25
+H02012	88	0	21	4	21	83/4	1/4	3/4	f	V7	V7	C	C	C,E,G,Bb	dominant seventh chord	0		false	false		20.75	0.25
+H02012	89	0	22	1	22	21/1	1/1	0/1	f	I	I	F	F	F,A,C	major triad	0		false	false		21.0	1.0

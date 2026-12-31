@@ -1,0 +1,63 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00163	0	0	0	4	0	0/1	1/8	0/1	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		0.0	0.125
+H00163	1	0	0	4.5	0	1/8	1/8	1/8	g	V43	V4/3	D	A	A,C,D,F#	dominant seventh chord	2		false	false		0.125	0.125
+H00163	2	0	1	1	1	1/4	1/4	0/1	g	i6	i6	G	Bb	Bb,D,G	minor triad	1		false	false		0.25	0.25
+H00163	3	0	1	2	1	1/2	1/4	1/4	g	V	V	D	D	D,F#,A	major triad	0		false	false		0.5	0.25
+H00163	4	0	1	3	1	3/4	1/8	1/2	g	V6	V6	D	F#	F#,A,D	major triad	1		false	false		0.75	0.125
+H00163	5	0	1	3.5	1	7/8	1/8	5/8	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		0.875	0.125
+H00163	6	0	1	4	1	1/1	1/8	3/4	g	iiø7	ii/o7	A	A	A,C,Eb,G	half-diminished seventh chord	0		false	false		1.0	0.125
+H00163	7	0	1	4.5	1	9/8	1/8	7/8	g	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false		1.125	0.125
+H00163	8	0	2	1	2	5/4	1/4	0/1	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		1.25	0.25
+H00163	9	0	2	2	2	3/2	1/4	1/4	g	i6	i6	G	Bb	Bb,D,G	minor triad	1		false	false		1.5	0.25
+H00163	10	0	2	3	2	7/4	1/4	1/2	g	V	V	D	D	D,F#,A	major triad	0		false	true		1.75	0.25
+H00163	11	0	2	4	2	2/1	1/4	3/4	Bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	false		2.0	0.25
+H00163	12	0	3	1	3	9/4	1/4	0/1	Bb	vi	vi	G	G	G,Bb,D	minor triad	0		false	false		2.25	0.25
+H00163	13	0	3	2	3	5/2	1/4	1/4	Bb	I6	I6	Bb	D	D,F,Bb	major triad	1		false	false		2.5	0.25
+H00163	14	0	3	3	3	11/4	1/8	1/2	Bb	ii7	ii7	C	C	C,Eb,G,Bb	minor seventh chord	0		false	false		2.75	0.125
+H00163	15	0	3	3.5	3	23/8	1/8	5/8	Bb	V7	V7	F	F	F,A,C,Eb	dominant seventh chord	0		false	false		2.875	0.125
+H00163	16	0	3	4	3	3/1	1/8	3/4	Bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	false		3.0	0.125
+H00163	17	0	3	4.5	3	25/8	1/8	7/8	Bb	I6	I6	Bb	D	D,F,Bb	major triad	1		false	false		3.125	0.125
+H00163	18	0	4	1	4	13/4	1/8	0/1	Bb	ii65	ii6/5	C	Eb	Eb,G,Bb,C	minor seventh chord	1		false	false		3.25	0.125
+H00163	19	0	4	1.5	4	27/8	1/8	1/8	Bb	ii7	ii7	C	C	C,Eb,G,Bb	minor seventh chord	0		false	false		3.375	0.125
+H00163	20	0	4	2	4	7/2	1/4	1/4	Bb	V	V	F	F	F,A,C	major triad	0		false	false		3.5	0.25
+H00163	21	0	4	3	4	15/4	1/4	1/2	Bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	true		3.75	0.25
+H00163	22	0	4	4	5	4/1	1/4	0/1	Bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	false		4.0	0.25
+H00163	23	0	5	1	6	17/4	1/4	0/1	Bb	ii	ii	C	C	C,Eb,G	minor triad	0		false	false		4.25	0.25
+H00163	24	0	5	1	6	17/4	1/4	0/1	g	iv	iv	C	C	C,Eb,G	minor triad	0		true	false		4.25	0.25
+H00163	25	0	5	2	6	9/2	1/4	1/4	g	viio7/V	viio7/V	C#	C#	C#,E,G,Bb	diminished seventh chord	0	V	false	false		4.5	0.25
+H00163	26	0	5	3	6	19/4	3/16	1/2	g	V	V	D	D	D,F#,A	major triad	0		false	false		4.75	0.1875
+H00163	27	0	5	3.75	6	79/16	1/16	11/16	g	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false		4.9375	0.0625
+H00163	28	0	5	4	6	5/1	1/8	3/4	g	VI	VI	Eb	Eb	Eb,G,Bb	major triad	0		false	false		5.0	0.125
+H00163	29	0	5	4.5	6	41/8	1/16	7/8	g	V6/VII	V6/VII	C	E	E,G,C	major triad	1	VII	false	false		5.125	0.0625
+H00163	30	0	5	4.75	6	83/16	1/16	15/16	g	V65/VII	V6/5/VII	C	E	E,G,Bb,C	dominant seventh chord	1	VII	false	false		5.1875	0.0625
+H00163	31	0	6	1	7	21/4	1/8	0/1	g	VII	VII	F	F	F,A,C	major triad	0		false	false		5.25	0.125
+H00163	32	0	6	1.5	7	43/8	1/16	1/8	g	V6	V6	D	F#	F#,A,D	major triad	1		false	false		5.375	0.0625
+H00163	33	0	6	1.75	7	87/16	1/16	3/16	g	V65	V6/5	D	F#	F#,A,C,D	dominant seventh chord	1		false	false		5.4375	0.0625
+H00163	34	0	6	2	7	11/2	1/8	1/4	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		5.5	0.125
+H00163	35	0	6	2.5	7	45/8	1/8	3/8	g	viio7/V	viio7/V	C#	C#	C#,E,G,Bb	diminished seventh chord	0	V	false	false		5.625	0.125
+H00163	36	0	6	3	7	23/4	1/4	1/2	g	V	V	D	D	D,F#,A	major triad	0		false	true		5.75	0.25
+H00163	37	0	6	4	7	6/1	1/4	3/4	g	V6	V6	D	F#	F#,A,D	major triad	1		false	false		6.0	0.25
+H00163	38	0	7	1	8	25/4	1/4	0/1	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		6.25	0.25
+H00163	39	0	7	2	8	13/2	1/8	1/4	g	VI	VI	Eb	Eb	Eb,G,Bb	major triad	0		false	false		6.5	0.125
+H00163	40	0	7	2.5	8	53/8	1/8	3/8	g	III6	III6	Bb	D	D,F,Bb	major triad	1		false	false		6.625	0.125
+H00163	41	0	7	3	8	27/4	1/4	1/2	g	iv	iv	C	C	C,Eb,G	minor triad	0		false	false		6.75	0.25
+H00163	42	0	7	4	8	7/1	1/8	3/4	g	iiø2/iv	ii/o2/iv	D	C	C,D,F,Ab	half-diminished seventh chord	3	iv	false	false		7.0	0.125
+H00163	43	0	7	4.5	8	57/8	1/8	7/8	g	V6/iv	V6/iv	G	B	B,D,G	major triad	1	iv	false	false		7.125	0.125
+H00163	44	1	7	1	8	25/4	1/4	0/1	g	i	i	G	G	G,Bb,D	minor triad	0		false	false		6.25	0.25
+H00163	45	1	7	2	8	13/2	1/4	1/4	g	VI	VI	Eb	Eb	Eb,G,Bb	major triad	0		false	false		6.5	0.25
+H00163	46	1	7	3	8	27/4	1/4	1/2	g	iv	iv	C	C	C,Eb,G	minor triad	0		false	false		6.75	0.25
+H00163	47	1	7	4	8	7/1	1/8	3/4	g	iiø2/iv	ii/o2/iv	D	C	C,D,F,Ab	half-diminished seventh chord	3	iv	false	false		7.0	0.125
+H00163	48	1	7	4.5	8	57/8	1/8	7/8	g	V6/iv	V6/iv	G	B	B,D,G	major triad	1	iv	false	false		7.125	0.125
+H00163	49	0	8	1	9	29/4	1/4	0/1	g	iv	iv	C	C	C,Eb,G	minor triad	0		false	false		7.25	0.25
+H00163	50	0	8	2	9	15/2	1/4	1/4	g	i6	i6	G	Bb	Bb,D,G	minor triad	1		false	false		7.5	0.25
+H00163	51	0	8	3	9	31/4	1/4	1/2	g	viio6	viio6	F#	A	A,C,F#	diminished triad	1		false	false		7.75	0.25
+H00163	52	0	8	4	9	8/1	1/8	3/4	g	V65	V6/5	D	F#	F#,A,C,D	dominant seventh chord	1		false	false		8.0	0.125
+H00163	53	0	8	4.5	9	65/8	1/8	7/8	g	iv64	iv64	C	G	G,C,Eb	minor triad	2		false	false		8.125	0.125
+H00163	54	1	8	1	9	29/4	1/4	0/1	g	iv	iv	C	C	C,Eb,G	minor triad	0		false	false		7.25	0.25
+H00163	55	1	8	2	9	15/2	1/8	1/4	g	i6	i6	G	Bb	Bb,D,G	minor triad	1		false	false		7.5	0.125
+H00163	56	1	8	2.5	9	61/8	1/8	3/8	g	viø43	vi/o4/3	E	Bb	Bb,D,E,G	half-diminished seventh chord	2		false	false		7.625	0.125
+H00163	57	1	8	3	9	31/4	1/4	1/2	g	viio6	viio6	F#	A	A,C,F#	diminished triad	1		false	false		7.75	0.25
+H00163	58	1	8	4	9	8/1	1/4	3/4	g	V65	V6/5	D	F#	F#,A,C,D	dominant seventh chord	1		false	false		8.0	0.25
+H00163	59	0	9	1	10	33/4	3/8	0/1	g	V	V	D	D	D,F#,A	major triad	0		false	false		8.25	0.375
+H00163	60	0	9	2.5	10	69/8	1/8	3/8	g	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false		8.625	0.125
+H00163	61	0	9	3	10	35/4	1/4	1/2	g	I	I	G	G	G,B,D	major triad	0		false	true		8.75	0.25

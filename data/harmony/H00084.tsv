@@ -1,0 +1,82 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00084	0	0	0	4	0	0/1	1/4	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	false		0.0	0.25
+H00084	1	0	1	1	1	1/4	1/4	0/1	A	V6	V6	E	G#	G#,B,E	major triad	1		false	false		0.25	0.25
+H00084	2	0	1	2	1	1/2	1/8	1/4	A	V	V	E	E	E,G#,B	major triad	0		false	false		0.5	0.125
+H00084	3	0	1	2.5	1	5/8	1/8	3/8	A	V2	V2	E	D	D,E,G#,B	dominant seventh chord	3		false	false		0.625	0.125
+H00084	4	0	1	3	1	3/4	1/8	1/2	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		0.75	0.125
+H00084	5	0	1	3.5	1	7/8	1/8	5/8	A	I	I	A	A	A,C#,E	major triad	0		false	false		0.875	0.125
+H00084	6	0	1	4	1	1/1	1/4	3/4	A	viio64	viio64	G#	D	D,G#,B	diminished triad	2		false	false		1.0	0.25
+H00084	7	0	2	1	2	5/4	1/8	0/1	A	V2	V2	E	D	D,E,G#,B	dominant seventh chord	3		false	false		1.25	0.125
+H00084	8	0	2	1.5	2	11/8	1/8	1/8	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		1.375	0.125
+H00084	9	0	2	2	2	3/2	1/8	1/4	A	IV	IV	D	D	D,F#,A	major triad	0		false	false		1.5	0.125
+H00084	10	0	2	2.5	2	13/8	1/8	3/8	A	viio6	viio6	G#	B	B,D,G#	diminished triad	1		false	false		1.625	0.125
+H00084	11	0	2	3	2	7/4	1/8	1/2	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		1.75	0.125
+H00084	12	0	2	3.5	2	15/8	1/8	5/8	A	vi	vi	F#	F#	F#,A,C#	minor triad	0		false	false		1.875	0.125
+H00084	13	0	2	4	2	2/1	1/8	3/4	A	ii65	ii6/5	B	D	D,F#,A,B	minor seventh chord	1		false	false		2.0	0.125
+H00084	14	0	2	4.5	2	17/8	1/8	7/8	A	V	V	E	E	E,G#,B	major triad	0		false	false		2.125	0.125
+H00084	15	0	3	1	3	9/4	3/4	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	true		2.25	0.75
+H00084	16	0	3	4	3	3/1	1/4	3/4	A	I	I	A	A	A,C#,E	major triad	0		false	false		3.0	0.25
+H00084	17	0	4	1	4	13/4	1/4	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	false		3.25	0.25
+H00084	18	0	4	2	4	7/2	1/4	1/4	A	IV6	IV6	D	F#	F#,A,D	major triad	1		false	false		3.5	0.25
+H00084	19	0	4	3	4	15/4	1/8	1/2	A	V6	V6	E	G#	G#,B,E	major triad	1		false	false		3.75	0.125
+H00084	20	0	4	3.5	4	31/8	1/8	5/8	A	I	I	A	A	A,C#,E	major triad	0		false	false		3.875	0.125
+H00084	21	0	4	4	4	4/1	1/4	3/4	A	V43	V4/3	E	B	B,D,E,G#	dominant seventh chord	2		false	false		4.0	0.25
+H00084	22	0	5	1	5	17/4	1/8	0/1	A	V6/vi	V6/vi	C#	E#	E#,G#,C#	major triad	1	vi	false	false		4.25	0.125
+H00084	23	0	5	1.5	5	35/8	1/8	1/8	A	V7/vi	V7/vi	C#	C#	C#,E#,G#,B	dominant seventh chord	0	vi	false	false		4.375	0.125
+H00084	24	0	5	2	5	9/2	1/4	1/4	A	vi	vi	F#	F#	F#,A,C#	minor triad	0		false	false		4.5	0.25
+H00084	25	0	5	3	5	19/4	1/4	1/2	A	IV	IV	D	D	D,F#,A	major triad	0		false	false		4.75	0.25
+H00084	26	0	5	4	5	5/1	1/4	3/4	A	viio6	viio6	G#	B	B,D,G#	diminished triad	1		false	false		5.0	0.25
+H00084	27	0	6	1	6	21/4	1/2	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	true		5.25	0.5
+H00084	28	0	6	3	6	23/4	1/4	1/2	A	I	I	A	A	A,C#,E	major triad	0		false	false		5.75	0.25
+H00084	29	0	6	4	6	6/1	1/4	3/4	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		6.0	0.25
+H00084	30	0	7	1	7	25/4	1/4	0/1	A	iii6	iii6	C#	E	E,G#,C#	minor triad	1		false	false		6.25	0.25
+H00084	31	0	7	2	7	13/2	1/8	1/4	A	V	V	E	E	E,G#,B	major triad	0		false	false		6.5	0.125
+H00084	32	0	7	2.5	7	53/8	1/8	3/8	A	V2	V2	E	D	D,E,G#,B	dominant seventh chord	3		false	false		6.625	0.125
+H00084	33	0	7	3	7	27/4	1/8	1/2	f#	V7	V7	C#	C#	C#,E#,G#,B	dominant seventh chord	0		false	false		6.75	0.125
+H00084	34	0	7	3.5	7	55/8	1/8	5/8	f#	i64	i64	F#	C#	C#,F#,A	minor triad	2		false	false		6.875	0.125
+H00084	35	0	7	4	7	7/1	1/4	3/4	f#	V	V	C#	C#	C#,E#,G#	major triad	0		false	false		7.0	0.25
+H00084	36	1	7	1	7	25/4	3/8	0/1	A	V	V	E	E	E,G#,B	major triad	0		false	false		6.25	0.375
+H00084	37	1	7	2.5	7	53/8	1/8	3/8	A	V2	V2	E	D	D,E,G#,B	dominant seventh chord	3		false	false		6.625	0.125
+H00084	38	1	7	3	7	27/4	1/8	1/2	f#	V7	V7	C#	C#	C#,E#,G#,B	dominant seventh chord	0		false	false		6.75	0.125
+H00084	39	1	7	3.5	7	55/8	1/8	5/8	f#	i64	i64	F#	C#	C#,F#,A	minor triad	2		false	false		6.875	0.125
+H00084	40	1	7	4	7	7/1	1/4	3/4	f#	V	V	C#	C#	C#,E#,G#	major triad	0		false	false		7.0	0.25
+H00084	41	0	8	1	8	29/4	1/4	0/1	f#	i	i	F#	F#	F#,A,C#	minor triad	0		false	true		7.25	0.25
+H00084	42	0	8	2	8	15/2	1/4	1/4	f#	i	i	F#	F#	F#,A,C#	minor triad	0		false	false		7.5	0.25
+H00084	43	0	8	2	8	15/2	1/4	1/4	A	vi	vi	F#	F#	F#,A,C#	minor triad	0		true	false		7.5	0.25
+H00084	44	0	8	3	8	31/4	1/8	1/2	A	viio64	viio64	G#	D	D,G#,B	diminished triad	2		false	false		7.75	0.125
+H00084	45	0	8	3.5	8	63/8	1/8	5/8	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		7.875	0.125
+H00084	46	0	8	4	8	8/1	1/8	3/4	A	ii7	ii7	B	B	B,D,F#,A	minor seventh chord	0		false	false		8.0	0.125
+H00084	47	0	8	4.5	8	65/8	1/8	7/8	A	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false		8.125	0.125
+H00084	48	0	9	1	9	33/4	1/4	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	false		8.25	0.25
+H00084	49	0	9	2	9	17/2	1/8	1/4	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		8.5	0.125
+H00084	50	0	9	2.5	9	69/8	1/8	3/8	A	V65/IV	V6/5/IV	A	C#	C#,E,G,A	dominant seventh chord	1	IV	false	false		8.625	0.125
+H00084	51	0	9	3	9	35/4	1/2	1/2	A	IV	IV	D	D	D,F#,A	major triad	0		false	true		8.75	0.5
+H00084	52	0	10	1	10	37/4	1/8	0/1	A	ii6	ii6	B	D	D,F#,B	minor triad	1		false	false		9.25	0.125
+H00084	53	0	10	1.5	10	75/8	1/8	1/8	A	iii6	iii6	C#	E	E,G#,C#	minor triad	1		false	false		9.375	0.125
+H00084	54	0	10	2	10	19/2	1/8	1/4	A	IVmaj65	IVmaj6/5	D	F#	F#,A,C#,D	major seventh chord	1		false	false		9.5	0.125
+H00084	55	0	10	2.5	10	77/8	1/8	3/8	A	viio	viio	G#	G#	G#,B,D	diminished triad	0		false	false		9.625	0.125
+H00084	56	0	10	3	10	39/4	1/8	1/2	A	I	I	A	A	A,C#,E	major triad	0		false	false		9.75	0.125
+H00084	57	0	10	3	10	39/4	1/8	1/2	E	IV	IV	A	A	A,C#,E	major triad	0		true	false		9.75	0.125
+H00084	58	0	10	3.5	10	79/8	1/8	5/8	E	iii6	iii6	G#	B	B,D#,G#	minor triad	1		false	false		9.875	0.125
+H00084	59	0	10	4	10	10/1	1/8	3/4	E	ii43	ii4/3	F#	C#	C#,E,F#,A	minor seventh chord	2		false	false		10.0	0.125
+H00084	60	0	10	4.5	10	81/8	1/8	7/8	E	ii65	ii6/5	F#	A	A,C#,E,F#	minor seventh chord	1		false	false		10.125	0.125
+H00084	61	0	11	1	11	41/4	1/8	0/1	E	V	V	B	B	B,D#,F#	major triad	0		false	false		10.25	0.125
+H00084	62	0	11	1.5	11	83/8	1/8	1/8	E	V2	V2	B	A	A,B,D#,F#	dominant seventh chord	3		false	false		10.375	0.125
+H00084	63	0	11	2	11	21/2	1/4	1/4	E	I6	I6	E	G#	G#,B,E	major triad	1		false	false		10.5	0.25
+H00084	64	0	11	3	11	43/4	1/4	1/2	E	I	I	E	E	E,G#,B	major triad	0		false	false		10.75	0.25
+H00084	65	0	11	4	11	11/1	1/8	3/4	E	vi7	vi7	C#	C#	C#,E,G#,B	minor seventh chord	0		false	false		11.0	0.125
+H00084	66	0	11	4.5	11	89/8	1/8	7/8	E	V65	V6/5	B	D#	D#,F#,A,B	dominant seventh chord	1		false	false		11.125	0.125
+H00084	67	0	12	1	12	45/4	1/8	0/1	E	I	I	E	E	E,G#,B	major triad	0		false	false		11.25	0.125
+H00084	68	0	12	1.5	12	91/8	1/8	1/8	E	I6	I6	E	G#	G#,B,E	major triad	1		false	false		11.375	0.125
+H00084	69	0	12	2	12	23/2	1/8	1/4	E	V	V	B	B	B,D#,F#	major triad	0		false	false		11.5	0.125
+H00084	70	0	12	2.5	12	93/8	1/8	3/8	E	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false		11.625	0.125
+H00084	71	0	12	3	12	47/4	1/2	1/2	E	I	I	E	E	E,G#,B	major triad	0		false	true		11.75	0.5
+H00084	72	0	13	1	13	49/4	1/4	0/1	A	IV	IV	D	D	D,F#,A	major triad	0		false	false		12.25	0.25
+H00084	73	0	13	2	13	25/2	1/8	1/4	A	V2	V2	E	D	D,E,G#,B	dominant seventh chord	3		false	false		12.5	0.125
+H00084	74	0	13	2.5	13	101/8	1/8	3/8	A	V43	V4/3	E	B	B,D,E,G#	dominant seventh chord	2		false	false		12.625	0.125
+H00084	75	0	13	3	13	51/4	1/8	1/2	A	I6	I6	A	C#	C#,E,A	major triad	1		false	false		12.75	0.125
+H00084	76	0	13	3.5	13	103/8	1/8	5/8	A	vi	vi	F#	F#	F#,A,C#	minor triad	0		false	false		12.875	0.125
+H00084	77	0	13	4	13	13/1	1/4	3/4	A	viio7/V	viio7/V	D#	D#	D#,F#,A,C	diminished seventh chord	0	V	false	false		13.0	0.25
+H00084	78	0	14	1	14	53/4	3/8	0/1	A	V	V	E	E	E,G#,B	major triad	0		false	false		13.25	0.375
+H00084	79	0	14	2.5	14	109/8	1/8	3/8	A	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false		13.625	0.125
+H00084	80	0	14	3	14	55/4	1/4	1/2	A	I	I	A	A	A,C#,E	major triad	0		false	false		13.75	0.25

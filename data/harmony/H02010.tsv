@@ -1,0 +1,81 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H02010	0	0	1	1	1	0/1	1/1	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false		0.0	1.0
+H02010	1	0	2	1	2	1/1	1/1	0/1	e	iiø42	iiø42	F#	E	E,F#,A,C	half-diminished seventh chord	3		false	false		1.0	1.0
+H02010	2	0	3	1	3	2/1	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false		2.0	0.5
+H02010	3	0	3	3	3	5/2	1/2	1/2	e	V7[no3]	V7[no3]	B	B	B,F#,A	incomplete dominant-seventh chord	0		false	false		2.5	0.5
+H02010	4	0	4	1	4	3/1	1/1	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false		3.0	1.0
+H02010	5	0	5	1	5	4/1	1/2	0/1	e	iiø42	iiø42	F#	E	E,F#,A,C	half-diminished seventh chord	3		false	false		4.0	0.5
+H02010	6	0	5	3	5	9/2	1/2	1/2	e	v65	v65	B	D	D,F#,A,B	minor seventh chord	1		false	false		4.5	0.5
+H02010	7	0	6	1	6	5/1	1/2	0/1	G	vi42	vi42	E	D	D,E,G,B	minor seventh chord	3		false	false		5.0	0.5
+H02010	8	0	6	3	6	11/2	1/2	1/2	G	ii65	ii65	A	C	C,E,G,A	minor seventh chord	1		false	false		5.5	0.5
+H02010	9	0	7	1	7	6/1	1/2	0/1	G	V42	V42	D	C	C,D,F#,A	dominant seventh chord	3		false	false		6.0	0.5
+H02010	10	0	7	3	7	13/2	1/2	1/2	G	I6	I6	G	B	B,D,G	major triad	1		false	false		6.5	0.5
+H02010	11	0	8	1	8	7/1	1/2	0/1	G	IV42	IV42	C	B	B,C,E,G	major seventh chord	3		false	false		7.0	0.5
+H02010	12	0	8	3	8	15/2	1/2	1/2	G	viio6	viio6	F#	A	A,C,F#	diminished triad	1		false	false		7.5	0.5
+H02010	13	0	9	1	9	8/1	1/1	0/1	G	I	I	G	G	G,B,D	major triad	0		false	false		8.0	1.0
+H02010	14	0	10	1	10	9/1	1/2	0/1	G	V42/V	V42/V	A	G	G,A,C#,E	dominant seventh chord	3	V	false	false		9.0	0.5
+H02010	15	0	10	3	10	19/2	1/2	1/2	G	viio63/vi	viio63/vi	D#	F#	F#,A,D#	diminished triad	1	vi	false	false		9.5	0.5
+H02010	16	0	11	1	11	10/1	1/2	0/1	G	vi	vi	E	E	E,G,B	minor triad	0		false	false		10.0	0.5
+H02010	17	0	11	3	11	21/2	1/2	1/2	G	vi	vi	E	E	E,G,B	minor triad	0		false	false		10.5	0.5
+H02010	18	0	12	1	12	11/1	1/2	0/1	C	IV42	IV42	F	E	E,F,A,C	major seventh chord	3		false	false		11.0	0.5
+H02010	19	0	12	3	12	23/2	1/2	1/2	C	viio6	viio6	B	D	D,F,B	diminished triad	1		false	false		11.5	0.5
+H02010	20	0	13	1	13	12/1	1/2	0/1	C	I	I	C	C	C,E,G	major triad	0		false	false		12.0	0.5
+H02010	21	0	13	3	13	25/2	1/4	1/2	C	I	I	C	C	C,E,G	major triad	0		false	false		12.5	0.25
+H02010	22	0	13	4	13	51/4	1/4	3/4	a	viio42	viio42	G#	F	F,G#,B,D	diminished seventh chord	3		false	false		12.75	0.25
+H02010	23	0	14	1	14	13/1	1/2	0/1	a	IV42	IV42	D	C	C,D,F#,A	dominant seventh chord	3		false	false		13.0	0.5
+H02010	24	0	14	3	14	27/2	1/2	1/2	a	viio65	viio65	G#	B	B,D,F,G#	diminished seventh chord	1		false	false		13.5	0.5
+H02010	25	0	15	1	15	14/1	1/2	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false		14.0	0.5
+H02010	26	0	15	3	15	29/2	1/2	1/2	e	iv42	iv42	A	G	G,A,C,E	minor seventh chord	3		false	false		14.5	0.5
+H02010	27	0	16	1	16	15/1	1/2	0/1	e	viio65	viio65	D#	F#	F#,A,C,D#	diminished seventh chord	1		false	false		15.0	0.5
+H02010	28	0	16	3	16	31/2	1/2	1/2	e	iv64	iv64	A	E	E,A,C	minor triad	2		false	false		15.5	0.5
+H02010	29	0	17	1	17	16/1	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false		16.0	0.5
+H02010	30	0	17	3	17	33/2	1/2	1/2	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false		16.5	0.5
+H02010	31	0	18	1	18	17/1	1/2	0/1	e	V42/iv	V42/iv	E	D	D,E,G#,B	dominant seventh chord	3	iv	false	false		17.0	0.5
+H02010	32	0	18	3	18	35/2	1/2	1/2	e	viio65/v	viio65/v	A#	C#	C#,E,G,A#	diminished seventh chord	1	v	false	false		17.5	0.5
+H02010	33	0	19	1	19	18/1	1/2	0/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false		18.0	0.5
+H02010	34	0	19	3	19	37/2	1/2	1/2	e	i64	i64	E	B	B,E,G	minor triad	2		false	false		18.5	0.5
+H02010	35	0	20	1	20	19/1	1/2	0/1	e	viio7/v	viio7/v	A#	A#	A#,C#,E,G	diminished seventh chord	0	v	false	false		19.0	0.5
+H02010	36	0	20	3	20	39/2	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false		19.5	0.5
+H02010	37	0	21	1	21	20/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false		20.0	0.5
+H02010	38	0	21	3	21	41/2	1/2	1/2	a	V42	V42	E	D	D,E,G#,B	dominant seventh chord	3		false	false		20.5	0.5
+H02010	39	0	22	1	22	21/1	1/2	0/1	a	i6	i6	A	C	C,E,A	minor triad	1		false	false		21.0	0.5
+H02010	40	0	22	3	22	43/2	1/2	1/2	a	viio	viio	G#	G#	G#,B,D	diminished triad	0		false	false		21.5	0.5
+H02010	41	0	23	1	23	22/1	1/1	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false	Presto	22.0	1.0
+H02010	42	0	24	1	24	23/1	1/1	0/1	a	viio43	viio43	G#	D	D,F,G#,B	diminished seventh chord	2		false	false	Presto	23.0	1.0
+H02010	43	0	25	1	25	24/1	1/2	0/1	a	viio7	viio7	G#	G#	G#,B,D,F	diminished seventh chord	0		false	false	Presto	24.0	0.5
+H02010	44	0	25	3	25	49/2	1/2	1/2	a	V65	V65	E	G#	G#,B,D,E	dominant seventh chord	1		false	false	Presto	24.5	0.5
+H02010	45	0	26	1	26	25/1	1/1	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false	Presto	25.0	1.0
+H02010	46	0	27	1	27	26/1	1/2	0/1	a	viio64/IV	viio64/IV	C#	G	G,C#,E	diminished triad	2	IV	false	false	Presto	26.0	0.5
+H02010	47	0	27	3	27	53/2	1/2	1/2	a	viio63/v	viio63/v	D#	F#	F#,A,D#	diminished triad	1	v	false	false	Presto	26.5	0.5
+H02010	48	1	27	1	27	26/1	1/4	0/1	a	viio64/IV	viio64/IV	C#	G	G,C#,E	diminished triad	2	IV	false	false	Presto	26.0	0.25
+H02010	49	1	27	2	27	105/4	1/4	1/4	a	IV	IV	D	D	D,F#,A	major triad	0		false	false	Presto	26.25	0.25
+H02010	50	1	27	3	27	53/2	1/4	1/2	a	viio63/v	viio63/v	D#	F#	F#,A,D#	diminished triad	1	v	false	false	Presto	26.5	0.25
+H02010	51	1	27	4	27	107/4	1/4	3/4	a	v	v	E	E	E,G,B	minor triad	0		false	false	Presto	26.75	0.25
+H02010	52	0	28	1	28	27/1	1/2	0/1	a	v	v	E	E	E,G,B	minor triad	0		false	false	Presto	27.0	0.5
+H02010	53	0	28	3	28	55/2	1/2	1/2	a	viio43	viio43	G#	D	D,F,G#,B	diminished seventh chord	2		false	false	Presto	27.5	0.5
+H02010	54	0	29	1	29	28/1	1/2	0/1	a	viø43	viø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Presto	28.0	0.5
+H02010	55	0	29	3	29	57/2	1/2	1/2	a	viio63	viio63	G#	B	B,D,G#	diminished triad	1		false	false	Presto	28.5	0.5
+H02010	56	0	30	1	30	29/1	1/2	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false	Presto	29.0	0.5
+H02010	57	0	30	3	30	59/2	1/2	1/2	a	i42	i42	A	G	G,A,C,E	minor seventh chord	3		false	false	Presto	29.5	0.5
+H02010	58	0	31	1	31	30/1	1/2	0/1	a	viio65/v	viio65/v	D#	F#	F#,A,C,D#	diminished seventh chord	1	v	false	false	Presto	30.0	0.5
+H02010	59	0	31	3	31	61/2	1/2	1/2	a	i64	i64	A	E	E,A,C	minor triad	2		false	false	Presto	30.5	0.5
+H02010	60	0	32	1	32	31/1	1/2	0/1	a	viio7/v	viio7/v	D#	D#	D#,F#,A,C	diminished seventh chord	0	v	false	false	Presto	31.0	0.5
+H02010	61	0	32	3	32	63/2	1/2	1/2	a	v	v	E	E	E,G,B	minor triad	0		false	false	Presto	31.5	0.5
+H02010	62	0	33	1	33	32/1	1/2	0/1	a	i65	i65	A	C	C,E,G,A	minor seventh chord	1		false	false	Presto	32.0	0.5
+H02010	63	0	33	3	33	65/2	1/2	1/2	a	vio63	vio63	F#	A	A,C,F#	diminished triad	1		false	false	Presto	32.5	0.5
+H02010	64	0	34	1	34	33/1	1/2	0/1	a	viio65/ii	viio65/ii	A#	C#	C#,E,G,A#	diminished seventh chord	1	ii	false	false	Presto	33.0	0.5
+H02010	65	0	34	3	34	67/2	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Presto	33.5	0.5
+H02010	66	0	35	1	35	34/1	1/2	0/1	e	III6	III6	G	B	B,D,G	major triad	1		false	false	Presto	34.0	0.5
+H02010	67	0	35	3	35	69/2	1/2	1/2	e	V7[no3]	V7[no3]	B	B	B,F#,A	incomplete dominant-seventh chord	0		false	false	Presto	34.5	0.5
+H02010	68	0	36	1	36	35/1	1/2	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Presto	35.0	0.5
+H02010	69	0	36	3	36	71/2	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Presto	35.5	0.5
+H02010	70	0	37	1	37	36/1	1/2	0/1	e	viø42	viø42	C#	B	B,C#,E,G	half-diminished seventh chord	3		false	false	Presto	36.0	0.5
+H02010	71	0	37	3	37	73/2	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Presto	36.5	0.5
+H02010	72	0	38	1	38	37/1	1/2	0/1	e	III+43	III+43	G	D#	D#,F#,G,B	augmented major tetrachord	2		false	false	Presto	37.0	0.5
+H02010	73	0	38	3	38	75/2	1/2	1/2	e	V9	V9	B	B	B,D#,F#,A,C	flat-ninth pentachord	0		false	false	Presto	37.5	0.5
+H02010	74	0	39	1	39	38/1	1/2	0/1	e	viø42	viø42	C#	B	B,C#,E,G	half-diminished seventh chord	3		false	false	Presto	38.0	0.5
+H02010	75	0	39	3	39	77/2	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Presto	38.5	0.5
+H02010	76	0	40	1	40	39/1	1/2	0/1	e	iv65	iv65	A	C	C,E,G,A	minor seventh chord	1		false	false	Presto	39.0	0.5
+H02010	77	0	40	3	40	79/2	1/2	1/2	e	iv	iv	A	A	A,C,E	minor triad	0		false	false	Presto	39.5	0.5
+H02010	78	0	41	1	41	40/1	1/2	0/1	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Presto	40.0	0.5
+H02010	79	0	41	3	41	81/2	1/2	1/2	e	I	I	E	E	E,G#,B	major triad	0		false	false	Presto	40.5	0.5

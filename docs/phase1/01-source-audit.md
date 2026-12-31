@@ -53,10 +53,10 @@ Voice grade = how well contrapuntal voice identity is preserved. **A** means one
 
 | Source | Contents | Licence | Tier |
 |---|---|---|---|
-| [When in Rome](https://github.com/MarkGotham/When-in-Rome) `1c61fe41b8c2` | Roman-numeral analyses: 371 chorales, 26 WTC I, 5 WTC II, BWV 1004 Ciaccona, B-minor Mass ground | CC BY-SA 4.0 | open |
+| [When in Rome](https://github.com/MarkGotham/When-in-Rome) `1c61fe41b8c2` | Roman-numeral analyses: 371 chorales, 26 WTC I, 5 WTC II, BWV 1004 Ciaccona, B-minor Mass ground | CC BY-SA 4.0; the chorale and fugue analyses (Tymoczko and colleagues) state no licence of their own | open (imported 2026-12-31, see [11](11-harmony-layer.md)) |
 | music21 `choraleAnalyses` | 20 Riemenschneider analyses (Jones/Tymoczko) | per music21 corpus | restricted until clarified |
 | [BCFB](https://zenodo.org/records/5084914) v2.0 | Figured bass for 139 chorales (MusicXML/kern/MEI, NBA basis) | CC BY 4.0 | open |
-| [BCMH](https://github.com/MusicCogCompLab/BCMH) `97dfc249b90a` | 100 chorale reductions + RN | CC BY 4.0, but derived from NC KernScores | restricted (chain of title) |
+| [BCMH](https://github.com/MusicCogCompLab/BCMH) `97dfc249b90a` | 100 chorale reductions + RN | CC BY 4.0. Its scores came from KernScores, whose reuse was agreed 2026-12-08 | open: the Roman numerals only, through When in Rome |
 | DCML suites/solo | Harmony, cadence, phrase labels | CC BY-NC-SA 4.0 | restricted |
 | [DCML Distant Listening Corpus](https://github.com/DCMLab/distant_listening_corpus) (added 2026-12-12) | Meta-corpus bundling the DCML suites/solo above, plus C.P.E., J.C. and W.F. Bach keyboard works | CC BY-NC-SA 4.0 | restricted |
 | [dilemmadata](https://github.com/johentsch/dilemmadata) (added 2026-12-12) | AugmentedNet (353 pieces incl. When in Rome) + DLC merged into one RN format; no Bach beyond the sources above | not stated; per source | reference |
