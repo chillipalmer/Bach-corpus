@@ -122,6 +122,7 @@ def guard(files: list[str], cfg: dict, trans: dict, manifests: dict) -> list[str
     problems = []
     banned = set(cfg.get("restricted_sources") or [])
     rows = {r["archive_path"]: r for rows in manifests.values() for r in rows}
+    harmony = {r["harmony_id"]: r for r in read_csv("data/harmony/index.csv")}
     for f in files:
         if "restricted" in f.split("/") or "/restricted" in f or f.startswith("data/cache"):
             problems.append(f"{f}: restricted path")
@@ -144,6 +145,14 @@ def guard(files: list[str], cfg: dict, trans: dict, manifests: dict) -> list[str
                 problems.append(f"{f}: transcription tier {t['tier']}")
             elif t["source"] in banned:
                 problems.append(f"{f}: from restricted source {t['source']}")
+        elif f.startswith("data/harmony/H"):
+            h = harmony.get(tid_of(f))
+            if h is None:
+                problems.append(f"{f}: harmony table not in data/harmony/index.csv")
+            elif h["tier"] != "open_core" or rows.get(h["raw_path"], {}).get("tier") != "open_core":
+                problems.append(f"{f}: harmony table not open tier")
+            elif h["source"] in banned:
+                problems.append(f"{f}: from restricted source {h['source']}")
     return problems
 
 

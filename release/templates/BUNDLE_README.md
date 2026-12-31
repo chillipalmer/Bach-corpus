@@ -12,6 +12,7 @@ material that may be redistributed (public domain, CC0, CC BY, CC BY-SA, or rele
 | `data/raw/` | Original source files, unchanged, checksummed in `sources/manifests/` |
 | `data/canonical/events/` | One event table (TSV) per transcription: one row per note or rest |
 | `data/derived/` | Automatic voice separation (TSV) and MusicXML renderings |
+| `data/harmony/` | Roman-numeral analyses placed on the score timeline, one table per analysis (`index.csv` names each analyst and licence) |
 | `sources/` | Source registry, per-file manifests (URL, commit, licence, SHA-256), permissions |
 | `reports/` | Coverage against the BWV list, per-movement and per-transcription grades, OMR report |
 | `release/` | Work status table, known limitations, OMR review list, release notes |

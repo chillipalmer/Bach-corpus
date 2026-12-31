@@ -33,6 +33,19 @@ def test_dictionary_documents_report_and_release_columns():
     assert not set(br.WORK_FIELDS + br.OMR_FIELDS) - DOCUMENTED
 
 
+def test_dictionary_documents_harmony_columns():
+    section = DICT.split("## Harmony (")[1].split("## Raw files")[0]
+    named = set(re.findall(r"`([A-Za-z_0-9]+)`", section))
+    assert not set(header("data/harmony/H00001.tsv", "\t")) - named
+    assert not set(header("data/harmony/index.csv") + header("data/harmony/alignments.csv")) - named
+
+
+def test_guard_rejects_unlisted_or_restricted_harmony():
+    assert br.guard(["data/harmony/H99999.tsv"], {}, {}, {})
+    assert br.guard(["data/harmony/H00001.tsv"], {}, {}, {})  # raw file has no open manifest row
+    assert br.guard(["data/harmony/H00001.tsv"], {}, {}, br.load_manifests()) == []
+
+
 def test_dictionary_documents_catalogue_and_manifest_fields():
     for rel in ("catalogue/works.jsonl", "catalogue/versions.jsonl", "catalogue/movements.jsonl",
                 "sources/manifests/mutopia.jsonl"):

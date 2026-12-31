@@ -82,7 +82,16 @@ known to be wrong. The list is also in `release/omr_review.csv`.
   figured bass, repeat context) than this release carries. `docs/DATA_DICTIONARY.md` describes what is
   actually present.
 
-## 6. Verification and editions
+## 6. Harmony
+
+- `data/harmony/` covers the four-part chorales, the preludes and seven fugues of the Well-Tempered
+  Clavier, the Ciaccona and the Crucifixus only. The Crucifixus analysis has no score in the corpus yet.
+- The analyses are their authors' readings and are not corrected here. `weak_bars` in
+  `data/harmony/index.csv` lists stretches where the chords disagree with most of the notes.
+- Onsets are given on one reference transcription. `data/harmony/alignments.csv` says in which other
+  transcriptions the same onsets hold.
+
+## 7. Verification and editions
 
 - Quality grades come from automatic comparison between independent transcriptions. A grade of A
   means two independent encodings agree, not that either was checked against a manuscript.
@@ -91,7 +100,7 @@ known to be wrong. The list is also in `release/omr_review.csv`.
   corrections have been applied.
 - Grades are unverified where only one transcription exists.
 
-## 7. Catalogue
+## 8. Catalogue
 
 - Works seeded from the BWV list without data have minimal metadata (BWV number, title, genre,
   authenticity). Cantata entries created from chorale sources may carry a placeholder title (`BWV n`).

@@ -1,0 +1,43 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00006	0	0	0	4	0	0/1	1/4	0/1	F	I	I	F	F	F,A,C	major triad	0		false	false	chorale	0.0	0.25
+H00006	1	0	1	1	1	1/4	1/4	0/1	F	I	I	F	F	F,A,C	major triad	0		false	false	chorale	0.25	0.25
+H00006	2	0	1	2	1	1/2	1/4	1/4	F	V6	V6	C	E	E,G,C	major triad	1		false	false	chorale	0.5	0.25
+H00006	3	0	1	3	1	3/4	1/4	1/2	F	V2/IV	V2/IV	F	Eb	Eb,F,A,C	dominant seventh chord	3	IV	false	false	chorale	0.75	0.25
+H00006	4	0	1	4	1	1/1	1/4	3/4	F	IV6	IV6	Bb	D	D,F,Bb	major triad	1		false	false	chorale	1.0	0.25
+H00006	5	0	2	1	2	5/4	1/4	0/1	F	V	V	C	C	C,E,G	major triad	0		false	false	chorale	1.25	0.25
+H00006	6	0	2	2	2	3/2	1/8	1/4	F	V6	V6	C	E	E,G,C	major triad	1		false	false	chorale	1.5	0.125
+H00006	7	0	2	2.5	2	13/8	1/8	3/8	F	V	V	C	C	C,E,G	major triad	0		false	false	chorale	1.625	0.125
+H00006	8	0	2	3	2	7/4	1/4	1/2	F	I	I	F	F	F,A,C	major triad	0		false	true	chorale	1.75	0.25
+H00006	9	0	2	4	2	2/1	1/4	3/4	F	IV	IV	Bb	Bb	Bb,D,F	major triad	0		false	false	chorale	2.0	0.25
+H00006	10	0	3	1	3	9/4	1/4	0/1	F	I6	I6	F	A	A,C,F	major triad	1		false	false	chorale	2.25	0.25
+H00006	11	0	3	2	3	5/2	1/8	1/4	F	ii7	ii7	G	G	G,Bb,D,F	minor seventh chord	0		false	false	chorale	2.5	0.125
+H00006	12	0	3	2.5	3	21/8	1/8	3/8	F	viio6	viio6	E	G	G,Bb,E	diminished triad	1		false	false	chorale	2.625	0.125
+H00006	13	0	3	3	3	11/4	1/8	1/2	F	I	I	F	F	F,A,C	major triad	0		false	false	chorale	2.75	0.125
+H00006	14	0	3	3.5	3	23/8	1/8	5/8	F	I6	I6	F	A	A,C,F	major triad	1		false	false	chorale	2.875	0.125
+H00006	15	0	3	4	3	3/1	1/4	3/4	F	V	V	C	C	C,E,G	major triad	0		false	false	chorale	3.0	0.25
+H00006	16	0	4	1	4	13/4	3/4	0/1	F	I	I	F	F	F,A,C	major triad	0		false	true	chorale	3.25	0.75
+H00006	17	0	4	4	4	4/1	1/4	3/4	F	I6	I6	F	A	A,C,F	major triad	1		false	false	chorale	4.0	0.25
+H00006	18	0	4	4	4	4/1	1/4	3/4	C	IV6	IV6	F	A	A,C,F	major triad	1		true	false	chorale	4.0	0.25
+H00006	19	0	5	1	5	17/4	1/4	0/1	C	V65	V6/5	G	B	B,D,F,G	dominant seventh chord	1		false	false	chorale	4.25	0.25
+H00006	20	0	5	2	5	9/2	3/16	1/4	C	I	I	C	C	C,E,G	major triad	0		false	false	chorale	4.5	0.1875
+H00006	21	0	5	2.75	5	75/16	1/16	7/16	C	V7/IV	V7/IV	C	C	C,E,G,Bb	dominant seventh chord	0	IV	false	false	chorale	4.6875	0.0625
+H00006	22	0	5	3	5	19/4	1/8	1/2	C	ii	ii	D	D	D,F,A	minor triad	0		false	false	chorale	4.75	0.125
+H00006	23	0	5	3.5	5	39/8	1/8	5/8	C	ii6	ii6	D	F	F,A,D	minor triad	1		false	false	chorale	4.875	0.125
+H00006	24	0	5	4	5	5/1	1/4	3/4	C	vi	vi	A	A	A,C,E	minor triad	0		false	false	chorale	5.0	0.25
+H00006	25	1	5	1	5	17/4	1/8	0/1	C	viiø7	vii/o7	B	B	B,D,F,A	half-diminished seventh chord	0		false	false	chorale	4.25	0.125
+H00006	26	1	5	1.5	5	35/8	1/8	1/8	C	V65	V6/5	G	B	B,D,F,G	dominant seventh chord	1		false	false	chorale	4.375	0.125
+H00006	27	1	5	2	5	9/2	1/4	1/4	C	I	I	C	C	C,E,G	major triad	0		false	false	chorale	4.5	0.25
+H00006	28	1	5	3	5	19/4	1/4	1/2	C	ii	ii	D	D	D,F,A	minor triad	0		false	false	chorale	4.75	0.25
+H00006	29	1	5	4	5	5/1	1/4	3/4	C	vi	vi	A	A	A,C,E	minor triad	0		false	false	chorale	5.0	0.25
+H00006	30	0	6	1	6	21/4	1/8	0/1	C	ii65	ii6/5	D	F	F,A,C,D	minor seventh chord	1		false	false	chorale	5.25	0.125
+H00006	31	0	6	1.5	6	43/8	1/8	1/8	C	ii7	ii7	D	D	D,F,A,C	minor seventh chord	0		false	false	chorale	5.375	0.125
+H00006	32	0	6	2	6	11/2	1/4	1/4	C	V	V	G	G	G,B,D	major triad	0		false	false	chorale	5.5	0.25
+H00006	33	0	6	3	6	23/4	1/4	1/2	C	I	I	C	C	C,E,G	major triad	0		false	true	chorale	5.75	0.25
+H00006	34	0	6	4	6	6/1	1/4	3/4	C	IV	IV	F	F	F,A,C	major triad	0		false	false	chorale	6.0	0.25
+H00006	35	0	6	4	6	6/1	1/4	3/4	F	I	I	F	F	F,A,C	major triad	0		true	false	chorale	6.0	0.25
+H00006	36	0	7	1	7	25/4	1/4	0/1	F	viio6	viio6	E	G	G,Bb,E	diminished triad	1		false	false	chorale	6.25	0.25
+H00006	37	0	7	2	7	13/2	1/4	1/4	F	I6	I6	F	A	A,C,F	major triad	1		false	false	chorale	6.5	0.25
+H00006	38	0	7	3	7	27/4	1/4	1/2	F	iiø65	ii/o6/5	G	Bb	Bb,Db,F,G	half-diminished seventh chord	1		false	false	chorale	6.75	0.25
+H00006	39	0	7	4	7	7/1	3/16	3/4	F	V	V	C	C	C,E,G	major triad	0		false	false	chorale	7.0	0.1875
+H00006	40	0	7	4.75	7	115/16	1/16	15/16	F	V7	V7	C	C	C,E,G,Bb	dominant seventh chord	0		false	false	chorale	7.1875	0.0625
+H00006	41	0	8	1	8	29/4	3/4	0/1	F	I	I	F	F	F,A,C	major triad	0		false	false	chorale	7.25	0.75

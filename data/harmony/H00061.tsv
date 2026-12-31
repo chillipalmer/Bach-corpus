@@ -1,0 +1,108 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00061	0	0	1	1	1	0/1	1/4	0/1	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	0.0	0.25
+H00061	1	0	1	2	1	1/4	1/8	1/4	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	0.25	0.125
+H00061	2	0	1	2.5	1	3/8	1/8	3/8	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	0.375	0.125
+H00061	3	0	1	3	1	1/2	1/4	1/2	Eb	vi	vi	C	C	C,Eb,G	minor triad	0		false	false	Chorale	0.5	0.25
+H00061	4	0	1	4	1	3/4	1/4	3/4	Eb	V6	V6	Bb	D	D,F,Bb	major triad	1		false	false	Chorale	0.75	0.25
+H00061	5	0	2	1	2	1/1	1/4	0/1	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	1.0	0.25
+H00061	6	0	2	1	2	1/1	1/4	0/1	Ab	V	V	Eb	Eb	Eb,G,Bb	major triad	0		true	false	Chorale	1.0	0.25
+H00061	7	0	2	2	2	5/4	1/4	1/4	Ab	IV6	IV6	Db	F	F,Ab,Db	major triad	1		false	false	Chorale	1.25	0.25
+H00061	8	0	2	3	2	3/2	1/2	1/2	Ab	V65	V6/5	Eb	G	G,Bb,Db,Eb	dominant seventh chord	1		false	true	Chorale	1.5	0.5
+H00061	9	1	2	1	2	1/1	1/4	0/1	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	1.0	0.25
+H00061	10	1	2	1	2	1/1	1/4	0/1	Ab	V	V	Eb	Eb	Eb,G,Bb	major triad	0		true	false	Chorale	1.0	0.25
+H00061	11	1	2	2	2	5/4	1/4	1/4	Ab	vi7	vi7	F	F	F,Ab,C,Eb	minor seventh chord	0		false	false	Chorale	1.25	0.25
+H00061	12	1	2	3	2	3/2	1/2	1/2	Ab	V65	V6/5	Eb	G	G,Bb,Db,Eb	dominant seventh chord	1		false	true	Chorale	1.5	0.5
+H00061	13	0	3	1	3	2/1	1/4	0/1	Ab	I	I	Ab	Ab	Ab,C,Eb	major triad	0		false	false	Chorale	2.0	0.25
+H00061	14	0	3	1	3	2/1	1/4	0/1	Eb	IV	IV	Ab	Ab	Ab,C,Eb	major triad	0		true	false	Chorale	2.0	0.25
+H00061	15	0	3	2	3	9/4	1/8	1/4	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	2.25	0.125
+H00061	16	0	3	2.5	3	19/8	1/8	3/8	Eb	iii6	iii6	G	Bb	Bb,D,G	minor triad	1		false	false	Chorale	2.375	0.125
+H00061	17	0	3	3	3	5/2	1/8	1/2	Eb	IVmaj65	IVmaj6/5	Ab	C	C,Eb,G,Ab	major seventh chord	1		false	false	Chorale	2.5	0.125
+H00061	18	0	3	3.5	3	21/8	1/8	5/8	Eb	viiø2	vii/o2	D	C	C,D,F,Ab	half-diminished seventh chord	3		false	false	Chorale	2.625	0.125
+H00061	19	0	3	4	3	11/4	1/8	3/4	Eb	I64	I64	Eb	Bb	Bb,Eb,G	major triad	2		false	false	Chorale	2.75	0.125
+H00061	20	0	3	4.5	3	23/8	1/8	7/8	Eb	ii65	ii6/5	F	Ab	Ab,C,Eb,F	minor seventh chord	1		false	false	Chorale	2.875	0.125
+H00061	21	1	3	1	3	2/1	1/4	0/1	Ab	I	I	Ab	Ab	Ab,C,Eb	major triad	0		false	false	Chorale	2.0	0.25
+H00061	22	1	3	1	3	2/1	1/4	0/1	Eb	IV	IV	Ab	Ab	Ab,C,Eb	major triad	0		true	false	Chorale	2.0	0.25
+H00061	23	1	3	2	3	9/4	1/8	1/4	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	2.25	0.125
+H00061	24	1	3	2.5	3	19/8	1/8	3/8	Eb	iii6	iii6	G	Bb	Bb,D,G	minor triad	1		false	false	Chorale	2.375	0.125
+H00061	25	1	3	3	3	5/2	1/8	1/2	Eb	IV65	IV6/5	Ab	C	C,Eb,G,Ab	major seventh chord	1		false	false	Chorale	2.5	0.125
+H00061	26	1	3	3.5	3	21/8	1/8	5/8	Eb	ii43	ii4/3	F	C	C,Eb,F,Ab	minor seventh chord	2		false	false	Chorale	2.625	0.125
+H00061	27	1	3	4	3	11/4	1/8	3/4	Eb	I64	I64	Eb	Bb	Bb,Eb,G	major triad	2		false	false	Chorale	2.75	0.125
+H00061	28	1	3	4.5	3	23/8	1/8	7/8	Eb	ii65	ii6/5	F	Ab	Ab,C,Eb,F	minor seventh chord	1		false	false	Chorale	2.875	0.125
+H00061	29	2	3	1	3	2/1	1/4	0/1	Ab	I	I	Ab	Ab	Ab,C,Eb	major triad	0		false	false	Chorale	2.0	0.25
+H00061	30	2	3	1	3	2/1	1/4	0/1	Eb	IV	IV	Ab	Ab	Ab,C,Eb	major triad	0		true	false	Chorale	2.0	0.25
+H00061	31	2	3	2	3	9/4	1/4	1/4	Eb	iii6	iii6	G	Bb	Bb,D,G	minor triad	1		false	false	Chorale	2.25	0.25
+H00061	32	2	3	3	3	5/2	1/4	1/2	Eb	ii43	ii4/3	F	C	C,Eb,F,Ab	minor seventh chord	2		false	false	Chorale	2.5	0.25
+H00061	33	2	3	4	3	11/4	1/8	3/4	Eb	I64	I64	Eb	Bb	Bb,Eb,G	major triad	2		false	false	Chorale	2.75	0.125
+H00061	34	2	3	4.5	3	23/8	1/8	7/8	Eb	ii65	ii6/5	F	Ab	Ab,C,Eb,F	minor seventh chord	1		false	false	Chorale	2.875	0.125
+H00061	35	0	4	1	4	3/1	3/8	0/1	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	3.0	0.375
+H00061	36	0	4	2.5	4	27/8	1/8	3/8	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	3.375	0.125
+H00061	37	0	4	3	4	7/2	1/2	1/2	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	true	Chorale	3.5	0.5
+H00061	38	0	5	1	5	4/1	1/4	0/1	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	4.0	0.25
+H00061	39	0	5	2	5	17/4	1/4	1/4	Eb	V6	V6	Bb	D	D,F,Bb	major triad	1		false	false	Chorale	4.25	0.25
+H00061	40	0	5	3	5	9/2	1/4	1/2	Eb	IV6	IV6	Ab	C	C,Eb,Ab	major triad	1		false	false	Chorale	4.5	0.25
+H00061	41	0	5	4	5	19/4	1/4	3/4	Eb	vi	vi	C	C	C,Eb,G	minor triad	0		false	false	Chorale	4.75	0.25
+H00061	42	0	5	4	5	19/4	1/4	3/4	c	i	i	C	C	C,Eb,G	minor triad	0		true	false	Chorale	4.75	0.25
+H00061	43	0	6	1	6	5/1	1/8	0/1	c	iiø2	ii/o2	D	C	C,D,F,Ab	half-diminished seventh chord	3		false	false	Chorale	5.0	0.125
+H00061	44	0	6	1.5	6	41/8	1/8	1/8	c	V65	V6/5	G	B	B,D,F,G	dominant seventh chord	1		false	false	Chorale	5.125	0.125
+H00061	45	0	6	2	6	21/4	1/8	1/4	c	i	i	C	C	C,Eb,G	minor triad	0		false	false	Chorale	5.25	0.125
+H00061	46	0	6	2.5	6	43/8	1/8	3/8	c	i6	i6	C	Eb	Eb,G,C	minor triad	1		false	false	Chorale	5.375	0.125
+H00061	47	0	6	3	6	11/2	1/2	1/2	c	V	V	G	G	G,B,D	major triad	0		false	true	Chorale	5.5	0.5
+H00061	48	1	6	1	6	5/1	1/8	0/1	c	iiø2	ii/o2	D	C	C,D,F,Ab	half-diminished seventh chord	3		false	false	Chorale	5.0	0.125
+H00061	49	1	6	1.5	6	41/8	1/8	1/8	c	V65	V6/5	G	B	B,D,F,G	dominant seventh chord	1		false	false	Chorale	5.125	0.125
+H00061	50	1	6	2	6	21/4	1/8	1/4	c	i	i	C	C	C,Eb,G	minor triad	0		false	false	Chorale	5.25	0.125
+H00061	51	1	6	2.5	6	43/8	1/8	3/8	c	i6	i6	C	Eb	Eb,G,C	minor triad	1		false	false	Chorale	5.375	0.125
+H00061	52	1	6	3	6	11/2	1/2	1/2	c	V	V	G	G	G,B,D	major triad	0		false	true	Chorale	5.5	0.5
+H00061	53	0	7	1	7	6/1	1/4	0/1	c	i	i	C	C	C,Eb,G	minor triad	0		false	false	Chorale	6.0	0.25
+H00061	54	0	7	1	7	6/1	1/4	0/1	Eb	vi	vi	C	C	C,Eb,G	minor triad	0		true	false	Chorale	6.0	0.25
+H00061	55	0	7	2	7	25/4	1/8	1/4	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	6.25	0.125
+H00061	56	0	7	2.5	7	51/8	1/8	3/8	Eb	V2	V2	Bb	Ab	Ab,Bb,D,F	dominant seventh chord	3		false	false	Chorale	6.375	0.125
+H00061	57	0	7	3	7	13/2	1/4	1/2	Eb	I6	I6	Eb	G	G,Bb,Eb	major triad	1		false	false	Chorale	6.5	0.25
+H00061	58	0	7	4	7	27/4	1/4	3/4	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	6.75	0.25
+H00061	59	0	8	1	8	7/1	1/8	0/1	Eb	IV6	IV6	Ab	C	C,Eb,Ab	major triad	1		false	false	Chorale	7.0	0.125
+H00061	60	0	8	1.5	8	57/8	1/8	1/8	Eb	viio6	viio6	D	F	F,Ab,D	diminished triad	1		false	false	Chorale	7.125	0.125
+H00061	61	0	8	2	8	29/4	1/8	1/4	Eb	viio	viio	D	D	D,F,Ab	diminished triad	0		false	false	Chorale	7.25	0.125
+H00061	62	0	8	2.5	8	59/8	1/8	3/8	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	7.375	0.125
+H00061	63	0	8	3	8	15/2	1/2	1/2	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	true	Chorale	7.5	0.5
+H00061	64	1	8	1	8	7/1	1/8	0/1	Eb	IV6	IV6	Ab	C	C,Eb,Ab	major triad	1		false	false	Chorale	7.0	0.125
+H00061	65	1	8	1.5	8	57/8	1/8	1/8	Eb	ii7	ii7	F	F	F,Ab,C,Eb	minor seventh chord	0		false	false	Chorale	7.125	0.125
+H00061	66	1	8	2	8	29/4	1/8	1/4	Eb	viio	viio	D	D	D,F,Ab	diminished triad	0		false	false	Chorale	7.25	0.125
+H00061	67	1	8	2.5	8	59/8	1/8	3/8	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	7.375	0.125
+H00061	68	1	8	3	8	15/2	1/2	1/2	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	true	Chorale	7.5	0.5
+H00061	69	0	9	1	9	8/1	1/4	0/1	Eb	vi	vi	C	C	C,Eb,G	minor triad	0		false	false	Chorale	8.0	0.25
+H00061	70	0	9	2	9	33/4	1/4	1/4	Eb	IV	IV	Ab	Ab	Ab,C,Eb	major triad	0		false	false	Chorale	8.25	0.25
+H00061	71	0	9	3	9	17/2	1/4	1/2	f	viio6	viio6	E	G	G,Bb,E	diminished triad	1		false	false	Chorale	8.5	0.25
+H00061	72	0	9	4	9	35/4	1/4	3/4	f	i	i	F	F	F,Ab,C	minor triad	0		false	false	Chorale	8.75	0.25
+H00061	73	0	10	1	10	9/1	1/8	0/1	f	iiø2	ii/o2	G	F	F,G,Bb,Db	half-diminished seventh chord	3		false	false	Chorale	9.0	0.125
+H00061	74	0	10	1.5	10	73/8	1/8	1/8	f	V65	V6/5	C	E	E,G,Bb,C	dominant seventh chord	1		false	false	Chorale	9.125	0.125
+H00061	75	0	10	2	10	37/4	1/4	1/4	f	i	i	F	F	F,Ab,C	minor triad	0		false	false	Chorale	9.25	0.25
+H00061	76	0	10	3	10	19/2	1/2	1/2	f	V	V	C	C	C,E,G	major triad	0		false	true	Chorale	9.5	0.5
+H00061	77	0	11	1	11	10/1	1/4	0/1	f	i	i	F	F	F,Ab,C	minor triad	0		false	false	Chorale	10.0	0.25
+H00061	78	0	11	2	11	41/4	1/8	1/4	f	i6	i6	F	Ab	Ab,C,F	minor triad	1		false	false	Chorale	10.25	0.125
+H00061	79	0	11	2	11	41/4	1/8	1/4	Eb	ii6	ii6	F	Ab	Ab,C,F	minor triad	1		true	false	Chorale	10.25	0.125
+H00061	80	0	11	2.5	11	83/8	1/8	3/8	Eb	V2	V2	Bb	Ab	Ab,Bb,D,F	dominant seventh chord	3		false	false	Chorale	10.375	0.125
+H00061	81	0	11	3	11	21/2	1/4	1/2	Eb	I6	I6	Eb	G	G,Bb,Eb	major triad	1		false	false	Chorale	10.5	0.25
+H00061	82	0	11	4	11	43/4	1/8	3/4	bb	VI	VI	Gb	Gb	Gb,Bb,Db	major triad	0		false	false	Chorale	10.75	0.125
+H00061	83	0	11	4.5	11	87/8	1/8	7/8	bb	iiø43	ii/o4/3	C	Gb	Gb,Bb,C,Eb	half-diminished seventh chord	2		false	false	Chorale	10.875	0.125
+H00061	84	0	12	1	12	11/1	1/4	0/1	bb	i64	i64	Bb	F	F,Bb,Db	minor triad	2		false	false	Chorale	11.0	0.25
+H00061	85	0	12	2	12	45/4	1/4	1/4	bb	V	V	F	F	F,A,C	major triad	0		false	false	Chorale	11.25	0.25
+H00061	86	0	12	3	12	23/2	1/2	1/2	bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	true	Chorale	11.5	0.5
+H00061	87	0	13	1	13	12/1	1/8	0/1	bb	I6	I6	Bb	D	D,F,Bb	major triad	1		false	false	Chorale	12.0	0.125
+H00061	88	0	13	1.5	13	97/8	1/8	1/8	bb	I	I	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	12.125	0.125
+H00061	89	0	13	1.5	13	97/8	1/8	1/8	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		true	false	Chorale	12.125	0.125
+H00061	90	0	13	2	13	49/4	1/4	1/4	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	12.25	0.25
+H00061	91	0	13	3	13	25/2	1/8	1/2	Eb	vi6	vi6	C	Eb	Eb,G,C	minor triad	1		false	false	Chorale	12.5	0.125
+H00061	92	0	13	3.5	13	101/8	1/8	5/8	Eb	vi	vi	C	C	C,Eb,G	minor triad	0		false	false	Chorale	12.625	0.125
+H00061	93	0	13	4	13	51/4	1/4	3/4	Eb	iii	iii	G	G	G,Bb,D	minor triad	0		false	false	Chorale	12.75	0.25
+H00061	94	0	14	1	14	13/1	1/8	0/1	Eb	IVmaj2	IVmaj2	Ab	G	G,Ab,C,Eb	major seventh chord	3		false	false	Chorale	13.0	0.125
+H00061	95	0	14	1.5	14	105/8	1/8	1/8	Eb	viio6	viio6	D	F	F,Ab,D	diminished triad	1		false	false	Chorale	13.125	0.125
+H00061	96	0	14	2	14	53/4	1/4	1/4	Eb	I6	I6	Eb	G	G,Bb,Eb	major triad	1		false	false	Chorale	13.25	0.25
+H00061	97	0	14	3	14	27/2	1/2	1/2	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	true	Chorale	13.5	0.5
+H00061	98	0	15	1	15	14/1	3/8	0/1	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	14.0	0.375
+H00061	99	0	15	2.5	15	115/8	1/8	3/8	Eb	V6	V6	Bb	D	D,F,Bb	major triad	1		false	false	Chorale	14.375	0.125
+H00061	100	0	15	3	15	29/2	1/8	1/2	Eb	IV6	IV6	Ab	C	C,Eb,Ab	major triad	1		false	false	Chorale	14.5	0.125
+H00061	101	0	15	3.5	15	117/8	1/8	5/8	Eb	viiø2	vii/o2	D	C	C,D,F,Ab	half-diminished seventh chord	3		false	false	Chorale	14.625	0.125
+H00061	102	0	15	4	15	59/4	1/8	3/4	Eb	I64	I64	Eb	Bb	Bb,Eb,G	major triad	2		false	false	Chorale	14.75	0.125
+H00061	103	0	15	4.5	15	119/8	1/8	7/8	Eb	ii65	ii6/5	F	Ab	Ab,C,Eb,F	minor seventh chord	1		false	false	Chorale	14.875	0.125
+H00061	104	0	16	1	16	15/1	3/8	0/1	Eb	V	V	Bb	Bb	Bb,D,F	major triad	0		false	false	Chorale	15.0	0.375
+H00061	105	0	16	2.5	16	123/8	1/8	3/8	Eb	V7	V7	Bb	Bb	Bb,D,F,Ab	dominant seventh chord	0		false	false	Chorale	15.375	0.125
+H00061	106	0	16	3	16	31/2	1/2	1/2	Eb	I	I	Eb	Eb	Eb,G,Bb	major triad	0		false	false	Chorale	15.5	0.5

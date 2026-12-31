@@ -1,0 +1,45 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00160	0	0	0	4	0	0/1	1/4	0/1	C	V	V	G	G	G,B,D	major triad	0		false	false		0.0	0.25
+H00160	1	0	1	1	1	1/4	1/4	0/1	C	iii	iii	E	E	E,G,B	minor triad	0		false	false		0.25	0.25
+H00160	2	0	1	2	1	1/2	1/4	1/4	C	I	I	C	C	C,E,G	major triad	0		false	false		0.5	0.25
+H00160	3	0	1	3	1	3/4	1/4	1/2	C	IV	IV	F	F	F,A,C	major triad	0		false	false		0.75	0.25
+H00160	4	0	1	4	1	1/1	1/4	3/4	C	I6	I6	C	E	E,G,C	major triad	1		false	false		1.0	0.25
+H00160	5	0	2	1	2	5/4	1/4	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false		1.25	0.25
+H00160	6	0	2	2	2	3/2	1/4	1/4	a	viio7	viio7	G#	G#	G#,B,D,F	diminished seventh chord	0		false	false		1.5	0.25
+H00160	7	0	2	3	2	7/4	1/2	1/2	a	i	i	A	A	A,C,E	minor triad	0		false	true		1.75	0.5
+H00160	8	0	3	1	3	9/4	1/4	0/1	G	vi	vi	E	E	E,G,B	minor triad	0		false	false		2.25	0.25
+H00160	9	0	3	2	3	5/2	1/4	1/4	G	I6	I6	G	B	B,D,G	major triad	1		false	false		2.5	0.25
+H00160	10	0	3	3	3	11/4	1/4	1/2	G	IV	IV	C	C	C,E,G	major triad	0		false	false		2.75	0.25
+H00160	11	0	3	4	3	3/1	1/4	3/4	G	V	V	D	D	D,F#,A	major triad	0		false	false		3.0	0.25
+H00160	12	0	4	1	4	13/4	1/4	0/1	G	I	I	G	G	G,B,D	major triad	0		false	false		3.25	0.25
+H00160	13	0	4	2	4	7/2	1/4	1/4	G	V	V	D	D	D,F#,A	major triad	0		false	false		3.5	0.25
+H00160	14	0	4	3	4	15/4	1/4	1/2	G	I	I	G	G	G,B,D	major triad	0		false	true		3.75	0.25
+H00160	15	0	4	4	4	4/1	1/4	3/4	G	vi	vi	E	E	E,G,B	minor triad	0		false	false		4.0	0.25
+H00160	16	0	5	1	5	17/4	1/8	0/1	G	ii	ii	A	A	A,C,E	minor triad	0		false	false		4.25	0.125
+H00160	17	0	5	1.5	5	35/8	1/8	1/8	G	viio6	viio6	F#	A	A,C,F#	diminished triad	1		false	false		4.375	0.125
+H00160	18	0	5	2	5	9/2	1/4	1/4	G	I	I	G	G	G,B,D	major triad	0		false	false		4.5	0.25
+H00160	19	0	5	3	5	19/4	1/4	1/2	G	I6	I6	G	B	B,D,G	major triad	1		false	false		4.75	0.25
+H00160	20	0	5	4	5	5/1	1/8	3/4	G	V	V	D	D	D,F#,A	major triad	0		false	false		5.0	0.125
+H00160	21	0	5	4.5	5	41/8	1/8	7/8	G	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false		5.125	0.125
+H00160	22	0	6	1	6	21/4	1/4	0/1	G	vi6	vi6	E	G	G,B,E	minor triad	1		false	false		5.25	0.25
+H00160	23	0	6	1	6	21/4	1/4	0/1	D	ii6	ii6	E	G	G,B,E	minor triad	1		true	false		5.25	0.25
+H00160	24	0	6	2	6	11/2	1/8	1/4	D	V	V	A	A	A,C#,E	major triad	0		false	false		5.5	0.125
+H00160	25	0	6	2.5	6	45/8	1/8	3/8	D	V7	V7	A	A	A,C#,E,G	dominant seventh chord	0		false	false		5.625	0.125
+H00160	26	0	6	3	6	23/4	1/4	1/2	D	I	I	D	D	D,F#,A	major triad	0		false	true		5.75	0.25
+H00160	27	0	6	4	6	6/1	1/4	3/4	D	I	I	D	D	D,F#,A	major triad	0		false	false		6.0	0.25
+H00160	28	0	7	1	7	25/4	1/4	0/1	D	I6	I6	D	F#	F#,A,D	major triad	1		false	false		6.25	0.25
+H00160	29	0	7	2	7	13/2	1/8	1/4	D	V	V	A	A	A,C#,E	major triad	0		false	false		6.5	0.125
+H00160	30	0	7	2.5	7	53/8	1/8	3/8	D	V7	V7	A	A	A,C#,E,G	dominant seventh chord	0		false	false		6.625	0.125
+H00160	31	0	7	3	7	27/4	1/4	1/2	a	IV2	IV2	D	C	C,D,F#,A	dominant seventh chord	3		false	false		6.75	0.25
+H00160	32	0	7	4	7	7/1	1/4	3/4	a	viio6	viio6	G#	B	B,D,G#	diminished triad	1		false	false		7.0	0.25
+H00160	33	0	8	1	8	29/4	1/4	0/1	a	i	i	A	A	A,C,E	minor triad	0		false	false		7.25	0.25
+H00160	34	0	8	2	8	15/2	1/4	1/4	a	IV6/III	IV6/III	F	A	A,C,F	major triad	1	III	false	false		7.5	0.25
+H00160	35	0	8	3	8	31/4	1/8	1/2	a	III	III	C	C	C,E,G	major triad	0		false	false		7.75	0.125
+H00160	36	0	8	3	8	31/4	1/8	1/2	G	IV	IV	C	C	C,E,G	major triad	0		true	false		7.75	0.125
+H00160	37	0	8	3.5	8	63/8	1/8	5/8	G	viio64	viio64	F#	C	C,F#,A	diminished triad	2		false	false		7.875	0.125
+H00160	38	0	8	4	8	8/1	1/4	3/4	G	I6	I6	G	B	B,D,G	major triad	1		false	false		8.0	0.25
+H00160	39	0	9	1	9	33/4	1/2	0/1	G	v	v	D	D	D,F,A	minor triad	0		false	false		8.25	0.5
+H00160	40	0	9	3	9	35/4	1/4	1/2	G	vi	vi	E	E	E,G,B	minor triad	0		false	false		8.75	0.25
+H00160	41	0	9	4	9	9/1	1/4	3/4	G	IV	IV	C	C	C,E,G	major triad	0		false	false		9.0	0.25
+H00160	42	0	10	1	10	37/4	1/4	0/1	G	IV64	IV64	C	G	G,C,E	major triad	2		false	false		9.25	0.25
+H00160	43	0	10	2	10	19/2	3/4	1/4	G	I	I	G	G	G,B,D	major triad	0		false	true		9.5	0.75

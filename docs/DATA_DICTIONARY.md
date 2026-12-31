@@ -118,6 +118,68 @@ Times are exact rationals in whole-note units (`"3/8"`); the `_float` columns ar
 `data/derived/voices_musicxml/<transcription>.mxl` is a compressed MusicXML rendering of each open
 event table, with one part per voice.
 
+## Harmony (`data/harmony/`)
+
+Roman-numeral analyses by named analysts, placed on the timeline of one transcription. How they were
+matched and checked: `docs/phase1/11-harmony-layer.md`.
+
+### `<harmony id>.tsv`: one row per chord
+
+To join with an event table, take the row's `onset` and `duration` and the notes of the
+`reference_transcription` (see `index.csv`) that sound in that span. Use `variant = 0` for one continuous
+reading.
+
+| Column | Meaning |
+|---|---|
+| `harmony_id` | Analysis identifier, `H00001` form |
+| `seq` | Row number in the file |
+| `variant` | 0 = the analyst's main reading; 1, 2, ... = alternative readings of that bar |
+| `measure`, `beat` | Bar and beat as the analyst wrote them (compound metres count dotted beats) |
+| `measure_index` | Bar index in the reference transcription's event table |
+| `onset`, `duration` | Start and length in whole notes on the reference transcription's timeline. Empty if there is no score |
+| `metric_position` | Offset within that bar |
+| `key` | Key in force: capital = major, lower case = minor (`Bb`, `f#`) |
+| `numeral` | Roman numeral in one spelling (`viiø7`, `V65`) |
+| `numeral_as_written` | The analyst's own spelling (`vii/o7`, `V6/5`) |
+| `root`, `bass`, `chord_tones` | Note names of the chord, from bass upwards |
+| `quality` | Chord type as named by music21 |
+| `inversion` | 0 = root position |
+| `applied_to` | For applied chords, the degree they point to (`V` in `V7/V`) |
+| `is_pivot` | `true` if this row rereads the chord just before it in the new key (same onset, both rows kept) |
+| `phrase_end` | `true` if the analyst marked a phrase end or repeat after this chord |
+| `form` | The analyst's form label in force, if any |
+| `onset_float`, `duration_float` | Decimals of `onset` and `duration` |
+
+### `index.csv`: one row per analysis
+
+| Column | Meaning |
+|---|---|
+| `harmony_id`, `movement_id`, `bwv`, `title` | The analysis and the movement it belongs to (empty if the movement has no score) |
+| `source`, `tier`, `licence`, `attribution` | Source, tier, licence and the credit to give when reusing it |
+| `analyst`, `proofreader` | As named in the file |
+| `raw_path` | The original RomanText file |
+| `reference_transcription` | Transcription whose timeline the onsets use |
+| `status` | `aligned`, `check` (placement not confirmed) or `no_score` |
+| `method` | `bar-numbers` (placed by printed bar number) or `realigned` (bar numbers differ from our edition) |
+| `note_value_scale` | Factor from the analyst's note values to the score's |
+| `chord_fit` | Share of sounding note time that belongs to the chords. Passing and neighbour notes keep it under 1 |
+| `weak_bars` | Bars where under half of the sounding notes fit the chords |
+| `problems` | Chords that could not be placed |
+| `chords`, `alternative_chords` | Rows with `variant` 0 and above 0 |
+| `keys` | Sequence of keys in the main reading |
+| `parse_warnings` | Lines of the file that are not RomanText |
+
+### `alignments.csv`: one row per analysis and open transcription of the movement
+
+| Column | Meaning |
+|---|---|
+| `harmony_id`, `transcription`, `source` | The pair compared |
+| `is_reference` | `true` for the reference transcription |
+| `onset_offset` | Add this to the harmony onsets to match this transcription |
+| `transposition` | Semitones to move the chords up for this transcription |
+| `chord_fit` | Fit after both. 0 = the two overlap too little to compare |
+| `usable` | `true` if the fit is within 3 points of the reference: the onsets can be used there |
+
 ## Raw files and manifests
 
 `data/raw/<source_id>/<commit>/...` holds original files, unchanged. Each has a row in

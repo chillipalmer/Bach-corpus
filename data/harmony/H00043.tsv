@@ -1,0 +1,50 @@
+harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
+H00043	0	0	1	1	1	0/1	1/1	0/1	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	0.0	1.0
+H00043	1	0	2	1	2	1/1	1/4	0/1	E	IV	IV	A	A	A,C#,E	major triad	0		false	false	chorale	1.0	0.25
+H00043	2	0	2	2	2	5/4	1/4	1/4	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	1.25	0.25
+H00043	3	0	2	3	2	3/2	1/4	1/2	E	ii	ii	F#	F#	F#,A,C#	minor triad	0		false	false	chorale	1.5	0.25
+H00043	4	0	2	4	2	7/4	1/4	3/4	E	V65	V6/5	B	D#	D#,F#,A,B	dominant seventh chord	1		false	false	chorale	1.75	0.25
+H00043	5	0	3	1	3	2/1	1/4	0/1	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	2.0	0.25
+H00043	6	0	3	2	3	9/4	1/4	1/4	E	V	V	B	B	B,D#,F#	major triad	0		false	false	chorale	2.25	0.25
+H00043	7	0	3	3	3	5/2	1/2	1/2	E	V6	V6	B	D#	D#,F#,B	major triad	1		false	true	chorale	2.5	0.5
+H00043	8	0	4	1	4	3/1	1/4	0/1	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	3.0	0.25
+H00043	9	0	4	1	4	3/1	1/4	0/1	B	IV	IV	E	E	E,G#,B	major triad	0		true	false	chorale	3.0	0.25
+H00043	10	0	4	2	4	13/4	1/4	1/4	B	ii6	ii6	C#	E	E,G#,C#	minor triad	1		false	false	chorale	3.25	0.25
+H00043	11	0	4	3	4	7/2	1/4	1/2	B	V2	V2	F#	E	E,F#,A#,C#	dominant seventh chord	3		false	false	chorale	3.5	0.25
+H00043	12	0	4	4	4	15/4	1/4	3/4	B	I	I	B	B	B,D#,F#	major triad	0		false	false	chorale	3.75	0.25
+H00043	13	0	5	1	5	4/1	1/2	0/1	B	V	V	F#	F#	F#,A#,C#	major triad	0		false	false	chorale	4.0	0.5
+H00043	14	0	5	3	5	9/2	1/1	1/2	B	I	I	B	B	B,D#,F#	major triad	0		false	true	chorale	4.5	1.0
+H00043	15	0	6	3	6	11/2	1/4	1/2	c#	iv	iv	F#	F#	F#,A,C#	minor triad	0		false	false	chorale	5.5	0.25
+H00043	16	0	6	4	6	23/4	1/4	3/4	c#	i	i	C#	C#	C#,E,G#	minor triad	0		false	false	chorale	5.75	0.25
+H00043	17	0	7	1	7	6/1	3/8	0/1	c#	i6	i6	C#	E	E,G#,C#	minor triad	1		false	false	chorale	6.0	0.375
+H00043	18	0	7	2.5	7	51/8	1/8	3/8	c#	iio6	iio6	D#	F#	F#,A,D#	diminished triad	1		false	false	chorale	6.375	0.125
+H00043	19	0	7	3	7	13/2	3/8	1/2	c#	V	V	G#	G#	G#,B#,D#	major triad	0		false	true	chorale	6.5	0.375
+H00043	20	0	7	4.5	7	55/8	1/8	7/8	c#	V2	V2	G#	F#	F#,G#,B#,D#	dominant seventh chord	3		false	false	chorale	6.875	0.125
+H00043	21	0	8	1	8	7/1	1/2	0/1	c#	i6	i6	C#	E	E,G#,C#	minor triad	1		false	false	chorale	7.0	0.5
+H00043	22	0	8	1	8	7/1	1/2	0/1	B	ii6	ii6	C#	E	E,G#,C#	minor triad	1		true	false	chorale	7.0	0.5
+H00043	23	0	8	3	8	15/2	1/4	1/2	B	V2	V2	F#	E	E,F#,A#,C#	dominant seventh chord	3		false	false	chorale	7.5	0.25
+H00043	24	0	8	4	8	31/4	1/4	3/4	B	I6	I6	B	D#	D#,F#,B	major triad	1		false	false	chorale	7.75	0.25
+H00043	25	0	9	1	9	8/1	1/2	0/1	B	V	V	F#	F#	F#,A#,C#	major triad	0		false	false	chorale	8.0	0.5
+H00043	26	0	9	3	9	17/2	3/8	1/2	B	I	I	B	B	B,D#,F#	major triad	0		false	true	chorale	8.5	0.375
+H00043	27	0	9	4.5	9	71/8	1/8	7/8	B	V43	V4/3	F#	C#	C#,E,F#,A#	dominant seventh chord	2		false	false	chorale	8.875	0.125
+H00043	28	0	10	1	10	9/1	1/4	0/1	B	I6	I6	B	D#	D#,F#,B	major triad	1		false	false	chorale	9.0	0.25
+H00043	29	0	10	2	10	37/4	1/4	1/4	B	I	I	B	B	B,D#,F#	major triad	0		false	false	chorale	9.25	0.25
+H00043	30	0	10	3	10	19/2	1/4	1/2	B	IV	IV	E	E	E,G#,B	major triad	0		false	false	chorale	9.5	0.25
+H00043	31	0	10	4	10	39/4	1/4	3/4	B	ii	ii	C#	C#	C#,E,G#	minor triad	0		false	false	chorale	9.75	0.25
+H00043	32	0	10	4	10	39/4	1/4	3/4	c#	i	i	C#	C#	C#,E,G#	minor triad	0		true	false	chorale	9.75	0.25
+H00043	33	0	11	1	11	10/1	1/4	0/1	c#	V	V	G#	G#	G#,B#,D#	major triad	0		false	false	chorale	10.0	0.25
+H00043	34	0	11	2	11	41/4	1/4	1/4	c#	viio7/V	viio7/V	F##	F##	F##,A#,C#,E	diminished seventh chord	0	V	false	false	chorale	10.25	0.25
+H00043	35	0	11	3	11	21/2	1/2	1/2	c#	V	V	G#	G#	G#,B#,D#	major triad	0		false	false	chorale	10.5	0.5
+H00043	36	0	12	1	12	11/1	7/8	0/1	c#	i	i	C#	C#	C#,E,G#	minor triad	0		false	true	chorale	11.0	0.875
+H00043	37	0	12	4.5	12	95/8	1/8	7/8	A	V65	V6/5	E	G#	G#,B,D,E	dominant seventh chord	1		false	false	chorale	11.875	0.125
+H00043	38	0	13	1	13	12/1	1/4	0/1	A	I	I	A	A	A,C#,E	major triad	0		false	false	chorale	12.0	0.25
+H00043	39	0	13	2	13	49/4	1/4	1/4	E	vi	vi	C#	C#	C#,E,G#	minor triad	0		false	false	chorale	12.25	0.25
+H00043	40	0	13	3	13	25/2	1/4	1/2	E	I6	I6	E	G#	G#,B,E	major triad	1		false	false	chorale	12.5	0.25
+H00043	41	0	13	4	13	51/4	1/8	3/4	E	V6	V6	B	D#	D#,F#,B	major triad	1		false	false	chorale	12.75	0.125
+H00043	42	0	13	4.5	13	103/8	1/8	7/8	E	V65	V6/5	B	D#	D#,F#,A,B	dominant seventh chord	1		false	false	chorale	12.875	0.125
+H00043	43	0	14	1	14	13/1	1/4	0/1	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	13.0	0.25
+H00043	44	0	14	2	14	53/4	1/4	1/4	E	iv	iv	A	A	A,C,E	minor triad	0		false	false	chorale	13.25	0.25
+H00043	45	0	14	3	14	27/2	1/4	1/2	E	V2	V2	B	A	A,B,D#,F#	dominant seventh chord	3		false	false	chorale	13.5	0.25
+H00043	46	0	14	4	14	55/4	1/4	3/4	E	viio7/V	viio7/V	A#	A#	A#,C#,E,G	diminished seventh chord	0	V	false	false	chorale	13.75	0.25
+H00043	47	0	15	1	15	14/1	1/2	0/1	E	V	V	B	B	B,D#,F#	major triad	0		false	false	chorale	14.0	0.5
+H00043	48	0	15	3	15	29/2	1/2	1/2	E	I	I	E	E	E,G#,B	major triad	0		false	false	chorale	14.5	0.5

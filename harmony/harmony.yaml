@@ -1,0 +1,3551 @@
+# Written by scripts/harmony/make_harmony_config.py. Do not edit by hand.
+version: 1
+sources:
+  wir_gotham:
+    url: https://github.com/MarkGotham/When-in-Rome
+    commit: 1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35
+    tier: open_core
+    licence: CC BY-SA 4.0
+    attribution: When in Rome (Mark Gotham and colleagues), https://github.com/MarkGotham/When-in-Rome
+  wir_bcmh:
+    url: https://github.com/MarkGotham/When-in-Rome
+    commit: 1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35
+    tier: open_core
+    licence: CC BY 4.0 (BCMH); RomanText conversion CC BY-SA 4.0 (When in Rome)
+    attribution: Bach Chorales Melody-Harmony Corpus (Sears, Verbeten & Percival 2023, doi:10.1037/xhp0001103), converted
+      to RomanText by Néstor Nápoles López for When in Rome
+  wir_tymoczko:
+    url: https://github.com/MarkGotham/When-in-Rome
+    commit: 1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35
+    tier: open_core
+    licence: CC BY-SA 4.0 (as part of When in Rome; the analysts state no separate licence)
+    attribution: Analyses by Dmitri Tymoczko and colleagues (analyst named per file), published in When in Rome, https://github.com/MarkGotham/When-in-Rome
+analyses:
+- id: H00001
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/001/analysis.txt
+  movement_id: W00066.V1.M01
+  bwv: '269'
+  title: Chorale 1
+  reference: T000169
+- id: H01001
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/001/analysis_BCMH.txt
+  movement_id: W00066.V1.M01
+  bwv: '269'
+  title: Chorale 1
+  reference: T000169
+- id: H00002
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/002/analysis.txt
+  movement_id: W00067.V1.M01
+  bwv: '347'
+  title: Chorale 2
+  reference: T000170
+- id: H01002
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/002/analysis_BCMH.txt
+  movement_id: W00067.V1.M01
+  bwv: '347'
+  title: Chorale 2
+  reference: T000170
+- id: H00003
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/003/analysis.txt
+  movement_id: W00001.V1.M01
+  bwv: '153.1'
+  title: Chorale 3
+  reference: T000171
+- id: H01003
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/003/analysis_BCMH.txt
+  movement_id: W00001.V1.M01
+  bwv: '153.1'
+  title: Chorale 3
+  reference: T000171
+- id: H00004
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/004/analysis.txt
+  movement_id: W00068.V1.M06
+  bwv: '86'
+  title: Chorale 4
+  reference: T000172
+- id: H01004
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/004/analysis_BCMH.txt
+  movement_id: W00068.V1.M06
+  bwv: '86'
+  title: Chorale 4
+  reference: T000172
+- id: H00005
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/005/analysis.txt
+  movement_id: W00069.V1.M01
+  bwv: '267'
+  title: Chorale 5
+  reference: T000173
+- id: H01005
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/005/analysis_BCMH.txt
+  movement_id: W00069.V1.M01
+  bwv: '267'
+  title: Chorale 5
+  reference: T000173
+- id: H00006
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/006/analysis.txt
+  movement_id: W00070.V1.M01
+  bwv: '281'
+  title: Chorale 6
+  reference: T000174
+- id: H01006
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/006/analysis_BCMH.txt
+  movement_id: W00070.V1.M01
+  bwv: '281'
+  title: Chorale 6
+  reference: T000174
+- id: H00007
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/007/analysis.txt
+  movement_id: W00071.V1.M07
+  bwv: '17'
+  title: Chorale 7
+  reference: T000175
+- id: H01007
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/007/analysis_BCMH.txt
+  movement_id: W00071.V1.M07
+  bwv: '17'
+  title: Chorale 7
+  reference: T000175
+- id: H00008
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/008/analysis.txt
+  movement_id: W00072.V1.M08
+  bwv: '40'
+  title: Chorale 8
+  reference: T000176
+- id: H01008
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/008/analysis_BCMH.txt
+  movement_id: W00072.V1.M08
+  bwv: '40'
+  title: Chorale 8
+  reference: T000176
+- id: H00009
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/009/analysis.txt
+  movement_id: W00073.V1.M12
+  bwv: '248.12'
+  title: Chorale 9
+  reference: T000177
+- id: H01009
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/009/analysis_BCMH.txt
+  movement_id: W00073.V1.M12
+  bwv: '248.12'
+  title: Chorale 9
+  reference: T000177
+- id: H00010
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/010/analysis.txt
+  movement_id: W00074.V1.M06
+  bwv: '38'
+  title: Chorale 10
+  reference: T000178
+- id: H01010
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/010/analysis_BCMH.txt
+  movement_id: W00074.V1.M06
+  bwv: '38'
+  title: Chorale 10
+  reference: T000178
+- id: H00011
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/011/analysis.txt
+  movement_id: W00075.V1.M06
+  bwv: '41'
+  title: Chorale 11
+  reference: T000179
+- id: H01011
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/011/analysis_BCMH.txt
+  movement_id: W00075.V1.M06
+  bwv: '41'
+  title: Chorale 11
+  reference: T000179
+- id: H00012
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/012/analysis.txt
+  movement_id: W00076.V1.M02
+  bwv: '65'
+  title: Chorale 12
+  reference: T000180
+- id: H01012
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/012/analysis_BCMH.txt
+  movement_id: W00076.V1.M02
+  bwv: '65'
+  title: Chorale 12
+  reference: T000180
+- id: H00013
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/013/analysis.txt
+  movement_id: W00077.V1.M06
+  bwv: '33'
+  title: Chorale 13
+  reference: T000181
+- id: H01013
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/013/analysis_BCMH.txt
+  movement_id: W00077.V1.M06
+  bwv: '33'
+  title: Chorale 13
+  reference: T000181
+- id: H00014
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/014/analysis.txt
+  movement_id: W00078.V1.M05
+  bwv: '185'
+  title: Chorale 14
+  reference: T000182
+- id: H01014
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/014/analysis_BCMH.txt
+  movement_id: W00078.V1.M05
+  bwv: '185'
+  title: Chorale 14
+  reference: T000182
+- id: H00015
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/015/analysis.txt
+  movement_id: W00079.V1.M01
+  bwv: '277'
+  title: Chorale 15
+  reference: T000183
+- id: H01015
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/015/analysis_BCMH.txt
+  movement_id: W00079.V1.M01
+  bwv: '277'
+  title: Chorale 15
+  reference: T000183
+- id: H00016
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/016/analysis.txt
+  movement_id: W00080.V1.M01
+  bwv: '311'
+  title: Chorale 16
+  reference: T000184
+- id: H01016
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/016/analysis_BCMH.txt
+  movement_id: W00080.V1.M01
+  bwv: '311'
+  title: Chorale 16
+  reference: T000184
+- id: H00017
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/017/analysis.txt
+  movement_id: W00081.V1.M05
+  bwv: '145'
+  title: Chorale 17
+  reference: T000185
+- id: H01017
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/017/analysis_BCMH.txt
+  movement_id: W00081.V1.M05
+  bwv: '145'
+  title: Chorale 17
+  reference: T000185
+- id: H00018
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/018/analysis.txt
+  movement_id: W00082.V1.M01
+  bwv: '318'
+  title: Chorale 18
+  reference: T000186
+- id: H01018
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/018/analysis_BCMH.txt
+  movement_id: W00082.V1.M01
+  bwv: '318'
+  title: Chorale 18
+  reference: T000186
+- id: H00019
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/019/analysis.txt
+  movement_id: W00083.V1.M01
+  bwv: '351'
+  title: Chorale 19
+  reference: T000187
+- id: H01019
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/019/analysis_BCMH.txt
+  movement_id: W00083.V1.M01
+  bwv: '351'
+  title: Chorale 19
+  reference: T000187
+- id: H00020
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/020/analysis.txt
+  movement_id: W00084.V1.M01
+  bwv: '302'
+  title: Chorale 20
+  reference: T000188
+- id: H01020
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/020/analysis_BCMH.txt
+  movement_id: W00084.V1.M01
+  bwv: '302'
+  title: Chorale 20
+  reference: T000188
+- id: H00021
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/021/analysis.txt
+  movement_id: W00001.V1.M05
+  bwv: '153.5'
+  title: Chorale 21
+  reference: T000001
+- id: H01021
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/021/analysis_BCMH.txt
+  movement_id: W00001.V1.M05
+  bwv: '153.5'
+  title: Chorale 21
+  reference: T000001
+- id: H00022
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/022/analysis.txt
+  movement_id: W00002.V1.M07
+  bwv: '180.7'
+  title: Chorale 22
+  reference: T000005
+- id: H01022
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/022/analysis_BCMH.txt
+  movement_id: W00002.V1.M07
+  bwv: '180.7'
+  title: Chorale 22
+  reference: T000005
+- id: H00023
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/023/analysis.txt
+  movement_id: W00085.V1.M06
+  bwv: '28'
+  title: Chorale 23
+  reference: T000189
+- id: H01023
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/023/analysis_BCMH.txt
+  movement_id: W00085.V1.M06
+  bwv: '28'
+  title: Chorale 23
+  reference: T000189
+- id: H00024
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/024/analysis.txt
+  movement_id: W00086.V1.M01
+  bwv: '415'
+  title: Chorale 24
+  reference: T000190
+- id: H01024
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/024/analysis_BCMH.txt
+  movement_id: W00086.V1.M01
+  bwv: '415'
+  title: Chorale 24
+  reference: T000190
+- id: H00025
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/025/analysis.txt
+  movement_id: W00087.V1.M06
+  bwv: '148.6'
+  title: Chorale 25
+  reference: T000191
+- id: H01025
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/025/analysis_BCMH.txt
+  movement_id: W00087.V1.M06
+  bwv: '148.6'
+  title: Chorale 25
+  reference: T000191
+- id: H00026
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/026/analysis.txt
+  movement_id: W00088.V1.M07
+  bwv: '20'
+  title: Chorale 26
+  reference: T000192
+- id: H01026
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/026/analysis_BCMH.txt
+  movement_id: W00088.V1.M07
+  bwv: '20'
+  title: Chorale 26
+  reference: T000192
+- id: H00027
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/027/analysis.txt
+  movement_id: W00089.V1.M01
+  bwv: '308'
+  title: Chorale 27
+  reference: T000193
+- id: H01027
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/027/analysis_BCMH.txt
+  movement_id: W00089.V1.M01
+  bwv: '308'
+  title: Chorale 27
+  reference: T000193
+- id: H00028
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/028/analysis.txt
+  movement_id: W00090.V1.M08
+  bwv: '36'
+  title: Chorale 28
+  reference: T000194
+- id: H01028
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/028/analysis_BCMH.txt
+  movement_id: W00090.V1.M08
+  bwv: '36'
+  title: Chorale 28
+  reference: T000194
+- id: H00029
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/029/analysis.txt
+  movement_id: W00091.V1.M06
+  bwv: '32'
+  title: Chorale 29
+  reference: T000195
+- id: H01029
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/029/analysis_BCMH.txt
+  movement_id: W00091.V1.M06
+  bwv: '32'
+  title: Chorale 29
+  reference: T000195
+- id: H00030
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/030/analysis.txt
+  movement_id: W00092.V1.M01
+  bwv: '363'
+  title: Chorale 30
+  reference: T000196
+- id: H01030
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/030/analysis_BCMH.txt
+  movement_id: W00092.V1.M01
+  bwv: '363'
+  title: Chorale 30
+  reference: T000196
+- id: H00031
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/031/analysis.txt
+  movement_id: W00093.V1.M01
+  bwv: '256'
+  title: Chorale 31
+  reference: T000197
+- id: H01031
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/031/analysis_BCMH.txt
+  movement_id: W00093.V1.M01
+  bwv: '256'
+  title: Chorale 31
+  reference: T000197
+- id: H00032
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/032/analysis.txt
+  movement_id: W00003.V1.M01
+  bwv: '386'
+  title: Chorale 32
+  reference: T000009
+- id: H01032
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/032/analysis_BCMH.txt
+  movement_id: W00003.V1.M01
+  bwv: '386'
+  title: Chorale 32
+  reference: T000009
+- id: H00033
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/033/analysis.txt
+  movement_id: W00094.V1.M01
+  bwv: '330'
+  title: Chorale 33
+  reference: T000198
+- id: H01033
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/033/analysis_BCMH.txt
+  movement_id: W00094.V1.M01
+  bwv: '330'
+  title: Chorale 33
+  reference: T000198
+- id: H00034
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/034/analysis.txt
+  movement_id: W00095.V1.M01
+  bwv: '305'
+  title: Chorale 34
+  reference: T000199
+- id: H01034
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/034/analysis_BCMH.txt
+  movement_id: W00095.V1.M01
+  bwv: '305'
+  title: Chorale 34
+  reference: T000199
+- id: H00035
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/035/analysis.txt
+  movement_id: W00073.V1.M53
+  bwv: '248.53'
+  title: Chorale 35
+  reference: T000200
+- id: H01035
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/035/analysis_BCMH.txt
+  movement_id: W00073.V1.M53
+  bwv: '248.53'
+  title: Chorale 35
+  reference: T000200
+- id: H00036
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/036/analysis.txt
+  movement_id: W00096.V1.M01
+  bwv: '385'
+  title: Chorale 36
+  reference: T000201
+- id: H01036
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/036/analysis_BCMH.txt
+  movement_id: W00096.V1.M01
+  bwv: '385'
+  title: Chorale 36
+  reference: T000201
+- id: H00037
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/037/analysis.txt
+  movement_id: W00097.V1.M01
+  bwv: '352'
+  title: Chorale 37
+  reference: T000202
+- id: H01037
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/037/analysis_BCMH.txt
+  movement_id: W00097.V1.M01
+  bwv: '352'
+  title: Chorale 37
+  reference: T000202
+- id: H00038
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/038/analysis.txt
+  movement_id: W00004.V1.M06
+  bwv: '115.6'
+  title: Chorale 38
+  reference: T000013
+- id: H01038
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/038/analysis_BCMH.txt
+  movement_id: W00004.V1.M06
+  bwv: '115.6'
+  title: Chorale 38
+  reference: T000013
+- id: H00039
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/039/analysis.txt
+  movement_id: W00098.V1.M01
+  bwv: '259'
+  title: Chorale 39
+  reference: T000203
+- id: H01039
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/039/analysis_BCMH.txt
+  movement_id: W00098.V1.M01
+  bwv: '259'
+  title: Chorale 39
+  reference: T000203
+- id: H00040
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/040/analysis.txt
+  movement_id: W00005.V1.M01
+  bwv: '255'
+  title: Chorale 40
+  reference: T000017
+- id: H01040
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/040/analysis_BCMH.txt
+  movement_id: W00005.V1.M01
+  bwv: '255'
+  title: Chorale 40
+  reference: T000017
+- id: H00041
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/041/analysis.txt
+  movement_id: W00076.V1.M07
+  bwv: '65'
+  title: Chorale 41
+  reference: T000204
+- id: H01041
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/041/analysis_BCMH.txt
+  movement_id: W00076.V1.M07
+  bwv: '65'
+  title: Chorale 41
+  reference: T000204
+- id: H00042
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/042/analysis.txt
+  movement_id: W00099.V1.M07
+  bwv: '67'
+  title: Chorale 42
+  reference: T000205
+- id: H01042
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/042/analysis_BCMH.txt
+  movement_id: W00099.V1.M07
+  bwv: '67'
+  title: Chorale 42
+  reference: T000205
+- id: H00043
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/043/analysis.txt
+  movement_id: W00100.V1.M06
+  bwv: '8'
+  title: Chorale 43
+  reference: T000206
+- id: H01043
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/043/analysis_BCMH.txt
+  movement_id: W00100.V1.M06
+  bwv: '8'
+  title: Chorale 43
+  reference: T000206
+- id: H00044
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/044/analysis.txt
+  movement_id: W00101.V1.M01
+  bwv: '377'
+  title: Chorale 44
+  reference: T000207
+- id: H01044
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/044/analysis_BCMH.txt
+  movement_id: W00101.V1.M01
+  bwv: '377'
+  title: Chorale 44
+  reference: T000207
+- id: H00045
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/045/analysis.txt
+  movement_id: W00102.V1.M06
+  bwv: '108'
+  title: Chorale 45
+  reference: T000208
+- id: H01045
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/045/analysis_BCMH.txt
+  movement_id: W00102.V1.M06
+  bwv: '108'
+  title: Chorale 45
+  reference: T000208
+- id: H00046
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/046/analysis.txt
+  movement_id: W00073.V1.M09
+  bwv: '248.9'
+  title: Chorale 46
+  reference: T000209
+- id: H01046
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/046/analysis_BCMH.txt
+  movement_id: W00073.V1.M09
+  bwv: '248.9'
+  title: Chorale 46
+  reference: T000209
+- id: H00047
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/047/analysis.txt
+  movement_id: W00103.V1.M05
+  bwv: '245'
+  title: Chorale 47
+  reference: T000210
+- id: H01047
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/047/analysis_BCMH.txt
+  movement_id: W00103.V1.M05
+  bwv: '245'
+  title: Chorale 47
+  reference: T000210
+- id: H00048
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/048/analysis.txt
+  movement_id: W00104.V1.M06
+  bwv: '26'
+  title: Chorale 48
+  reference: T000211
+- id: H01048
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/048/analysis_BCMH.txt
+  movement_id: W00104.V1.M06
+  bwv: '26'
+  title: Chorale 48
+  reference: T000211
+- id: H00049
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/049/analysis.txt
+  movement_id: W00105.V1.M01
+  bwv: '382'
+  title: Chorale 49
+  reference: T000212
+- id: H01049
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/049/analysis_BCMH.txt
+  movement_id: W00105.V1.M01
+  bwv: '382'
+  title: Chorale 49
+  reference: T000212
+- id: H00050
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/050/analysis.txt
+  movement_id: W00106.V1.M37
+  bwv: '244'
+  title: Chorale 50
+  reference: T000213
+- id: H01050
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/050/analysis_BCMH.txt
+  movement_id: W00106.V1.M37
+  bwv: '244'
+  title: Chorale 50
+  reference: T000213
+- id: H00051
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/051/analysis.txt
+  movement_id: W00107.V1.M06
+  bwv: '91'
+  title: Chorale 51
+  reference: T000214
+- id: H01051
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/051/analysis_BCMH.txt
+  movement_id: W00107.V1.M06
+  bwv: '91'
+  title: Chorale 51
+  reference: T000214
+- id: H00052
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/052/analysis.txt
+  movement_id: W00108.V1.M01
+  bwv: '429'
+  title: Chorale 52
+  reference: T000215
+- id: H01052
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/052/analysis_BCMH.txt
+  movement_id: W00108.V1.M01
+  bwv: '429'
+  title: Chorale 52
+  reference: T000215
+- id: H00053
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/053/analysis.txt
+  movement_id: W00109.V1.M06
+  bwv: '122.6'
+  title: Chorale 53
+  reference: T000216
+- id: H01053
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/053/analysis_BCMH.txt
+  movement_id: W00109.V1.M06
+  bwv: '122.6'
+  title: Chorale 53
+  reference: T000216
+- id: H00054
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/054/analysis.txt
+  movement_id: W00110.V1.M05
+  bwv: '151.5'
+  title: Chorale 54
+  reference: T000217
+- id: H01054
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/054/analysis_BCMH.txt
+  movement_id: W00110.V1.M05
+  bwv: '151.5'
+  title: Chorale 54
+  reference: T000217
+- id: H00055
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/055/analysis.txt
+  movement_id: W00111.V1.M07
+  bwv: '110'
+  title: Chorale 55
+  reference: T000218
+- id: H01055
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/055/analysis_BCMH.txt
+  movement_id: W00111.V1.M07
+  bwv: '110'
+  title: Chorale 55
+  reference: T000218
+- id: H00056
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/056/analysis.txt
+  movement_id: W00112.V1.M06
+  bwv: '121'
+  title: Chorale 56
+  reference: T000219
+- id: H01056
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/056/analysis_BCMH.txt
+  movement_id: W00112.V1.M06
+  bwv: '121'
+  title: Chorale 56
+  reference: T000219
+- id: H00057
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/057/analysis.txt
+  movement_id: W00113.V1.M01
+  bwv: '404'
+  title: Chorale 57
+  reference: T000220
+- id: H01057
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/057/analysis_BCMH.txt
+  movement_id: W00113.V1.M01
+  bwv: '404'
+  title: Chorale 57
+  reference: T000220
+- id: H00058
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/058/analysis.txt
+  movement_id: W00114.V1.M05
+  bwv: '174.5'
+  title: Chorale 58
+  reference: T000221
+- id: H01058
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/058/analysis_BCMH.txt
+  movement_id: W00114.V1.M05
+  bwv: '174.5'
+  title: Chorale 58
+  reference: T000221
+- id: H00059
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/059/analysis.txt
+  movement_id: W00103.V1.M03
+  bwv: '245'
+  title: Chorale 59
+  reference: T000222
+- id: H01059
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/059/analysis_BCMH.txt
+  movement_id: W00103.V1.M03
+  bwv: '245'
+  title: Chorale 59
+  reference: T000222
+- id: H00060
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/060/analysis.txt
+  movement_id: W00115.V1.M06
+  bwv: '133'
+  title: Chorale 60
+  reference: T000223
+- id: H01060
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/060/analysis_BCMH.txt
+  movement_id: W00115.V1.M06
+  bwv: '133'
+  title: Chorale 60
+  reference: T000223
+- id: H00061
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/061/analysis.txt
+  movement_id: W00116.V1.M05
+  bwv: '159'
+  title: Chorale 61
+  reference: T000224
+- id: H01061
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/061/analysis_BCMH.txt
+  movement_id: W00116.V1.M05
+  bwv: '159'
+  title: Chorale 61
+  reference: T000224
+- id: H00062
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/062/analysis.txt
+  movement_id: W00117.V1.M10
+  bwv: '197'
+  title: Chorale 62
+  reference: T000225
+- id: H01062
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/062/analysis_BCMH.txt
+  movement_id: W00117.V1.M10
+  bwv: '197'
+  title: Chorale 62
+  reference: T000225
+- id: H00063
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/063/analysis.txt
+  movement_id: W00103.V1.M11
+  bwv: '245'
+  title: Chorale 63
+  reference: T000226
+- id: H01063
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/063/analysis_BCMH.txt
+  movement_id: W00103.V1.M11
+  bwv: '245'
+  title: Chorale 63
+  reference: T000226
+- id: H00064
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/064/analysis.txt
+  movement_id: W00118.V1.M06
+  bwv: '194'
+  title: Chorale 64
+  reference: T000227
+- id: H01064
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/064/analysis_BCMH.txt
+  movement_id: W00118.V1.M06
+  bwv: '194'
+  title: Chorale 64
+  reference: T000227
+- id: H00065
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/065/analysis.txt
+  movement_id: W00119.V1.M03
+  bwv: '144'
+  title: Chorale 65
+  reference: T000228
+- id: H01065
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/065/analysis_BCMH.txt
+  movement_id: W00119.V1.M03
+  bwv: '144'
+  title: Chorale 65
+  reference: T000228
+- id: H00066
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/066/analysis.txt
+  movement_id: W00120.V1.M01
+  bwv: '280'
+  title: Chorale 66
+  reference: T000229
+- id: H01066
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/066/analysis_BCMH.txt
+  movement_id: W00120.V1.M01
+  bwv: '280'
+  title: Chorale 66
+  reference: T000229
+- id: H00067
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/067/analysis.txt
+  movement_id: W00121.V1.M07
+  bwv: '39'
+  title: Chorale 67
+  reference: T000230
+- id: H01067
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/067/analysis_BCMH.txt
+  movement_id: W00121.V1.M07
+  bwv: '39'
+  title: Chorale 67
+  reference: T000230
+- id: H00068
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/068/analysis.txt
+  movement_id: W00006.V1.M01
+  bwv: '431'
+  title: Chorale 68
+  reference: T000021
+- id: H01068
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/068/analysis_BCMH.txt
+  movement_id: W00006.V1.M01
+  bwv: '431'
+  title: Chorale 68
+  reference: T000021
+- id: H00069
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/069/analysis.txt
+  movement_id: W00122.V1.M01
+  bwv: '226'
+  title: Chorale 69
+  reference: T000231
+- id: H01069
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/069/analysis_BCMH.txt
+  movement_id: W00122.V1.M01
+  bwv: '226'
+  title: Chorale 69
+  reference: T000231
+- id: H00070
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/070/analysis.txt
+  movement_id: W00123.V1.M01
+  bwv: '322'
+  title: Chorale 70
+  reference: T000232
+- id: H00071
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/071/analysis.txt
+  movement_id: W00124.V1.M05
+  bwv: '177'
+  title: Chorale 71
+  reference: T000233
+- id: H01071
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/071/analysis_BCMH.txt
+  movement_id: W00124.V1.M05
+  bwv: '177'
+  title: Chorale 71
+  reference: T000233
+- id: H00072
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/072/analysis.txt
+  movement_id: W00125.V1.M06
+  bwv: '6'
+  title: Chorale 72
+  reference: T000234
+- id: H01072
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/072/analysis_BCMH.txt
+  movement_id: W00125.V1.M06
+  bwv: '6'
+  title: Chorale 72
+  reference: T000234
+- id: H00073
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/073/analysis.txt
+  movement_id: W00126.V1.M01
+  bwv: '334'
+  title: Chorale 73
+  reference: T000235
+- id: H01073
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/073/analysis_BCMH.txt
+  movement_id: W00126.V1.M01
+  bwv: '334'
+  title: Chorale 73
+  reference: T000235
+- id: H00074
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/074/analysis.txt
+  movement_id: W00106.V1.M54
+  bwv: '244'
+  title: Chorale 74
+  reference: T000236
+- id: H01074
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/074/analysis_BCMH.txt
+  movement_id: W00106.V1.M54
+  bwv: '244'
+  title: Chorale 74
+  reference: T000236
+- id: H00075
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/075/analysis.txt
+  movement_id: W00127.V1.M01
+  bwv: '291'
+  title: Chorale 75
+  reference: T000237
+- id: H01075
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/075/analysis_BCMH.txt
+  movement_id: W00127.V1.M01
+  bwv: '291'
+  title: Chorale 75
+  reference: T000237
+- id: H00076
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/076/analysis.txt
+  movement_id: W00128.V1.M06
+  bwv: '30.6'
+  title: Chorale 76
+  reference: T000238
+- id: H01076
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/076/analysis_BCMH.txt
+  movement_id: W00128.V1.M06
+  bwv: '30.6'
+  title: Chorale 76
+  reference: T000238
+- id: H00077
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/077/analysis.txt
+  movement_id: W00073.V1.M46
+  bwv: '248.46'
+  title: Chorale 77
+  reference: T000239
+- id: H01077
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/077/analysis_BCMH.txt
+  movement_id: W00073.V1.M46
+  bwv: '248.46'
+  title: Chorale 77
+  reference: T000239
+- id: H00078
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/078/analysis.txt
+  movement_id: W00106.V1.M03
+  bwv: '244'
+  title: Chorale 78
+  reference: T000240
+- id: H01078
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/078/analysis_BCMH.txt
+  movement_id: W00106.V1.M03
+  bwv: '244'
+  title: Chorale 78
+  reference: T000240
+- id: H00079
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/079/analysis.txt
+  movement_id: W00129.V1.M01
+  bwv: '342'
+  title: Chorale 79
+  reference: T000241
+- id: H01079
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/079/analysis_BCMH.txt
+  movement_id: W00129.V1.M01
+  bwv: '342'
+  title: Chorale 79
+  reference: T000241
+- id: H00080
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/080/analysis.txt
+  movement_id: W00106.V1.M44
+  bwv: '244.44'
+  title: Chorale 80
+  reference: T000242
+- id: H01080
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/080/analysis_BCMH.txt
+  movement_id: W00106.V1.M44
+  bwv: '244.44'
+  title: Chorale 80
+  reference: T000242
+- id: H00081
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/081/analysis.txt
+  movement_id: W00103.V1.M15
+  bwv: '245'
+  title: Chorale 81
+  reference: T000243
+- id: H01081
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/081/analysis_BCMH.txt
+  movement_id: W00103.V1.M15
+  bwv: '245'
+  title: Chorale 81
+  reference: T000243
+- id: H00082
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/082/analysis.txt
+  movement_id: W00130.V1.M06
+  bwv: '46'
+  title: Chorale 82
+  reference: T000244
+- id: H01082
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/082/analysis_BCMH.txt
+  movement_id: W00130.V1.M06
+  bwv: '46'
+  title: Chorale 82
+  reference: T000244
+- id: H00083
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/083/analysis.txt
+  movement_id: W00103.V1.M14
+  bwv: '245'
+  title: Chorale 83
+  reference: T000245
+- id: H01083
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/083/analysis_BCMH.txt
+  movement_id: W00103.V1.M14
+  bwv: '245'
+  title: Chorale 83
+  reference: T000245
+- id: H00084
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/084/analysis.txt
+  movement_id: W00117.V1.M05
+  bwv: '197'
+  title: Chorale 84
+  reference: T000246
+- id: H01084
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/084/analysis_BCMH.txt
+  movement_id: W00117.V1.M05
+  bwv: '197'
+  title: Chorale 84
+  reference: T000246
+- id: H00085
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/085/analysis.txt
+  movement_id: W00131.V1.M07
+  bwv: '45'
+  title: Chorale 85
+  reference: T000247
+- id: H01085
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/085/analysis_BCMH.txt
+  movement_id: W00131.V1.M07
+  bwv: '45'
+  title: Chorale 85
+  reference: T000247
+- id: H00086
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/086/analysis.txt
+  movement_id: W00090.V1.M01
+  bwv: '36'
+  title: Chorale 86
+  reference: T000248
+- id: H01086
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/086/analysis_BCMH.txt
+  movement_id: W00090.V1.M01
+  bwv: '36'
+  title: Chorale 86
+  reference: T000248
+- id: H00087
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/087/analysis.txt
+  movement_id: W00132.V1.M05
+  bwv: '56'
+  title: Chorale 87
+  reference: T000249
+- id: H01087
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/087/analysis_BCMH.txt
+  movement_id: W00132.V1.M05
+  bwv: '56'
+  title: Chorale 87
+  reference: T000249
+- id: H00088
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/088/analysis.txt
+  movement_id: W00085.V1.M06
+  bwv: '28'
+  title: Chorale 88
+  reference: T000250
+- id: H01088
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/088/analysis_BCMH.txt
+  movement_id: W00085.V1.M06
+  bwv: '28'
+  title: Chorale 88
+  reference: T000250
+- id: H00089
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/089/analysis.txt
+  movement_id: W00106.V1.M62
+  bwv: '244'
+  title: Chorale 89
+  reference: T000251
+- id: H01089
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/089/analysis_BCMH.txt
+  movement_id: W00106.V1.M62
+  bwv: '244'
+  title: Chorale 89
+  reference: T000251
+- id: H00090
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/090/analysis.txt
+  movement_id: W00133.V1.M08
+  bwv: '57'
+  title: Chorale 90
+  reference: T000252
+- id: H01090
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/090/analysis_BCMH.txt
+  movement_id: W00133.V1.M08
+  bwv: '57'
+  title: Chorale 90
+  reference: T000252
+- id: H00091
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/091/analysis.txt
+  movement_id: W00134.V1.M07
+  bwv: '42'
+  title: Chorale 91
+  reference: T000253
+- id: H01091
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/091/analysis_BCMH.txt
+  movement_id: W00134.V1.M07
+  bwv: '42'
+  title: Chorale 91
+  reference: T000253
+- id: H00092
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/092/analysis.txt
+  movement_id: W00135.V1.M06
+  bwv: '168'
+  title: Chorale 92
+  reference: T000254
+- id: H01092
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/092/analysis_BCMH.txt
+  movement_id: W00135.V1.M06
+  bwv: '168'
+  title: Chorale 92
+  reference: T000254
+- id: H00093
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/093/analysis.txt
+  movement_id: W00118.V1.M12
+  bwv: '194'
+  title: Chorale 93
+  reference: T000255
+- id: H01093
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/093/analysis_BCMH.txt
+  movement_id: W00118.V1.M12
+  bwv: '194'
+  title: Chorale 93
+  reference: T000255
+- id: H00094
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/094/analysis.txt
+  movement_id: W00136.V1.M05
+  bwv: '47.5'
+  title: Chorale 94
+  reference: T000256
+- id: H01094
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/094/analysis_BCMH.txt
+  movement_id: W00136.V1.M05
+  bwv: '47.5'
+  title: Chorale 94
+  reference: T000256
+- id: H00095
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/095/analysis.txt
+  movement_id: W00137.V1.M05
+  bwv: '55'
+  title: Chorale 95
+  reference: T000257
+- id: H01095
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/095/analysis_BCMH.txt
+  movement_id: W00137.V1.M05
+  bwv: '55'
+  title: Chorale 95
+  reference: T000257
+- id: H00096
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/096/analysis.txt
+  movement_id: W00138.V1.M07
+  bwv: '87'
+  title: Chorale 96
+  reference: T000258
+- id: H01096
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/096/analysis_BCMH.txt
+  movement_id: W00138.V1.M07
+  bwv: '87'
+  title: Chorale 96
+  reference: T000258
+- id: H00097
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/097/analysis.txt
+  movement_id: W00139.V1.M07
+  bwv: '169'
+  title: Chorale 97
+  reference: T000259
+- id: H01097
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/097/analysis_BCMH.txt
+  movement_id: W00139.V1.M07
+  bwv: '169'
+  title: Chorale 97
+  reference: T000259
+- id: H00098
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/098/analysis.txt
+  movement_id: W00106.V1.M15
+  bwv: '244.15'
+  title: Chorale 98
+  reference: T000260
+- id: H01098
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/098/analysis_BCMH.txt
+  movement_id: W00106.V1.M15
+  bwv: '244.15'
+  title: Chorale 98
+  reference: T000260
+- id: H00099
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/099/analysis.txt
+  movement_id: W00140.V1.M06
+  bwv: '16'
+  title: Chorale 99
+  reference: T000261
+- id: H01099
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/099/analysis_BCMH.txt
+  movement_id: W00140.V1.M06
+  bwv: '16'
+  title: Chorale 99
+  reference: T000261
+- id: H00100
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/100/analysis.txt
+  movement_id: W00141.V1.M05
+  bwv: '18'
+  title: Chorale 100
+  reference: T000262
+- id: H01100
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/100/analysis_BCMH.txt
+  movement_id: W00141.V1.M05
+  bwv: '18'
+  title: Chorale 100
+  reference: T000262
+- id: H00101
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/101/analysis.txt
+  movement_id: W00007.V1.M06
+  bwv: '164.6'
+  title: Chorale 101
+  reference: T000025
+- id: H01101
+  source: wir_bcmh
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/101/analysis_BCMH.txt
+  movement_id: W00007.V1.M06
+  bwv: '164.6'
+  title: Chorale 101
+  reference: T000025
+- id: H00102
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/102/analysis.txt
+  movement_id: W00142.V1.M11
+  bwv: '43.11'
+  title: Chorale 102
+  reference: T000263
+- id: H00103
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/103/analysis.txt
+  movement_id: W00143.V1.M06
+  bwv: '13'
+  title: Chorale 103
+  reference: T000264
+- id: H00104
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/104/analysis.txt
+  movement_id: W00144.V1.M07
+  bwv: '88'
+  title: Chorale 104
+  reference: T000265
+- id: H00105
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/105/analysis.txt
+  movement_id: W00106.V1.M46
+  bwv: '244'
+  title: Chorale 105
+  reference: T000266
+- id: H00106
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/106/analysis.txt
+  movement_id: W00103.V1.M28
+  bwv: '245'
+  title: Chorale 106
+  reference: T000267
+- id: H00107
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/107/analysis.txt
+  movement_id: W00103.V1.M40
+  bwv: '245'
+  title: Chorale 107
+  reference: T000268
+- id: H00108
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/108/analysis.txt
+  movement_id: W00103.V1.M26
+  bwv: '245'
+  title: Chorale 108
+  reference: T000269
+- id: H00109
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/109/analysis.txt
+  movement_id: W00145.V1.M07
+  bwv: '187'
+  title: Chorale 109
+  reference: T000270
+- id: H00110
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/110/analysis.txt
+  movement_id: W00146.V1.M07
+  bwv: '102'
+  title: Chorale 110
+  reference: T000271
+- id: H00111
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/111/analysis.txt
+  movement_id: W00103.V1.M17
+  bwv: '245'
+  title: Chorale 111
+  reference: T000272
+- id: H00112
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/112/analysis.txt
+  movement_id: W00147.V1.M05
+  bwv: '84'
+  title: Chorale 112
+  reference: T000273
+- id: H00113
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/113/analysis.txt
+  movement_id: W00103.V1.M37
+  bwv: '245'
+  title: Chorale 113
+  reference: T000274
+- id: H00114
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/114/analysis.txt
+  movement_id: W00148.V1.M01
+  bwv: '419'
+  title: Chorale 114
+  reference: T000275
+- id: H00115
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/115/analysis.txt
+  movement_id: W00106.V1.M25
+  bwv: '244.25'
+  title: Chorale 115
+  reference: T000276
+- id: H00116
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/116/analysis.txt
+  movement_id: W00149.V1.M08
+  bwv: '29'
+  title: Chorale 116
+  reference: T000277
+- id: H00117
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/117/analysis.txt
+  movement_id: W00106.V1.M10
+  bwv: '244'
+  title: Chorale 117
+  reference: T000278
+- id: H00118
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/118/analysis.txt
+  movement_id: W00106.V1.M32
+  bwv: '244'
+  title: Chorale 118
+  reference: T000279
+- id: H00119
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/119/analysis.txt
+  movement_id: W00008.V1.M06
+  bwv: '176.6'
+  title: Chorale 119
+  reference: T000029
+- id: H00120
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/120/analysis.txt
+  movement_id: W00150.V1.M06
+  bwv: '103'
+  title: Chorale 120
+  reference: T000280
+- id: H00121
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/121/analysis.txt
+  movement_id: W00106.V1.M40
+  bwv: '244'
+  title: Chorale 121
+  reference: T000281
+- id: H00122
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/122/analysis.txt
+  movement_id: W00151.V1.M06
+  bwv: '85'
+  title: Chorale 122
+  reference: T000282
+- id: H00123
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/123/analysis.txt
+  movement_id: W00152.V1.M05
+  bwv: '183'
+  title: Chorale 123
+  reference: T000283
+- id: H00124
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/124/analysis.txt
+  movement_id: W00009.V1.M01
+  bwv: '268'
+  title: Chorale 124
+  reference: T000033
+- id: H00125
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/125/analysis.txt
+  movement_id: W00153.V1.M06
+  bwv: '104'
+  title: Chorale 125
+  reference: T000284
+- id: H00126
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/126/analysis.txt
+  movement_id: W00141.V1.M05
+  bwv: '18'
+  title: Chorale 126
+  reference: T000285
+- id: H00127
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/127/analysis.txt
+  movement_id: W00154.V1.M01
+  bwv: '298'
+  title: Chorale 127
+  reference: T000286
+- id: H00128
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/128/analysis.txt
+  movement_id: W00155.V1.M01
+  bwv: '263'
+  title: Chorale 128
+  reference: T000287
+- id: H00129
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/129/analysis.txt
+  movement_id: W00156.V1.M01
+  bwv: '369'
+  title: Chorale 129
+  reference: T000288
+- id: H00130
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/130/analysis.txt
+  movement_id: W00157.V1.M01
+  bwv: '324'
+  title: Chorale 130
+  reference: T000289
+- id: H00131
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/131/analysis.txt
+  movement_id: W00158.V1.M01
+  bwv: '373'
+  title: Chorale 131
+  reference: T000290
+- id: H00132
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/132/analysis.txt
+  movement_id: W00159.V1.M01
+  bwv: '371'
+  title: Chorale 132
+  reference: T000291
+- id: H00133
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/133/analysis.txt
+  movement_id: W00160.V1.M01
+  bwv: '437'
+  title: Chorale 133
+  reference: T000292
+- id: H00134
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/134/analysis.txt
+  movement_id: W00161.V1.M01
+  bwv: '301'
+  title: Chorale 134
+  reference: T000293
+- id: H00135
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/135/analysis.txt
+  movement_id: W00162.V1.M01
+  bwv: '317'
+  title: Chorale 135
+  reference: T000294
+- id: H00136
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/136/analysis.txt
+  movement_id: W00163.V1.M01
+  bwv: '332'
+  title: Chorale 136
+  reference: T000295
+- id: H00137
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/137/analysis.txt
+  movement_id: W00164.V1.M01
+  bwv: '433'
+  title: Chorale 137
+  reference: T000296
+- id: H00138
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/138/analysis.txt
+  movement_id: W00165.V1.M08
+  bwv: '64'
+  title: Chorale 138
+  reference: T000297
+- id: H00139
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/139/analysis.txt
+  movement_id: W00073.V1.M33
+  bwv: '248.33'
+  title: Chorale 139
+  reference: T000298
+- id: H00140
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/140/analysis.txt
+  movement_id: W00166.V1.M01
+  bwv: '367'
+  title: Chorale 140
+  reference: T000299
+- id: H00141
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/141/analysis.txt
+  movement_id: W00167.V1.M01
+  bwv: '409'
+  title: Chorale 141
+  reference: T000300
+- id: H00142
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/142/analysis.txt
+  movement_id: W00072.V1.M06
+  bwv: '40'
+  title: Chorale 142
+  reference: T000301
+- id: H00143
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/143/analysis.txt
+  movement_id: W00168.V1.M01
+  bwv: '368'
+  title: Chorale 143
+  reference: T000302
+- id: H00144
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/144/analysis.txt
+  movement_id: W00169.V1.M01
+  bwv: '339'
+  title: Chorale 144
+  reference: T000303
+- id: H00145
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/145/analysis.txt
+  movement_id: W00170.V1.M01
+  bwv: '420'
+  title: Chorale 145
+  reference: T000304
+- id: H00146
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/146/analysis.txt
+  movement_id: W00171.V1.M01
+  bwv: '434'
+  title: Chorale 146
+  reference: T000305
+- id: H00147
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/147/analysis.txt
+  movement_id: W00172.V1.M01
+  bwv: '427'
+  title: Chorale 147
+  reference: T000306
+- id: H00148
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/148/analysis.txt
+  movement_id: W00173.V1.M01
+  bwv: '414'
+  title: Chorale 148
+  reference: T000307
+- id: H00149
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/149/analysis.txt
+  movement_id: W00174.V1.M01
+  bwv: '384'
+  title: Chorale 149
+  reference: T000308
+- id: H00150
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/150/analysis.txt
+  movement_id: W00613.V1.M05
+  bwv: '27'
+  title: Chorale 150
+  reference: T600049
+- id: H00151
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/151/analysis.txt
+  movement_id: W00175.V1.M01
+  bwv: '379'
+  title: Chorale 151
+  reference: T000309
+- id: H00152
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/152/analysis.txt
+  movement_id: W00012.V1.M08
+  bwv: '154.8'
+  title: Chorale 152
+  reference: T000310
+- id: H00153
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/153/analysis.txt
+  movement_id: W00176.V1.M01
+  bwv: '262'
+  title: Chorale 153
+  reference: T000311
+- id: H00154
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/154/analysis.txt
+  movement_id: W00177.V1.M01
+  bwv: '293'
+  title: Chorale 154
+  reference: T000312
+- id: H00155
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/155/analysis.txt
+  movement_id: W00178.V1.M01
+  bwv: '344'
+  title: Chorale 155
+  reference: T000313
+- id: H00156
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/156/analysis.txt
+  movement_id: W00179.V1.M06
+  bwv: '3'
+  title: Chorale 156
+  reference: T000314
+- id: H00157
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/157/analysis.txt
+  movement_id: W00180.V1.M01
+  bwv: '438'
+  title: Chorale 157
+  reference: T000315
+- id: H00158
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/158/analysis.txt
+  movement_id: W00181.V1.M01
+  bwv: '294'
+  title: Chorale 158
+  reference: T000316
+- id: H00159
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/159/analysis.txt
+  movement_id: W00182.V1.M01
+  bwv: '264'
+  title: Chorale 159
+  reference: T000317
+- id: H00160
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/160/analysis.txt
+  movement_id: W00165.V1.M02
+  bwv: '64.2'
+  title: Chorale 160
+  reference: T000318
+- id: H00161
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/161/analysis.txt
+  movement_id: W00183.V1.M01
+  bwv: '366'
+  title: Chorale 161
+  reference: T000319
+- id: H00162
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/162/analysis.txt
+  movement_id: W00184.V1.M01
+  bwv: '288'
+  title: Chorale 162
+  reference: T000320
+- id: H00163
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/163/analysis.txt
+  movement_id: W00185.V1.M01
+  bwv: '313'
+  title: Chorale 163
+  reference: T000321
+- id: H00164
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/164/analysis.txt
+  movement_id: W00186.V1.M01
+  bwv: '326'
+  title: Chorale 164
+  reference: T000322
+- id: H00165
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/165/analysis.txt
+  movement_id: W00187.V1.M01
+  bwv: '401'
+  title: Chorale 165
+  reference: T000323
+- id: H00166
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/166/analysis.txt
+  movement_id: W00188.V1.M01
+  bwv: '309'
+  title: Chorale 166
+  reference: T000324
+- id: H00167
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/167/analysis.txt
+  movement_id: W00189.V1.M01
+  bwv: '300'
+  title: Chorale 167
+  reference: T000325
+- id: H00168
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/168/analysis.txt
+  movement_id: W00190.V1.M01
+  bwv: '341'
+  title: Chorale 168
+  reference: T000326
+- id: H00169
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/169/analysis.txt
+  movement_id: W00191.V1.M01
+  bwv: '355'
+  title: Chorale 169
+  reference: T000327
+- id: H00170
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/170/analysis.txt
+  movement_id: W00192.V1.M06
+  bwv: '62'
+  title: Chorale 170
+  reference: T000328
+- id: H00171
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/171/analysis.txt
+  movement_id: W00193.V1.M01
+  bwv: '408'
+  title: Chorale 171
+  reference: T000329
+- id: H00172
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/172/analysis.txt
+  movement_id: W00194.V1.M01
+  bwv: '410'
+  title: Chorale 172
+  reference: T000330
+- id: H00173
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/173/analysis.txt
+  movement_id: W00195.V1.M01
+  bwv: '400'
+  title: Chorale 173
+  reference: T000331
+- id: H00174
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/174/analysis.txt
+  movement_id: W00196.V1.M01
+  bwv: '364'
+  title: Chorale 174
+  reference: T000332
+- id: H00175
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/175/analysis.txt
+  movement_id: W00197.V1.M01
+  bwv: '365'
+  title: Chorale 175
+  reference: T000333
+- id: H00176
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/176/analysis.txt
+  movement_id: W00198.V1.M01
+  bwv: '306'
+  title: Chorale 176
+  reference: T000334
+- id: H00177
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/177/analysis.txt
+  movement_id: W00199.V1.M01
+  bwv: '253'
+  title: Chorale 177
+  reference: T000335
+- id: H00178
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/178/analysis.txt
+  movement_id: W00109.V1.M01
+  bwv: '122'
+  title: Chorale 178
+  reference: T000336
+- id: H00179
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/179/analysis.txt
+  movement_id: W00200.V1.M07
+  bwv: '140'
+  title: Chorale 179
+  reference: T000337
+- id: H00180
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/180/analysis.txt
+  movement_id: W00201.V1.M01
+  bwv: '265'
+  title: Chorale 180
+  reference: T000338
+- id: H00181
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/181/analysis.txt
+  movement_id: W00202.V1.M01
+  bwv: '319'
+  title: Chorale 181
+  reference: T000339
+- id: H00182
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/182/analysis.txt
+  movement_id: W00203.V1.M05
+  bwv: '14'
+  title: Chorale 182
+  reference: T000340
+- id: H00183
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/183/analysis.txt
+  movement_id: W00204.V1.M01
+  bwv: '388'
+  title: Chorale 183
+  reference: T000341
+- id: H00184
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/184/analysis.txt
+  movement_id: W00205.V1.M08
+  bwv: '4'
+  title: Chorale 184
+  reference: T000342
+- id: H00185
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/185/analysis.txt
+  movement_id: W00206.V1.M01
+  bwv: '387'
+  title: Chorale 185
+  reference: T000343
+- id: H00186
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/186/analysis.txt
+  movement_id: W00207.V1.M01
+  bwv: '254'
+  title: Chorale 186
+  reference: T000344
+- id: H00187
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/187/analysis.txt
+  movement_id: W00208.V1.M01
+  bwv: '370'
+  title: Chorale 187
+  reference: T000345
+- id: H00188
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/188/analysis.txt
+  movement_id: W00209.V1.M01
+  bwv: '349'
+  title: Chorale 188
+  reference: T000346
+- id: H00189
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/189/analysis.txt
+  movement_id: W00210.V1.M01
+  bwv: '336'
+  title: Chorale 189
+  reference: T000347
+- id: H00190
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/190/analysis.txt
+  movement_id: W00211.V1.M01
+  bwv: '337'
+  title: Chorale 190
+  reference: T000348
+- id: H00191
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/191/analysis.txt
+  movement_id: W00212.V1.M05
+  bwv: '73'
+  title: Chorale 191
+  reference: T000349
+- id: H00192
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/192/analysis.txt
+  movement_id: W00010.V1.M01
+  bwv: '321'
+  title: Chorale 192
+  reference: T000037
+- id: H00193
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/193/analysis.txt
+  movement_id: W00213.V1.M01
+  bwv: '424'
+  title: Chorale 193
+  reference: T000350
+- id: H00194
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/194/analysis.txt
+  movement_id: W00214.V1.M16
+  bwv: '123.16'
+  title: Chorale 194
+  reference: T000351
+- id: H00195
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/195/analysis.txt
+  movement_id: W00090.V1.M05
+  bwv: '36'
+  title: Chorale 195
+  reference: T000352
+- id: H00196
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/196/analysis.txt
+  movement_id: W00215.V1.M01
+  bwv: '285'
+  title: Chorale 196
+  reference: T000353
+- id: H00197
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/197/analysis.txt
+  movement_id: W00216.V1.M01
+  bwv: '276'
+  title: Chorale 197
+  reference: T000354
+- id: H00198
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/198/analysis.txt
+  movement_id: W00217.V1.M01
+  bwv: '283'
+  title: Chorale 198
+  reference: T000355
+- id: H00199
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/199/analysis.txt
+  movement_id: W00218.V1.M01
+  bwv: '343'
+  title: Chorale 199
+  reference: T000356
+- id: H00200
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/200/analysis.txt
+  movement_id: W00219.V1.M01
+  bwv: '284'
+  title: Chorale 200
+  reference: T000357
+- id: H00201
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/201/analysis.txt
+  movement_id: W00220.V1.M01
+  bwv: '402'
+  title: Chorale 201
+  reference: T000358
+- id: H00202
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/202/analysis.txt
+  movement_id: W00221.V1.M01
+  bwv: '407'
+  title: Chorale 202
+  reference: T000359
+- id: H00203
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/203/analysis.txt
+  movement_id: W00222.V1.M01
+  bwv: '403'
+  title: Chorale 203
+  reference: T000360
+- id: H00204
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/204/analysis.txt
+  movement_id: W00223.V1.M06
+  bwv: '166'
+  title: Chorale 204
+  reference: T000361
+- id: H00205
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/205/analysis.txt
+  movement_id: W00224.V1.M01
+  bwv: '328'
+  title: Chorale 205
+  reference: T000362
+- id: H00206
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/206/analysis.txt
+  movement_id: W00225.V1.M01
+  bwv: '412'
+  title: Chorale 206
+  reference: T000363
+- id: H00207
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/207/analysis.txt
+  movement_id: W00226.V1.M01
+  bwv: '295'
+  title: Chorale 207
+  reference: T000364
+- id: H00208
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/208/analysis.txt
+  movement_id: W00227.V1.M01
+  bwv: '266'
+  title: Chorale 208
+  reference: T000365
+- id: H00209
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/209/analysis.txt
+  movement_id: W00228.V1.M01
+  bwv: '299'
+  title: Chorale 209
+  reference: T000366
+- id: H00210
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/210/analysis.txt
+  movement_id: W00229.V1.M01
+  bwv: '275'
+  title: Chorale 210
+  reference: T000367
+- id: H00211
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/211/analysis.txt
+  movement_id: W00230.V1.M01
+  bwv: '426'
+  title: Chorale 211
+  reference: T000368
+- id: H00212
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/212/analysis.txt
+  movement_id: W00231.V1.M01
+  bwv: '329'
+  title: Chorale 212
+  reference: T000369
+- id: H00213
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/213/analysis.txt
+  movement_id: W00232.V1.M01
+  bwv: '405'
+  title: Chorale 213
+  reference: T000370
+- id: H00214
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/214/analysis.txt
+  movement_id: W00233.V1.M01
+  bwv: '383'
+  title: Chorale 214
+  reference: T000371
+- id: H00215
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/215/analysis.txt
+  movement_id: W00234.V1.M06
+  bwv: '126.6'
+  title: Chorale 215
+  reference: T000372
+- id: H00216
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/216/analysis.txt
+  movement_id: W00235.V1.M05
+  bwv: '60'
+  title: Chorale 216
+  reference: T000373
+- id: H00217
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/217/analysis.txt
+  movement_id: W00001.V1.M09
+  bwv: '153.9'
+  title: Chorale 217
+  reference: T000374
+- id: H00218
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/218/analysis.txt
+  movement_id: W00236.V1.M01
+  bwv: '372'
+  title: Chorale 218
+  reference: T000375
+- id: H00219
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/219/analysis.txt
+  movement_id: W00237.V1.M01
+  bwv: '406'
+  title: Chorale 219
+  reference: T000376
+- id: H00220
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/220/analysis.txt
+  movement_id: W00238.V1.M01
+  bwv: '413'
+  title: Chorale 220
+  reference: T000377
+- id: H00221
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/221/analysis.txt
+  movement_id: W00011.V1.M01
+  bwv: '338'
+  title: Chorale 221
+  reference: T000041
+- id: H00222
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/222/analysis.txt
+  movement_id: W00239.V1.M01
+  bwv: '391'
+  title: Chorale 222
+  reference: T000378
+- id: H00223
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/223/analysis.txt
+  movement_id: W00240.V1.M01
+  bwv: '346'
+  title: Chorale 223
+  reference: T000379
+- id: H00224
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/224/analysis.txt
+  movement_id: W00241.V1.M01
+  bwv: '290'
+  title: Chorale 224
+  reference: T000380
+- id: H00225
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/225/analysis.txt
+  movement_id: W00242.V1.M01
+  bwv: '316'
+  title: Chorale 225
+  reference: T000381
+- id: H00226
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/226/analysis.txt
+  movement_id: W00243.V1.M01
+  bwv: '333'
+  title: Chorale 226
+  reference: T000382
+- id: H00227
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/227/analysis.txt
+  movement_id: W00244.V1.M01
+  bwv: '374'
+  title: Chorale 227
+  reference: T000383
+- id: H00228
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/228/analysis.txt
+  movement_id: W00245.V1.M01
+  bwv: '286'
+  title: Chorale 228
+  reference: T000384
+- id: H00229
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/229/analysis.txt
+  movement_id: W00246.V1.M01
+  bwv: '350'
+  title: Chorale 229
+  reference: T000385
+- id: H00230
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/230/analysis.txt
+  movement_id: W00247.V1.M01
+  bwv: '273'
+  title: Chorale 230
+  reference: T000386
+- id: H00231
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/231/analysis.txt
+  movement_id: W00248.V1.M01
+  bwv: '296'
+  title: Chorale 231
+  reference: T000387
+- id: H00232
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/232/analysis.txt
+  movement_id: W00249.V1.M01
+  bwv: '297'
+  title: Chorale 232
+  reference: T000388
+- id: H00233
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/233/analysis.txt
+  movement_id: W00012.V1.M03
+  bwv: '154.3'
+  title: Chorale 233
+  reference: T000045
+- id: H00234
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/234/analysis.txt
+  movement_id: W00250.V1.M01
+  bwv: '320'
+  title: Chorale 234
+  reference: T000389
+- id: H00235
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/235/analysis.txt
+  movement_id: W00251.V1.M01
+  bwv: '325'
+  title: Chorale 235
+  reference: T000390
+- id: H00236
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/236/analysis.txt
+  movement_id: W00252.V1.M01
+  bwv: '335'
+  title: Chorale 236
+  reference: T000391
+- id: H00237
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/237/analysis.txt
+  movement_id: W00253.V1.M01
+  bwv: '423'
+  title: Chorale 237
+  reference: T000392
+- id: H00238
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/238/analysis.txt
+  movement_id: W00254.V1.M01
+  bwv: '310'
+  title: Chorale 238
+  reference: T000393
+- id: H00239
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/239/analysis.txt
+  movement_id: W00255.V1.M01
+  bwv: '292'
+  title: Chorale 239
+  reference: T000394
+- id: H00240
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/240/analysis.txt
+  movement_id: W00256.V1.M01
+  bwv: '396'
+  title: Chorale 240
+  reference: T000395
+- id: H00241
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/241/analysis.txt
+  movement_id: W00257.V1.M01
+  bwv: '425'
+  title: Chorale 241
+  reference: T000396
+- id: H00242
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/242/analysis.txt
+  movement_id: W00258.V1.M01
+  bwv: '435'
+  title: Chorale 242
+  reference: T000397
+- id: H00243
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/243/analysis.txt
+  movement_id: W00259.V1.M01
+  bwv: '356'
+  title: Chorale 243
+  reference: T000398
+- id: H00244
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/244/analysis.txt
+  movement_id: W00260.V1.M01
+  bwv: '357'
+  title: Chorale 244
+  reference: T000399
+- id: H00245
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/245/analysis.txt
+  movement_id: W00261.V1.M01
+  bwv: '274'
+  title: Chorale 245
+  reference: T000400
+- id: H00246
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/246/analysis.txt
+  movement_id: W00262.V1.M01
+  bwv: '411'
+  title: Chorale 246
+  reference: T000401
+- id: H00247
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/247/analysis.txt
+  movement_id: W00263.V1.M01
+  bwv: '432'
+  title: Chorale 247
+  reference: T000402
+- id: H00248
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/248/analysis.txt
+  movement_id: W00264.V1.M04
+  bwv: '117'
+  title: Chorale 248
+  reference: T000403
+- id: H00249
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/249/analysis.txt
+  movement_id: W00265.V1.M01
+  bwv: '260'
+  title: Chorale 249
+  reference: T000404
+- id: H00250
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/250/analysis.txt
+  movement_id: W00266.V1.M01
+  bwv: '303'
+  title: Chorale 250
+  reference: T000405
+- id: H00251
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/251/analysis.txt
+  movement_id: W00267.V1.M01
+  bwv: '345'
+  title: Chorale 251
+  reference: T000406
+- id: H00252
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/252/analysis.txt
+  movement_id: W00268.V1.M01
+  bwv: '362'
+  title: Chorale 252
+  reference: T000407
+- id: H00253
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/253/analysis.txt
+  movement_id: W00269.V1.M06
+  bwv: '77'
+  title: Chorale 253
+  reference: T000408
+- id: H00254
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/254/analysis.txt
+  movement_id: W00270.V1.M06
+  bwv: '25'
+  title: Chorale 254
+  reference: T000409
+- id: H00255
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/255/analysis.txt
+  movement_id: W00165.V1.M04
+  bwv: '64'
+  title: Chorale 255
+  reference: T000410
+- id: H00256
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/256/analysis.txt
+  movement_id: W00118.V1.M06
+  bwv: '194'
+  title: Chorale 256
+  reference: T000411
+- id: H00257
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/257/analysis.txt
+  movement_id: W00118.V1.M12
+  bwv: '194'
+  title: Chorale 257
+  reference: T000412
+- id: H00258
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/258/analysis.txt
+  movement_id: W00271.V1.M01
+  bwv: '378'
+  title: Chorale 258
+  reference: T000413
+- id: H00259
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/259/analysis.txt
+  movement_id: W00134.V1.M07
+  bwv: '42'
+  title: Chorale 259
+  reference: T000414
+- id: H00260
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/260/analysis.txt
+  movement_id: W00272.V1.M01
+  bwv: '307'
+  title: Chorale 260
+  reference: T000415
+- id: H00261
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/261/analysis.txt
+  movement_id: W00273.V1.M04
+  bwv: '158'
+  title: Chorale 261
+  reference: T000416
+- id: H00262
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/262/analysis.txt
+  movement_id: W00274.V1.M06
+  bwv: '2'
+  title: Chorale 262
+  reference: T000417
+- id: H00263
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/263/analysis.txt
+  movement_id: W00015.V1.M01
+  bwv: '227.1'
+  title: Chorale 263
+  reference: T000418
+- id: H00264
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/264/analysis.txt
+  movement_id: W00013.V1.M01
+  bwv: '361'
+  title: Chorale 264
+  reference: T000049
+- id: H00265
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/265/analysis.txt
+  movement_id: W00119.V1.M06
+  bwv: '144'
+  title: Chorale 265
+  reference: T000419
+- id: H00266
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/266/analysis.txt
+  movement_id: W00275.V1.M07
+  bwv: '48'
+  title: Chorale 266
+  reference: T000420
+- id: H00267
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/267/analysis.txt
+  movement_id: W00276.V1.M05
+  bwv: '90.5'
+  title: Chorale 267
+  reference: T000421
+- id: H00268
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/268/analysis.txt
+  movement_id: W00277.V1.M01
+  bwv: '389'
+  title: Chorale 268
+  reference: T000422
+- id: H00269
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/269/analysis.txt
+  movement_id: W00278.V1.M01
+  bwv: '353'
+  title: Chorale 269
+  reference: T000423
+- id: H00270
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/270/analysis.txt
+  movement_id: W00279.V1.M06
+  bwv: '161'
+  title: Chorale 270
+  reference: T000424
+- id: H00271
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/271/analysis.txt
+  movement_id: W00280.V1.M01
+  bwv: '315'
+  title: Chorale 271
+  reference: T000425
+- id: H00272
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/272/analysis.txt
+  movement_id: W00281.V1.M01
+  bwv: '348'
+  title: Chorale 272
+  reference: T000426
+- id: H00273
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/273/analysis.txt
+  movement_id: W00282.V1.M08
+  bwv: '80'
+  title: Chorale 273
+  reference: T000427
+- id: H00274
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/274/analysis.txt
+  movement_id: W00283.V1.M01
+  bwv: '397'
+  title: Chorale 274
+  reference: T000428
+- id: H00275
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/275/analysis.txt
+  movement_id: W00284.V1.M01
+  bwv: '393'
+  title: Chorale 275
+  reference: T000429
+- id: H00276
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/276/analysis.txt
+  movement_id: W00285.V1.M01
+  bwv: '375'
+  title: Chorale 276
+  reference: T000430
+- id: H00277
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/277/analysis.txt
+  movement_id: W00014.V1.M01
+  bwv: '340'
+  title: Chorale 277
+  reference: T000053
+- id: H00278
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/278/analysis.txt
+  movement_id: W00286.V1.M01
+  bwv: '436'
+  title: Chorale 278
+  reference: T000431
+- id: H00279
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/279/analysis.txt
+  movement_id: W00275.V1.M03
+  bwv: '48'
+  title: Chorale 279
+  reference: T000432
+- id: H00280
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/280/analysis.txt
+  movement_id: W00287.V1.M01
+  bwv: '304'
+  title: Chorale 280
+  reference: T000433
+- id: H00281
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/281/analysis.txt
+  movement_id: W00288.V1.M06
+  bwv: '89'
+  title: Chorale 281
+  reference: T000434
+- id: H00282
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/282/analysis.txt
+  movement_id: W00270.V1.M06
+  bwv: '25'
+  title: Chorale 282
+  reference: T000435
+- id: H00283
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/283/analysis.txt
+  movement_id: W00015.V1.M07
+  bwv: '227.7'
+  title: Chorale 283
+  reference: T000057
+- id: H00284
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/284/analysis.txt
+  movement_id: W00289.V1.M05
+  bwv: '127'
+  title: Chorale 284
+  reference: T000436
+- id: H00285
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/285/analysis.txt
+  movement_id: W00290.V1.M01
+  bwv: '257'
+  title: Chorale 285
+  reference: T000437
+- id: H00286
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/286/analysis.txt
+  movement_id: W00291.V1.M01
+  bwv: '270'
+  title: Chorale 286
+  reference: T000438
+- id: H00287
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/287/analysis.txt
+  movement_id: W00292.V1.M01
+  bwv: '331'
+  title: Chorale 287
+  reference: T000439
+- id: H00288
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/288/analysis.txt
+  movement_id: W00293.V1.M01
+  bwv: '314'
+  title: Chorale 288
+  reference: T000440
+- id: H00289
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/289/analysis.txt
+  movement_id: W00294.V1.M01
+  bwv: '392'
+  title: Chorale 289
+  reference: T000441
+- id: H00290
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/290/analysis.txt
+  movement_id: W00295.V1.M01
+  bwv: '917'
+  title: Chorale 290
+  reference: T000442
+- id: H00291
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/291/analysis.txt
+  movement_id: W00165.V1.M04
+  bwv: '64'
+  title: Chorale 291
+  reference: T000443
+- id: H00292
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/292/analysis.txt
+  movement_id: W00296.V1.M07
+  bwv: '101'
+  title: Chorale 292
+  reference: T000444
+- id: H00293
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/293/analysis.txt
+  movement_id: W00297.V1.M07
+  bwv: '12'
+  title: Chorale 293
+  reference: T000445
+- id: H00294
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/294/analysis.txt
+  movement_id: W00298.V1.M08
+  bwv: '113'
+  title: Chorale 294
+  reference: T000446
+- id: H00295
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/295/analysis.txt
+  movement_id: W00252.V1.M01
+  bwv: '335'
+  title: Chorale 295
+  reference: T000447
+- id: H00296
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/296/analysis.txt
+  movement_id: W00299.V1.M01
+  bwv: '390'
+  title: Chorale 296
+  reference: T000448
+- id: H00297
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/297/analysis.txt
+  movement_id: W00300.V1.M07
+  bwv: '78'
+  title: Chorale 297
+  reference: T000449
+- id: H00298
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/298/analysis.txt
+  movement_id: W00301.V1.M07
+  bwv: '19'
+  title: Chorale 298
+  reference: T000450
+- id: H00299
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/299/analysis.txt
+  movement_id: W00302.V1.M01
+  bwv: '380'
+  title: Chorale 299
+  reference: T000451
+- id: H00300
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/300/analysis.txt
+  movement_id: W00303.V1.M01
+  bwv: '421'
+  title: Chorale 300
+  reference: T000452
+- id: H00301
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/301/analysis.txt
+  movement_id: W00304.V1.M07
+  bwv: '114'
+  title: Chorale 301
+  reference: T000453
+- id: H00302
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/302/analysis.txt
+  movement_id: W00218.V1.M01
+  bwv: '343'
+  title: Chorale 302
+  reference: T000454
+- id: H00303
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/303/analysis.txt
+  movement_id: W00305.V1.M06
+  bwv: '96'
+  title: Chorale 303
+  reference: T000455
+- id: H00304
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/304/analysis.txt
+  movement_id: W00306.V1.M07
+  bwv: '5'
+  title: Chorale 304
+  reference: T000456
+- id: H00305
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/305/analysis.txt
+  movement_id: W00090.V1.M01
+  bwv: '36'
+  title: Chorale 305
+  reference: T000457
+- id: H00306
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/306/analysis.txt
+  movement_id: W00220.V1.M01
+  bwv: '402'
+  title: Chorale 306
+  reference: T000458
+- id: H00307
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/307/analysis.txt
+  movement_id: W00217.V1.M01
+  bwv: '283'
+  title: Chorale 307
+  reference: T000459
+- id: H00308
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/308/analysis.txt
+  movement_id: W00179.V1.M06
+  bwv: '3'
+  title: Chorale 308
+  reference: T000460
+- id: H00309
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/309/analysis.txt
+  movement_id: W00069.V1.M01
+  bwv: '267'
+  title: Chorale 309
+  reference: T000461
+- id: H00310
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/310/analysis.txt
+  movement_id: W00103.V1.M22
+  bwv: '245'
+  title: Chorale 310
+  reference: T000462
+- id: H00311
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/311/analysis.txt
+  movement_id: W00016.V1.M01
+  bwv: '287'
+  title: Chorale 311
+  reference: T000061
+- id: H00312
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/312/analysis.txt
+  movement_id: W00307.V1.M01
+  bwv: '398'
+  title: Chorale 312
+  reference: T000463
+- id: H00313
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/313/analysis.txt
+  movement_id: W00308.V1.M05
+  bwv: '112'
+  title: Chorale 313
+  reference: T000464
+- id: H00314
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/314/analysis.txt
+  movement_id: W00309.V1.M01
+  bwv: '289'
+  title: Chorale 314
+  reference: T000465
+- id: H00315
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/315/analysis.txt
+  movement_id: W00310.V1.M01
+  bwv: '399'
+  title: Chorale 315
+  reference: T000466
+- id: H00316
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/316/analysis.txt
+  movement_id: W00311.V1.M01
+  bwv: '282'
+  title: Chorale 316
+  reference: T000467
+- id: H00317
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/317/analysis.txt
+  movement_id: W00017.V1.M06
+  bwv: '156.6'
+  title: Chorale 317
+  reference: T000065
+- id: H00318
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/318/analysis.txt
+  movement_id: W00169.V1.M01
+  bwv: '339'
+  title: Chorale 318
+  reference: T000468
+- id: H00319
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/319/analysis.txt
+  movement_id: W00251.V1.M01
+  bwv: '325'
+  title: Chorale 319
+  reference: T000469
+- id: H00320
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/320/analysis.txt
+  movement_id: W00312.V1.M01
+  bwv: '323'
+  title: Chorale 320
+  reference: T000470
+- id: H00321
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/321/analysis.txt
+  movement_id: W00072.V1.M03
+  bwv: '40'
+  title: Chorale 321
+  reference: T000471
+- id: H00322
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/322/analysis.txt
+  movement_id: W00018.V1.M01
+  bwv: '428'
+  title: Chorale 322
+  reference: T000069
+- id: H00323
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/323/analysis.txt
+  movement_id: W00313.V1.M06
+  bwv: '172'
+  title: Chorale 323
+  reference: T000472
+- id: H00324
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/324/analysis.txt
+  movement_id: W00314.V1.M07
+  bwv: '81.7'
+  title: Chorale 324
+  reference: T000473
+- id: H00325
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/325/analysis.txt
+  movement_id: W00315.V1.M05
+  bwv: '83'
+  title: Chorale 325
+  reference: T000474
+- id: H00326
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/326/analysis.txt
+  movement_id: W00153.V1.M06
+  bwv: '104'
+  title: Chorale 326
+  reference: T000475
+- id: H00327
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/327/analysis.txt
+  movement_id: W00316.V1.M07
+  bwv: '190'
+  title: Chorale 327
+  reference: T000476
+- id: H00328
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/328/analysis.txt
+  movement_id: W00158.V1.M01
+  bwv: '373'
+  title: Chorale 328
+  reference: T000477
+- id: H00329
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/329/analysis.txt
+  movement_id: W00317.V1.M01
+  bwv: '251'
+  title: Chorale 329
+  reference: T000478
+- id: H00330
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/330/analysis.txt
+  movement_id: W00318.V1.M01
+  bwv: '252'
+  title: Chorale 330
+  reference: T000479
+- id: H00331
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/331/analysis.txt
+  movement_id: W00319.V1.M06
+  bwv: '136'
+  title: Chorale 331
+  reference: T000480
+- id: H00332
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/332/analysis.txt
+  movement_id: W00320.V1.M01
+  bwv: '418'
+  title: Chorale 332
+  reference: T000481
+- id: H00333
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/333/analysis.txt
+  movement_id: W00321.V1.M06
+  bwv: '69'
+  title: Chorale 333
+  reference: T000482
+- id: H00334
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/334/analysis.txt
+  movement_id: W00322.V1.M01
+  bwv: '327'
+  title: Chorale 334
+  reference: T000483
+- id: H00335
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/335/analysis.txt
+  movement_id: W00019.V1.M05
+  bwv: '155.5'
+  title: Chorale 335
+  reference: T000073
+- id: H00336
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/336/analysis.txt
+  movement_id: W00323.V1.M01
+  bwv: '258'
+  title: Chorale 336
+  reference: T000484
+- id: H00337
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/337/analysis.txt
+  movement_id: W00324.V1.M06
+  bwv: '24'
+  title: Chorale 337
+  reference: T000485
+- id: H00338
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/338/analysis.txt
+  movement_id: W00081.V1.M08
+  bwv: '145.8'
+  title: Chorale 338
+  reference: T000486
+- id: H00339
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/339/analysis.txt
+  movement_id: W00325.V1.M06
+  bwv: '179'
+  title: Chorale 339
+  reference: T000487
+- id: H00340
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/340/analysis.txt
+  movement_id: W00326.V1.M01
+  bwv: '272'
+  title: Chorale 340
+  reference: T000488
+- id: H00341
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/341/analysis.txt
+  movement_id: W00327.V1.M06
+  bwv: '37.6'
+  title: Chorale 341
+  reference: T000489
+- id: H00342
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/342/analysis.txt
+  movement_id: W00328.V1.M01
+  bwv: '376'
+  title: Chorale 342
+  reference: T000490
+- id: H00343
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/343/analysis.txt
+  movement_id: W00329.V1.M06
+  bwv: '11'
+  title: Chorale 343
+  reference: T000491
+- id: H00344
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/344/analysis.txt
+  movement_id: W00073.V1.M23
+  bwv: '248.23'
+  title: Chorale 344
+  reference: T000492
+- id: H00345
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/345/analysis.txt
+  movement_id: W00073.V1.M05
+  bwv: '248.5'
+  title: Chorale 345
+  reference: T000493
+- id: H00346
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/346/analysis.txt
+  movement_id: W00330.V1.M01
+  bwv: '381'
+  title: Chorale 346
+  reference: T000494
+- id: H00347
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/347/analysis.txt
+  movement_id: W00331.V1.M01
+  bwv: '250'
+  title: Chorale 347
+  reference: T000495
+- id: H00348
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/348/analysis.txt
+  movement_id: W00332.V1.M01
+  bwv: '70'
+  title: Chorale 348
+  reference: T000496
+- id: H00349
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/349/analysis.txt
+  movement_id: W00150.V1.M06
+  bwv: '103'
+  title: Chorale 349
+  reference: T000497
+- id: H00350
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/350/analysis.txt
+  movement_id: W00333.V1.M01
+  bwv: '360'
+  title: Chorale 350
+  reference: T000498
+- id: H00351
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/351/analysis.txt
+  movement_id: W00334.V1.M01
+  bwv: '430'
+  title: Chorale 351
+  reference: T000499
+- id: H00352
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/352/analysis.txt
+  movement_id: W00335.V1.M01
+  bwv: '312'
+  title: Chorale 352
+  reference: T000500
+- id: H00353
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/353/analysis.txt
+  movement_id: W00308.V1.M05
+  bwv: '112'
+  title: Chorale 353
+  reference: T000501
+- id: H00354
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/354/analysis.txt
+  movement_id: W00264.V1.M04
+  bwv: '117'
+  title: Chorale 354
+  reference: T000502
+- id: H00355
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/355/analysis.txt
+  movement_id: W00336.V1.M07
+  bwv: '44'
+  title: Chorale 355
+  reference: T000503
+- id: H00356
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/356/analysis.txt
+  movement_id: W00337.V1.M01
+  bwv: '358'
+  title: Chorale 356
+  reference: T000504
+- id: H00357
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/357/analysis.txt
+  movement_id: W00338.V1.M01
+  bwv: '422'
+  title: Chorale 357
+  reference: T000505
+- id: H00358
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/358/analysis.txt
+  movement_id: W00339.V1.M07
+  bwv: '10'
+  title: Chorale 358
+  reference: T000506
+- id: H00359
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/359/analysis.txt
+  movement_id: W00340.V1.M01
+  bwv: '261'
+  title: Chorale 359
+  reference: T000507
+- id: H00360
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/360/analysis.txt
+  movement_id: W00073.V1.M35
+  bwv: '248.35'
+  title: Chorale 360
+  reference: T000508
+- id: H00361
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/361/analysis.txt
+  movement_id: W00073.V1.M12
+  bwv: '248.12'
+  title: Chorale 361
+  reference: T000509
+- id: H00362
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/362/analysis.txt
+  movement_id: W00073.V1.M59
+  bwv: '248.59'
+  title: Chorale 362
+  reference: T000510
+- id: H00363
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/363/analysis.txt
+  movement_id: W00341.V1.M01
+  bwv: '395'
+  title: Chorale 363
+  reference: T000511
+- id: H00364
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/364/analysis.txt
+  movement_id: W00342.V1.M01
+  bwv: '417'
+  title: Chorale 364
+  reference: T000512
+- id: H00365
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/365/analysis.txt
+  movement_id: W00343.V1.M01
+  bwv: '359'
+  title: Chorale 365
+  reference: T000513
+- id: H00366
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/366/analysis.txt
+  movement_id: W00344.V1.M01
+  bwv: '394'
+  title: Chorale 366
+  reference: T000514
+- id: H00367
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/367/analysis.txt
+  movement_id: W00345.V1.M01
+  bwv: '271'
+  title: Chorale 367
+  reference: T000515
+- id: H00368
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/368/analysis.txt
+  movement_id: W00073.V1.M42
+  bwv: '248.42'
+  title: Chorale 368
+  reference: T000516
+- id: H00369
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/369/analysis.txt
+  movement_id: W00020.V1.M01
+  bwv: '354'
+  title: Chorale 369
+  reference: T000077
+- id: H00370
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/370/analysis.txt
+  movement_id: W00346.V1.M08
+  bwv: '74'
+  title: Chorale 370
+  reference: T000517
+- id: H00371
+  source: wir_tymoczko
+  item: Corpus/Early_Choral/Bach,_Johann_Sebastian/Chorales/371/analysis.txt
+  movement_id: W00347.V1.M01
+  bwv: '278'
+  title: Chorale 371
+  reference: T000518
+- id: H02001
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/01/analysis.txt
+  movement_id: W00054.V1.M01
+  bwv: 846/1
+  title: WTC I Prelude 1
+  reference: T001793
+- id: H02002
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/02/analysis.txt
+  movement_id: W00055.V1.M01
+  bwv: 847/1
+  title: WTC I Prelude 2
+  reference: T001794
+- id: H02003
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/03/analysis.txt
+  movement_id: W00056.V1.M01
+  bwv: 848/1
+  title: WTC I Prelude 3
+  reference: T001795
+- id: H02004
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/04/analysis.txt
+  movement_id: W00057.V1.M01
+  bwv: 849/1
+  title: WTC I Prelude 4
+  reference: T001796
+- id: H02005
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/05/analysis.txt
+  movement_id: W00058.V1.M01
+  bwv: 850/1
+  title: WTC I Prelude 5
+  reference: T001797
+- id: H02006
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/06/analysis.txt
+  movement_id: W00059.V1.M01
+  bwv: 851/1
+  title: WTC I Prelude 6
+  reference: T001798
+- id: H02007
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/07/analysis.txt
+  movement_id: W00348.V1.M01
+  bwv: 852/1
+  title: WTC I Prelude 7
+  reference: T001799
+- id: H02008
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/08/analysis.txt
+  movement_id: W00349.V1.M01
+  bwv: 853/1
+  title: WTC I Prelude 8
+  reference: T001801
+- id: H02009
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/09/analysis.txt
+  movement_id: W00350.V1.M01
+  bwv: 854/1
+  title: WTC I Prelude 9
+  reference: T001803
+- id: H02010
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/10/analysis.txt
+  movement_id: W00351.V1.M01
+  bwv: 855/1
+  title: WTC I Prelude 10
+  reference: T001805
+- id: H02011
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/11/analysis.txt
+  movement_id: W00060.V1.M01
+  bwv: 856/1
+  title: WTC I Prelude 11
+  reference: T001807
+- id: H02012
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/12/analysis.txt
+  movement_id: W00352.V1.M01
+  bwv: 857/1
+  title: WTC I Prelude 12
+  reference: T001808
+- id: H02013
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/13/analysis.txt
+  movement_id: W00353.V1.M01
+  bwv: 858/1
+  title: WTC I Prelude 13
+  reference: T001810
+- id: H02014
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/14/analysis.txt
+  movement_id: W00354.V1.M01
+  bwv: 859/1
+  title: WTC I Prelude 14
+  reference: T001812
+- id: H02015
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/15/analysis.txt
+  movement_id: W00355.V1.M01
+  bwv: 860/1
+  title: WTC I Prelude 15
+  reference: T001814
+- id: H02016
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/16/analysis.txt
+  movement_id: W00356.V1.M01
+  bwv: 861/1
+  title: WTC I Prelude 16
+  reference: T001816
+- id: H02017
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/17/analysis.txt
+  movement_id: W00357.V1.M01
+  bwv: 862/1
+  title: WTC I Prelude 17
+  reference: T001818
+- id: H02018
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/18/analysis.txt
+  movement_id: W00358.V1.M01
+  bwv: 863/1
+  title: WTC I Prelude 18
+  reference: T001820
+- id: H02019
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/19/analysis.txt
+  movement_id: W00359.V1.M01
+  bwv: 864/1
+  title: WTC I Prelude 19
+  reference: T001822
+- id: H02020
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/20/analysis.txt
+  movement_id: W00360.V1.M01
+  bwv: 865/1
+  title: WTC I Prelude 20
+  reference: T001824
+- id: H02021
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/21/analysis.txt
+  movement_id: W00361.V1.M01
+  bwv: 866/1
+  title: WTC I Prelude 21
+  reference: T001826
+- id: H02022
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/22/analysis.txt
+  movement_id: W00362.V1.M01
+  bwv: 867/1
+  title: WTC I Prelude 22
+  reference: T001828
+- id: H02023
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/23/analysis.txt
+  movement_id: W00363.V1.M01
+  bwv: 868/1
+  title: WTC I Prelude 23
+  reference: T001830
+- id: H02024
+  source: wir_gotham
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/24/analysis.txt
+  movement_id: W00364.V1.M01
+  bwv: 869/1
+  title: WTC I Prelude 24
+  reference: T001832
+- id: H02119
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/19_fugue/analysis.txt
+  movement_id: W00359.V1.M02
+  bwv: 864/2
+  title: WTC I Fugue 19
+  reference: T001823
+- id: H02122
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_I/22_fugue/analysis.txt
+  movement_id: W00362.V1.M02
+  bwv: 867/2
+  title: WTC I Fugue 22
+  reference: T001829
+- id: H02207
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_II/07_fugue/analysis.txt
+  movement_id: W00370.V1.M02
+  bwv: 876/2
+  title: WTC II Fugue 7
+  reference: T001846
+- id: H02211
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_II/11_fugue/analysis.txt
+  movement_id: W00374.V1.M02
+  bwv: 880/2
+  title: WTC II Fugue 11
+  reference: T001854
+- id: H02216
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_II/16_fugue/analysis.txt
+  movement_id: W00379.V1.M02
+  bwv: 885/2
+  title: WTC II Fugue 16
+  reference: T001864
+- id: H02223
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_II/23_fugue/analysis.txt
+  movement_id: W00386.V1.M02
+  bwv: 892/2
+  title: WTC II Fugue 23
+  reference: T001878
+- id: H02224
+  source: wir_tymoczko
+  item: Corpus/Keyboard_Other/Bach,_Johann_Sebastian/The_Well-Tempered_Clavier_II/24_fugue/analysis.txt
+  movement_id: W00387.V1.M02
+  bwv: 893/2
+  title: WTC II Fugue 24
+  reference: T001880
+- id: H03001
+  source: wir_gotham
+  item: Corpus/Variations_and_Grounds/Bach,_Johann_Sebastian/Partita_No2,_BWV1004/5_Chaconne/analysis.txt
+  movement_id: W00403.V1.M05
+  bwv: 1004/5
+  title: Ciaccona
+  reference: T002099
+- id: H03002
+  source: wir_gotham
+  item: Corpus/Variations_and_Grounds/Bach,_Johann_Sebastian/B_Minor_mass,_BWV232/Crucifixus/analysis.txt
+  movement_id: null
+  bwv: '232'
+  title: Crucifixus (Mass in B minor)
+  reference: null

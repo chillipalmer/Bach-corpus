@@ -315,13 +315,13 @@
       ],
       "editorial_basis": "Derived from KernScores",
       "licence": "CC BY 4.0 (repo)",
-      "ml_reuse": "Allowed with citation, BUT derived from KernScores whose upstream licence is NC: chain-of-title unclear",
-      "tier": "restricted_local",
+      "ml_reuse": "Allowed with citation; reuse of the KernScores encodings it derives from was agreed 2026-12-08",
+      "tier": "open_core",
       "version": "97dfc249b90a (2023-06-02)",
       "voice_identity": "N/A (homorhythmic reductions)",
       "verified_by": "git clone",
       "download": "git clone",
-      "notes": "Use annotations only after upstream rights clarified",
+      "notes": "Roman numerals imported through When in Rome (wir_bcmh); the reductions are not",
       "id": "bcmh",
       "name": "Bach Chorales Melody-Harmony Corpus",
       "access_date": "2026-12-07"
@@ -369,13 +369,15 @@
       "genres": [
         "harmonic analysis"
       ],
-      "licence": "CC BY-SA 4.0 (analyses); scores often remote with own licences",
+      "licence": "CC BY-SA 4.0 (analyses; the Tymoczko chorale and fugue analyses state no licence of their own); scores often remote with own licences",
       "ml_reuse": "Allowed with attribution/SA for analyses",
       "tier": "open_core",
       "version": "1c61fe41b8c2 (2026-05-27)",
       "verified_by": "git clone",
       "download": "git clone",
       "layer": "annotation",
+      "imported_as": ["wir_gotham", "wir_bcmh", "wir_tymoczko"],
+      "notes": "Imported 2026-12-31 as data/harmony (docs/phase1/11-harmony-layer.md)",
       "id": "when-in-rome",
       "name": "When in Rome (Roman-numeral meta-corpus)",
       "access_date": "2026-12-07"

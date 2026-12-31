@@ -12,6 +12,7 @@ A trustworthy, machine-readable corpus of Johann Sebastian Bach's surviving work
 | [04 Pipeline, schema, validation](docs/phase1/04-pipeline-schema-validation.md) | Repository layout, pipeline stages, canonical event schema, validation and cross-verification |
 | [05 Roadmap](docs/phase1/05-roadmap.md) | Milestones with measurable exit criteria |
 | [06 Pilot report](docs/phase1/06-pilot-report.md) | Pilot results: note and voice preservation across sources, discrepancies, decisions needed |
+| [Harmony layer](docs/phase1/11-harmony-layer.md) | Roman-numeral analyses from When in Rome on our score timeline |
 | [Data dictionary](docs/DATA_DICTIONARY.md) | Every released file and column explained |
 | [Known limitations](release/LIMITATIONS.md) | What the open release leaves out or has not verified (generated) |
 | [Cutting a release](release/README.md) | How a release is built and re-cut when the open tier changes |
