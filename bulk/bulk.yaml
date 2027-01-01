@@ -2901,6 +2901,12 @@ movements:
     format: mscx
     match_status: review
     match_score: 0.9841
+  - id: T002270
+    source: mutopia
+    item: ftp/BachJS/BWV248/Bach_BrichAn
+    format: lilypond
+    file: Bach_BrichAn.ly
+    lineage: engraver:Joram Berger
 - id: W00073.V1.M23
   bwv: '248.23'
   title: 'Chorale: Vom Himmel hoch, da komm ich her'
@@ -3078,17 +3084,6 @@ movements:
     source: dcml_chorales
     item: MS3/361 Es ist gewißlich an der Zeit.mscx
     format: mscx
-- id: W00073.V1.M60
-  bwv: 248/60
-  title: 12. Choral – Weihnachtsoratorium
-  nominal_voices: null
-  transcriptions:
-  - id: T002270
-    source: mutopia
-    item: ftp/BachJS/BWV248/Bach_BrichAn
-    format: lilypond
-    file: Bach_BrichAn.ly
-    lineage: engraver:Joram Berger
 - id: W00074.V1.M06
   bwv: '38.6'
   title: 'Chorale: Aus tiefer Not schrei ich zu dir'
@@ -10468,7 +10463,7 @@ movements:
     source: dcml_chorales
     item: MS3/346 Was Gott tut, das ist wohlgetan.mscx
     format: mscx
-- id: W00332.V1.M01
+- id: W00332.V1.M11
   bwv: '70'
   title: Meinen Jesum la&szlig; ich nicht, weil
   nominal_voices: 4
@@ -15226,9 +15221,9 @@ movements:
     format: lilypond
     file: BWV1056R-Schreck-lys/BWV1056R-Schreck-conductor.ly
     lineage: engraver:unknown
-- id: W00428.V1.M01
-  bwv: 1068/1
-  title: from Suite No.3 in D, BWV 1068
+- id: W00428.V1.M02
+  bwv: 1068/2
+  title: Air
   nominal_voices: null
   transcriptions:
   - id: T002214

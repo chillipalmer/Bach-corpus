@@ -38,7 +38,7 @@ all ten then pass the check:
 | Chorales 197, 280, 359 | Irregular bars (an added beat, a change to 3/4, a half bar) are counted differently |
 | Ciaccona | Our edition counts the pickup as bar 1, so its numbers run one ahead |
 
-The onsets hold in 1,443 of the 1,505 pairs of analysis and open transcription (reference included), 32 of them
+The onsets hold in 1,476 of the 1,538 pairs of analysis and open transcription (reference included), 36 of them
 transposed. In the rest the transcription repeats, bars or harmonises differently; use the reference there.
 
 ## Limits

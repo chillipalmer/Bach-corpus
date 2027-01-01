@@ -33,6 +33,31 @@ def test_sounding_pitch(tmp_path):
     assert sum("concert pitch" in w for w in meta["warnings"]) == 3
 
 
+def test_overrides_octaves_and_low_clef(tmp_path):
+    p = score(tmp_path)
+    assert written_to_sounding(p.read_text(), {2: 2, 3: -7, 4: 0}) == {
+        "P1": [(0, 2)], "P2": [(0, 2)], "P3": [(0, -7)], "P4": []}
+    xml = p.read_text().replace("<chromatic>-3<", "<chromatic>-12<")
+    assert written_to_sounding(xml)["P4"] == [(0, 0)]
+    clef = "<clef><sign>G</sign><line>2</line><clef-octave-change>-1</clef-octave-change></clef>"
+    low = p.read_text().replace("</time>", "</time>" + clef)
+    assert written_to_sounding(low)["P2"] == [(0, 2)]
+
+
 def test_written_pitch_is_the_default(tmp_path):
     ev, meta = parse_music21(score(tmp_path), "T")
     assert [e.spelled for e in ev] == ["C5"] * 4 and not meta["warnings"]
+
+
+def test_tobi_movement_numbers():
+    import importlib.util
+    from pathlib import Path
+
+    spec = importlib.util.spec_from_file_location(
+        "tobi_config", Path(__file__).resolve().parents[2] / "scripts/tobi/make_tobi_config.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    for stem, n in {"BWV_0037-2": 2, "BWV_0248-6-64": 64, "BWV_0248-1-06-07": 6, "BWV_0036c_07-08": 7,
+                    "BWV_0040_4-5": 4, "BWV_0232_10": 10}.items():
+        assert int(mod.MOVEMENT_NO.match(stem).group(1)) == n
+    assert mod.MOVEMENT_NO.match("BWV_0243_a_D") is None

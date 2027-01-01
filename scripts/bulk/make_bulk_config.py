@@ -117,7 +117,11 @@ VOCAL_WORDS = ("voice", "choir", "satb", "soprano", "alto", "tenor", "bass", "ch
 # Partita 1: the release file builds include names from a Makefile variable; the per-movement violin
 # scores N-violin.ly are the same music (the viola/cello files are arrangements).
 # Items that hold one known movement of a larger work: (movement number, title)
-SINGLE_MOVEMENT = {"ftp/BachJS/BWV232/BachBMinorMass": (10, "Quoniam tu solus sanctus")}
+SINGLE_MOVEMENT = {"ftp/BachJS/BWV232/BachBMinorMass": (10, "Quoniam tu solus sanctus"),
+                   "ftp/BachJS/BWV1068/air-tromb": (2, "Air"),
+                   "ftp/BachJS/BWV248/Bach_BrichAn": (12, "Brich an, o schönes Morgenlicht")}
+# Chorales whose crosswalk row gives only the work: Breitkopf number -> movement
+CHORALE_MOVEMENT = {"348": ("70", 11)}
 MAIN_OVERRIDES = {"BWV1002/partita-1": [f"partita-1-lys/{i}-violin.ly" for i in range(1, 9)]}
 PART_WORDS = (r"violin|viola|cello|violone|continuo|oboe|flute|flauto|corno|tromba|fagotto|bass|part|cembalo|"
               r"harpsichord|soprano|alto|tenor|keyboard")
@@ -300,6 +304,8 @@ def chorales(cat: Cat, src: Path, log: dict):
         raw = r["pivot_bwv"]
         m = re.match(r"^(\d+)(?:\((\d)\))?(?:/(\d+))?", raw)
         cant, mvt = m.group(1), m.group(3)
+        if not mvt and r["breitkopf_no"] in CHORALE_MOVEMENT:
+            mvt = str(CHORALE_MOVEMENT[r["breitkopf_no"]][1])
         title = r["title"].replace("&ouml;", "ö").replace("&auml;", "ä").replace("&uuml;", "ü")
         if mvt:
             wid = cat.work(cant, title=f"BWV {cant}", genre="vocal", subgenre="cantata/motet/oratorio",
