@@ -69,6 +69,32 @@ the Quoniam. It is now `W00432.V1.M10` (transcription `T002269` keeps its id), a
 Comparing the two Quoniam scores showed that the converter kept transposing parts at written pitch: the horn in D
 was in C. With the shift from the file's `<transpose>` applied, agreement rises from 83.8% to 99.3%. Tobi's files
 give the horn as +2 semitones where it sounds 10 below, so upward shifts of horns are taken an octave lower.
-The option is `sounding_pitch` in the pipeline config and is on for BWV 232 only. **Another 194 Tobi transcriptions
-carry `<transpose>` and still have those parts at written pitch.** Some of these are octave shifts of continuo
-parts, which need checking before the option is turned on for them.
+The option is `sounding_pitch` in the pipeline config.
+
+### All other transposing parts
+
+`make_tobi_config.py` turns `sounding_pitch` on for every file with a `<transpose>`. Each part was tested first:
+all twelve shifts against the notes that sound with it, its key signature against the score's, and unisons with
+other parts for the octave. The files' own values hold, with these exceptions.
+
+- Pure octave shifts (continuo, cello, double bass, tenor) are not applied. Those parts are already at the pitch the
+  rest of the corpus uses; the value only tells a player to double lower.
+- An upward shift of a horn is taken an octave lower, unless its clef already sounds an octave down (BWV 205).
+- Six parts are set by hand in `PART_SHIFTS`: the file is wrong in BWV 53 (bells), 60/1 (horn), 67/7 (tenor) and
+  195/6 (timpani), and has no value in BWV 56/5 (horn) and 69/6 (timpani). The bells' octave in BWV 53 is a guess.
+
+File sets used to compare a whole work with the OMR layer stay at written pitch, as the scans are.
+
+## More incomplete works filled (2027-01-01)
+
+Seventeen works that looked open held only a chorale or one movement, or nothing: BWV 36a, 36c, 69a, 70, 80a, 115, 153,
+154, 155, 156, 164, 176, 180, 1046a, 1056, 1068 (`PARTIAL`), and BWV 232 above. Three more had been reduced to their
+first file because their names use hyphens (`BWV_0037-1`, `BWV_0047-1`, `BWV_0248-1-01`): BWV 37, 47 and the
+Christmas Oratorio. Together 147 files, about 260,000 notes; 120 pass validation and 27 have overlaps or open
+ties. Alternative versions (`BWV_1056_2a`, `BWV_1068_02_2`) are left out.
+
+Three movements moved to their real number: the last chorale of BWV 70 (M01 to M11), the Air of BWV 1068 (M01 to
+M02, 99.8% agreement with Tobi's file) and the Mutopia chorale of BWV 248 (M60 to M12, where it matches).
+
+Still to sort out: some chorales have a movement number that differs from Tobi's files (BWV 36, 122, 145), so their
+movement holds two different pieces.

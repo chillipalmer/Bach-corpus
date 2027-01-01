@@ -37087,9 +37087,9 @@
      "grades": {
       "timeline_drift": false,
       "voice": "A",
-      "quality": "B",
+      "quality": "A",
       "explicit_voice_share": 1.0,
-      "best_agreement": 0.99174,
+      "best_agreement": 0.99587,
       "voice_consistency": 1.0,
       "main_voice_count": 4
      }
@@ -37269,7 +37269,50 @@
       "voice": "A",
       "quality": "B",
       "explicit_voice_share": 1.0,
-      "best_agreement": 0.9877,
+      "best_agreement": 0.9918,
+      "voice_consistency": 1.0,
+      "main_voice_count": 4
+     }
+    },
+    {
+     "id": "T002270",
+     "source": "mutopia",
+     "format": "lilypond",
+     "lineage": "engraver:Joram Berger",
+     "tier": "open_core",
+     "licence": "Creative Commons Attribution-ShareAlike 4.0",
+     "validation": {
+      "n_events": 242,
+      "n_notes": 242,
+      "n_voices_all": 4,
+      "main_voices": [
+       "st1:anon1",
+       "st2:anon2",
+       "st3:anon3",
+       "st4:anon4"
+      ],
+      "voice_source": {
+       "explicit": 242
+      },
+      "n_ornaments": 0,
+      "n_ties": 2,
+      "n_grace": 0,
+      "length": "12",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "A",
+      "explicit_voice_share": 1.0,
+      "best_agreement": 0.99587,
       "voice_consistency": 1.0,
       "main_voice_count": 4
      }
@@ -37625,6 +37668,98 @@
      "drift_segments": 1,
      "a": "T001284",
      "b": "T001607"
+    },
+    {
+     "notes_a": 243,
+     "notes_b": 242,
+     "matched": 224,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.92181,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 0.99554,
+     "tie_agreement": 0.96875,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "k1": "st4:anon4",
+      "k2": "st3:anon3",
+      "k3": "st2:anon2",
+      "k4": "st1:anon1"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 19,
+     "only_b": 18,
+     "aligned_agreement": 0.92181,
+     "drift_segments": 1,
+     "a": "T000177",
+     "b": "T002270"
+    },
+    {
+     "notes_a": 242,
+     "notes_b": 242,
+     "matched": 241,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.99587,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 1.0,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "k1": "st4:anon4",
+      "k2": "st3:anon3",
+      "k3": "st2:anon2",
+      "k4": "st1:anon1"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 1,
+     "only_b": 1,
+     "a": "T000509",
+     "b": "T002270"
+    },
+    {
+     "notes_a": 243,
+     "notes_b": 242,
+     "matched": 225,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.92593,
+     "spelling_agreement": 0.99556,
+     "duration_agreement": 0.99556,
+     "tie_agreement": 0.92444,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "st4:anon4",
+      "s2v1": "st3:anon3",
+      "s1v2": "st2:anon2",
+      "s1v1": "st1:anon1"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 18,
+     "only_b": 17,
+     "aligned_agreement": 0.92593,
+     "drift_segments": 1,
+     "a": "T001284",
+     "b": "T002270"
+    },
+    {
+     "notes_a": 244,
+     "notes_b": 242,
+     "matched": 242,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.9918,
+     "spelling_agreement": 0.99587,
+     "duration_agreement": 0.99174,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "st4:anon4",
+      "s2v1": "st3:anon3",
+      "s1v2": "st2:anon2",
+      "s1v1": "st1:anon1"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 2,
+     "only_b": 0,
+     "a": "T001607",
+     "b": "T002270"
     }
    ]
   },
@@ -40694,58 +40829,6 @@
      "b": "T001608"
     }
    ]
-  },
-  {
-   "movement_id": "W00073.V1.M60",
-   "bwv": "248/60",
-   "title": "12. Choral – Weihnachtsoratorium",
-   "nominal_voices": null,
-   "transcriptions": [
-    {
-     "id": "T002270",
-     "source": "mutopia",
-     "format": "lilypond",
-     "lineage": "engraver:Joram Berger",
-     "tier": "open_core",
-     "licence": "Creative Commons Attribution-ShareAlike 4.0",
-     "validation": {
-      "n_events": 242,
-      "n_notes": 242,
-      "n_voices_all": 4,
-      "main_voices": [
-       "st1:anon1",
-       "st2:anon2",
-       "st3:anon3",
-       "st4:anon4"
-      ],
-      "voice_source": {
-       "explicit": 242
-      },
-      "n_ornaments": 0,
-      "n_ties": 2,
-      "n_grace": 0,
-      "length": "12",
-      "overlaps": 0,
-      "broken_ties": 0,
-      "errors": [],
-      "warnings": [],
-      "n_warnings": 0,
-      "ok": true
-     },
-     "conversion_warnings": [],
-     "musicxml_warnings": [],
-     "grades": {
-      "timeline_drift": false,
-      "voice": "A",
-      "quality": "Unverified",
-      "explicit_voice_share": 1.0,
-      "best_agreement": null,
-      "voice_consistency": null,
-      "main_voice_count": 4
-     }
-    }
-   ],
-   "comparisons": []
   },
   {
    "movement_id": "W00074.V1.M06",
@@ -172615,7 +172698,7 @@
    ]
   },
   {
-   "movement_id": "W00332.V1.M01",
+   "movement_id": "W00332.V1.M11",
    "bwv": "70",
    "title": "Meinen Jesum la&szlig; ich nicht, weil",
    "nominal_voices": 4,
@@ -216193,9 +216276,9 @@
    "comparisons": []
   },
   {
-   "movement_id": "W00428.V1.M01",
-   "bwv": "1068/1",
-   "title": "from Suite No.3 in D, BWV 1068",
+   "movement_id": "W00428.V1.M02",
+   "bwv": "1068/2",
+   "title": "Air",
    "nominal_voices": null,
    "transcriptions": [
     {

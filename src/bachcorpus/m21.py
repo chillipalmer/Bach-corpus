@@ -21,22 +21,31 @@ def _f(x) -> Fraction:
     return Fraction(x).limit_denominator(10**6)
 
 
-def written_to_sounding(xml: str) -> dict[str, list[tuple[int, int]]]:
+def written_to_sounding(xml: str, overrides: dict[int, int] | None = None) -> dict[str, list[tuple[int, int]]]:
     """Part id -> [(bar position in the part, semitones from written to sounding pitch)], read from the file's own
     <transpose> elements. (music21 also guesses a transposition from the MIDI program: a soprano part with the
     baritone saxophone's program would drop 21 semitones, so its instruments are not used.)
     Horns sound below their written notes; some files (Capella) give only the letter shift upwards (horn in D
-    as +2, not -10), so an upward shift of a horn is taken an octave lower."""
+    as +2, not -10), so an upward shift of a horn is taken an octave lower, unless its clef already says so.
+    Pure octave shifts are left out: they sit on continuo, cello and tenor parts that are already at the pitch
+    the rest of the corpus uses (the 8-foot line, the tenor's own octave), and only tell a player to double lower.
+    overrides: part number (1-based, file order) -> semitones, for parts where the file is wrong or silent."""
     root = ET.fromstring(xml.encode("utf-8"))
     names = {p.get("id"): p.findtext("part-name") or "" for p in root.iter("score-part")}
     out: dict[str, list[tuple[int, int]]] = {pid: [] for pid in names}
-    for part in root.iter("part"):
+    for number, part in enumerate(root.iter("part"), 1):
         pid = part.get("id")
+        if number in (overrides or {}):
+            out[pid] = [(0, overrides[number])] if overrides[number] else []
+            continue
+        low_clef = any(c.text == "-1" for c in part.iter("clef-octave-change"))
         for k, measure in enumerate(part.iter("measure")):
             for t in measure.iter("transpose"):
                 n = int(t.findtext("chromatic") or 0) + 12 * int(t.findtext("octave-change") or 0)
-                if n > 0 and re.search(r"\b(corn[oi]|horns?)\b", names.get(pid, ""), re.I):
+                if n > 0 and not low_clef and re.search(r"\b(corn[oi]|horns?)\b", names.get(pid, ""), re.I):
                     n -= 12
+                if n % 12 == 0:
+                    n = 0
                 out[pid].append((k, n))
     return out
 
@@ -125,7 +134,8 @@ def _fix_fraction_tuplets(text: str) -> tuple[str, int]:
     return _FRACTION_TUPLET.subn(sub, text)
 
 
-def parse_music21(path: str | Path, transcription_id: str, sounding_pitch: bool = False) -> tuple[list[Event], dict]:
+def parse_music21(path: str | Path, transcription_id: str, sounding_pitch: bool = False,
+                  overrides: dict[int, int] | None = None) -> tuple[list[Event], dict]:
     from music21 import converter
 
     path = Path(path)
@@ -133,7 +143,7 @@ def parse_music21(path: str | Path, transcription_id: str, sounding_pitch: bool 
     if path.suffix.lower() in (".xml", ".musicxml"):
         text = path.read_text(encoding="utf-8", errors="replace")
         fixed, n = _fix_fraction_tuplets(text)
-        transposes = written_to_sounding(text) if sounding_pitch else None
+        transposes = written_to_sounding(text, overrides) if sounding_pitch else None
         if n:
             warnings.append(f"{n} tuplet ratio(s) with a fractional normal-notes value rewritten as integers")
             score = converter.parseData(fixed, format="musicxml")

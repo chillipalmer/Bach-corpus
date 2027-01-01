@@ -49,5 +49,5 @@ within 'full' works is not yet checked against a movement list.
 
 Of the full, open works, 148 come only from OMR of the Bach-Gesellschaft Ausgabe (homr; graded by agreement with Tobi's Notenarchiv, a restricted-tier transcription, where it has the work); see reports/omr/omr_scaleup.md.
 
-Catalogue: 1436 works, of which 142 are seeded from the BWV list with no transcription yet. Listed works without a catalogue entry: 1.
+Catalogue: 1436 works, of which 136 are seeded from the BWV list with no transcription yet. Listed works without a catalogue entry: 1.
 The Anhang row is outside the total: it holds doubtful and spurious works and lost music.

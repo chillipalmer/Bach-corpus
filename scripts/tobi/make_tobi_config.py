@@ -42,13 +42,25 @@ SOURCE = {"url": "https://tobis-notenarchiv.de (Bach-Archiv)",
 # used to compare a whole work, which holds only the plain files when there are any.
 PART_EXTRACT = re.compile(r"_(Vl|vl|Fl|VdG)$")
 VARIANT = re.compile(r"_[A-Za-z][\w-]*$")
-MOVEMENT_NO = re.compile(r"^BWV_(?:Anh_)?\d+[a-zA-Z]?_(\d+)")
+# BWV_0037_1, BWV_0037-1, and BWV 248's <part>-<number in the whole work>: BWV_0248-6-64
+MOVEMENT_NO = re.compile(r"^BWV_(?:Anh_)?\d+[a-zA-Z]?(?:_|-(?:[1-6]-)?)(\d+)")
 FILL_MARK = "Tobi's Notenarchiv adds"
 STUB = "Stub: only chorale movements"
-# Files whose transposing parts are converted to concert pitch (checked for BWV 232 against Mutopia). The other
-# Tobi files with <transpose> still carry written pitch in those parts.
-SOUNDING_PITCH = {"232"}
-PARTIAL = {"232"}  # open elsewhere, but only one movement of the work: filled like the stubs
+# Every file with <transpose> is converted to concert pitch. Parts where the file's own value is wrong or missing,
+# as file -> {part number: semitones from written to sounding}. Each was found by testing all twelve shifts of every
+# part against the notes sounding with it (docs/phase1/10-tobi-layer.md).
+PART_SHIFTS = {
+    "BWV_0053": {1: -3},            # bells: written D and G for B and E; the file says +4
+    "BWV_0056_05": {3: -7},         # horn part doubling the soprano a fifth up; no <transpose>
+    "BWV_0060_01": {1: 2},          # horn in unison with the alto's chorale, not an octave below it
+    "BWV_0067_07": {3: -12},        # tenor written in a plain treble clef
+    "BWV_0069_06": {4: 2},          # timpani in D; no <transpose>, unlike the trumpets
+    "BWV_0195_06": {2: 0},          # timpani already at sounding pitch; the file says -5
+}
+# Works that are open elsewhere with only a movement or a chorale or two, and works still without a score
+# (2027-01-01): each file goes to its own movement number, like the stubs.
+PARTIAL = {"232", "70", "115", "153", "154", "155", "156", "164", "176", "180", "1068",
+           "36a", "36c", "69a", "80a", "1046a", "1056"}
 
 
 def natkey(s: str):
@@ -110,6 +122,13 @@ def write_manifest(sets: dict[str, list[dict]]) -> set[str]:
     return {r["path"] for r in out}
 
 
+def pitch_options(path: str) -> dict:
+    shifts = PART_SHIFTS.get(Path(path).stem)
+    if shifts:
+        return {"sounding_pitch": True, "part_shifts": shifts}
+    return {"sounding_pitch": True} if b"<transpose" in (RAW / path).read_bytes() else {}
+
+
 def title_of(f: dict, n: int) -> str:
     lab = f["label"].split(" | ")[0].strip()
     lab = re.sub(r"^BWV [^/]+/\s*", "", lab).strip()
@@ -131,7 +150,7 @@ def open_elsewhere() -> dict[str, bool]:
     return out
 
 
-def fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs):
+def fill_work(work, files, have_mv, movements, old_t, old_item, next_t, cfg_mvs):
     """Works that already have movements (cantatas with only their chorales; works held only in restricted
     sources): each plain, numbered Tobi file n goes to movement M<n>, as an added transcription when that
     movement exists, else as a new movement; a file without a movement number (one file for the whole work)
@@ -147,14 +166,14 @@ def fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs):
         if mid in used:  # a second file for the same number (e.g. BWV_0001_6_2): an alternative setting
             continue
         used.add(mid)
-        tid = old_t.get(mid)
+        tid = old_item.get(f["path"]) or old_t.get(mid)
         if tid is None:
             tid, next_t = f"T{next_t:06d}", next_t + 1
         title = title_of(f, n) if n else f"Complete work (one Tobi file) [{stem}]"
         cfg_mvs.append({"id": mid, "bwv": work["bwv"], "title": title, "nominal_voices": None,
                         "transcriptions": [{"id": tid, "source": "tobi", "item": f["path"],
                                             "format": "musicxml", "lineage": "tobi-capella",
-                                            **({"sounding_pitch": True} if work["bwv"] in SOUNDING_PITCH else {})}]})
+                                            **pitch_options(f["path"])}]})
         if mid not in have_mv:
             movements.append({"id": mid, "version_id": f"{work['id']}.V1", "order": n, "title": title,
                               "nominal_voices": None, "other_ids": {"tobi": stem}})
@@ -167,6 +186,7 @@ def main():
     write_manifest(sets)
     old = yaml.safe_load(CONFIG.read_text()) if CONFIG.exists() else {"movements": []}
     old_t = {mv["id"]: mv["transcriptions"][0]["id"] for mv in old["movements"]}
+    old_item = {mv["transcriptions"][0]["item"]: mv["transcriptions"][0]["id"] for mv in old["movements"]}
     next_t = max([int(t[1:]) for t in old_t.values()] + [600000]) + 1
     works, movements = load("works"), load("movements")
     have_mv = {mv["id"] for mv in movements}
@@ -178,14 +198,19 @@ def main():
             continue
         notes = work.get("notes", "")
         ours = notes.startswith("Transcribed from Tobi's Notenarchiv")
-        if not (work.get("acquisition_status") == "none" or ours):
+        if work["bwv"] in PARTIAL or not (work.get("acquisition_status") == "none" or ours):
             stub = notes.startswith(STUB)
             if stub or work["bwv"] in PARTIAL or FILL_MARK in notes or not elsewhere.get(work["id"], False):
-                next_t = fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs)
+                next_t = fill_work(work, files, have_mv, movements, old_t, old_item, next_t, cfg_mvs)
                 n_fill += 1
                 add = (f"{FILL_MARK} the movements other sources lack (open tier, 2026-12-13); movements follow "
                        "Tobi's files.")
-                if stub:
+                if notes.startswith("Seeded"):
+                    work["notes"] = ("Transcribed from Tobi's Notenarchiv, one movement per file by its number. "
+                                     "Grade Unverified until checked against an independent source.")
+                elif notes.startswith("Transcribed from"):
+                    pass
+                elif stub or notes.startswith("Pilot stub"):
                     work["notes"] = "Chorale movements from the chorale corpora. " + add
                 elif FILL_MARK not in notes:
                     work["notes"] = (notes + " " + add).strip()
@@ -200,7 +225,8 @@ def main():
             title = title_of(f, n)
             cfg_mvs.append({"id": mid, "bwv": work["bwv"], "title": title, "nominal_voices": None,
                             "transcriptions": [{"id": tid, "source": "tobi", "item": f["path"],
-                                                "format": "musicxml", "lineage": "tobi-capella"}]})
+                                                "format": "musicxml", "lineage": "tobi-capella",
+                                                **pitch_options(f["path"])}]})
             if mid not in have_mv:
                 movements.append({"id": mid, "version_id": f"{work['id']}.V1", "order": n, "title": title,
                                   "nominal_voices": None,
