@@ -59,3 +59,16 @@ when that movement exists (the chorales, and the restricted-only works' movement
 movement. A single file for a whole work becomes movement M00 "Complete work". Alternative versions
 (e.g. BWV_0106_01_Guilmant-ActusTragicus, an arrangement) and part extracts are left out. A cantata stub's
 note changes to say its chorales come from the chorale corpora and the rest from Tobi's files.
+
+## BWV 232, and transposing instruments (2027-01-01)
+
+The Mass in B minor counted as open but held one movement: the Mutopia file catalogued as movement 1 is no. 10,
+the Quoniam. It is now `W00432.V1.M10` (transcription `T002269` keeps its id), and Tobi's 25 movements fill the rest
+(`T601891`-`T601915`, 96,000 notes). All convert; 19 pass validation, and 6 have small overlaps or open ties.
+
+Comparing the two Quoniam scores showed that the converter kept transposing parts at written pitch: the horn in D
+was in C. With the shift from the file's `<transpose>` applied, agreement rises from 83.8% to 99.3%. Tobi's files
+give the horn as +2 semitones where it sounds 10 below, so upward shifts of horns are taken an octave lower.
+The option is `sounding_pitch` in the pipeline config and is on for BWV 232 only. **Another 194 Tobi transcriptions
+carry `<transpose>` and still have those parts at written pitch.** Some of these are octave shifts of continuo
+parts, which need checking before the option is turned on for them.

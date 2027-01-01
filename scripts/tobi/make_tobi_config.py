@@ -45,6 +45,10 @@ VARIANT = re.compile(r"_[A-Za-z][\w-]*$")
 MOVEMENT_NO = re.compile(r"^BWV_(?:Anh_)?\d+[a-zA-Z]?_(\d+)")
 FILL_MARK = "Tobi's Notenarchiv adds"
 STUB = "Stub: only chorale movements"
+# Files whose transposing parts are converted to concert pitch (checked for BWV 232 against Mutopia). The other
+# Tobi files with <transpose> still carry written pitch in those parts.
+SOUNDING_PITCH = {"232"}
+PARTIAL = {"232"}  # open elsewhere, but only one movement of the work: filled like the stubs
 
 
 def natkey(s: str):
@@ -149,7 +153,8 @@ def fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs):
         title = title_of(f, n) if n else f"Complete work (one Tobi file) [{stem}]"
         cfg_mvs.append({"id": mid, "bwv": work["bwv"], "title": title, "nominal_voices": None,
                         "transcriptions": [{"id": tid, "source": "tobi", "item": f["path"],
-                                            "format": "musicxml", "lineage": "tobi-capella"}]})
+                                            "format": "musicxml", "lineage": "tobi-capella",
+                                            **({"sounding_pitch": True} if work["bwv"] in SOUNDING_PITCH else {})}]})
         if mid not in have_mv:
             movements.append({"id": mid, "version_id": f"{work['id']}.V1", "order": n, "title": title,
                               "nominal_voices": None, "other_ids": {"tobi": stem}})
@@ -175,7 +180,7 @@ def main():
         ours = notes.startswith("Transcribed from Tobi's Notenarchiv")
         if not (work.get("acquisition_status") == "none" or ours):
             stub = notes.startswith(STUB)
-            if stub or FILL_MARK in notes or not elsewhere.get(work["id"], False):
+            if stub or work["bwv"] in PARTIAL or FILL_MARK in notes or not elsewhere.get(work["id"], False):
                 next_t = fill_work(work, files, have_mv, movements, old_t, next_t, cfg_mvs)
                 n_fill += 1
                 add = (f"{FILL_MARK} the movements other sources lack (open tier, 2026-12-13); movements follow "

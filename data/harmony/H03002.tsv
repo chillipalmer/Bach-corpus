@@ -1,143 +1,143 @@
 harmony_id	seq	variant	measure	beat	measure_index	onset	duration	metric_position	key	numeral	numeral_as_written	root	bass	chord_tones	quality	inversion	applied_to	is_pivot	phrase_end	form	onset_float	duration_float
-H03002	0	0	1	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 1		
-H03002	1	0	1	3					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 1		
-H03002	2	0	2	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 1		
-H03002	3	0	2	2					e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 1		
-H03002	4	0	3	1					e	#viø7	#viø7	C##	C##	C##,E#,G#,B#	half-diminished seventh chord	0		false	false	Iteration 1		
-H03002	5	0	3	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 1		
-H03002	6	0	3	3					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 1		
-H03002	7	0	4	1					e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 1		
-H03002	8	0	4	2					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 1		
-H03002	9	0	5	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 2		
-H03002	10	0	5	2					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 2		
-H03002	11	0	6	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 2		
-H03002	12	0	6	2					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 2		
-H03002	13	0	7	1					e	viio7/iv	viio7/iv	G#	G#	G#,B,D,F	diminished seventh chord	0	iv	false	false	Iteration 2		
-H03002	14	0	7	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 2		
-H03002	15	0	7	3					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 2		
-H03002	16	1	7	1					e	#vi75b4	#vi75b4	C	C	C,F,G,B##	minor-second quartal tetrachord	0		false	false	Iteration 2		
-H03002	17	1	7	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 2		
-H03002	18	1	7	3					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 2		
-H03002	19	0	8	1					e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 2		
-H03002	20	0	9	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 3		
-H03002	21	0	9	2					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 3		
-H03002	22	0	10	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 3		
-H03002	23	0	10	2					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 3		
-H03002	24	0	10	3					e	viio64/iv	viio64/iv	G#	D	D,G#,B	diminished triad	2	iv	false	false	Iteration 3		
-H03002	25	0	11	1					e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 3		
-H03002	26	0	11	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 3		
-H03002	27	0	11	3					e	iio64	iio64	F#	C	C,F#,A	diminished triad	2		false	false	Iteration 3		
-H03002	28	0	12	1					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 3		
-H03002	29	0	13	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 4		
-H03002	30	0	13	3					e	viio43/v	viio43/v	A#	E	E,G,A#,C#	diminished seventh chord	2	v	false	false	Iteration 4		
-H03002	31	0	14	1					e	V6	V6	B	D#	D#,F#,B	major triad	1		false	false	Iteration 4		
-H03002	32	0	14	2					e	iv7/iv	iv7/iv	D	D	D,F,A,C	minor seventh chord	0	iv	false	false	Iteration 4		
-H03002	33	0	14	3					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 4		
-H03002	34	0	15	1					e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 4		
-H03002	35	0	15	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 4		
-H03002	36	0	15	3					e	Fr43	Fr43	F#	C	C,E,F#,A#	French augmented sixth chord	2		false	false	Iteration 4		
-H03002	37	0	16	1					e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 4		
-H03002	38	0	16	2					e	V	V	B	B	B,D#,F#	major triad	0		false	false	Iteration 4		
-H03002	39	0	16	3					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 4		
-H03002	40	0	17	1					e	III+65/iv	III+65/iv	C	E	E,G#,B,C	augmented major tetrachord	1	iv	false	false	Iteration 5		
-H03002	41	0	17	2					e	iv64	iv64	A	E	E,A,C	minor triad	2		false	false	Iteration 5		
-H03002	42	0	17	3					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 5		
-H03002	43	0	18	1					e	viio	viio	D#	D#	D#,F#,A	diminished triad	0		false	false	Iteration 5		
-H03002	44	0	18	2					e	III64	III64	G	D	D,G,B	major triad	2		false	false	Iteration 5		
-H03002	45	0	18	3					e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 5		
-H03002	46	0	19	1					e	#viø7	#viø7	C##	C##	C##,E#,G#,B#	half-diminished seventh chord	0		false	false	Iteration 5		
-H03002	47	0	19	2					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 5		
-H03002	48	0	19	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 5		
-H03002	49	0	20	1					e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 5		
-H03002	50	0	21	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 6		
-H03002	51	0	21	2					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 6		
-H03002	52	0	22	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 6		
-H03002	53	0	22	2					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 6		
-H03002	54	0	23	1					e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 6		
-H03002	55	0	23	2					e	VI7	VI7	C	C	C,E,G,B	major seventh chord	0		false	false	Iteration 6		
-H03002	56	0	23	3					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 6		
-H03002	57	0	24	1					e	V54	V54	B	B	B,E,F#	quartal trichord	0		false	false	Iteration 6		
-H03002	58	0	24	2					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Iteration 6		
-H03002	59	0	24	3					A	ii7	ii7	B	B	B,D,F#,A	minor seventh chord	0		false	true	Iteration 6		
-H03002	60	0	25	1					A	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false	Iteration 7		
-H03002	61	0	25	2					A	I64	I64	A	E	E,A,C#	major triad	2		false	false	Iteration 7		
-H03002	62	0	25	3					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 7		
-H03002	63	0	26	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 7		
-H03002	64	0	26	2					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 7		
-H03002	65	0	27	1					e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 7		
-H03002	66	0	27	2					e	VI	VI	C	C	C,E,G	major triad	0		false	false	Iteration 7		
-H03002	67	0	27	3					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 7		
-H03002	68	0	28	1					e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 7		
-H03002	69	0	28	2					e	V	V	B	B	B,D#,F#	major triad	0		false	false	Iteration 7		
-H03002	70	0	28	3					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 7		
-H03002	71	0	29	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 8		
-H03002	72	0	29	2					b	V42	V42	F#	E	E,F#,A#,C#	dominant seventh chord	3		false	false	Iteration 8		
-H03002	73	0	30	1					b	I6	I6	B	D#	D#,F#,B	major triad	1		false	false	Iteration 8		
-H03002	74	0	30	2					a	V42	V42	E	D	D,E,G#,B	dominant seventh chord	3		false	false	Iteration 8		
-H03002	75	0	31	1					a	I6	I6	A	C#	C#,E,A	major triad	1		false	false	Iteration 8		
-H03002	76	0	31	2					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 8		
-H03002	77	0	31	3					e	viio64b32	viio64b32	D#	C	C,D#,Eb,F##,A	enharmonic equivalent to half-diminished seventh chord	3		false	false	Iteration 8		
-H03002	78	0	32	1					e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 8		
-H03002	79	0	33	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 9		
-H03002	80	0	33	2					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 9		
-H03002	81	0	33	3					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 9		
-H03002	82	1	33	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 9		
-H03002	83	1	33	2					e	viio7642	viio7642	D	D	D,E#,G#,B,Cb	enharmonic equivalent to diminished seventh chord	0		false	false	Iteration 9		
-H03002	84	1	33	3					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 9		
-H03002	85	0	34	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 9		
-H03002	86	0	34	2					D	ii42	ii42	E	D	D,E,G,B	minor seventh chord	3		false	false	Iteration 9		
-H03002	87	0	35	1					D	viiø7	viiø7	C#	C#	C#,E,G,B	half-diminished seventh chord	0		false	false	Iteration 9		
-H03002	88	0	35	2					e	viio64b32	viio64b32	D#	C	C,D#,Eb,F##,A	enharmonic equivalent to half-diminished seventh chord	3		false	false	Iteration 9		
-H03002	89	0	35	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 9		
-H03002	90	1	35	1					D	viiø7	viiø7	C#	C#	C#,E,G,B	half-diminished seventh chord	0		false	false	Iteration 9		
-H03002	91	1	35	2					e	viio7[add9]	viio7[add9]	D#	D#	D#,E,F#,A,C	diminished minor-ninth chord	0		false	false	Iteration 9		
-H03002	92	1	35	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 9		
-H03002	93	0	36	1					e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 9		
-H03002	94	0	37	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 10		
-H03002	95	0	37	2					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 10		
-H03002	96	0	37	3					e	iiø42	iiø42	F#	E	E,F#,A,C	half-diminished seventh chord	3		false	false	Iteration 10		
-H03002	97	0	38	1					e	viio	viio	D#	D#	D#,F#,A	diminished triad	0		false	false	Iteration 10		
-H03002	98	0	38	2					e	bvii5b3	bvii5b3	D	D	D,F,A	minor triad	0		false	false	Iteration 10		
-H03002	99	0	38	3					e	vø65b3	vø65b3	B	D	D,F,A,B	half-diminished seventh chord	1		false	false	Iteration 10		
-H03002	100	0	39	1					e	viio7/iv	viio7/iv	G#	G#	G#,B,D,F	diminished seventh chord	0	iv	false	false	Iteration 10		
-H03002	101	0	39	2					e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 10		
-H03002	102	0	39	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 10		
-H03002	103	1	39	1					e	#vi75b4	#vi75b4	C	C	C,F,G,B##	minor-second quartal tetrachord	0		false	false	Iteration 10		
-H03002	104	1	39	2					e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 10		
-H03002	105	1	39	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 10		
-H03002	106	0	40	1					a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	false	Iteration 10		
-H03002	107	1	40	1					a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	false	Iteration 10		
-H03002	108	1	40	2					a	iiø7[add9]	iiø7[add9]	B	B	B,C,D,F,A	diminished-major ninth chord	0		false	false	Iteration 10		
-H03002	109	1	40	3					a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	true	Iteration 10		
-H03002	110	0	41	1					a	V9	V9	E	E	E,G#,B,D,F	flat-ninth pentachord	0		false	false	Iteration 11		
-H03002	111	0	41	3					a	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false	Iteration 11		
-H03002	112	0	42	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 11		
-H03002	113	0	42	2					e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 11		
-H03002	114	0	43	1					e	#vio7	#vio7	C##	C##	C##,E#,G#,B	diminished seventh chord	0		false	false	Iteration 11		
-H03002	115	0	43	2					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 11		
-H03002	116	0	43	3					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 11		
-H03002	117	0	44	1					e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 11		
-H03002	118	0	44	2					e	v	v	B	B	B,D,F#	minor triad	0		false	true	Iteration 11		
-H03002	119	0	45	1					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 12		
-H03002	120	0	46	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 12		
-H03002	121	0	46	2					e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 12		
-H03002	122	0	46	3					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 12		
-H03002	123	0	47	1					e	vib7	vib7	C#	C#	C#,E,G#,Bb	enharmonic equivalent to half-diminished seventh chord	0		false	false	Iteration 12		
-H03002	124	0	47	2					e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 12		
-H03002	125	0	47	3					e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 12		
-H03002	126	0	48	1					e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 12		
-H03002	127	0	48	1.5					e	iv	iv	A	A	A,C,E	minor triad	0		false	false	Iteration 12		
-H03002	128	0	48	2					e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 12		
-H03002	129	0	49	1					e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 13		
-H03002	130	0	49	2					e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 13		
-H03002	131	0	50	1					e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 13		
-H03002	132	0	50	2					e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 13		
-H03002	133	0	50	3					e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 13		
-H03002	134	0	51	1					e	vib7	vib7	C#	C#	C#,E,G#,Bb	enharmonic equivalent to half-diminished seventh chord	0		false	false	Iteration 13		
-H03002	135	0	51	2					e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 13		
-H03002	136	0	51	3					G	Ger65	Ger65	C#	Eb	Eb,G,Bb,C#	German augmented sixth chord	1		false	false	Iteration 13		
-H03002	137	0	52	1					G	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false	Iteration 13		
-H03002	138	1	52	1					G	V54	V54	D	D	D,G,A	quartal trichord	0		false	false	Iteration 13		
-H03002	139	1	52	2					G	V74	V74	D	D	D,G,C	quartal trichord	0		false	false	Iteration 13		
-H03002	140	1	52	3					G	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false	Iteration 13		
-H03002	141	0	53	1					G	I	I	G	G	G,B,D	major triad	0		false	false	Iteration 13		
+H03002	0	0	1	1	1	0/1	1/1	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 1	0.0	1.0
+H03002	1	0	1	3	1	1/1	1/2	1/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 1	1.0	0.5
+H03002	2	0	2	1	2	3/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 1	1.5	0.5
+H03002	3	0	2	2	2	2/1	1/1	1/2	e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 1	2.0	1.0
+H03002	4	0	3	1	3	3/1	1/2	0/1	e	#viø7	#viø7	C##	C##	C##,E#,G#,B#	half-diminished seventh chord	0		false	false	Iteration 1	3.0	0.5
+H03002	5	0	3	2	3	7/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 1	3.5	0.5
+H03002	6	0	3	3	3	4/1	1/2	1/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 1	4.0	0.5
+H03002	7	0	4	1	4	9/2	1/2	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 1	4.5	0.5
+H03002	8	0	4	2	4	5/1	1/1	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 1	5.0	1.0
+H03002	9	0	5	1	5	6/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 2	6.0	0.5
+H03002	10	0	5	2	5	13/2	1/1	1/2	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 2	6.5	1.0
+H03002	11	0	6	1	6	15/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 2	7.5	0.5
+H03002	12	0	6	2	6	8/1	1/1	1/2	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 2	8.0	1.0
+H03002	13	0	7	1	7	9/1	1/2	0/1	e	viio7/iv	viio7/iv	G#	G#	G#,B,D,F	diminished seventh chord	0	iv	false	false	Iteration 2	9.0	0.5
+H03002	14	0	7	2	7	19/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 2	9.5	0.5
+H03002	15	0	7	3	7	10/1	1/2	1/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 2	10.0	0.5
+H03002	16	1	7	1	7	9/1	1/2	0/1	e	#vi75b4	#vi75b4	C	C	C,F,G,B##	minor-second quartal tetrachord	0		false	false	Iteration 2	9.0	0.5
+H03002	17	1	7	2	7	19/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 2	9.5	0.5
+H03002	18	1	7	3	7	10/1	1/2	1/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 2	10.0	0.5
+H03002	19	0	8	1	8	21/2	3/2	0/1	e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 2	10.5	1.5
+H03002	20	0	9	1	9	12/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 3	12.0	0.5
+H03002	21	0	9	2	9	25/2	1/1	1/2	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 3	12.5	1.0
+H03002	22	0	10	1	10	27/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 3	13.5	0.5
+H03002	23	0	10	2	10	14/1	1/2	1/2	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 3	14.0	0.5
+H03002	24	0	10	3	10	29/2	1/2	1/1	e	viio64/iv	viio64/iv	G#	D	D,G#,B	diminished triad	2	iv	false	false	Iteration 3	14.5	0.5
+H03002	25	0	11	1	11	15/1	1/2	0/1	e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 3	15.0	0.5
+H03002	26	0	11	2	11	31/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 3	15.5	0.5
+H03002	27	0	11	3	11	16/1	1/2	1/1	e	iio64	iio64	F#	C	C,F#,A	diminished triad	2		false	false	Iteration 3	16.0	0.5
+H03002	28	0	12	1	12	33/2	3/2	0/1	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 3	16.5	1.5
+H03002	29	0	13	1	13	18/1	1/1	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 4	18.0	1.0
+H03002	30	0	13	3	13	19/1	1/2	1/1	e	viio43/v	viio43/v	A#	E	E,G,A#,C#	diminished seventh chord	2	v	false	false	Iteration 4	19.0	0.5
+H03002	31	0	14	1	14	39/2	1/2	0/1	e	V6	V6	B	D#	D#,F#,B	major triad	1		false	false	Iteration 4	19.5	0.5
+H03002	32	0	14	2	14	20/1	1/2	1/2	e	iv7/iv	iv7/iv	D	D	D,F,A,C	minor seventh chord	0	iv	false	false	Iteration 4	20.0	0.5
+H03002	33	0	14	3	14	41/2	1/2	1/1	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 4	20.5	0.5
+H03002	34	0	15	1	15	21/1	1/2	0/1	e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 4	21.0	0.5
+H03002	35	0	15	2	15	43/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 4	21.5	0.5
+H03002	36	0	15	3	15	22/1	1/2	1/1	e	Fr43	Fr43	F#	C	C,E,F#,A#	French augmented sixth chord	2		false	false	Iteration 4	22.0	0.5
+H03002	37	0	16	1	16	45/2	1/2	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 4	22.5	0.5
+H03002	38	0	16	2	16	23/1	1/2	1/2	e	V	V	B	B	B,D#,F#	major triad	0		false	false	Iteration 4	23.0	0.5
+H03002	39	0	16	3	16	47/2	1/2	1/1	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 4	23.5	0.5
+H03002	40	0	17	1	17	24/1	1/2	0/1	e	III+65/iv	III+65/iv	C	E	E,G#,B,C	augmented major tetrachord	1	iv	false	false	Iteration 5	24.0	0.5
+H03002	41	0	17	2	17	49/2	1/2	1/2	e	iv64	iv64	A	E	E,A,C	minor triad	2		false	false	Iteration 5	24.5	0.5
+H03002	42	0	17	3	17	25/1	1/2	1/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 5	25.0	0.5
+H03002	43	0	18	1	18	51/2	1/2	0/1	e	viio	viio	D#	D#	D#,F#,A	diminished triad	0		false	false	Iteration 5	25.5	0.5
+H03002	44	0	18	2	18	26/1	1/2	1/2	e	III64	III64	G	D	D,G,B	major triad	2		false	false	Iteration 5	26.0	0.5
+H03002	45	0	18	3	18	53/2	1/2	1/1	e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 5	26.5	0.5
+H03002	46	0	19	1	19	27/1	1/2	0/1	e	#viø7	#viø7	C##	C##	C##,E#,G#,B#	half-diminished seventh chord	0		false	false	Iteration 5	27.0	0.5
+H03002	47	0	19	2	19	55/2	1/2	1/2	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 5	27.5	0.5
+H03002	48	0	19	3	19	28/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 5	28.0	0.5
+H03002	49	0	20	1	20	57/2	3/2	0/1	e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 5	28.5	1.5
+H03002	50	0	21	1	21	30/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 6	30.0	0.5
+H03002	51	0	21	2	21	61/2	1/1	1/2	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 6	30.5	1.0
+H03002	52	0	22	1	22	63/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 6	31.5	0.5
+H03002	53	0	22	2	22	32/1	1/1	1/2	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 6	32.0	1.0
+H03002	54	0	23	1	23	33/1	1/2	0/1	e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 6	33.0	0.5
+H03002	55	0	23	2	23	67/2	1/2	1/2	e	VI7	VI7	C	C	C,E,G,B	major seventh chord	0		false	false	Iteration 6	33.5	0.5
+H03002	56	0	23	3	23	34/1	1/2	1/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 6	34.0	0.5
+H03002	57	0	24	1	24	69/2	1/2	0/1	e	V54	V54	B	B	B,E,F#	quartal trichord	0		false	false	Iteration 6	34.5	0.5
+H03002	58	0	24	2	24	35/1	1/2	1/2	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	false	Iteration 6	35.0	0.5
+H03002	59	0	24	3	24	71/2	1/2	1/1	A	ii7	ii7	B	B	B,D,F#,A	minor seventh chord	0		false	true	Iteration 6	35.5	0.5
+H03002	60	0	25	1	25	36/1	1/2	0/1	A	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false	Iteration 7	36.0	0.5
+H03002	61	0	25	2	25	73/2	1/2	1/2	A	I64	I64	A	E	E,A,C#	major triad	2		false	false	Iteration 7	36.5	0.5
+H03002	62	0	25	3	25	37/1	1/2	1/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 7	37.0	0.5
+H03002	63	0	26	1	26	75/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 7	37.5	0.5
+H03002	64	0	26	2	26	38/1	1/1	1/2	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 7	38.0	1.0
+H03002	65	0	27	1	27	39/1	1/2	0/1	e	IV6	IV6	A	C#	C#,E,A	major triad	1		false	false	Iteration 7	39.0	0.5
+H03002	66	0	27	2	27	79/2	1/2	1/2	e	VI	VI	C	C	C,E,G	major triad	0		false	false	Iteration 7	39.5	0.5
+H03002	67	0	27	3	27	40/1	1/2	1/1	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 7	40.0	0.5
+H03002	68	0	28	1	28	81/2	1/2	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 7	40.5	0.5
+H03002	69	0	28	2	28	41/1	1/2	1/2	e	V	V	B	B	B,D#,F#	major triad	0		false	false	Iteration 7	41.0	0.5
+H03002	70	0	28	3	28	83/2	1/2	1/1	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 7	41.5	0.5
+H03002	71	0	29	1	29	42/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 8	42.0	0.5
+H03002	72	0	29	2	29	85/2	1/1	1/2	b	V42	V42	F#	E	E,F#,A#,C#	dominant seventh chord	3		false	false	Iteration 8	42.5	1.0
+H03002	73	0	30	1	30	87/2	1/2	0/1	b	I6	I6	B	D#	D#,F#,B	major triad	1		false	false	Iteration 8	43.5	0.5
+H03002	74	0	30	2	30	44/1	1/1	1/2	a	V42	V42	E	D	D,E,G#,B	dominant seventh chord	3		false	false	Iteration 8	44.0	1.0
+H03002	75	0	31	1	31	45/1	1/2	0/1	a	I6	I6	A	C#	C#,E,A	major triad	1		false	false	Iteration 8	45.0	0.5
+H03002	76	0	31	2	31	91/2	1/2	1/2	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 8	45.5	0.5
+H03002	77	0	31	3	31	46/1	1/2	1/1	e	viio64b32	viio64b32	D#	C	C,D#,Eb,F##,A	enharmonic equivalent to half-diminished seventh chord	3		false	false	Iteration 8	46.0	0.5
+H03002	78	0	32	1	32	93/2	3/2	0/1	e	V7	V7	B	B	B,D#,F#,A	dominant seventh chord	0		false	true	Iteration 8	46.5	1.5
+H03002	79	0	33	1	33	48/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 9	48.0	0.5
+H03002	80	0	33	2	33	97/2	1/2	1/2	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 9	48.5	0.5
+H03002	81	0	33	3	33	49/1	1/2	1/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 9	49.0	0.5
+H03002	82	1	33	1	33	48/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 9	48.0	0.5
+H03002	83	1	33	2	33	97/2	1/2	1/2	e	viio7642	viio7642	D	D	D,E#,G#,B,Cb	enharmonic equivalent to diminished seventh chord	0		false	false	Iteration 9	48.5	0.5
+H03002	84	1	33	3	33	49/1	1/2	1/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 9	49.0	0.5
+H03002	85	0	34	1	34	99/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 9	49.5	0.5
+H03002	86	0	34	2	34	50/1	1/1	1/2	D	ii42	ii42	E	D	D,E,G,B	minor seventh chord	3		false	false	Iteration 9	50.0	1.0
+H03002	87	0	35	1	35	51/1	1/2	0/1	D	viiø7	viiø7	C#	C#	C#,E,G,B	half-diminished seventh chord	0		false	false	Iteration 9	51.0	0.5
+H03002	88	0	35	2	35	103/2	1/2	1/2	e	viio64b32	viio64b32	D#	C	C,D#,Eb,F##,A	enharmonic equivalent to half-diminished seventh chord	3		false	false	Iteration 9	51.5	0.5
+H03002	89	0	35	3	35	52/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 9	52.0	0.5
+H03002	90	1	35	1	35	51/1	1/2	0/1	D	viiø7	viiø7	C#	C#	C#,E,G,B	half-diminished seventh chord	0		false	false	Iteration 9	51.0	0.5
+H03002	91	1	35	2	35	103/2	1/2	1/2	e	viio7[add9]	viio7[add9]	D#	D#	D#,E,F#,A,C	diminished minor-ninth chord	0		false	false	Iteration 9	51.5	0.5
+H03002	92	1	35	3	35	52/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 9	52.0	0.5
+H03002	93	0	36	1	36	105/2	3/2	0/1	e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 9	52.5	1.5
+H03002	94	0	37	1	37	54/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 10	54.0	0.5
+H03002	95	0	37	2	37	109/2	1/2	1/2	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 10	54.5	0.5
+H03002	96	0	37	3	37	55/1	1/2	1/1	e	iiø42	iiø42	F#	E	E,F#,A,C	half-diminished seventh chord	3		false	false	Iteration 10	55.0	0.5
+H03002	97	0	38	1	38	111/2	1/2	0/1	e	viio	viio	D#	D#	D#,F#,A	diminished triad	0		false	false	Iteration 10	55.5	0.5
+H03002	98	0	38	2	38	56/1	1/2	1/2	e	bvii5b3	bvii5b3	D	D	D,F,A	minor triad	0		false	false	Iteration 10	56.0	0.5
+H03002	99	0	38	3	38	113/2	1/2	1/1	e	vø65b3	vø65b3	B	D	D,F,A,B	half-diminished seventh chord	1		false	false	Iteration 10	56.5	0.5
+H03002	100	0	39	1	39	57/1	1/2	0/1	e	viio7/iv	viio7/iv	G#	G#	G#,B,D,F	diminished seventh chord	0	iv	false	false	Iteration 10	57.0	0.5
+H03002	101	0	39	2	39	115/2	1/2	1/2	e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 10	57.5	0.5
+H03002	102	0	39	3	39	58/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 10	58.0	0.5
+H03002	103	1	39	1	39	57/1	1/2	0/1	e	#vi75b4	#vi75b4	C	C	C,F,G,B##	minor-second quartal tetrachord	0		false	false	Iteration 10	57.0	0.5
+H03002	104	1	39	2	39	115/2	1/2	1/2	e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 10	57.5	0.5
+H03002	105	1	39	3	39	58/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 10	58.0	0.5
+H03002	106	0	40	1	40	117/2	3/2	0/1	a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	false	Iteration 10	58.5	1.5
+H03002	107	1	40	1	40	117/2	1/2	0/1	a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	false	Iteration 10	58.5	0.5
+H03002	108	1	40	2	40	59/1	1/2	1/2	a	iiø7[add9]	iiø7[add9]	B	B	B,C,D,F,A	diminished-major ninth chord	0		false	false	Iteration 10	59.0	0.5
+H03002	109	1	40	3	40	119/2	1/2	1/1	a	iiø7	iiø7	B	B	B,D,F,A	half-diminished seventh chord	0		false	true	Iteration 10	59.5	0.5
+H03002	110	0	41	1	41	60/1	1/1	0/1	a	V9	V9	E	E	E,G#,B,D,F	flat-ninth pentachord	0		false	false	Iteration 11	60.0	1.0
+H03002	111	0	41	3	41	61/1	1/2	1/1	a	V7	V7	E	E	E,G#,B,D	dominant seventh chord	0		false	false	Iteration 11	61.0	0.5
+H03002	112	0	42	1	42	123/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 11	61.5	0.5
+H03002	113	0	42	2	42	62/1	1/1	1/2	e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 11	62.0	1.0
+H03002	114	0	43	1	43	63/1	1/2	0/1	e	#vio7	#vio7	C##	C##	C##,E#,G#,B	diminished seventh chord	0		false	false	Iteration 11	63.0	0.5
+H03002	115	0	43	2	43	127/2	1/2	1/2	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 11	63.5	0.5
+H03002	116	0	43	3	43	64/1	1/2	1/1	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 11	64.0	0.5
+H03002	117	0	44	1	44	129/2	1/2	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 11	64.5	0.5
+H03002	118	0	44	2	44	65/1	1/1	1/2	e	v	v	B	B	B,D,F#	minor triad	0		false	true	Iteration 11	65.0	1.0
+H03002	119	0	45	1	45	66/1	3/2	0/1	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 12	66.0	1.5
+H03002	120	0	46	1	46	135/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 12	67.5	0.5
+H03002	121	0	46	2	46	68/1	1/2	1/2	e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 12	68.0	0.5
+H03002	122	0	46	3	46	137/2	1/2	1/1	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 12	68.5	0.5
+H03002	123	0	47	1	47	69/1	1/2	0/1	e	vib7	vib7	C#	C#	C#,E,G#,Bb	enharmonic equivalent to half-diminished seventh chord	0		false	false	Iteration 12	69.0	0.5
+H03002	124	0	47	2	47	139/2	1/2	1/2	e	iiø43	iiø43	F#	C	C,E,F#,A	half-diminished seventh chord	2		false	false	Iteration 12	69.5	0.5
+H03002	125	0	47	3	47	70/1	1/2	1/1	e	viio42	viio42	D#	C	C,D#,F#,A	diminished seventh chord	3		false	false	Iteration 12	70.0	0.5
+H03002	126	0	48	1	48	141/2	1/4	0/1	e	i64	i64	E	B	B,E,G	minor triad	2		false	false	Iteration 12	70.5	0.25
+H03002	127	0	48	1.5	48	283/4	1/4	1/4	e	iv	iv	A	A	A,C,E	minor triad	0		false	false	Iteration 12	70.75	0.25
+H03002	128	0	48	2	48	71/1	1/1	1/2	e	V	V	B	B	B,D#,F#	major triad	0		false	true	Iteration 12	71.0	1.0
+H03002	129	0	49	1	49	72/1	1/2	0/1	e	i	i	E	E	E,G,B	minor triad	0		false	false	Iteration 13	72.0	0.5
+H03002	130	0	49	2	49	145/2	1/1	1/2	e	VI6	VI6	C	E	E,G,C	major triad	1		false	false	Iteration 13	72.5	1.0
+H03002	131	0	50	1	50	147/2	1/2	0/1	e	viio7	viio7	D#	D#	D#,F#,A,C	diminished seventh chord	0		false	false	Iteration 13	73.5	0.5
+H03002	132	0	50	2	50	74/1	1/2	1/2	e	v6	v6	B	D	D,F#,B	minor triad	1		false	false	Iteration 13	74.0	0.5
+H03002	133	0	50	3	50	149/2	1/2	1/1	e	viio43/iv	viio43/iv	G#	D	D,F,G#,B	diminished seventh chord	2	iv	false	false	Iteration 13	74.5	0.5
+H03002	134	0	51	1	51	75/1	1/2	0/1	e	vib7	vib7	C#	C#	C#,E,G#,Bb	enharmonic equivalent to half-diminished seventh chord	0		false	false	Iteration 13	75.0	0.5
+H03002	135	0	51	2	51	151/2	1/2	1/2	e	iv6	iv6	A	C	C,E,A	minor triad	1		false	false	Iteration 13	75.5	0.5
+H03002	136	0	51	3	51	76/1	1/2	1/1	G	Ger65	Ger65	C#	Eb	Eb,G,Bb,C#	German augmented sixth chord	1		false	false	Iteration 13	76.0	0.5
+H03002	137	0	52	1	52	153/2	3/2	0/1	G	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false	Iteration 13	76.5	1.5
+H03002	138	1	52	1	52	153/2	1/2	0/1	G	V54	V54	D	D	D,G,A	quartal trichord	0		false	false	Iteration 13	76.5	0.5
+H03002	139	1	52	2	52	77/1	1/2	1/2	G	V74	V74	D	D	D,G,C	quartal trichord	0		false	false	Iteration 13	77.0	0.5
+H03002	140	1	52	3	52	155/2	1/2	1/1	G	V7	V7	D	D	D,F#,A,C	dominant seventh chord	0		false	false	Iteration 13	77.5	0.5
+H03002	141	0	53	1	53	78/1	3/2	0/1	G	I	I	G	G	G,B,D	major triad	0		false	false	Iteration 13	78.0	1.5

@@ -84,8 +84,8 @@ def main(clone: Path) -> None:
                 f"WTC {book} Fugue {n}")
     add("H03001", "wir_gotham", f"{GROUNDS}/Partita_No2,_BWV1004/5_Chaconne/analysis.txt",
         ("mutopia", "ftp/BachJS/BWV1004/bwv-1004_5"), "Ciaccona")
-    add("H03002", "wir_gotham", f"{GROUNDS}/B_Minor_mass,_BWV232/Crucifixus/analysis.txt", ("none", ""),
-        "Crucifixus (Mass in B minor)", bwv="232")
+    add("H03002", "wir_gotham", f"{GROUNDS}/B_Minor_mass,_BWV232/Crucifixus/analysis.txt", ("tobi", "BWV_0232_16"),
+        "Crucifixus (Mass in B minor)")
     assert not files, f"analyses not listed: {sorted(files)}"
     (ROOT / "harmony").mkdir(exist_ok=True)
     head = "# Written by scripts/harmony/make_harmony_config.py. Do not edit by hand.\n"

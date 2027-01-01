@@ -28,7 +28,7 @@ that share the timeline. Columns are in `docs/DATA_DICTIONARY.md`; results are i
 
 ## What the check found
 
-493 of the 503 analyses with a score sit correctly by bar number alone. Ten needed the search, and
+494 of the 504 analyses sit correctly by bar number alone. Ten needed the search, and
 all ten then pass the check:
 
 | Analysis | Difference from our edition |
@@ -38,7 +38,7 @@ all ten then pass the check:
 | Chorales 197, 280, 359 | Irregular bars (an added beat, a change to 3/4, a half bar) are counted differently |
 | Ciaccona | Our edition counts the pickup as bar 1, so its numbers run one ahead |
 
-The onsets hold in 1,442 of the 1,504 pairs of analysis and open transcription (reference included), 32 of them
+The onsets hold in 1,443 of the 1,505 pairs of analysis and open transcription (reference included), 32 of them
 transposed. In the rest the transcription repeats, bars or harmonises differently; use the reference there.
 
 ## Limits
@@ -46,8 +46,7 @@ transposed. In the rest the transcription repeats, bars or harmonises differentl
 - An analysis is a reading. Files are kept as published, slips included. In chorale 3 of the BCMH set the
   return to A minor in bar 7 is missing, and in chorale 46 bar 7 moves to E where the music is in D, so
   those bars are spelled in the wrong key. `weak_bars` in the index lists such stretches.
-- The Crucifixus has no score in the corpus: BWV 232 holds only one Mutopia movement. Its chords have bars and
-  beats but no onsets until that movement is imported (Tobi's Notenarchiv has all 25).
+- The Crucifixus got its score on 2027-01-01, when BWV 232 was completed from Tobi's Notenarchiv.
 
 ## Rebuild
 

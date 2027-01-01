@@ -34576,6 +34576,1486 @@
    "comparisons": []
   },
   {
+   "movement_id": "W00432.V1.M01",
+   "bwv": "232",
+   "title": "01. Chor / Kyrie eleison [BWV_0232_01]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601891",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 9622,
+      "n_notes": 8666,
+      "n_voices_all": 14,
+      "main_voices": [
+       "p1",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 8666
+      },
+      "n_ornaments": 8,
+      "n_ties": 919,
+      "n_grace": 0,
+      "length": "126",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 13
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M02",
+   "bwv": "232",
+   "title": "02. Duetto / Christe eleison [BWV_0232_02]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601892",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2601,
+      "n_notes": 2396,
+      "n_voices_all": 6,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4"
+      ],
+      "voice_source": {
+       "explicit": 2396
+      },
+      "n_ornaments": 0,
+      "n_ties": 246,
+      "n_grace": 2,
+      "length": "85",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 4
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M03",
+   "bwv": "232",
+   "title": "03. Chor / Kyrie eleison [BWV_0232_03]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601893",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2443,
+      "n_notes": 2295,
+      "n_voices_all": 9,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 2295
+      },
+      "n_ornaments": 1,
+      "n_ties": 212,
+      "n_grace": 0,
+      "length": "118",
+      "overlaps": 1,
+      "broken_ties": 0,
+      "errors": [
+       "voice p5: overlap at 79 (part 5 measure 40)"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 9
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M04",
+   "bwv": "232",
+   "title": "04. Chor / Gloria [BWV_0232_04]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601894",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 12626,
+      "n_notes": 10004,
+      "n_voices_all": 18,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p15",
+       "p16",
+       "p18",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "voice_source": {
+       "explicit": 10004
+      },
+      "n_ornaments": 25,
+      "n_ties": 672,
+      "n_grace": 0,
+      "length": "227/2",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (261 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (215 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (148 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (134 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 11
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M05",
+   "bwv": "232",
+   "title": "05. Aria / Laudamus te [BWV_0232_05]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601895",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 3151,
+      "n_notes": 2643,
+      "n_voices_all": 6,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6"
+      ],
+      "voice_source": {
+       "explicit": 2643
+      },
+      "n_ornaments": 20,
+      "n_ties": 134,
+      "n_grace": 5,
+      "length": "497/8",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 6
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M06",
+   "bwv": "232",
+   "title": "06. Chor / Gratias agimus tibi [BWV_0232_06]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601896",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 3067,
+      "n_notes": 2734,
+      "n_voices_all": 15,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p15",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 2734
+      },
+      "n_ornaments": 0,
+      "n_ties": 324,
+      "n_grace": 0,
+      "length": "93",
+      "overlaps": 3,
+      "broken_ties": 1,
+      "errors": [
+       "voice p1: overlap at 29 (part 1 measure 15)",
+       "voice p1: overlap at 51 (part 1 measure 26)",
+       "voice p13: overlap at 42 (part 13 measure 21)",
+       "voice p11: tie from E5 at 47/2 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (76 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (53 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (34 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (30 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 11
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M07",
+   "bwv": "232",
+   "title": "07. Duetto / Domine deus, rex coelestis [BWV_0232_07]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601897",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 3930,
+      "n_notes": 3258,
+      "n_voices_all": 7,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7"
+      ],
+      "voice_source": {
+       "explicit": 3258
+      },
+      "n_ornaments": 10,
+      "n_ties": 249,
+      "n_grace": 0,
+      "length": "379/4",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 7
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M08",
+   "bwv": "232",
+   "title": "08. Chor / Qui tollis pecata [BWV_0232_08]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601898",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2130,
+      "n_notes": 1953,
+      "n_voices_all": 11,
+      "main_voices": [
+       "p1",
+       "p10",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 1953
+      },
+      "n_ornaments": 3,
+      "n_ties": 191,
+      "n_grace": 1,
+      "length": "151/4",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 10
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M09",
+   "bwv": "232",
+   "title": "09. Aria / Qui sedes ad dextram Patris [BWV_0232_09]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601899",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2730,
+      "n_notes": 2118,
+      "n_voices_all": 6,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6"
+      ],
+      "voice_source": {
+       "explicit": 2118
+      },
+      "n_ornaments": 5,
+      "n_ties": 248,
+      "n_grace": 1,
+      "length": "1035/16",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 6
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M10",
+   "bwv": "232",
+   "title": "10. Aria / Quoniam tu solus sanctus [BWV_0232_10]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601900",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 3404,
+      "n_notes": 2983,
+      "n_voices_all": 5,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5"
+      ],
+      "voice_source": {
+       "explicit": 2983
+      },
+      "n_ornaments": 60,
+      "n_ties": 147,
+      "n_grace": 1,
+      "length": "381/4",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted -10 semitones to concert pitch (463 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 5
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M11",
+   "bwv": "232",
+   "title": "11. Chor / Cum santo spiritu in gloria Dei Patris [BWV_0232_11]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601901",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 11618,
+      "n_notes": 10043,
+      "n_voices_all": 20,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p15",
+       "p16",
+       "p17",
+       "p18",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 10043
+      },
+      "n_ornaments": 8,
+      "n_ties": 473,
+      "n_grace": 0,
+      "length": "96",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (217 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (124 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (73 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (69 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 14
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M12",
+   "bwv": "232",
+   "title": "12. Chor / Credo in unum Deum [BWV_0232_12]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601902",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 1419,
+      "n_notes": 1271,
+      "n_voices_all": 8,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "voice_source": {
+       "explicit": 1271
+      },
+      "n_ornaments": 0,
+      "n_ties": 164,
+      "n_grace": 0,
+      "length": "90",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 8
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M13",
+   "bwv": "232",
+   "title": "13 Chor / Credo: Patrem omnipotentem [BWV_0232_13]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601903",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 4040,
+      "n_notes": 3504,
+      "n_voices_all": 14,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 3504
+      },
+      "n_ornaments": 1,
+      "n_ties": 365,
+      "n_grace": 0,
+      "length": "84",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (160 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (62 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (32 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (37 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 10
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M14",
+   "bwv": "232",
+   "title": "14. Duetto / Et in unum Dominum [BWV_0232_14]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601904",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 3696,
+      "n_notes": 3031,
+      "n_voices_all": 8,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "voice_source": {
+       "explicit": 3031
+      },
+      "n_ornaments": 2,
+      "n_ties": 212,
+      "n_grace": 0,
+      "length": "80",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 8
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M15",
+   "bwv": "232",
+   "title": "15. Chor / Et incarnatus est [BWV_0232_15]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601905",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 1267,
+      "n_notes": 1083,
+      "n_voices_all": 8,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "voice_source": {
+       "explicit": 1083
+      },
+      "n_ornaments": 0,
+      "n_ties": 49,
+      "n_grace": 0,
+      "length": "147/4",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 8
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M16",
+   "bwv": "232",
+   "title": "16. Chor / Crucifixus [BWV_0232_16]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601906",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 1595,
+      "n_notes": 1253,
+      "n_voices_all": 10,
+      "main_voices": [
+       "p1",
+       "p10",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 1253
+      },
+      "n_ornaments": 0,
+      "n_ties": 54,
+      "n_grace": 0,
+      "length": "159/2",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 10
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M17",
+   "bwv": "232",
+   "title": "17. Chor / Et resurrexit [BWV_0232_17]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601907",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 10294,
+      "n_notes": 8183,
+      "n_voices_all": 17,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p16",
+       "p17",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 8183
+      },
+      "n_ornaments": 27,
+      "n_ties": 148,
+      "n_grace": 4,
+      "length": "393/4",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (382 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (264 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (112 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (117 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 9
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M18",
+   "bwv": "232",
+   "title": "18. Aria / Et in Spiritum sanctum [BWV_0232_18]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601908",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2512,
+      "n_notes": 2191,
+      "n_voices_all": 4,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4"
+      ],
+      "voice_source": {
+       "explicit": 2191
+      },
+      "n_ornaments": 21,
+      "n_ties": 249,
+      "n_grace": 2,
+      "length": "108",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 4
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M19",
+   "bwv": "232",
+   "title": "19. Chor / Confiteor [BWV_0232_19]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601909",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2376,
+      "n_notes": 2194,
+      "n_voices_all": 6,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6"
+      ],
+      "voice_source": {
+       "explicit": 2194
+      },
+      "n_ornaments": 0,
+      "n_ties": 320,
+      "n_grace": 0,
+      "length": "145",
+      "overlaps": 0,
+      "broken_ties": 2,
+      "errors": [
+       "voice p1: tie from A4 at 285/2 has no continuation",
+       "voice p2: tie from D5 at 285/2 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 6
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M20",
+   "bwv": "232",
+   "title": "20. Chor / Et expecto resurrectionem [BWV_0232_20]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601910",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 6409,
+      "n_notes": 5162,
+      "n_voices_all": 17,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p14",
+       "p15",
+       "p16",
+       "p17",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 5162
+      },
+      "n_ornaments": 0,
+      "n_ties": 182,
+      "n_grace": 0,
+      "length": "106",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (228 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (182 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (133 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (170 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 12
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M21",
+   "bwv": "232",
+   "title": "21. Chor / Sanctus [BWV_0232_21]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601911",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 10201,
+      "n_notes": 8643,
+      "n_voices_all": 17,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p15",
+       "p16",
+       "p17",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 8643
+      },
+      "n_ornaments": 44,
+      "n_ties": 528,
+      "n_grace": 0,
+      "length": "371/4",
+      "overlaps": 0,
+      "broken_ties": 3,
+      "errors": [
+       "voice p11: tie from C#5 at 36 has no continuation",
+       "voice p13: tie from A4 at 16 has no continuation",
+       "voice p14: tie from C#4 at 36 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (180 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (118 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (107 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (203 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 13
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M22",
+   "bwv": "232",
+   "title": "22. Doppelchor / Ossana [BWV_0232_22]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601912",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 8194,
+      "n_notes": 6100,
+      "n_voices_all": 20,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p20",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 6100
+      },
+      "n_ornaments": 35,
+      "n_ties": 302,
+      "n_grace": 0,
+      "length": "445/8",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (185 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (183 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (117 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (126 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 8
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M23",
+   "bwv": "232",
+   "title": "23. Aria / Benedictus qui venit [BWV_0232_23]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601913",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 1255,
+      "n_notes": 1146,
+      "n_voices_all": 3,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3"
+      ],
+      "voice_source": {
+       "explicit": 1146
+      },
+      "n_ornaments": 1,
+      "n_ties": 40,
+      "n_grace": 11,
+      "length": "43",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "Unverified",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 3
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M24",
+   "bwv": "232",
+   "title": "24. Aria / Agnus dei [BWV_0232_24]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601914",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 1003,
+      "n_notes": 785,
+      "n_voices_all": 3,
+      "main_voices": [
+       "p1",
+       "p2",
+       "p3"
+      ],
+      "voice_source": {
+       "explicit": 785
+      },
+      "n_ornaments": 1,
+      "n_ties": 37,
+      "n_grace": 1,
+      "length": "49",
+      "overlaps": 0,
+      "broken_ties": 2,
+      "errors": [
+       "voice p1: tie from A-4 at 287/8 has no continuation",
+       "voice p2: tie from B3 at 163/4 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 3
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
+   "movement_id": "W00432.V1.M25",
+   "bwv": "232",
+   "title": "25. Chor / Dona nobis pacem [BWV_0232_25]",
+   "nominal_voices": null,
+   "transcriptions": [
+    {
+     "id": "T601915",
+     "source": "tobi",
+     "format": "musicxml",
+     "lineage": "tobi-capella",
+     "tier": "open_core",
+     "licence": "Public Domain (permission from the maintainer of Tobi's Notenarchiv, 2026-12-13; any use, attribution not required)",
+     "validation": {
+      "n_events": 2726,
+      "n_notes": 2410,
+      "n_voices_all": 14,
+      "main_voices": [
+       "p10",
+       "p11",
+       "p12",
+       "p13",
+       "p14",
+       "p5",
+       "p6",
+       "p7",
+       "p8",
+       "p9"
+      ],
+      "voice_source": {
+       "explicit": 2410
+      },
+      "n_ornaments": 1,
+      "n_ties": 296,
+      "n_grace": 0,
+      "length": "93",
+      "overlaps": 3,
+      "broken_ties": 4,
+      "errors": [
+       "voice p1: overlap at 29 (part 1 measure 15)",
+       "voice p1: overlap at 51 (part 1 measure 26)",
+       "voice p12: overlap at 42 (part 12 measure 21)",
+       "voice p10: tie from E5 at 47/2 has no continuation",
+       "voice p10: tie from D5 at 105/2 has no continuation",
+       "voice p11: tie from D4 at 165/2 has no continuation",
+       "voice p14: tie from D3 at 87/2 has no continuation"
+      ],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": false
+     },
+     "conversion_warnings": [
+      "part 1: transposing instrument: written pitch shifted +2 semitones to concert pitch (76 notes)",
+      "part 2: transposing instrument: written pitch shifted +2 semitones to concert pitch (55 notes)",
+      "part 3: transposing instrument: written pitch shifted +2 semitones to concert pitch (34 notes)",
+      "part 4: transposing instrument: written pitch shifted +2 semitones to concert pitch (31 notes)"
+     ],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": null,
+      "voice_consistency": null,
+      "main_voice_count": 10
+     }
+    }
+   ],
+   "comparisons": []
+  },
+  {
    "movement_id": "W00597.V1.M01",
    "bwv": "106",
    "title": "1. Sonatina [BWV_0106_01]",
