@@ -1,13 +1,13 @@
 # Phase 1 bulk run: summary
 
-Movements: 1005. Transcriptions: 2895 (1792 open, 1103 restricted, 0 failed to convert).
-Comparisons: 4335.
+Movements: 1003. Transcriptions: 2895 (1792 open, 1103 restricted, 0 failed to convert).
+Comparisons: 4343.
 
 ## Coverage by BWV range
 
 | Group | Works | Movements | With open text | Open quality A/B | Open voice A | Verified A/B (any tier) |
 |---|---|---|---|---|---|---|
-| Cantatas | 113 | 137 | 135 | 118 | 133 | 118 |
+| Cantatas | 113 | 135 | 133 | 118 | 131 | 118 |
 | Motets | 3 | 4 | 4 | 3 | 4 | 3 |
 | Masses, Passions, Oratorios | 4 | 33 | 33 | 32 | 33 | 32 |
 | Chorales and songs | 195 | 200 | 200 | 185 | 200 | 185 |
@@ -29,7 +29,7 @@ movements with a single source stay Unverified however clean they are.
 
 | Tier | Quality A | B | C | D | Unverified | Voice A | B | C |
 |---|---|---|---|---|---|---|---|---|
-| open_core | 983 | 367 | 172 | 52 | 218 | 1398 | 246 | 148 |
+| open_core | 983 | 368 | 173 | 52 | 216 | 1398 | 246 | 148 |
 | restricted_local | 411 | 292 | 222 | 143 | 35 | 911 | 121 | 71 |
 
 ## Transcriptions per source

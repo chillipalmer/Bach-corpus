@@ -42655,8 +42655,8 @@
    ]
   },
   {
-   "movement_id": "W00078.V1.M05",
-   "bwv": "185.5",
+   "movement_id": "W00700.V1.M05",
+   "bwv": "184.5",
    "title": "Chorale: O Herre Gott, dein göttlich Wort",
    "nominal_voices": 4,
    "transcriptions": [
@@ -43960,8 +43960,8 @@
    ]
   },
   {
-   "movement_id": "W00081.V1.M05",
-   "bwv": "145.5",
+   "movement_id": "W00081.V1.M07",
+   "bwv": "145.7",
    "title": "Chorale: Erschienen ist der herrliche Tag",
    "nominal_voices": 4,
    "transcriptions": [
@@ -44425,8 +44425,8 @@
    ]
   },
   {
-   "movement_id": "W00081.V1.M08",
-   "bwv": "145.8",
+   "movement_id": "W00081.V1.M01",
+   "bwv": "145.1",
    "title": "Chorale: Jesus, meine Zuversicht",
    "nominal_voices": 4,
    "transcriptions": [
@@ -48587,9 +48587,9 @@
    ]
   },
   {
-   "movement_id": "W00090.V1.M01",
-   "bwv": "36",
-   "title": "Wie schön leuchtet der Morgenstern",
+   "movement_id": "W00090.V1.M04",
+   "bwv": "36.4",
+   "title": "Chorale: Wie schön leuchtet der Morgenstern",
    "nominal_voices": 4,
    "transcriptions": [
     {
@@ -48901,6 +48901,49 @@
       "timeline_drift": false,
       "voice": "A",
       "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": 0.99156,
+      "voice_consistency": 1.0,
+      "main_voice_count": 4
+     }
+    },
+    {
+     "id": "T000352",
+     "source": "sapp370",
+     "format": "kern",
+     "lineage": "sapp-humdrum",
+     "tier": "open_core",
+     "licence": "Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution not required)",
+     "validation": {
+      "n_events": 237,
+      "n_notes": 237,
+      "n_voices_all": 4,
+      "main_voices": [
+       "k1",
+       "k2",
+       "k3",
+       "k4"
+      ],
+      "voice_source": {
+       "explicit": 237
+      },
+      "n_ornaments": 0,
+      "n_ties": 2,
+      "n_grace": 0,
+      "length": "14",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "B",
       "explicit_voice_share": 1.0,
       "best_agreement": 0.99156,
       "voice_consistency": 1.0,
@@ -49400,60 +49443,122 @@
      "only_b": 0,
      "a": "T001457",
      "b": "T001559"
+    },
+    {
+     "notes_a": 238,
+     "notes_b": 237,
+     "matched": 226,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.94958,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 0.97345,
+     "tie_agreement": 0.99558,
+     "voice_consistency": 0.99558,
+     "voice_mapping": {
+      "k1": "k1",
+      "k2": "k2",
+      "k3": "k3",
+      "k4": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 12,
+     "only_b": 11,
+     "aligned_agreement": 0.96218,
+     "drift_segments": 3,
+     "a": "T000248",
+     "b": "T000352"
+    },
+    {
+     "notes_a": 237,
+     "notes_b": 237,
+     "matched": 237,
+     "transposition": 0,
+     "pitch_onset_agreement": 1.0,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 1.0,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "k1": "k1",
+      "k2": "k2",
+      "k3": "k3",
+      "k4": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 0,
+     "only_b": 0,
+     "a": "T000457",
+     "b": "T000352"
+    },
+    {
+     "notes_a": 240,
+     "notes_b": 237,
+     "matched": 224,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.93333,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 0.97768,
+     "tie_agreement": 0.97768,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "k1",
+      "s2v1": "k2",
+      "s1v2": "k3",
+      "s1v1": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 16,
+     "only_b": 13,
+     "aligned_agreement": 0.92083,
+     "drift_segments": 3,
+     "a": "T001352",
+     "b": "T000352"
+    },
+    {
+     "notes_a": 237,
+     "notes_b": 237,
+     "matched": 235,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.99156,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 0.97872,
+     "tie_agreement": 0.95745,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "k1",
+      "s2v1": "k2",
+      "s1v2": "k3",
+      "s1v1": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 2,
+     "only_b": 2,
+     "a": "T001457",
+     "b": "T000352"
+    },
+    {
+     "notes_a": 237,
+     "notes_b": 237,
+     "matched": 235,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.99156,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 0.97872,
+     "tie_agreement": 0.95745,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "k1",
+      "s2v1": "k2",
+      "s1v2": "k3",
+      "s1v1": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 2,
+     "only_b": 2,
+     "a": "T001559",
+     "b": "T000352"
     }
    ]
-  },
-  {
-   "movement_id": "W00090.V1.M05",
-   "bwv": "36.5",
-   "title": "Chorale: Wie schön leuchtet der Morgenstern",
-   "nominal_voices": 4,
-   "transcriptions": [
-    {
-     "id": "T000352",
-     "source": "sapp370",
-     "format": "kern",
-     "lineage": "sapp-humdrum",
-     "tier": "open_core",
-     "licence": "Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution not required)",
-     "validation": {
-      "n_events": 237,
-      "n_notes": 237,
-      "n_voices_all": 4,
-      "main_voices": [
-       "k1",
-       "k2",
-       "k3",
-       "k4"
-      ],
-      "voice_source": {
-       "explicit": 237
-      },
-      "n_ornaments": 0,
-      "n_ties": 2,
-      "n_grace": 0,
-      "length": "14",
-      "overlaps": 0,
-      "broken_ties": 0,
-      "errors": [],
-      "warnings": [],
-      "n_warnings": 0,
-      "ok": true
-     },
-     "conversion_warnings": [],
-     "musicxml_warnings": [],
-     "grades": {
-      "timeline_drift": false,
-      "voice": "A",
-      "quality": "Unverified",
-      "explicit_voice_share": 1.0,
-      "best_agreement": null,
-      "voice_consistency": null,
-      "main_voice_count": 4
-     }
-    }
-   ],
-   "comparisons": []
   },
   {
    "movement_id": "W00090.V1.M08",
@@ -65175,9 +65280,9 @@
    ]
   },
   {
-   "movement_id": "W00109.V1.M01",
-   "bwv": "122",
-   "title": "Das neugeborne Kindelein",
+   "movement_id": "W00109.V1.M06",
+   "bwv": "122.6",
+   "title": "Chorale: Das neugeborne Kindelein",
    "nominal_voices": 4,
    "transcriptions": [
     {
@@ -65395,6 +65500,49 @@
       "quality": "A",
       "explicit_voice_share": 1.0,
       "best_agreement": 1.0,
+      "voice_consistency": 1.0,
+      "main_voice_count": 4
+     }
+    },
+    {
+     "id": "T000216",
+     "source": "sapp370",
+     "format": "kern",
+     "lineage": "sapp-humdrum",
+     "tier": "open_core",
+     "licence": "Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution not required)",
+     "validation": {
+      "n_events": 157,
+      "n_notes": 157,
+      "n_voices_all": 4,
+      "main_voices": [
+       "k1",
+       "k2",
+       "k3",
+       "k4"
+      ],
+      "voice_source": {
+       "explicit": 157
+      },
+      "n_ornaments": 0,
+      "n_ties": 0,
+      "n_grace": 0,
+      "length": "12",
+      "overlaps": 0,
+      "broken_ties": 0,
+      "errors": [],
+      "warnings": [],
+      "n_warnings": 0,
+      "ok": true
+     },
+     "conversion_warnings": [],
+     "musicxml_warnings": [],
+     "grades": {
+      "timeline_drift": false,
+      "voice": "A",
+      "quality": "C",
+      "explicit_voice_share": 1.0,
+      "best_agreement": 0.96815,
       "voice_consistency": 1.0,
       "main_voice_count": 4
      }
@@ -65632,60 +65780,78 @@
      "only_b": 0,
      "a": "T001321",
      "b": "T001441"
+    },
+    {
+     "notes_a": 157,
+     "notes_b": 157,
+     "matched": 157,
+     "transposition": 0,
+     "pitch_onset_agreement": 1.0,
+     "spelling_agreement": 1.0,
+     "duration_agreement": 1.0,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "k1": "k1",
+      "k2": "k2",
+      "k3": "k3",
+      "k4": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 0,
+     "only_b": 0,
+     "a": "T000336",
+     "b": "T000216"
+    },
+    {
+     "notes_a": 156,
+     "notes_b": 157,
+     "matched": 152,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.96815,
+     "spelling_agreement": 0.98684,
+     "duration_agreement": 1.0,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "k1",
+      "s2v1": "k2",
+      "s1v2": "k3",
+      "s1v1": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 4,
+     "only_b": 5,
+     "aligned_agreement": 0.96815,
+     "drift_segments": 1,
+     "a": "T001321",
+     "b": "T000216"
+    },
+    {
+     "notes_a": 156,
+     "notes_b": 157,
+     "matched": 152,
+     "transposition": 0,
+     "pitch_onset_agreement": 0.96815,
+     "spelling_agreement": 0.98684,
+     "duration_agreement": 1.0,
+     "tie_agreement": 1.0,
+     "voice_consistency": 1.0,
+     "voice_mapping": {
+      "s2v2": "k1",
+      "s2v1": "k2",
+      "s1v2": "k3",
+      "s1v1": "k4"
+     },
+     "merged_voices_in_b": [],
+     "only_a": 4,
+     "only_b": 5,
+     "aligned_agreement": 0.96815,
+     "drift_segments": 1,
+     "a": "T001441",
+     "b": "T000216"
     }
    ]
-  },
-  {
-   "movement_id": "W00109.V1.M06",
-   "bwv": "122.6",
-   "title": "Chorale: Das neugeborne Kindelein",
-   "nominal_voices": 4,
-   "transcriptions": [
-    {
-     "id": "T000216",
-     "source": "sapp370",
-     "format": "kern",
-     "lineage": "sapp-humdrum",
-     "tier": "open_core",
-     "licence": "Public Domain (encoder permission, C. S. Sapp, 2026-12-08; attribution not required)",
-     "validation": {
-      "n_events": 157,
-      "n_notes": 157,
-      "n_voices_all": 4,
-      "main_voices": [
-       "k1",
-       "k2",
-       "k3",
-       "k4"
-      ],
-      "voice_source": {
-       "explicit": 157
-      },
-      "n_ornaments": 0,
-      "n_ties": 0,
-      "n_grace": 0,
-      "length": "12",
-      "overlaps": 0,
-      "broken_ties": 0,
-      "errors": [],
-      "warnings": [],
-      "n_warnings": 0,
-      "ok": true
-     },
-     "conversion_warnings": [],
-     "musicxml_warnings": [],
-     "grades": {
-      "timeline_drift": false,
-      "voice": "A",
-      "quality": "Unverified",
-      "explicit_voice_share": 1.0,
-      "best_agreement": null,
-      "voice_consistency": null,
-      "main_voice_count": 4
-     }
-    }
-   ],
-   "comparisons": []
   },
   {
    "movement_id": "W00110.V1.M05",
@@ -117219,8 +117385,8 @@
    ]
   },
   {
-   "movement_id": "W00214.V1.M16",
-   "bwv": "123.16",
+   "movement_id": "W00214.V1.M06",
+   "bwv": "123.6",
    "title": "Chorale: Liebster Immanuel, Herzog der Frommen",
    "nominal_voices": 4,
    "transcriptions": [
