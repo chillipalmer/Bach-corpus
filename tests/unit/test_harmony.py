@@ -132,3 +132,19 @@ def test_released_onsets_match_the_event_table(hid):
     for r in rows:
         assert F(r["onset"]) == bars[int(r["measure_index"])] + F(r["metric_position"])
         assert F(r["duration"]) > 0
+
+
+def test_moved_chorales_share_a_movement_with_the_cantata_file():
+    import yaml
+
+    movement = {}
+    for cfg in ("bulk/bulk.yaml", "tobi/tobi.yaml"):
+        loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+        for mv in yaml.load((ROOT / cfg).read_text(), Loader=loader)["movements"]:
+            for t in mv["transcriptions"]:
+                movement[t["id"]] = mv["id"]
+    # Sapp chorale transcription -> the same chorale in Tobi's cantata
+    for chorale, mid in {"T000248": "W00090.V1.M04", "T000352": "W00090.V1.M04", "T000336": "W00109.V1.M06",
+                         "T000185": "W00081.V1.M07", "T000486": "W00081.V1.M01", "T000182": "W00700.V1.M05",
+                         "T000351": "W00214.V1.M06"}.items():
+        assert movement[chorale] == mid

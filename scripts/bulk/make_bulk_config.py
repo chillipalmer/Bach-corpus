@@ -120,8 +120,10 @@ VOCAL_WORDS = ("voice", "choir", "satb", "soprano", "alto", "tenor", "bass", "ch
 SINGLE_MOVEMENT = {"ftp/BachJS/BWV232/BachBMinorMass": (10, "Quoniam tu solus sanctus"),
                    "ftp/BachJS/BWV1068/air-tromb": (2, "Air"),
                    "ftp/BachJS/BWV248/Bach_BrichAn": (12, "Brich an, o schönes Morgenlicht")}
-# Chorales whose crosswalk row gives only the work: Breitkopf number -> movement
-CHORALE_MOVEMENT = {"348": ("70", 11)}
+# Chorales whose crosswalk row gives no movement, or another one than the cantata files (checked on the notes):
+# Breitkopf number -> (BWV, movement)
+CHORALE_MOVEMENT = {"348": ("70", 11), "86": ("36", 4), "195": ("36", 4), "178": ("122", 6), "17": ("145", 7),
+                    "338": ("145", 1), "14": ("184", 5), "194": ("123", 6)}
 MAIN_OVERRIDES = {"BWV1002/partita-1": [f"partita-1-lys/{i}-violin.ly" for i in range(1, 9)]}
 PART_WORDS = (r"violin|viola|cello|violone|continuo|oboe|flute|flauto|corno|tromba|fagotto|bass|part|cembalo|"
               r"harpsichord|soprano|alto|tenor|keyboard")
@@ -304,8 +306,8 @@ def chorales(cat: Cat, src: Path, log: dict):
         raw = r["pivot_bwv"]
         m = re.match(r"^(\d+)(?:\((\d)\))?(?:/(\d+))?", raw)
         cant, mvt = m.group(1), m.group(3)
-        if not mvt and r["breitkopf_no"] in CHORALE_MOVEMENT:
-            mvt = str(CHORALE_MOVEMENT[r["breitkopf_no"]][1])
+        if r["breitkopf_no"] in CHORALE_MOVEMENT:
+            cant, mvt = CHORALE_MOVEMENT[r["breitkopf_no"]][0], str(CHORALE_MOVEMENT[r["breitkopf_no"]][1])
         title = r["title"].replace("&ouml;", "ö").replace("&auml;", "ä").replace("&uuml;", "ü")
         if mvt:
             wid = cat.work(cant, title=f"BWV {cant}", genre="vocal", subgenre="cantata/motet/oratorio",

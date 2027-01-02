@@ -79,8 +79,6 @@ known to be wrong. The list is also in `release/omr_review.csv`.
   was shifted to concert pitch and the event's `warnings` say so.
 - Octave-doubling parts (double bass, 16-foot continuo) are stored at the notated octave. The octave of the bells in
   BWV 53 is a guess.
-- In BWV 36, 122 and 145 a chorale's movement number differs between sources, so that movement holds two
-  different pieces.
 - Ornaments are recorded as written, never realised.
 - The design in `docs/phase1/04-pipeline-schema-validation.md` lists more fields (tuplets, slurs,
   figured bass, repeat context) than this release carries. `docs/DATA_DICTIONARY.md` describes what is

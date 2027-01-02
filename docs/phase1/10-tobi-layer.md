@@ -96,5 +96,20 @@ ties. Alternative versions (`BWV_1056_2a`, `BWV_1068_02_2`) are left out.
 Three movements moved to their real number: the last chorale of BWV 70 (M01 to M11), the Air of BWV 1068 (M01 to
 M02, 99.8% agreement with Tobi's file) and the Mutopia chorale of BWV 248 (M60 to M12, where it matches).
 
-Still to sort out: some chorales have a movement number that differs from Tobi's files (BWV 36, 122, 145), so their
-movement holds two different pieces.
+## Chorale numbers (2027-01-01)
+
+The chorale corpora gave some chorales a movement number that did not fit the cantata, so one movement held two pieces
+or the same piece stood under two numbers. Each chorale was compared with every Tobi file of its work and moved to the
+movement with the same notes (`CHORALE_MOVEMENT` in `scripts/bulk/make_bulk_config.py`; Breitkopf numbers in brackets):
+
+| Chorale | Was | Now |
+|---|---|---|
+| Wie schön leuchtet der Morgenstern (86, 195) | 36/1 and 36/5 | 36/4 |
+| Das neugeborne Kindelein (178) | 122/1 | 122/6, with 53 |
+| Erschienen ist der herrliche Tag (17) | 145/5 | 145/7 |
+| Jesus, meine Zuversicht (338) | 145/8 | 145/1 |
+| O Herre Gott, dein göttlich Wort (14) | 185/5 | 184/5 |
+| Liebster Immanuel (194) | 123/16 | 123/6 |
+
+BWV 145 follows Tobi's numbering, which counts the two opening movements. Transcription ids do not change. A Tobi file
+that covers several numbers sits under its first one, so the chorale it contains can still have its own movement.
